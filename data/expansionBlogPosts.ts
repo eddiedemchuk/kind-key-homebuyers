@@ -10718,4 +10718,469 @@ export const expansionBlogPosts: BlogPost[] = [
     ctaSubtitle:
       'Call (206) 519-5463 or use the cash-offer form. Your attorney confirms authority. You do not have to empty the house first. You can say no.',
   }),
+  post('sell-house-with-tenants-bonney-lake-wa', {
+    breadcrumbName: 'Tenants in Bonney Lake',
+    title: 'Selling a House with Tenants in Bonney Lake, WA',
+    description:
+      'How Bonney Lake owners sell a plateau rental with tenants still living there. Business license, garbage service, and a city nuisance letter. KindKey buys as a principal. Not legal advice.',
+    h1: 'Selling a House with Tenants in Bonney Lake, WA',
+    publishedAt: '2026-11-28',
+    intro: [
+      'You can sell a Bonney Lake house with the tenants still living there. You do not have to evict them, deliver the house vacant, obtain a business-license endorsement, or clear a yard notice before you ask for a number. ' +
+        office +
+        ' KindKey is not a property manager, a landlord-tenant lawyer, the city’s code enforcement officer, or a real estate agent or broker. This article is not legal advice.',
+      'Bonney Lake is an incorporated city in Pierce County, on the plateau above Sumner, along State Route 410. Downtown, Falling Water, Mountain Creek, and parts of Tehaleh are associated with the city. Much of the Lake Tapps shoreline, and parts of Tehaleh, are unincorporated Pierce County even when people say Bonney Lake. Buckley is the city to the east. Sumner is the valley city below the hill. A mailing city is not the city limit, and it is not the lease. Bring the address on the tax bill.',
+    ],
+    callout:
+      'You do not have to deliver the house vacant, or finish a city license, before you ask. KindKey is the buyer. The tenant can stay. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'Say who lives there before anyone treats this as a city rental',
+        paragraphs: [
+          'Tell KindKey who is in the house before anyone schedules a visit. It may be one household on a written lease, a month-to-month tenant, a person in a room, a relative who pays something toward the mortgage, or someone who was never given a written agreement. Rent may be current. It may have stopped. You may still be holding a deposit, or you may not remember the amount. KindKey prices the house you describe. Photos of the outside and a plain description can start the conversation if a walkthrough has to wait on the tenant’s schedule. If a floor or a room is not safe to enter, say so. An exterior look can begin it. Do not walk a house that is not safe just to satisfy a buyer. Do not change the locks so the house looks empty.',
+          'The city’s code-enforcement page says the service is for issues inside the City of Bonney Lake, and it tells readers to use the city’s public GIS portal to check whether the property is inside the limits, whether it has critical areas or shoreline jurisdiction, and which water and sewer utilities serve it. If the issue is outside the limits, that page says to contact Pierce County code enforcement. A Lake Tapps address and a Tehaleh address are the usual places that sentence matters. Falling Water and Mountain Creek are associated with the city and are still not a substitute for the parcel. KindKey will not draw the city limit for you. The closing agent confirms the parcel. Read the header on any letter before you assume it is a City of Bonney Lake file.',
+          'Two city counters sit in two different buildings. The city clerk’s office is at 9002 Main St E, Suite 300, Bonney Lake, WA 98391. The clerk’s page publishes (253) 862-8602, fax (253) 862-8538, clerk@bonneylake.gov, and hours of Monday through Thursday, 8:30 a.m. to 4:30 p.m., with Friday by appointment. That office keeps city records. It does not decide a tenancy, and it does not issue the business-license endorsement. The business-license page and the code-enforcement page both place the permit center and code enforcement at the Public Services Center, 21719 96th St E, 2nd Floor, Buckley, WA 98321. Those pages publish the main line (253) 447-4356, an inspection line (253) 447-4357, and hours of Monday through Thursday, 9 a.m. to 4 p.m., with Friday by appointment. Code enforcement’s directory lists codeenforcement@bonneylake.gov. The permit page lists permit@bonneylake.gov. KindKey is not either desk and will not stand in that lobby for you. Confirm the hours before you go. Buckley City Hall is not this counter, even though the street address is in Buckley.',
+          'A Bonney Lake deed, and an unincorporated Lake Tapps or Tehaleh deed, records with the Pierce County Auditor at 2401 S 35th St, Room 200, Tacoma, WA 98409. The phone that office publishes for questions about requesting recorded documents is (253) 798-7440. The auditor’s published counter hours are Monday through Friday, 8:30 a.m. to 12:00 p.m. and 1:00 p.m. to 4:30 p.m. Confirm the hours. The auditor does not inspect a rental and does not decide who may stay. Do not record a Pierce County deed at the King County Recorder because KindKey’s office is in Auburn, or at the Kitsap County Auditor in Port Orchard. East Pierce Fire & Rescue covers the city. Station 111, which East Pierce publishes as its headquarters, is at 8601 Main Street East, Bonney Lake, WA 98391, phone (253) 863-1800. KindKey is not the fire department and does not interpret a run report. A fire is a different file from a lease.',
+        ],
+      },
+      {
+        heading: 'A business-license chapter is not a rental-inspection program',
+        paragraphs: [
+          'The city’s business-license page and its code-enforcement page describe chapter 5.08 BLMC and nuisance or permit questions. They do not describe a separate rental-housing safety license or a rental inspection certificate. KindKey will not tell you those two pages are the whole of the city’s rules, and KindKey will not tell you a Lakewood license rule applies on this plateau. Read the paper you have. If you do not have a paper, say that.',
+          'BLMC 5.08.020(A)(3) says that, without being all-inclusive, listed activities conducted in the city by a person, or by an employee, agent, representative, independent contractor, broker, or another acting on that person’s behalf, constitute engaging in business and require the person to register and obtain a business license. Subsection (A)(3)(a) lists owning, renting, leasing, maintaining, or having the right to use, or using, real property permanently or temporarily located in the city. Subsection (A)(3)(b) lists owning, renting, leasing, using, or maintaining an office or other establishment, including within a personal residence or dwelling unit. Subsection (A)(3)(j) includes real estate services, and the words on the code site include the listing of homes and managing real property. The same section says the list is illustrative and is not intended to narrow the definition of engaging in business. BLMC 5.08.020(B) defines “person” to include a trust and an estate, among other forms. KindKey will not decide that your rental, your parent’s rental, or a house you have not touched in a year meets those sentences.',
+          'BLMC 5.08.020(A)(4) is a different list. It says that if a person engages in no other activities in or with the city but the activities on that list, the person need not register and obtain a business license. Subsection (A)(4)(d) is “renting tangible or intangible property as a customer when the property is not used in the city.” That sentence is about someone renting as a customer, and it requires that the property not be used in the city. KindKey will not tell you it exempts a landlord, and KindKey will not tell you it exempts a tenant who lives in a Bonney Lake house. BLMC 5.08.040(F) exempts individual real estate agents, provided the brokerage has a business license. That is an agent sentence. KindKey is not a real estate agent or broker, and that exemption is not a permission slip for a homeowner to skip a question the rest of the chapter raises.',
+          'BLMC 5.08.030(A) says no person shall engage in business activity in the city without first having obtained a valid license. The application goes to the Business Licensing Service of the Washington State Department of Revenue, with the city addendum, the license fee the chapter prescribes, and the Business Licensing Service handling fee. The section says a license issued under the chapter is personal and nontransferable, and that business at two or more separate places requires a separate license for each place. BLMC 5.08.030(B) says a license under the chapter may not be issued to any person using or occupying real property in violation of the Bonney Lake Municipal Code, including zoning, building, and fire regulations. BLMC 5.08.030(C) says licenses granted under the chapter are nontransferable and may not be transferred to the new owner when a licensed business changes ownership. KindKey will not tell you a house sale is that “change of ownership,” will not tell you an open code case blocks the license, and will not apply for the license. You do not need the endorsement in hand before KindKey looks.',
+          'BLMC 5.08.040 is the exemption list. Subsection G exempts a person or business whose annual value of products, gross proceeds of sales, or gross income of the business in the city is no greater than the amount in that subsection, and who does not maintain a place of business within the city, from the general business-license requirements. It says the exemption does not apply to regulatory license requirements or to activities that require a specialized permit. The amount printed there is no greater than $2,000 through December 31, 2025, and, beginning January 1, 2026, no greater than $10,000. The city’s business-license page prints the same threshold and also says a general business-license endorsement is required for all businesses located within city limits and for all businesses performing activities that require a building or development permit within city limits, and that this license is required regardless of gross proceeds or gross income. KindKey will not reconcile the webpage with subsection G, and KindKey will not decide whether a rental house is a “place of business.” The same page prints a $60 initial application and renewal fee for the general endorsement. Home occupations are a different endorsement on that page, with a $0 fee when reported gross annual income in the city is $0 through $10,000 and a $60 fee when it is over $10,000. A non-resident endorsement on that page is not required when reported gross annual income is $0 through $10,000, and is $60 above that. BLMC 5.08.050 says the fee is set by the city council. A fee schedule can change. KindKey will not pick the row, will not quote a fee as if it cannot move, and will not file the application. The Department of Revenue’s Bonney Lake endorsement page says applications can be mailed to the Business Licensing Service at P.O. Box 9034, Olympia, WA 98507-9034. That is not KindKey’s office.',
+        ],
+      },
+      {
+        heading: 'Garbage service, a nuisance letter, and a tenant complaint are different papers',
+        paragraphs: [
+          'The code-enforcement page says every property in Bonney Lake is required to have garbage service, and the dwelling-unit bullet includes landlords providing trash service for tenants. It names DM Murrey’s Disposal as the city’s current garbage service provider. It says containers must be watertight and properly sized, and must prevent intrusion by animals and insects, and that dumpster enclosures for businesses or multi-family properties must be covered and have an approved sanitary sewer connection. The same page says the accumulation of garbage and solid waste is a public nuisance and points to chapter 8.20 BLMC for the list. KindKey will not sign you up for service, will not measure a container, and does not require the bill to be current before an offer. Tell us what is actually at the curb.',
+          'The property-maintenance section of that page lists structures unfit for human occupancy or use, structures that are vacant and unsecured, structures that are unsafe, and weeds and grasses taller than 24 inches. It says property maintenance is regulated under chapter 8.20 BLMC and the International Property Maintenance Code, as amended by BLMC 15.04.085. KindKey will not decide that your grass, your roof, or a house the tenant has not let you enter meets that list. If nobody lives there, this tenants page is the wrong file. The Bonney Lake vacant-house page is the empty house. If the rooms are full of belongings, or the repair is the reason you stopped managing the rental, the Bonney Lake heavy-repair page is that condition. You do not have to haul the contents or finish the roof before KindKey looks.',
+          'A note on the same page says that if you are a residential tenant requesting action on the interior of a property you rent, you must complete the process described in RCW 59.18.115 and provide a copy of the notice to the city before the city will complete an inspection. KindKey does not interpret RCW 59.18.115, will not serve that notice, and will not tell a tenant or a landlord that the statute has been satisfied. The page’s “other concerns” section says landlord-tenant disputes are civil disputes, outside code enforcement’s authority, along with property-line disagreements and neighbor disputes. It also says the city does not enforce private covenants, bylaws, or other restrictions on behalf of a homeowner association. A Falling Water rule, a Tehaleh rule, or a Lake Tapps association rule is not a City of Bonney Lake notice. KindKey will not read the CC&Rs and will not tell you an association approval is required before a sale. Ask your attorney if a recorded covenant is in the title report.',
+          'The page says a Request for Action form is the only way to generate a code-enforcement investigation, and that complaints are not accepted by phone or email. After a complaint, staff confirm the property is inside the limits, confirm the issue is within their authority, research ownership, permits, zoning, existing cases, and licenses, and view the potential violation from the right-of-way. The results the page describes are a courtesy or warning letter, a notice that describes the violation, the code, the correction, the enforcement steps, and how to appeal, or a closed case if the violation was unconfirmed. If the owner does not correct the violation, the page says the city can issue fines, record a certificate of non-compliance on the title, pursue abatement when it applies, and, in rare cases, issue criminal misdemeanor charges. It also says that if a notice of noncompliance was recorded, the owner is responsible for the cost of the original notice and the cost of recording the notice of compliance before the case can be closed. KindKey does not promise that a recorded notice disappears when you sign. Amounts that must be paid can reduce proceeds the same way a mortgage payoff can. The settlement statement, prepared by the closing agent, is where you see them.',
+          'The page describes two ways to ask for more time, and it says that under both the requirement to pay civil penalties is put on hold. A work plan is free and runs up to six months. A voluntary correction agreement is for more than six months, has a fee the page tells you to read on the current fee schedule, and includes a statement that you are waiving your right to appeal the determination that a violation occurred. Both point at the other items in BLMC 14.130.090. The page says the property owner is responsible for addressing code violations even if that owner did not create them, and it cites BLMC 14.130.040(E) and (F). Appeals of a stop-work order, a notice of violation, or a notice of civil penalty go to the hearing examiner. The page says the appeal is due by 4 p.m. on the appeal due date, which it describes as the 15th day from the date of service, as calculated in BLMC 14.130.050, and that it is filed on the city’s online form. It says who may appeal by pointing at BLMC 14.130.120(B). KindKey will not count those days, will not file the appeal, will not sign the agreement, and will not tell you to waive a hearing. If the notice has a hearing, a fine, or a recorded certificate, talk with a Washington attorney before you rely on a sale to solve it. Do not skip a hearing because a buyer is looking at the house. You can still ask for an offer. Until the deed records, deadlines on the notice are still yours.',
+        ],
+      },
+      {
+        heading: 'A sale does not end the tenancy',
+        paragraphs: [
+          'Chapter 59.18 RCW is Washington’s Residential Landlord-Tenant Act. Selling the house does not, by itself, cancel a lease or a month-to-month tenancy. KindKey will not tell you that it does. The tenant can still be in the house on the day the deed records. The offer can assume the tenant stays. You do not have to stage the rooms or promise vacant possession at closing. A walkthrough is one visit, not a string of showings. Arrange it with whatever notice your attorney says the lease and chapter 59.18 RCW require. KindKey will not tell you to enter without that notice. If access will take time, photos and a description can start the file. Bring the lease if you have it, the rent, whether rent is current, and the deposit amount if you know it.',
+          'RCW 59.18.270 is the deposit statute. It says that if, during a tenancy, the status of landlord is transferred to another, sums in the deposit trust account affected by the transfer shall simultaneously be transferred to an equivalent trust account of the successor landlord, and the successor shall promptly notify the tenant of the transfer and of the name, address, and location of the new depository. The same section has a sentence about a deposit when the dwelling is foreclosed and the deposit is not transferred or refunded. KindKey does not interpret those sentences, will not set up the account, and will not calculate what the tenant is owed. Unpaid rent, a deposit you still hold, and prepaid rent can show on the settlement statement. A code can be amended. Read the statute with your attorney.',
+          'An inherited Bonney Lake rental often means heirs somewhere else, a tenant who was already there, and a house nobody in the family has walked since the death. BLMC 5.08.020(B) includes an estate and a trust in the word “person.” That definition does not, by itself, tell you who may sign the deed. If the decedent lived in Bonney Lake, or on an unincorporated Pierce County parcel people call Bonney Lake, Pierce County is the residence county. The superior court clerk is at the County-City Building in Tacoma, not at the permit counter in Buckley and not at the Maleng Regional Justice Center in Kent. Ask a Washington attorney before you file. KindKey will not file the probate and will not guess which relative can sign. You can ask for an offer while the attorney finishes that question. Do not sign a deed before the authority exists. Do not force the tenant, or a relative who still lives there, to leave so the house looks vacant. The Bonney Lake inherited-house page is that signature question.',
+          'If a foreclosure notice is also in the file, you have a clock the tenancy does not pause. Asking for an offer does not postpone a trustee. Talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not take a deed outside escrow. Bonney Lake does not have a separate foreclosure page on this site. The Pierce County foreclosure guide and the statewide foreclosure guide are that notice. A Pierce County property-tax bill is a different account from the rent and from a city penalty. KindKey will not calculate the treasurer’s number. The Washington tax-delinquent guide is the treasurer’s sale. Some older and outlying lots use a septic system or a well. Others are on public utilities. The city name does not decide which. On-site sewage questions in Pierce County go to the Tacoma-Pierce County Health Department, not to the permit counter and not to KindKey. You do not have to pump, repair, or certify a system before an offer. KindKey does not inspect or certify a septic system or a well. If a fire is why a room is open or why the tenant left, say what burned. The insurance claim stays with your insurer. Bonney Lake does not have a separate fire page on this site. The King and Pierce County fire guide is that condition.',
+          'Keeping the rental, and catching up a small garbage bill or a small yard notice, can be the right path if you want to stay the landlord and the work is actually small. A listing can fit a house the occupants will allow buyers to see. Hire a licensed broker in Pierce County for that listing. Commission is negotiated with the broker and is not set by KindKey. KindKey will not run the listing and will not tell you a listed sale is a mistake. Do not sign two conflicting contracts. ' +
+            closing +
+            ' Cash means KindKey is not waiting on a retail buyer’s mortgage. It does not mean a suitcase of money, and it does not erase a mortgage, a tax bill, a deposit, or a city fine. The offer reflects the house as it sits, with the tenant in place and the work that remains, so it can be less than a retail price for a vacant house with a current license and a cleared yard. You see the payoffs on the settlement statement before you close. You can say no. KindKey does not promise a specific number of days. Owners who already live somewhere else often want a shorter window. Owners who still need the tenant’s schedule for a walkthrough can ask for longer.',
+          'A tenant in Sumner is in the valley city below the hill, not in this chapter. A tenant in Buckley is east of the city. Lakewood, Puyallup, Milton, and Tacoma are different cities, and Milton can sit in King County or Pierce County. A Spanaway rental is unincorporated Pierce County. A Lakewood rental license is a Lakewood ordinance. Do not copy it onto a Bonney Lake lease. Reach out, and KindKey will help you through the whole process from start to finish, from the first description of who lives there through the walkthrough, the written offer, and closing. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do Bonney Lake tenants have to move out before KindKey buys the house?',
+        answer:
+          'No. KindKey buys Bonney Lake houses with tenants in place. A sale does not, by itself, end the tenancy. Call (206) 519-5463 or use the cash-offer form and say who lives there. You can say no.',
+      },
+      {
+        question: 'Do I need a Bonney Lake business license before KindKey will look?',
+        answer:
+          'No. BLMC 5.08.020 describes activities the chapter calls engaging in business, including owning or renting real property in the city, and BLMC 5.08.040(G) prints an income exemption that also requires no place of business in the city. The city’s business-license page says a general endorsement for a business located in the city is required regardless of gross income, and it prints a $60 fee. KindKey will not tell you which sentence fits your rental and will not apply for you. You can still request a cash offer.',
+      },
+      {
+        question: 'The city sent a nuisance letter about the rental. Can I still ask?',
+        answer:
+          'Yes. You can ask while the notice is open. The code-enforcement page describes fines, a recorded certificate of non-compliance, and an appeal measured from the date of service under BLMC 14.130.050. KindKey will not count the days, file the appeal, or clear the case as your representative. Talk with a Washington attorney if the notice has a hearing or a fine. Do not skip a hearing because a buyer is looking.',
+      },
+      {
+        question: 'What if the rental is an estate, or a foreclosure notice arrived too?',
+        answer:
+          'Talk with a Washington attorney before you sign. KindKey will not file a probate or guess who can sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not stop a trustee. Bonney Lake does not have a separate foreclosure page on this site. You can still request a cash offer while you get that advice. You can say no.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/bonney-lake/sell-house-with-tenants',
+        label: 'Sell a house with tenants in Bonney Lake',
+        description: 'The Bonney Lake rental page.',
+      },
+      {
+        href: '/areas/bonney-lake',
+        label: 'Sell a house in Bonney Lake',
+        description: 'The plateau, Falling Water, and Lake Tapps-area parcels.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'A sale does not end a tenancy by itself.',
+      },
+      {
+        href: '/areas/bonney-lake/sell-house-as-is',
+        label: 'Sell a house as-is in Bonney Lake',
+        description: 'The license and the repairs do not have to be finished first.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'The service page for houses sold in their current condition.',
+      },
+      {
+        href: '/areas/bonney-lake/sell-my-house-fast',
+        label: 'Sell my house fast in Bonney Lake',
+        description: 'One walkthrough. The tenant can stay.',
+      },
+      {
+        href: '/areas/bonney-lake/sell-vacant-house',
+        label: 'Vacant houses in Bonney Lake',
+        description: 'Use this when nobody lives there.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'The overview for empty houses.',
+      },
+      {
+        href: '/areas/bonney-lake/sell-inherited-probate-house',
+        label: 'Inherited houses in Bonney Lake',
+        description: 'Who can sign is separate from the lease.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'Authority to sign, confirmed with an attorney.',
+      },
+      {
+        href: '/blog/selling-an-inherited-or-probate-house-bonney-lake-wa',
+        label: 'Probate houses in Bonney Lake',
+        description: 'The clerk is in Tacoma, not at the permit counter in Buckley.',
+      },
+      {
+        href: '/areas/bonney-lake/sell-house-with-code-violations',
+        label: 'Code violations in Bonney Lake',
+        description: 'A city notice is not the same paper as a lease.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'Open notices that can travel with the house.',
+      },
+      {
+        href: '/areas/bonney-lake/sell-hoarder-house',
+        label: 'Heavy-repair houses in Bonney Lake',
+        description: 'When the rental also needs more work than a coat of paint.',
+      },
+      {
+        href: '/sell-hoarder-house',
+        label: 'Sell a hoarder or heavy-repair house',
+        description: 'Contents and heavy repairs can stay.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'The statewide guide. Bonney Lake has no separate foreclosure page.',
+      },
+      {
+        href: '/blog/foreclosure-in-pierce-county-washington',
+        label: 'Foreclosure in Pierce County',
+        description: 'A trustee’s notice is a different deadline from a rental.',
+      },
+      {
+        href: '/blog/sell-house-before-foreclosure-washington',
+        label: 'Selling before foreclosure in Washington',
+        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'A Pierce County tax bill is a different account from the rent.',
+      },
+      {
+        href: '/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house',
+        description: 'Bonney Lake has no separate fire page. The claim stays with your insurer.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-king-pierce-county',
+        label: 'Fire-damaged houses in King and Pierce County',
+        description: 'East Pierce Fire & Rescue covers Bonney Lake. KindKey is not that agency.',
+      },
+      {
+        href: '/areas/sumner/sell-house-with-tenants',
+        label: 'Houses with tenants in Sumner',
+        description: 'The valley city below the plateau. A different file.',
+      },
+      {
+        href: '/areas/spanaway/sell-house-with-tenants',
+        label: 'Houses with tenants in Spanaway',
+        description: 'Unincorporated Pierce County. Not a Bonney Lake city rental.',
+      },
+      {
+        href: '/blog/sell-house-with-tenants-lakewood-wa',
+        label: 'Tenants in Lakewood',
+        description: 'Lakewood has its own rental-housing chapter. Do not copy it here.',
+      },
+      {
+        href: '/blog/sell-rental-property-with-tenants-milton-wa',
+        label: 'Tenants in Milton',
+        description: 'Milton can be King County or Pierce County. This chapter is not that file.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Say who lives there. You do not have to deliver the house vacant.',
+      },
+    ],
+    ctaTitle: 'Ask for a Bonney Lake offer with the tenants still in the house',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to evict anyone or finish a business license before you ask. You can say no.',
+  }),
+  post('selling-an-inherited-or-probate-house-burien-wa', {
+    breadcrumbName: 'Probate houses in Burien',
+    title: 'Selling an Inherited or Probate House in Burien, WA',
+    description:
+      'How Burien families sell an inherited house in a King County probate. The clerk is in Seattle or Kent, not at City Hall. Confirm who can sign with an attorney. Not legal advice.',
+    h1: 'Selling an Inherited or Probate House in Burien, WA',
+    publishedAt: '2026-11-28',
+    intro: [
+      'You sell an inherited Burien house by confirming who has authority to sign, then transferring the house as it sits. You do not have to empty it, repair it, clear a code case, or finish probate paperwork before you ask for a number. Do not sign a deed before that authority exists. ' +
+        office +
+        ' KindKey is not a probate attorney, the superior court clerk, or a real estate agent or broker. This article is not legal or tax advice.',
+      'Burien is an incorporated city in King County, on Puget Sound, between Seattle and SeaTac. Downtown Burien, Seahurst, Three Tree Point, Lake Burien, Gregory Heights, and Shorewood are local areas. Three Tree Point is part of Burien. Normandy Park, next door, is its own city. Boulevard Park sits on the north edge, where a mailing name and the city limit do not always match. White Center, to the north, is unincorporated King County. A Burien mailing address is not the courthouse. Bring the address on the tax bill.',
+    ],
+    callout:
+      'You can ask for a number while your attorney confirms who can sign. Do not sign a deed before that authority exists. KindKey buys the house as it sits. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'The estate is opened in Seattle or in Kent, not at Burien City Hall',
+        paragraphs: [
+          'If the decedent lived in the City of Burien, the residence county is King County. A person who lived on an unincorporated King County parcel people still call Burien, including parts of the Boulevard Park edge and White Center, also lived in King County. Probate is a superior court case. King County Superior Court Clerk counters are at the King County Courthouse, 516 Third Avenue, Room E-609, Seattle, WA 98104, and at the Norm Maleng Regional Justice Center, 401 Fourth Avenue N, Room 2C, Kent, WA 98032. The clerk’s locations page lists both counters as 8:30 a.m. to 4:30 p.m., Monday through Friday, with limited services from 8:30 a.m. to 9:00 a.m. and from 12:15 p.m. to 1:15 p.m. The same page publishes customer service at (206) 296-9300, from 9:00 a.m. to 4:30 p.m., Monday through Friday, and the email clerksofficecustomerservice@kingcounty.gov. The superior court’s contact page lists an Ex Parte and Probate Department line at (206) 477-2517. Confirm the hours and which counter applies before you go. KindKey will not file the case, choose the courthouse, or stand in line for you.',
+          'Burien City Hall does not appoint a personal representative. City Hall is on the third floor of the Burien Library and City Hall building at 400 SW 152nd St, Suite 300, Burien, WA 98166. The building-hours page publishes (206) 241-4647 and lists City Hall hours of Monday through Friday, 9 a.m. to 4 p.m. That page, updated April 10, 2025, says that beginning Wednesday, April 16, City Hall closes for lunch from 12 to 1 p.m. daily. Permit-center hours on the same page are Monday through Friday, 9 a.m. to noon. Confirm the hours. The city clerk’s page lists the same street address and the same main phone, the email CityClerk@burienwa.gov, and says the clerk’s office is available to accept service on the city by appointment. That office keeps city records. It does not open a probate. The city’s parking page lists Burien Municipal Court at 601 SW 149th St, Burien, WA 98166, phone (206) 205-9200. A King County directory lists King County District Court, South Division, at that same street address. KindKey will not tell you those two counters are the same court. Neither one issues letters testamentary. Do not take a Burien probate to municipal court because the building is closer than Seattle.',
+          'The superior court’s probate procedures page says probate is not always necessary, and that it may be preferable when you must pay debts, claims, or taxes, or if you anticipate disagreement over division of the estate. KindKey will not tell you which of those sentences fits a Burien house. A house on the title is a question for a Washington attorney and for the title company. Do not assume a small-estate affidavit can take the place of a deed. The same page says probate matters should be noted at least 14 days in advance, and that probates with wills must have the original will delivered or mailed to the clerk, for delivery to the commissioner, at the same time as the petition. KindKey will not deliver the will or note the hearing. The page also describes a will repository for filing an original will under seal before death, and it cites RCW 11.12.265. It states a fee of $20 per will or codicil and cites RCW 36.18.016(28). The clerk’s fee schedule lists a will-repository fee of $20 and cites RCW 36.18.016(27). KindKey will not reconcile those two citations. Confirm the current fee and the current instruction with the clerk or a Washington attorney.',
+          'The clerk’s fee schedule lists a probate filing fee of $290 and cites RCW 36.18.020. It also lists letters of administration, letters testamentary, or guardianship, on the line it calls Form K, at $5, citing RCW 36.18.016(9). Fees move when the statute or the schedule moves. Confirm the number before you go. KindKey will not pay the filing fee and will not choose the forms. RCW 11.96A.050, in the Washington Trust and Estate Dispute Resolution Act, lets a petitioner begin in a Washington county they select and lets another party ask the court to move the case. If the decedent lived in Washington, the transfer rule points to the county of residence. A person who lived in Burien resided in King County. Pierce County Superior Court, at the County-City Building in Tacoma, is the wrong residence county for that decedent. Kitsap County Superior Court in Port Orchard is also the wrong courthouse. Do not file in Tacoma because KindKey’s office is in Auburn. Most of Auburn is King County. A southern slice of Auburn can be Pierce County. The Auburn address does not move a Burien decedent.',
+        ],
+      },
+      {
+        heading: 'Letters, nonintervention powers, and the King County deed',
+        paragraphs: [
+          'The closing agent will ask for letters testamentary or letters of administration, and for the order on nonintervention powers. Washington uses “personal representative” for the person the court appoints. A will may call that person an executor. If the court granted nonintervention powers, RCW 11.68.090 lets the personal representative sell the decedent’s real property without a further court order and without the sale procedures in chapter 11.56 RCW, subject to the will and the representative’s duties. Those duties include using discretionary power in good faith, with honest judgment, and in line with the will and the interests of the beneficiaries. KindKey cannot waive that because the house is in Burien. This article is not legal advice. Talk with a Washington probate attorney about the letters before anyone signs.',
+          'RCW 11.68.011 is the statute on granting the powers. Unless the will tells the court not to grant them, the court grants them when it finds the estate is solvent, counting probate and nonprobate assets, and the petitioner fits a path in the statute. If the powers were not granted, or if a later order restricts them, chapter 11.56 RCW may apply. An agreement among heirs in Seahurst and heirs in another state is not a substitute for the signature title requires. One heir’s enthusiasm does not create letters. One heir’s objection does not, by itself, rewrite letters that are already in effect. If someone has filed a petition, ask your attorney whether the personal representative may still sign. The step-by-step guide for executors on this site walks the petition in more detail. The King County estate guide is the county picture those families share with Renton, Kent, Federal Way, and Seattle. This page is the Burien house.',
+          'Some houses are already titled in a living trust, or had a transfer-on-death deed recorded under chapter 64.80 RCW. Those paths are not a probate while the owner is alive, and a transfer-on-death deed is not letters. A Washington attorney, and then the title company, reads the document that is actually on title. KindKey will not decide which document controls. You can ask for an offer while that reading happens. Do not sign before the person with authority is identified.',
+          'A Burien deed records with the King County Recorder at King Street Center, 201 S. Jackson St., Suite 204, Seattle, WA 98104. That office publishes customer service at (206) 477-6620. Its page lists in-person hours of Monday through Friday, 8:30 a.m. to 4:30 p.m., and says recording ends at 3:30 p.m. Phone service on that page is 9 a.m. to 2 p.m. on weekdays. Confirm the hours. The recorder does not appoint a personal representative and does not decide who can sign. Do not record a King County deed at the Pierce County Auditor in Tacoma, or at the Kitsap County Auditor in Port Orchard, and do not record it at Burien City Hall. The closing agent confirms the parcel. A Boulevard Park mailing city of Burien can still be unincorporated King County or another city. The county of recording is King County either way when the parcel is in the county. The city limit matters for a building permit or a code letter. It does not turn the probate into a City of Burien case.',
+        ],
+      },
+      {
+        heading: 'Seahurst, Three Tree Point, and the hill toward the water are different houses',
+        paragraphs: [
+          'Tell KindKey the address, who can sign, and the condition, before anyone schedules a visit. A Seahurst house, a Three Tree Point house, a rambler east of downtown, a Shorewood or Gregory Heights house, and a house on a steep street toward the water are not the same repair and not the same drive. Photos can start the file. If the house is not safe to enter, say so. An exterior look is enough to begin. Do not walk a house that is not safe just to satisfy a buyer. Furniture and a lifetime of belongings can stay. Take papers, photos, and what you want to keep before the closing date you agree to. You do not have to hold an estate sale of the contents before KindKey looks. The guide that compares an estate sale of belongings with an as-is sale of the house is that choice.',
+          'If someone still lives there, say so. It may be a relative, a tenant, or a person who was never given a written lease. Do not change the locks so the house looks empty. A sale does not, by itself, end a tenancy under chapter 59.18 RCW. KindKey will not serve a notice and will not tell you that it does. The Burien tenants page is that question. If the house is already empty, say that too. The Burien vacant-house page is the empty house. A code letter, an open permit, or a yard the city has written about is a condition fact, not a reason KindKey refuses to look. The Burien code-violations guide is that letter. KindKey does not clear a city case as your representative. A heavy clean-out or a failed roof can stay. The Burien heavy-repair page is that condition. Burien does not have a separate fire-damage page on this site. If a fire is why the house is for sale, say what burned. The statewide fire-damage page is that condition. The insurance claim stays with the insurer.',
+          'You do not have to catch up a mortgage, replace a roof, or make the house show-ready before an offer. The offer reflects the house as it sits, so it can be less than a retail price for a house that has been emptied and repaired. You can say no. If you do not know whether a past owner pulled a permit, say that. Washington’s seller disclosure law is chapter 64.06 RCW. KindKey will not tell you how to mark the form, whether an exemption in RCW 64.06.010 applies, or what a prior owner should have disclosed. Ask a Washington real estate attorney if you are unsure. Answer with what you actually know. Airport noise is a fact of some Burien streets and not of others. It does not decide whether KindKey can make an offer, and it is not a probate rule.',
+        ],
+      },
+      {
+        heading: 'A listing, a direct sale, and the other papers in the file',
+        paragraphs: [
+          'If the signer has authority, the house can be shown, and your attorney says the calendar allows a financed buyer, a listing can fit. Hire a licensed broker in King County for that path. Commission is negotiated with that broker and is not set by KindKey. KindKey will not run the listing and will not tell you a listed sale is a mistake. Do not sign two conflicting contracts. KindKey is the buyer on a direct sale. KindKey is not your agent.',
+          'The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey’s office is at 640 1st St SW in Auburn. The drive from Burien does not add a repair, and it does not create authority to sign. KindKey does not promise a specific number of days. Families who already live somewhere else often want a shorter window. Families who still need a relative with a key, or time for an attorney to issue letters, can ask for longer. Accept and sign only after your attorney says the signer has authority. ' +
+            closing +
+            ' Cash means KindKey is not waiting on a retail buyer’s mortgage. It does not mean a suitcase of money, and it does not erase a mortgage, a tax bill, a utility balance, or a judgment. If the payoff and the other amounts title requires are higher than the price, the lender has to agree before a sale can close. You see those numbers on the settlement statement before you close. You can say no.',
+          'If a foreclosure notice is also in the file, you have a clock the probate does not pause. Asking for an offer does not postpone a trustee. Talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not take a deed outside escrow. Burien does not have a separate foreclosure page on this site. The King County foreclosure guide and the statewide foreclosure guide are that notice. A King County property-tax bill is a different account from the mortgage and from a city penalty. KindKey will not calculate the treasurer’s number. The Washington tax-delinquent guide is that sale. Heirs who disagree, or who live out of state, are a separate question from the condition of the house. KindKey will not guess which relative can sign. The guide on heirs who disagree is that file.',
+          'SeaTac, immediately east, has its own city page. Des Moines is south along the Sound. Tukwila and Normandy Park are different cities. Do not use this Burien page for those houses, or for a White Center parcel you have not checked. A house in Bonney Lake, Sumner, or Tacoma is a Pierce County probate, opened in Tacoma, not at the Maleng Regional Justice Center. A house in Bremerton, Silverdale, or Poulsbo is a Kitsap County probate. Do not use this Burien page for those counties. Reach out, and KindKey will help you through the whole process from start to finish, from the question of who can sign through the walkthrough, the written offer, and closing. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I ask for an offer on a Burien house before probate is finished?',
+        answer:
+          'Yes. You can ask while a Washington attorney confirms who can sign. Do not sign a deed before that authority exists. You do not have to empty the house or finish repairs first. Call (206) 519-5463 or use the cash-offer form. You can say no.',
+      },
+      {
+        question: 'Do I open a Burien probate at City Hall or at Burien Municipal Court?',
+        answer:
+          'No. If the decedent lived in Burien, King County is the residence county. The superior court clerk is at 516 Third Avenue, Room E-609, in Seattle, and at 401 Fourth Avenue N, Room 2C, in Kent. City Hall at 400 SW 152nd St keeps city records. The parking page lists municipal court at 601 SW 149th St. Neither opens a probate. KindKey will not file the case.',
+      },
+      {
+        question:
+          'The mail says Burien, but the house may be in White Center or Normandy Park. Does the court change?',
+        answer:
+          'The residence county is still King County if the decedent lived in King County. White Center is unincorporated King County. Normandy Park is its own city, still in King County. That split can change which office wrote a permit or a code letter. It does not move the probate to Pierce County. The closing agent confirms the parcel. You can still request a cash offer.',
+      },
+      {
+        question: 'What if heirs disagree, or a foreclosure notice arrived too?',
+        answer:
+          'Talk with a Washington attorney before you sign. KindKey will not guess who can sign and will not stop a trustee. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute. Burien does not have a separate foreclosure page on this site. You can still request a cash offer while you get that advice. You can say no.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/burien/sell-inherited-probate-house',
+        label: 'Inherited houses in Burien',
+        description: 'The Burien situation page. Your attorney confirms who can sign.',
+      },
+      {
+        href: '/areas/burien',
+        label: 'Sell a house in Burien',
+        description: 'Downtown, Seahurst, Three Tree Point, and Shorewood.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'The statewide page on authority to sign.',
+      },
+      {
+        href: '/blog/selling-an-estate-house-in-king-county',
+        label: 'Estate houses in King County',
+        description: 'The clerk is in Seattle or at the Maleng Regional Justice Center in Kent.',
+      },
+      {
+        href: '/blog/how-to-sell-an-estate-house-in-washington',
+        label: 'Step-by-step for executors',
+        description: 'Letters, RCW 11.68, and the order of work.',
+      },
+      {
+        href: '/blog/selling-a-house-in-probate-washington',
+        label: 'Probate houses in Washington',
+        description: 'The statewide guide. Your attorney confirms authority.',
+      },
+      {
+        href: '/areas/burien/sell-house-as-is',
+        label: 'Sell a house as-is in Burien',
+        description: 'The contents and the repairs do not have to be finished first.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'The service page for houses sold in their current condition.',
+      },
+      {
+        href: '/areas/burien/sell-my-house-fast',
+        label: 'Sell my house fast in Burien',
+        description: 'One walkthrough and a closing date you help choose.',
+      },
+      {
+        href: '/areas/burien/sell-vacant-house',
+        label: 'Vacant houses in Burien',
+        description: 'When the house has been empty since the funeral.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'The overview for empty houses.',
+      },
+      {
+        href: '/areas/burien/sell-house-with-tenants',
+        label: 'Houses with tenants in Burien',
+        description: 'Do not make an occupant leave so the house looks empty.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'A sale does not end a tenancy by itself.',
+      },
+      {
+        href: '/areas/burien/sell-hoarder-house',
+        label: 'Heavy-repair houses in Burien',
+        description: 'A long occupancy can stay in the house.',
+      },
+      {
+        href: '/sell-hoarder-house',
+        label: 'Sell a hoarder or heavy-repair house',
+        description: 'Contents and heavy repairs can stay.',
+      },
+      {
+        href: '/areas/burien/sell-house-with-code-violations',
+        label: 'Code violations in Burien',
+        description: 'A city letter is separate from who can sign.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'Open notices that can travel with the house.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-burien-wa',
+        label: 'Code violations in Burien',
+        description: 'An open Burien case does not answer who can sign.',
+      },
+      {
+        href: '/blog/estate-sale-vs-selling-the-house-as-is',
+        label: 'Estate sale or an as-is sale',
+        description: 'Belongings are a different project from the deed.',
+      },
+      {
+        href: '/blog/selling-an-estate-house-when-heirs-disagree',
+        label: 'When heirs disagree',
+        description: 'A family vote is not the signature title requires.',
+      },
+      {
+        href: '/blog/estate-house-repairs-mortgage-taxes-liens',
+        label: 'Repairs, a mortgage, taxes, or liens',
+        description: 'Those amounts show on the settlement statement.',
+      },
+      {
+        href: '/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house',
+        description: 'Burien has no separate fire page. The claim stays with your insurer.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'The statewide guide. Burien has no separate foreclosure page.',
+      },
+      {
+        href: '/blog/foreclosure-in-king-county-washington',
+        label: 'Foreclosure in King County',
+        description: 'A trustee’s notice is a different deadline from the probate.',
+      },
+      {
+        href: '/blog/sell-house-before-foreclosure-washington',
+        label: 'Selling before foreclosure in Washington',
+        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'A King County tax bill is a different account from the estate.',
+      },
+      {
+        href: '/areas/seatac',
+        label: 'Sell a house in SeaTac',
+        description: 'The next city east. A different permit counter.',
+      },
+      {
+        href: '/areas/des-moines',
+        label: 'Sell a house in Des Moines',
+        description: 'South along the Sound. Not a Burien neighborhood.',
+      },
+      {
+        href: '/blog/selling-an-inherited-or-probate-house-renton-wa',
+        label: 'Inherited houses in Renton',
+        description: 'Another King County city. The same clerk, a different house.',
+      },
+      {
+        href: '/blog/selling-an-inherited-or-probate-house-bonney-lake-wa',
+        label: 'Inherited houses in Bonney Lake',
+        description: 'Pierce County. The clerk is in Tacoma, not in Kent.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Say who can sign, or that an attorney is still confirming it.',
+      },
+    ],
+    ctaTitle: 'Ask for a Burien offer while the attorney confirms who can sign',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to empty the house first. Do not sign a deed before the authority exists. You can say no.',
+  }),
 ];
