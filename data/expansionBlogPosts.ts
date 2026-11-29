@@ -11183,4 +11183,468 @@ export const expansionBlogPosts: BlogPost[] = [
     ctaSubtitle:
       'Call (206) 519-5463 or use the cash-offer form. You do not have to empty the house first. Do not sign a deed before the authority exists. You can say no.',
   }),
+  post('sell-fire-damaged-house-kent-wa', {
+    breadcrumbName: 'Fire damage in Kent',
+    title: 'Selling a Fire-Damaged House in Kent, WA',
+    description:
+      'How Kent owners sell a fire-damaged or smoke-damaged house as-is. Puget Sound Fire responds. The building permit is the city’s. KindKey buys as a principal. Not insurance advice.',
+    h1: 'Selling a Fire-Damaged House in Kent, WA',
+    publishedAt: '2026-11-29',
+    intro: [
+      'You can sell a fire-damaged house in Kent without rebuilding the kitchen, replacing smoke-stained drywall, boarding the windows, pulling a reconstruction permit, or waiting for an insurance check. ' +
+        office +
+        ' KindKey is not Puget Sound Regional Fire Authority, the Kent building official, the fire code official, or an insurance adjuster. This article is not insurance advice and not legal advice.',
+      'Kent is an incorporated city in King County, split by the Green River valley. East Hill, West Hill, downtown, and the streets around Kent Station are the local map. Panther Lake and Lake Meridian are East Hill areas, not separate cities. Renton is north. Auburn is south. Covington and Maple Valley are east. SeaTac, Tukwila, Federal Way, and Des Moines are west. A Kent mailing address is not the city limit. Bring the address.',
+    ],
+    callout:
+      'You do not have to rebuild, pull a permit, or wait for the insurance check before you ask. KindKey is the buyer. Reach out, and KindKey will help you through the whole process from start to finish. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'Who responded, and which counter the letter belongs to',
+        paragraphs: [
+          'Tell KindKey what burned before anyone schedules a visit. It may be a kitchen, a garage, smoke pulled through the ducts, a roof with a tarp, a boarded window, or water the hoses left in the floors. Some of these houses are still lived in. Some are not. A fire the family already put out, with no city letter, is still a house KindKey will look at. You do not need a notice, a contractor bid, or a certificate of occupancy before you ask. Photos of the room, the roof, and any posting are enough to start. If you do not believe the floor or the roof is safe to walk, say so. An exterior look can begin the conversation. Do not go inside a structure that is not safe just to satisfy a buyer. Furniture and belongings you do not want can stay. Take papers, photos, and what you want to keep before the closing date you agree to.',
+          'The City of Kent’s contact directory lists a fire department line at (253) 856-4300 and the email fire@pugetsoundfire.org. Puget Sound Regional Fire Authority’s contact page lists fire administration at 20811 84th Avenue S, Suite 106, Kent, WA 98032, phone (253) 856-4300. Its station-locations page lists Kent stations at 504 W Crow St. (Station 71), 25620 140 Ave SE (Station 72), 26512 Military Rd S (Station 73), 24611 116 Ave SE (Station 74), 15635 SE 272 St. (Station 75), 20676 72 Ave S (Station 76), and 20717 132 Ave SE (Station 77). The Station 74 page describes that station as being in the Kent East Hill area. The same locations page also lists stations in SeaTac, Tukwila, Covington, and Maple Valley. A station address is not a finding that your parcel is in that city. KindKey is not the fire authority and does not interpret a run report.',
+          'KCC 2.59.010 says that on April 27, 2010, voters in the city of Kent and King County Fire Protection District No. 37 approved a proposition to create the Kent Fire Department Regional Fire Authority, and that in 2017 that entity formally changed its name to the Puget Sound Regional Fire Authority. KCC 13.02.020 still defines “fire code official” as the chief of the city’s fire department, or any person authorized by the fire chief or other designated authority charged with administration and enforcement of the fire codes. A Knox-box amendment in KCC 13.01 points to the Rapid Entry System Policy of the Puget Sound Regional Fire Authority. KindKey will not tell you those sentences name the same person, and KindKey will not call any of them for you. The city’s permit page lists a separate fire-prevention number, (253) 856-4400, at the permit center. That is not a substitute for 911, and it is not the administration number on the authority’s contact page. Use the number printed on the paper you have.',
+          'City Hall is at 220 Fourth Ave. S., Kent, WA 98032. The city publishes the main line as (253) 856-5200. The permit center is a different building: 400 W Gowe St., Kent, WA 98032. The permit page publishes PermitCenter@KentWA.gov, general questions at (253) 856-5300, and building codes at (253) 856-5412. It publishes hours of Monday through Friday, 9:00 a.m. to 4:00 p.m., and it also posts temporary closures. Confirm the hours before you go. KindKey will not pull a permit, meet a reviewer, or appear for an inspection. You do not need a reconstruction permit before KindKey looks. A house outside the city limits is not a City of Kent permit, even when the mail says Kent. Unincorporated King County is a county case. Renton, Auburn, Covington, Maple Valley, SeaTac, and Tukwila are different cities, even when the same fire authority lists a station there. Do not take a Covington letter to 400 W Gowe, and do not take a Kent letter to a neighboring city hall.',
+        ],
+      },
+      {
+        heading: 'What the Kent City Code does with a house after a fire',
+        paragraphs: [
+          'The publisher’s page for the Kent City Code says the code is current through Ordinance 4547, passed August 18, 2026. KCC 13.01.010 adopts the International Fire Code, 2021 Edition, together with later state amendments under chapter 51-54A WAC and the local amendments in that chapter, and it says one copy is on file with the city clerk. KCC 14.01.010(G) adopts the International Property Maintenance Code, 2021 Edition, including the Boarding Standard in Appendix A. KindKey will not tell you which edition a notice is using if the paper and the code do not match, and KindKey will not decide that a kitchen fire has opened a case under either code. Read the header.',
+          'KCC 13.02.060 says that when a building violates the fire codes in a way that, in the opinion of the fire code official, creates a risk of imminent harm, the official may issue an emergency order barring use until the city has inspected it and approved it as restored to a condition of safety. The order may require the building to be immediately vacated and closed until the dangerous condition is corrected to that official’s satisfaction, and it specifies a deadline. The order is posted and mailed by regular first class mail. If the building is not repaired within the time specified, KCC 13.02.060(C) declares it a public nuisance and says abatement costs become a lien. KCC 13.02.080(B) says it is unlawful to remove or deface a sign, notice, complaint, or order the fire code official posted. Leave a posting where it is. KindKey will not take it down. KCC 13.02.090 says a violation of that title is a civil violation under chapter 1.04 KCC, and it also points to a criminal charge under KCC 1.04.030(B) and to a class 1 civil infraction under RCW 7.80.120 and KCC 1.04.225. Each day is a separate offense. KindKey will not tell you which of those paths a letter is using, and KindKey will not calculate a penalty.',
+          'A burned house can also be written up as unfit. KCC 14.02.010 says the chapter implements chapter 35.80 RCW. KCC 14.02.080(D) says dwellings, buildings, and structures that have become damaged by fire, wind, or other causes so as to have become dangerous to the occupants or to the public may be deemed dangerous or unfit. That is one item on a longer list. KindKey will not decide that your house meets it. KCC 14.02.090 says the improvement officer and the hearing examiner follow stated standards in substance when they order repair, remediation, vacation, or demolition. If the dangerous or unfit building can reasonably be repaired, the order is to repair. If the estimated cost to repair is 50 percent or more of the current assessed value, the section says it will be demolished. If it cannot reasonably be repaired, the section says it will be demolished. If it is a fire hazard, the section says it shall be demolished or abated unless the owner eliminates the fire hazard within 10 days, and it says the improvement officer or hearing examiner may grant additional time for good cause. KindKey will not estimate the repair, will not look up the assessed value, and will not tell you that a smoke-stained kitchen meets any of those sentences.',
+          'KCC 14.02.100 is the unoccupied-property section. It lets the improvement officer order exterior openings secured under Appendix A of the property-maintenance code, or by another method the officer accepts in writing, and it can also order utilities disconnected, graffiti removed, and the premises kept free of vegetation that may be a nuisance or a fire hazard. You do not have to finish that list before KindKey looks. KCC 14.02.130 says a notice and order on an unfit building is served and posted, and that a copy is filed with the county recorder, with the effect of a lis pendens. KCC 14.02.160 says an appeal of the improvement officer’s decision is filed with the director within 30 days of service and posting, with an appeal fee set by the city council. KCC 14.02.180 says a person affected by the hearing examiner’s order may, within 30 days after posting and service, petition the superior court for an injunction restraining the city from carrying out the order. KindKey will not file the appeal, will not pay the fee, and will not prepare the petition. If the notice has a hearing, a fine, or an order to vacate, talk with a Washington attorney before you rely on a sale to solve it. Do not skip a hearing because a buyer is looking at the house.',
+          'KCC 14.01.030 sets the local permit-expiration rule for the building code. A permit expires automatically three years after issuance, and it expires earlier if the work is not commenced within one year, or if work is suspended or abandoned for 180 days or more. The building official may extend some single-family permits. The same section says no permit extension will be granted for any property that is the subject of a code-enforcement proceeding under chapter 1.04 KCC. KindKey will not ask for an extension and will not tell you a half-started rebuild is still alive. The permit page lists a “2026 PSRFA Kent Fee Schedule” and describes that document as information on the 2025 fire permit fees. KindKey will not reconcile those two years and will not quote a fee. You do not have to keep a permit open before an offer.',
+        ],
+      },
+      {
+        heading: 'Insurance, a tenant, a death, or a trustee’s date',
+        paragraphs: [
+          'Your insurer is your relationship. You can ask KindKey for an offer while a claim is open, paused, denied, or already settled. KindKey will not tell you whether to wait for the check, whether to cash it, how to assign the proceeds, or what the policy requires while the house sits empty or without power. KCC 14.02.060 says the improvement officer and the code enforcement officer shall recognize special circumstances, and it names bona fide insurance coverage disputes that create a definite risk of a substantial economic loss as one example that may warrant discretion on time frames. KindKey will not tell you that your claim is that dispute, and KindKey does not give insurance advice. Talk with your insurer. If the paperwork is unclear, talk with a Washington attorney.',
+          'Washington’s seller disclosure law is chapter 64.06 RCW. The form asks about the property, including damage and materials. KindKey will not tell you how to mark it, whether smoke in the ducts is something you must disclose, or whether an exemption in RCW 64.06.010 applies. Ask a Washington real estate attorney if you are unsure. The closing agent handles the form that applies to your file. Answer with what you actually know. Selling to KindKey is not a reason to leave a known fire off the form.',
+          'If someone still lives in the house, say so. Do not make an occupant leave so the house looks empty or so a contractor can start a tear-out. A sale does not, by itself, end a tenancy under chapter 59.18 RCW. KindKey will not serve a notice and will not tell you that it does. The Kent tenants page is that file. You can still ask for an offer while an attorney reads a letter the tenant already sent about the fire, the heat, or a place to stay. If nobody lives there, the Kent vacant-house page is that fact. A fire and a vacancy can be the same building. They are still your letter to read.',
+          'If the owner died, the person who can sign is a probate question, whether the fire came before the death or after it. KindKey will not file the probate and will not guess which relative can sign. A decedent who lived in Kent lived in King County. The superior court clerk is in Seattle, at 516 Third Avenue, Room E-609, and at the Norm Maleng Regional Justice Center in Kent, at 401 Fourth Avenue N, Room 2C. The courthouse being in Kent does not make the City of Kent the probate court. Do not open that estate at the Pierce County courthouse in Tacoma because Auburn is on the way south. Ask a Washington attorney before anyone signs a deed. The King County estate guide is the county file. The Kent inherited-house page is the signature question for this city. Accept an offer only when your attorney says the signer is clear.',
+          'If a trustee’s notice arrived with the fire, you have a clock the insurance claim does not pause. Asking for an offer does not postpone the trustee. Talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not take a deed outside escrow. The Kent foreclosure page, the guide for Kent owners who are behind on payments, and the King County foreclosure guide are that notice. A Kent deed records with the King County Recorder at King Street Center, 201 S. Jackson St., Suite 204, Seattle, WA 98104. That office publishes customer service at (206) 477-6620. Its page lists in-person hours of Monday through Friday, 8:30 a.m. to 4:30 p.m., and says recording ends at 3:30 p.m. Confirm the hours. The recorder does not close an insurance claim and does not decide a fire-hazard question. Do not record a King County deed at the Pierce County Auditor in Tacoma. The closing agent confirms the parcel.',
+        ],
+      },
+      {
+        heading: 'Rebuild and list, or sell the fire damage as it sits',
+        paragraphs: [
+          'Rebuilding can fit if you want to keep the house and you can fund the work. A listing can fit after the house is safe to show and someone local can host the access. A financed buyer may still stall on the same fire, the same roof, or an open permit. Commission is negotiated in the listing agreement with that broker and is not set by KindKey. Hire a licensed broker in King County if you want the listing. KindKey will not run it, will not choose your contractor, and will not tell you a listed sale is a mistake. Do not sign two conflicting contracts. You do not have to finish an inspector’s list before KindKey looks.',
+          'The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey’s office is at 640 1st St SW in Auburn, south of Kent through the valley. The drive does not add a repair requirement. KindKey does not promise a specific number of days. Owners who already live somewhere else often want a shorter window. Owners who still need a relative with a key, or who are waiting on an attorney for authority to sign, can ask for longer. ' +
+            closing +
+            ' The offer reflects the house as it sits, including the fire, the smoke, and the water you know about, so it can be less than a retail price for a house where that work has already been done. You see the payoffs on the settlement statement before you close. You can say no. The Kent as-is page is that direct sale for the house in its current condition. KCC 14.02.190 says unpaid abatement costs can be certified to the county treasurer for the tax rolls, and it cites RCW 35.80.030(h). KindKey will not reconcile that citation and will not calculate the treasurer’s number. Amounts that must be paid can reduce proceeds the same way a mortgage payoff can.',
+          'An East Hill rambler near Panther Lake or Lake Meridian, a West Hill house on a steep driveway, and a valley house near Kent Station are different properties. Tell us which one burned, and whether the damage is the house, a garage, or both. A King County property-tax bill is a different account from a city cost. The Washington tax-delinquent guide is that sale. A fire in Auburn is the Auburn fire guide. Most of Auburn records in King County. A southern slice of Auburn can be Pierce County. A fire in Federal Way or Des Moines can be a different fire district and is a different city’s permit. A fire in Renton, SeaTac, or Tukwila is a different city even when a Puget Sound Fire station is nearby. A fire in Tacoma, Puyallup, or Lakewood is a Pierce County file. The King and Pierce County fire guide is the wider page when the house is not only a Kent letter. Reach out, and KindKey will help you through the whole process from start to finish, from the first description of what burned through the walkthrough, the written offer, and closing. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I sell my Kent house before the insurance claim is paid?',
+        answer:
+          'Yes. You can ask KindKey for a cash offer while a claim is open, paused, denied, or already settled. KindKey does not advise you on the claim. Talk with your insurer, and with a Washington attorney if the paperwork is unclear. Call (206) 519-5463 or use the cash-offer form. You can say no.',
+      },
+      {
+        question: 'Do I need a City of Kent rebuild permit before KindKey will look?',
+        answer:
+          'No. You do not have to pull a reconstruction permit, finish repairs, or clear a certificate of occupancy first. If the parcel is inside the city and you choose to rebuild, the permit center is at 400 W Gowe St. and publishes (253) 856-5300 and PermitCenter@KentWA.gov. KindKey will not pull the permit. A house outside the city limits is not this city’s counter.',
+      },
+      {
+        question:
+          'Puget Sound Fire also has stations in other cities. Is the permit still a Kent permit?',
+        answer:
+          'The permit follows the parcel, not the fire station. The locations page lists stations in Kent and also in SeaTac, Tukwila, Covington, and Maple Valley. A house inside the City of Kent uses the Kent permit center. Read the header on the letter. You can still request a cash offer either way. Call (206) 519-5463 or use the cash-offer form.',
+      },
+      {
+        question: 'A notice is posted, or a foreclosure letter arrived. Can I still ask?',
+        answer:
+          'Yes. Leave a city posting where it is. KCC 13.02.080 says it is unlawful to remove a posted order. KindKey will not calculate a penalty under KCC 13.02.090 or tell you that a repair estimate meets the 50 percent line in KCC 14.02.090. If a foreclosure notice is also in the file, talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute. You can say no.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/kent/sell-fire-damaged-house',
+        label: 'Fire-damaged houses in Kent',
+        description: 'The Kent situation page. East Hill, West Hill, and the valley.',
+      },
+      {
+        href: '/areas/kent',
+        label: 'Sell a house in Kent',
+        description: 'The Kent city page.',
+      },
+      {
+        href: '/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house',
+        description: 'The statewide page. The insurance claim stays with your insurer.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-king-pierce-county',
+        label: 'Fire-damaged houses in King and Pierce County',
+        description: 'When the house is not only a Kent letter.',
+      },
+      {
+        href: '/areas/kent/sell-house-as-is',
+        label: 'Sell a house as-is in Kent',
+        description: 'The fire damage can stay as it is.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'The service page for houses sold in their current condition.',
+      },
+      {
+        href: '/areas/kent/sell-my-house-fast',
+        label: 'Sell my house fast in Kent',
+        description: 'A direct sale without a rebuild on the calendar.',
+      },
+      {
+        href: '/areas/kent/sell-vacant-house',
+        label: 'Vacant houses in Kent',
+        description: 'Many fire-damaged houses are empty.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'The overview for empty houses.',
+      },
+      {
+        href: '/areas/kent/sell-house-with-code-violations',
+        label: 'Code violations in Kent',
+        description: 'An open city case after the fire, or a different letter.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'Open notices that can travel with the house.',
+      },
+      {
+        href: '/areas/kent/sell-inherited-probate-house',
+        label: 'Inherited houses in Kent',
+        description: 'Who can sign is separate from what burned.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'Authority to sign, confirmed with an attorney.',
+      },
+      {
+        href: '/blog/selling-an-estate-house-in-king-county',
+        label: 'Estate houses in King County',
+        description: 'The clerk is in Seattle or at the Maleng Regional Justice Center in Kent.',
+      },
+      {
+        href: '/areas/kent/sell-house-with-tenants',
+        label: 'Houses with tenants in Kent',
+        description: 'Do not make an occupant leave so the house looks empty.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'A sale does not end a tenancy by itself.',
+      },
+      {
+        href: '/areas/kent/sell-hoarder-house',
+        label: 'Heavy-repair houses in Kent',
+        description: 'When the fire is one part of a larger repair.',
+      },
+      {
+        href: '/sell-hoarder-house',
+        label: 'Sell a hoarder or heavy-repair house',
+        description: 'Contents and heavy repairs can stay.',
+      },
+      {
+        href: '/areas/kent/sell-house-before-foreclosure',
+        label: 'Kent houses before foreclosure',
+        description: 'A trustee’s notice is a different deadline from the insurance claim.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'The statewide guide. Talk with an attorney about RCW 61.34.',
+      },
+      {
+        href: '/blog/behind-on-payments-kent-wa',
+        label: 'Behind on payments in Kent',
+        description: 'When the loan and the fire are in the same file.',
+      },
+      {
+        href: '/blog/foreclosure-in-king-county-washington',
+        label: 'Foreclosure in King County',
+        description: 'The county picture for a Kent deed of trust.',
+      },
+      {
+        href: '/blog/sell-house-before-foreclosure-washington',
+        label: 'Selling before foreclosure in Washington',
+        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'A King County tax bill is a different account from a city cost.',
+      },
+      {
+        href: '/areas/auburn/sell-fire-damaged-house',
+        label: 'Fire-damaged houses in Auburn',
+        description: 'KindKey’s home city, south of Kent. Mostly King County.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-auburn-wa',
+        label: 'Fire-damaged houses in Auburn',
+        description: 'A different city’s permit, a short drive from Kent.',
+      },
+      {
+        href: '/areas/renton',
+        label: 'Sell a house in Renton',
+        description: 'North of Kent. Renton has no separate fire page on this site.',
+      },
+      {
+        href: '/areas/federal-way/sell-fire-damaged-house',
+        label: 'Fire-damaged houses in Federal Way',
+        description: 'A different fire district and a different city’s permit.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Say what burned. You do not have to rebuild first.',
+      },
+    ],
+    ctaTitle: 'Ask for a Kent offer with the fire damage left as it is',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to rebuild or wait for the insurance check before you ask. You can say no.',
+  }),
+  post('sell-house-with-code-violations-renton-wa', {
+    breadcrumbName: 'Code violations in Renton',
+    title: 'Selling a House with Code Violations in Renton, WA',
+    description:
+      'How Renton owners sell a house with an open code case without finishing the city’s list first. KindKey buys as-is. Not legal advice.',
+    h1: 'Selling a House with Code Violations in Renton, WA',
+    publishedAt: '2026-11-29',
+    intro: [
+      'You can sell a house with open code violations in Renton without finishing the city’s list, boarding the windows to the city’s panel rule, cutting the grass, or pulling a permit for work you do not intend to finish. ' +
+        office +
+        ' KindKey is not Renton code compliance, a permit specialist, or a real estate agent or broker. This article is not legal advice.',
+      'Renton is an incorporated city in King County, at the south end of Lake Washington, north of Kent. Downtown, the Highlands, Kennydale, Talbot Hill, Benson Hill, Cascade, and Renton Hill are local areas. Fairwood uses many Renton mailing addresses and is largely unincorporated King County. Newcastle, Kent, and Tukwila are neighbors, not Renton neighborhoods. A Renton mailing address is not the city limit. Bring the letter and the address on the tax bill.',
+    ],
+    callout:
+      'You do not have to fix the violations. KindKey buys the problem house as-is. Reach out, and KindKey will help you through the whole process from start to finish. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'Read the header before you assume it is the City of Renton',
+        paragraphs: [
+          'Renton City Hall is at 1055 S. Grady Way, Renton, WA 98057. The city publishes the main line as (425) 430-6400. The city clerk’s page lists (425) 430-6510, cityclerk@rentonwa.gov, and hours of Monday through Friday, 8 a.m. to 5 p.m., at the first-floor lobby. The code compliance page lists a message line at (425) 430-7373 and the email codecompliance@rentonwa.gov. Under hours and location, that page lists Monday through Friday, 8 a.m. to 4 p.m., and also lists Monday, Wednesday, and Thursday, 9 a.m. to 11:30 a.m. and 1 p.m. to 4 p.m., at the first-floor lobby. KindKey will not tell you which of those lines is the counter and which is the phone. Confirm before you go. The page names inspectors and prints more than one number next to some names. KindKey will not choose an extension. Use the number on the notice you were served, or the message line. KindKey is not that desk and will not call it for you.',
+          'The same page says reports are a serious and legal matter and are public records under the Public Records Act, RCW 42.56. It separates a yard or building complaint from a police call. It says the Renton Police Department non-emergency line, (425) 235-2121, is for real-time noise, animal safety, and vehicles parked in the right-of-way, and that 911 is for an emergency. Do not treat a grass letter as a police matter, and do not treat a police matter as a code-compliance file. Read the header.',
+          'A Fairwood address that says Renton can still be unincorporated King County. King County’s annexation page says residents of the Fairwood potential annexation area voted on November 2, 2010, the measure did not pass, and those residents remain in the urban unincorporated area. The same page says Benson Hill voters approved joining Renton on November 6, 2007, and that the city annexed that community on March 1, 2008. A King County assessor area report for the Fairwood area says Upper Renton Hill and Cascade are inside the Renton city limits and Fairwood is in unincorporated King County. KindKey will not draw that line from a mailing city. The closing agent confirms the parcel. A King County letter is not a Renton Municipal Code case. Newcastle, Kent, and Tukwila letters are not this file either.',
+          'A Renton deed records with the King County Recorder at King Street Center, 201 S. Jackson St., Suite 204, Seattle, WA 98104. That office publishes customer service at (206) 477-6620. Its page lists in-person hours of Monday through Friday, 8:30 a.m. to 4:30 p.m., and says recording ends at 3:30 p.m. Confirm the hours. The recorder does not close a code case. RMC 1-10-8 says that, when permitted by law, the city may record a lien with the King County Recorder’s Office and may file an action to reduce the lien to a judgment. KindKey will not tell you that every fine becomes that lien. Do not record a King County deed at the Pierce County Auditor in Tacoma, or at the Kitsap County Auditor in Port Orchard. Most of Auburn is King County. A southern slice of Auburn can be Pierce County. The Auburn address does not move a Renton parcel.',
+        ],
+      },
+      {
+        heading: 'A warning, a notice, and a hearing are different papers',
+        paragraphs: [
+          'The city’s code compliance page describes three steps. It says a warning of violation is issued after the violation is verified, and that you have 15 days to contact the city. It says a notice of violation and an order to correct may follow if the owner is unresponsive, and that fees are included and can accrue daily. It says you may appeal a notice of violation within the time frame listed on the notice, and that a hearing examiner reviews the case. RMC 1-10-2 defines a warning of violation as a non-appealable informal warning. RMC 1-10-5 says a request for a hearing to challenge a notice, an order, or the fines must be filed with the city clerk within 15 days of the issuance of the notice of violation or the order to correct, and that there is no fee to request that hearing. It says the clerk sets the hearing for no more than 90 days after a timely request. KindKey will not tell you the webpage’s 15 days and the code’s 15 days are the same clock. Read the paper you were served. KindKey will not count the days, will not file the request, and will not appear for you. Do not skip a hearing because a buyer is looking at the house.',
+          'RMC 1-10-3 says a code compliance inspector may order abatement, assess costs and fines, issue a stop-work order, or ask the city to deny, revoke, suspend, or modify a permit or license. RMC 1-10-7(B) says a violator may be issued a fine of up to $250 for each final determination of a violation, and that an ongoing violation draws a new fine for each day or portion of a day the violation exists. It also says payment does not relieve the duty to correct the violation. RMC 1-10-7(A) says failure to comply with a civil enforcement action is a misdemeanor, and it states minimum jail terms. KindKey will not tell you that a grass letter is that criminal charge, will not calculate a fine, and will not tell you a daily amount has stopped because you requested an offer. Talk with a Washington attorney if the notice has a hearing, a fine, or an order you do not understand. Amounts that must be paid can reduce proceeds the same way a mortgage payoff can. The settlement statement, prepared by the closing agent, is where you see them.',
+          'RMC 1-10-4 describes a voluntary correction agreement. It says the agreement is not a settlement agreement, that signing it waives a hearing on the violation itself, and that a person who has already failed an agreement on the same code provision may not enter a second one. KindKey will not tell you to sign it, will not negotiate it, and will not tell you that a sale replaces it. If you are considering that form, read it with a Washington attorney before you sign. You can still ask KindKey for a number while you do that.',
+          'The code compliance page also describes a stop-work order. It says that when an inspector verifies unpermitted work, a stop-work order is posted and work must cease until proper permits are obtained. It says the case is closed once the permit is finalized by a building inspector. It lists permit specialists at permittech@rentonwa.gov or (425) 430-7215. The page says it is unlawful to do the building work it lists without a permit and points to RMC 4-5-050. KindKey will not read that section for you, will not pull the permit, and will not tell you the webpage’s “closed once the permit is finalized” sentence means you must finish the work before a buyer can look. You do not need a permit in hand before KindKey looks. Leave the posting where the city put it.',
+        ],
+      },
+      {
+        heading: 'Weeds, a vacant house, and outdoor storage are in the maintenance code',
+        paragraphs: [
+          'RMC 4-5-130(A) adopts the 2018 International Property Maintenance Code, as amended in that section, except chapter 1 and sections 303, 307, 308, and 507. It says the city’s construction administrative code in RMC 4-5-060 applies in place of IPMC chapter 1. The amendments then delete section 308 and replace it with a local outdoor-storage section. KindKey will not reconcile a sentence that says section 308 is not adopted with a sentence that replaces section 308. Read the words on your notice. RMC 4-5-130(C) says at least one copy of the adopted edition is on file in the city clerk’s office. KindKey will not tell you a later edition has replaced it.',
+          'The local weeds rule in RMC 4-5-130 says premises shall be maintained free from weeds or plant growth in excess of 12 inches on developed property or 24 inches on vacant land, and that noxious weeds are prohibited. It defines weeds as grasses, annual plants, and vegetation other than trees or shrubs, and it says the term does not include cultivated flowers and gardens. The city’s webpage shortens that rule and prints “vacant lant.” KindKey will not tell you the webpage and the code are the same text. A yard letter is not, by itself, a reason you have to mow before a walkthrough.',
+          'The replacement for IPMC 301.3 is a vacant-building rule. It says vacant buildings must be kept clean, safe, secure, and sanitary, and that they must appear occupied or appear able to be occupied with little or no repairs. It requires the building to be secured against entry, with at least one operable door, and with exterior walls and roofs intact. It allows architectural panels cut to the opening. It says untreated plywood, or similar panels, may be used for a maximum of 30 days, and that temporary construction fencing may be used for a maximum of 30 days. It says an owner may submit a written plan of action within 30 days of notification, which the code official may approve, including extra time on panels, fencing, demolition, or substandard conditions while the building stays secured. It says a vacant building that remains open after the compliance date is a public nuisance, and that abatement costs are a lien. KindKey will not tell you that your plywood is inside the 30 days, will not write the plan of action, and will not board the house for you. You can ask for an offer with the windows as they are. The Renton vacant-house page is the empty house. This article is the open case.',
+          'The local outdoor-storage section sets different area limits by zone, prohibits storage in front yards, side yards, slopes over 15 percent, designated open space, and critical areas, and says materials shall be neatly stacked and not exceed 6 feet. It says tarps may not be used to cover outdoor storage, and it allows tarps on split firewood stored for use on the premises. It says shipping containers and similar storage units do not qualify as accessory buildings on residentially zoned property and are prohibited. The R-10 and R-14 sentence uses the words “one hundred feet” and a foot symbol, while the other zones in that section are written as square feet. KindKey will not tell you those are the same measure, and KindKey will not tell you which zone your lot is in. A container, a canopy, or a yard of materials can stay while KindKey looks. The Renton heavy-repair page is the house where the condition is more than a notice. KindKey does not clear the citation as your representative.',
+        ],
+      },
+      {
+        heading: 'Fix the list, list the house, or sell the problem house as-is',
+        paragraphs: [
+          'Curing a small yard notice can be the right choice if you want to keep the house and the work is actually small. It is a poor fit when the letter requires a new roof, removal of an unpermitted unit, a clean-out you cannot staff, or a vacant-building standard you do not want to meet, and you already live somewhere else. A listing still means showings, disclosures, and buyers who may ask for the violation to be cured before they close. A buyer using a retail mortgage may not get that loan while a permit is open or a fine is still accruing. Hire a licensed broker in King County if you want that path. Commission is negotiated with that broker and is not set by KindKey. KindKey will not run the listing and will not tell you a listed sale is a mistake. Do not sign two conflicting contracts.',
+          'The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey’s office is at 640 1st St SW in Auburn. The drive from Renton does not add a repair. KindKey does not promise a specific number of days. Owners who already live somewhere else often want a shorter window. Owners who still need a relative with a key can ask for longer. ' +
+            closing +
+            ' The offer reflects the remaining work, so it can be less than a retail price for a violation-free house. You see the payoffs on the settlement statement before you close. You can say no. The Renton as-is page is that direct sale.',
+          'If someone still lives there, say so. It may be a relative, a tenant, or a person who was never given a written lease. Do not change the locks so the house looks empty. A sale does not, by itself, end a tenancy under chapter 59.18 RCW. KindKey will not serve a notice and will not tell you that it does. The Renton tenants page is that question. If the owner died, who can sign is a separate question from the notice. A Renton probate is commonly a King County matter, in Seattle or at the Maleng Regional Justice Center in Kent, not a Pierce County filing in Tacoma. KindKey will not file the probate and will not guess which relative can sign. Do not sign a deed before the authority exists. The Renton inherited-house page and the King County estate guide are that file.',
+          'If a foreclosure notice is also in the file, you have a clock the code case does not pause. Asking for an offer does not postpone a trustee. Talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not take a deed outside escrow. Renton does not have a separate foreclosure page on this site. The King County foreclosure guide and the statewide foreclosure guide are that notice. A King County property-tax bill is a different account from a city penalty. KindKey will not calculate the treasurer’s number. The Washington tax-delinquent guide is that sale. Washington’s seller disclosure law is chapter 64.06 RCW. KindKey will not tell you how to mark the form. Ask a Washington real estate attorney if you are unsure. Answer with what you actually know. Renton does not have a separate fire-damage page on this site. If a fire is why the letter exists, say what burned. The statewide fire-damage page is that condition. The insurance claim stays with the insurer. A code case in Kent, Tukwila, or Newcastle is a different city’s letter. A house in Tacoma, Puyallup, or Lakewood is a Pierce County file. Reach out, and KindKey will help you through the whole process from start to finish, from the letter through the walkthrough, the written offer, and closing. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I sell a Renton house before the code case is closed?',
+        answer:
+          'Yes. KindKey buys Renton houses with open violations and does not require you to finish the city’s list first. The city still controls its case until it says otherwise. Call (206) 519-5463 or use the cash-offer form. You can say no.',
+      },
+      {
+        question: 'Do I have to board the windows or cut the grass before KindKey will look?',
+        answer:
+          'No. KindKey buys the house as it sits. RMC 4-5-130 has its own rules for vacant-building panels and for weeds. KindKey will not tell you that your plywood is inside the 30-day sentence, and KindKey will not mow the yard for the inspection. Tell us if a walkthrough has to stay outside.',
+      },
+      {
+        question:
+          'The mail says Renton, but the house may be in Fairwood. Is this the city’s case?',
+        answer:
+          'Not by the mailing city alone. King County’s annexation page says the 2010 Fairwood vote did not pass and that area remains unincorporated. Benson Hill was annexed in 2008. A King County letter is a county case. The closing agent confirms the parcel. You can still request a cash offer. Call (206) 519-5463 or use the cash-offer form.',
+      },
+      {
+        question: 'What if a foreclosure notice or a tenant is also in the file?',
+        answer:
+          'Talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not stop a trustee. Renton does not have a separate foreclosure page on this site. A sale does not, by itself, end a tenancy under chapter 59.18 RCW. You can still request a cash offer while you get that advice. You can say no.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/renton/sell-house-with-code-violations',
+        label: 'Code violations in Renton',
+        description: 'The Renton situation page. The city still controls its case.',
+      },
+      {
+        href: '/areas/renton',
+        label: 'Sell a house in Renton',
+        description: 'Downtown, the Highlands, Kennydale, and the hills.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'The statewide page for an open notice.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-washington',
+        label: 'Code violations in Washington',
+        description: 'King and Pierce County, when the notice is not only a Renton letter.',
+      },
+      {
+        href: '/areas/renton/sell-house-as-is',
+        label: 'Sell a house as-is in Renton',
+        description: 'The repairs and the notice do not have to be finished first.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'The service page for houses sold in their current condition.',
+      },
+      {
+        href: '/areas/renton/sell-my-house-fast',
+        label: 'Sell my house fast in Renton',
+        description: 'One walkthrough and a closing date you help choose.',
+      },
+      {
+        href: '/areas/renton/sell-vacant-house',
+        label: 'Vacant houses in Renton',
+        description: 'The empty house, including a vacant-building notice.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'The overview for empty houses.',
+      },
+      {
+        href: '/areas/renton/sell-hoarder-house',
+        label: 'Heavy-repair houses in Renton',
+        description: 'When the notice is one part of a larger repair.',
+      },
+      {
+        href: '/sell-hoarder-house',
+        label: 'Sell a hoarder or heavy-repair house',
+        description: 'Contents and heavy repairs can stay.',
+      },
+      {
+        href: '/areas/renton/sell-inherited-probate-house',
+        label: 'Inherited houses in Renton',
+        description: 'Who can sign is separate from the city letter.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'Authority to sign, confirmed with an attorney.',
+      },
+      {
+        href: '/blog/selling-an-inherited-or-probate-house-renton-wa',
+        label: 'Inherited houses in Renton',
+        description: 'The Renton probate guide. The clerk is in Seattle or Kent.',
+      },
+      {
+        href: '/blog/selling-an-estate-house-in-king-county',
+        label: 'Estate houses in King County',
+        description: 'The county picture those families share.',
+      },
+      {
+        href: '/areas/renton/sell-house-with-tenants',
+        label: 'Houses with tenants in Renton',
+        description: 'Do not make an occupant leave so the house looks empty.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'A sale does not end a tenancy by itself.',
+      },
+      {
+        href: '/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house',
+        description: 'Renton has no separate fire page. The claim stays with your insurer.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-king-pierce-county',
+        label: 'Fire-damaged houses in King and Pierce County',
+        description: 'When a fire is why the code letter exists.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'The statewide guide. Renton has no separate foreclosure page.',
+      },
+      {
+        href: '/blog/foreclosure-in-king-county-washington',
+        label: 'Foreclosure in King County',
+        description: 'A trustee’s notice is a different deadline from a code case.',
+      },
+      {
+        href: '/blog/sell-house-before-foreclosure-washington',
+        label: 'Selling before foreclosure in Washington',
+        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'A King County tax bill is a different account from a city penalty.',
+      },
+      {
+        href: '/areas/kent/sell-house-with-code-violations',
+        label: 'Code violations in Kent',
+        description: 'The next city south. A different city’s letter.',
+      },
+      {
+        href: '/areas/kent',
+        label: 'Sell a house in Kent',
+        description: 'South of Renton, along the valley.',
+      },
+      {
+        href: '/areas/tukwila/sell-house-with-code-violations',
+        label: 'Code violations in Tukwila',
+        description: 'The city to the west. A different permit counter.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-tukwila-wa',
+        label: 'Code violations in Tukwila',
+        description: 'Do not use a Renton notice for a Tukwila house.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Say what the letter says. You do not have to finish the list first.',
+      },
+    ],
+    ctaTitle: 'Ask for a Renton offer with the code case left open',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to fix the violations before you ask. You can say no.',
+  }),
 ];
