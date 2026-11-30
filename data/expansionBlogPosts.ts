@@ -11647,4 +11647,323 @@ export const expansionBlogPosts: BlogPost[] = [
     ctaSubtitle:
       'Call (206) 519-5463 or use the cash-offer form. You do not have to fix the violations before you ask. You can say no.',
   }),
+  post('selling-a-house-during-divorce-seattle-wa', {
+    breadcrumbName: 'Divorce in Seattle',
+    title: 'Selling a House During a Divorce in Seattle, WA',
+    description:
+      'How Seattle spouses sell a house during a divorce without listing it. King County Superior Court, not City Hall. KindKey buys as a principal. Not legal advice.',
+    h1: 'Selling a House During a Divorce in Seattle, WA',
+    publishedAt: '2026-11-30',
+    intro: [
+      'You can sell a house in Seattle during a divorce without listing it, repairing it, or hosting showings, once the people with authority to sign are ready to sign. ' +
+        office +
+        ' KindKey is not a divorce attorney, a mediator, a real estate agent, or a broker. This article is not legal advice. Talk with a Washington family-law attorney before you sign a deed.',
+      'Seattle is an incorporated city in King County. Ballard, Fremont, Wallingford, Phinney Ridge, Greenwood, Queen Anne, Magnolia, Capitol Hill, the Central District, Beacon Hill, Columbia City, the Rainier Valley, Rainier Beach, West Seattle, Delridge, Georgetown, South Park, Northgate, Lake City, Broadview, and Maple Leaf are neighborhoods. Shoreline and Lake Forest Park are separate cities to the north. Burien, Tukwila, and Renton are separate cities to the south. White Center and Skyway use some Seattle mailing addresses and are unincorporated King County. A mailing city is not the city limit, and it is not the courthouse. Bring the address.',
+    ],
+    callout:
+      'You do not have to list the Seattle house. KindKey can buy it off market and as-is. There is no yard sign, no open house, and no repair list to finish first. Your attorneys confirm who can sign. You can say no.',
+    sections: [
+      {
+        heading: 'Seattle City Hall does not file the divorce',
+        paragraphs: [
+          'Seattle City Hall is at 600 Fourth Avenue, Seattle, WA 98104, on the civic campus between Cherry and James streets. The city’s customer service bureau publishes (206) 684-2489. The city council’s visiting page publishes City Hall building hours of 7 a.m. to 6 p.m., Monday through Friday. That building is the municipal government. A dissolution is not a permit, a utility account, or a city-council matter. Walking into City Hall does not open a divorce.',
+          'A dissolution, a legal separation, or a case about the validity of a marriage is a superior-court case. RCW 26.09.010 says that kind of case may be filed in the superior court of the county where the petitioner resides. A person who lives in Seattle lives in King County. King County Superior Court sits at the King County Courthouse, 516 Third Avenue, Seattle, WA 98104, and at the Maleng Regional Justice Center in Kent. The county’s courthouse page says that Seattle building houses King County Superior Court, King County District Court, and Seattle Municipal Court, and that it serves north and east King County. The same page publishes hours of 8:30 a.m. to 4:30 p.m., Monday through Friday, and says customer-service stations are closed from 12:15 p.m. to 1:15 p.m. Confirm the hours before you go. A municipal-court case in that building is not a dissolution. Read the caption. KindKey will not tell you which courtroom is yours.',
+          'The county’s family-law instructions for starting a divorce say you can bring the original forms to the clerk’s office in room E-609 in Seattle or room 2C in Kent, or file online. The clerk’s FAQ publishes customer service at (206) 296-9300, 9:00 a.m. to 4:30 p.m., Monday through Friday. KindKey will not file the petition, serve the other spouse, or choose between those rooms. King County Local Civil Rule 82 puts the city of Seattle in the Seattle Case Assignment Area. For family-law cases other than adoption and paternity, the same rule says the designation follows the area where either the petitioner or the respondent resides. If neither person lives in King County, the rule points to the Seattle area. If one spouse lives in Seattle and the other lives in the Kent assignment area, south of Interstate 90 outside the cities the rule names with Seattle, KindKey will not pick the box. Ask your attorney or the clerk. A spouse who has already moved to Bellevue, Renton, Tacoma, or another state does not move the house. The deed still records in the county where the parcel sits.',
+        ],
+      },
+      {
+        heading: 'One name on the deed is not permission to sell alone',
+        paragraphs: [
+          'Washington is a community-property state. A house the marriage acquired is generally community real property even when only one spouse is named on the deed. A house owned before the marriage, or received by gift or inheritance, can be separate property, and shared payments can blur that line. Your attorney reads the deed. KindKey will not.',
+          'RCW 26.16.030 says neither spouse shall sell, convey, or encumber community real property unless the other spouse joins in the deed or other instrument, and both acknowledge it. A text message, a verbal yes in a Ballard kitchen, or one signature on a purchase agreement is not that joinder. Title will ask for the missing signature or for a court order. KindKey cannot waive a signature the title company requires. RCW 26.16.050 is a different path: one spouse may deed a community interest directly to the other, and the grantor signs without the grantee joining. That transfer is between the two of you. It is not a sale to KindKey.',
+          'RCW 26.09.080 tells the court to divide property and liabilities in a way that is just and equitable, considering the community property, the separate property, the length of the marriage, and each spouse’s economic circumstances, including whether the family home should go for a time to the parent the children live with most of the time. KindKey will not predict that division and will not tell you what equitable means in your case. A buyout, often by refinancing, is one path when one spouse wants to keep the house. If a buyout is not realistic, a sale turns the house into money your attorneys can divide. The spouse who still lives there does not have to move out so the house looks vacant. Occupancy stays with your lawyers and with any order already entered.',
+        ],
+      },
+      {
+        heading: 'Orders, the mortgage, and where the money goes',
+        paragraphs: [
+          'RCW 26.09.060 allows temporary orders while the case is open, including orders about property. Read every order before you sign a purchase agreement. If an order restrains a sale, a cash offer does not lift it. Do not deed the Seattle house to a relative, or into one name, to keep it out of the case. KindKey will not participate in a transfer meant to hide the house from the other spouse or from the court. Accept an offer only when your attorney says the signer is clear.',
+          'A decree can assign the monthly payment to one spouse. The promissory note is a contract with the lender, and the decree does not rewrite it. Until the loan is paid off, refinanced, or assumed with the lender’s agreement, both names can remain on the debt. Confirm that with your attorney and the servicer. KindKey will not interpret the note. When the price covers the payoff and the other amounts due, closing pays the loan. If it does not, your lawyers and the lender need to resolve the gap before a deed is signed. If payments are already late, talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute. The King County foreclosure guide and the statewide guide on selling before foreclosure are that notice. Asking for an offer does not postpone a trustee.',
+          'KindKey buys the house. KindKey does not split the proceeds. The closing agent follows the decree, a written agreement your attorneys approve, or closing instructions they provide. ' +
+            closing +
+            ' A King County property-tax bill is a different account from the divorce and from a City of Seattle utility bill. The Washington tax-delinquent guide is that bill. A Seattle deed records with the King County Recorder at King Street Center, 201 S. Jackson St., Suite 204, Seattle, WA 98104. That office publishes customer service at (206) 477-6620. Its page lists in-person hours of Monday through Friday, 8:30 a.m. to 4:30 p.m., and says recording ends at 3:30 p.m. Confirm the hours. Do not record a King County deed at the Pierce County Auditor in Tacoma, or at the Kitsap County Auditor in Port Orchard, because someone in the family takes a ferry. The closing agent confirms the parcel.',
+        ],
+      },
+      {
+        heading: 'A listing asks for showings. A direct sale does not.',
+        paragraphs: [
+          'A listing asks both of you to agree on price, photos, repairs, and the days strangers walk through the house. A West Seattle house, a Lake City house, and a condo on Capitol Hill are different properties, and each one is hard to show while a case is open. A financed buyer can still stall on condition, on an open permit, or on a signature that is not ready. Commission is negotiated in the listing agreement with that broker and is not set by KindKey. Hire a licensed broker in King County if you want the listing. KindKey will not run it and will not tell you a listed sale is a mistake. Do not sign two conflicting contracts.',
+          'The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey’s office is at 640 1st St SW in Auburn. The drive does not add a repair requirement, and it does not move the case to Pierce County. KindKey does not promise a specific number of days. Cash means the purchase is not waiting on a retail buyer’s mortgage approval. It does not mean the divorce is over. There is no public listing and no open house. The recorded deed is a public record. The marketing stays between you, your spouse, your attorneys, and the closing agent.',
+          'You do not have to repair the roof, empty a garage in Georgetown, or stage a Rainier Valley house before you ask for a number. If nobody can safely go inside, say so. Photos can start the conversation. If a parent’s death is in the same file, who can sign is a probate question on top of the divorce. KindKey will not file that probate. The Washington probate guide is that signature. The Auburn divorce guide is the same problem in KindKey’s home city, where some parcels are in Pierce County. A Seattle parcel is in King County. Reach out, and KindKey will help you through the whole process from start to finish, from the first description of the house through the walkthrough, the written offer, and closing. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can we sell the Seattle house before the divorce is final?',
+        answer:
+          'Sometimes, if both spouses can sign or a court order allows it. KindKey does not decide that. Ask your attorney, then call (206) 519-5463 or use the cash-offer form if a sale is allowed. You can decline.',
+      },
+      {
+        question: 'Where is a Seattle divorce filed?',
+        answer:
+          'In King County Superior Court if the petitioner lives in King County. The county’s instructions say originals can go to the clerk in room E-609 at 516 Third Avenue in Seattle, or room 2C at the Maleng Regional Justice Center in Kent, or online. LCR 82 puts the city of Seattle in the Seattle Case Assignment Area. KindKey will not choose the courthouse. Seattle City Hall at 600 Fourth Avenue does not file the case.',
+      },
+      {
+        question: 'Does one name on the deed mean only one signature?',
+        answer:
+          'Not by itself. RCW 26.16.030 requires both spouses to join in a deed of community real property unless another statute or a court order applies. Your attorney and the title company make that call. KindKey cannot waive the missing signature.',
+      },
+      {
+        question: 'Will KindKey talk to my spouse or split the proceeds?',
+        answer:
+          'No. KindKey is the buyer. Your lawyers handle the divorce and the division. The closing agent follows the decree or the instructions they provide. Call (206) 519-5463 when you want a written number to review with them. You can say no.',
+      },
+    ],
+    related: [
+      {
+        href: '/blog/sell-house-during-divorce-without-listing-washington',
+        label: 'Sell privately during a Washington divorce',
+        description: 'The statewide guide. Your attorney still confirms who can sign.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'No repairs and no showings before a direct sale.',
+      },
+      {
+        href: '/blog/cash-buyer-vs-listing-with-an-agent',
+        label: 'Cash buyer vs. listing with an agent',
+        description: 'A listing needs a licensed broker. KindKey will not run one.',
+      },
+      {
+        href: '/blog/selling-a-house-during-divorce-auburn-wa',
+        label: 'Divorce sales in Auburn',
+        description: 'KindKey’s home city. Some Auburn parcels are in Pierce County.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'A trustee’s notice is a different deadline from the divorce.',
+      },
+      {
+        href: '/blog/sell-house-before-foreclosure-washington',
+        label: 'Selling before foreclosure in Washington',
+        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+      },
+      {
+        href: '/blog/foreclosure-in-king-county-washington',
+        label: 'Foreclosure in King County',
+        description: 'A Seattle deed of trust is a King County file.',
+      },
+      {
+        href: '/blog/selling-a-house-in-probate-washington',
+        label: 'Probate sales in Washington',
+        description: 'When a death and a divorce are in the same house.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'Authority to sign, confirmed with an attorney.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'A King County tax bill is a different account from the case.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'Do not force a move-out so the house looks empty.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'A sale does not, by itself, end a tenancy.',
+      },
+      {
+        href: '/areas/burien',
+        label: 'Sell a house in Burien',
+        description: 'The next city south. Burien is not a Seattle neighborhood.',
+      },
+      {
+        href: '/areas/seatac',
+        label: 'Sell a house in SeaTac',
+        description: 'A different city, still in King County.',
+      },
+      {
+        href: '/areas/tukwila',
+        label: 'Sell a house in Tukwila',
+        description: 'South of Seattle along the river. A different city hall.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for a Seattle number once you know who can sign',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. Your attorney confirms authority. You do not have to list the house. You can say no.',
+  }),
+  post('behind-on-property-taxes-bellevue-wa', {
+    breadcrumbName: 'Property taxes in Bellevue',
+    title: 'Behind on Property Taxes in Bellevue, WA',
+    description:
+      'How Bellevue owners sell a house that is behind on King County property taxes. A city utility bill is a different account. KindKey buys as a principal. Not tax advice.',
+    h1: 'Behind on Property Taxes in Bellevue, WA',
+    publishedAt: '2026-11-30',
+    intro: [
+      'You can sell a house in Bellevue that is behind on property taxes without paying the treasurer in full before you ask for an offer. Taxes the title company requires can be paid from the proceeds at closing. ' +
+        office +
+        ' KindKey is not the King County Treasurer, the Bellevue city treasurer, a tax advisor, a real estate agent, or a broker. This article is not tax advice and not legal advice.',
+      'Bellevue is an incorporated city in King County, between Lake Washington and the Eastside hills. Downtown, Old Bellevue, West Bellevue, Wilburton, BelRed, Crossroads, Lake Hills, Eastgate, Factoria, Newport, Somerset, and Bridle Trails are local areas. Medina, Clyde Hill, Hunts Point, Yarrow Point, and Beaux Arts Village are separate cities on the west side. Newcastle, Mercer Island, Kirkland, Redmond, Issaquah, and Renton are neighbors, not Bellevue neighborhoods. A Bellevue mailing address is not the city limit. The property-tax account follows the parcel, and a parcel in any of these cities is still a King County account. Bring the bill and the address.',
+    ],
+    callout:
+      'Behind on Bellevue property taxes? KindKey can buy the house directly. We work to close before a tax foreclosure, and we do not guarantee the county will stop. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'A Bellevue utility bill is not the property-tax bill',
+        paragraphs: [
+          'Bellevue City Hall is at 450 110th Avenue NE, Bellevue, WA 98004. Service First publishes (425) 452-6800, service hours of Monday through Friday, 8 a.m. to 4 p.m., and the email servicefirst@bellevuewa.gov. Confirm the hours before you go. City Hall can take a utility payment. It does not collect the King County property tax, and it does not run a tax foreclosure.',
+          'The city’s utility page says Bellevue bills every two months for drinking water, wastewater, and storm and surface water. Questions about that bill go to (425) 452-6973 or MyUtilityBill@bellevuewa.gov. The city tells people to mail a utility payment to the Bellevue City Treasurer, PO Box 35139, Seattle, WA 98124-5139, or to pay in person at City Hall or at Crossroads Mini City Hall, 15600 NE 8th Street, inside the shopping center. That PO Box is a utility payment. It is not the address for a King County property-tax payment. A line on the utility bill for a King County wastewater treatment charge is still a utility-bill charge. KindKey will not tell you that paying it pays the property tax.',
+          'The city’s own page on King County taxes says King County assesses property in the county and collects the property tax countywide. King County’s property-tax FAQ says the tax is paid in two installments, the first half due on April 30 and the second half due on October 31, and that if one of those dates falls on a weekend or a King County holiday the tax is due the next business day. Statements for the current year are mailed once, in mid-February. If a lender pays the tax, the statement may go to the lender. The FAQ says a copy can be requested from Treasury Operations at (206) 263-2890, and that the parcel or account number is on the statement or on the assessor’s value notice. The assessor’s published number for finding that parcel number is (206) 296-7300. KindKey will not look up the amount and will not tell you a neighbor’s bill is yours. The same FAQ says a statement can list other charges besides the tax, and that whether any of those charges is deductible is a question for an income-tax professional. KindKey will not answer it.',
+        ],
+      },
+      {
+        heading: 'One late installment is not a tax foreclosure',
+        paragraphs: [
+          'After a due date, an unpaid installment is delinquent and interest applies. The rate is on the bill and in the statute for that type of property. KindKey will not compute it. Many owners are one installment behind and are still years away from a treasurer’s sale. Paying the county, asking the treasurer about a program you might qualify for, and selling the house are different choices. King County publishes exemption and deferral programs for some seniors and people with disabilities. The county’s foreclosure-process page also describes a one-time waiver of delinquent interest and penalties, with requirements, for some owners whose property is subject to foreclosure or in foreclosure. KindKey does not decide eligibility for any of those programs. Call the treasurer with the parcel number.',
+          'King County’s tax-foreclosure page says the process on real property begins when any one tax, assessment, fee, or lien becomes a full three years delinquent, and that properties in that process are subject to sale at auction. The page says this is not the same as a mortgage or loan foreclosure, which a lender conducts when payments are behind. RCW 84.64.050 is the statute the statewide tax guide describes: after three years from the date of delinquency, when property remains on the tax rolls and no certificate of delinquency has been issued, the treasurer issues certificates for the taxes, interest, and costs, and the statute also allows a shorter certificate in a limited case. KindKey will not tell you which sentence controls your parcel. Read the bill. The statewide guide is the longer explanation of that statute. KindKey does not interpret it.',
+          'The county’s process page says the treasurer files a certificate of delinquency in superior court, that parties with a recorded interest are served, and that an owner or another party with a recorded interest can redeem until the close of business on the day before the sale by paying the entire amount due, including costs. It says payment on a parcel in foreclosure is by certified funds, that personal checks are returned, and that online payments are not available for those parcels. It says payment is accepted only from the parcel owner or a party with a recorded interest. KindKey will not carry a certified check to the treasurer for you, and a relative who pays does not become the buyer unless a deed says so. The county’s main foreclosure page says the auction is held in September of each year and prints specific dates that change. A date on that webpage can already have passed. The notice in your hand, and a call to the foreclosure desk at (206) 263-2649 or TaxForeclosures@kingcounty.gov, control. KindKey cannot move the date.',
+        ],
+      },
+      {
+        heading: 'Liens the settlement statement has to show',
+        paragraphs: [
+          'Delinquent property tax is a lien. A mortgage, a judgment, a homeowner-association claim, and a utility balance are different accounts. KindKey will not tell you that one of them pays another, and KindKey will not tell you which of them has to be paid for a deed to record. If you accept an offer, the closing agent orders title. Amounts that have to be paid to deliver the title the contract requires are commonly paid from the purchase price at closing, the same way a mortgage payoff is paid. Interest and costs the treasurer requires through closing are part of that figure. You see them on the settlement statement before you sign the deed. If the price does not cover the taxes and the other liens, the sale may not close unless those lienholders agree to different numbers. KindKey will not negotiate with the treasurer, or with a lender, as your representative.',
+          'To come off a King County tax foreclosure, the county says the owner must pay all taxes, fees, interest, penalties, and foreclosure costs. An offer does not do that. A signed purchase agreement does not, by itself, remove a parcel from a certificate of delinquency. The account changes when the county receives the payment it requires, including a payment made through closing. The county’s process page points owners of a primary residence toward the Washington Homeownership Resource Center, at (206) 542-1243 or 1-877-894-4663, and it says to tell the foreclosure desk if a bankruptcy or receivership stay is already on file. KindKey is not that center and is not your bankruptcy lawyer. If a trustee’s notice arrived with the tax bill, you have a second clock. Talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not take a deed outside escrow. A mortgage foreclosure follows chapter 61.24 RCW. A tax sale follows chapter 84.64 RCW. Read the caption.',
+          'The county’s local civil rules put the city of Bellevue in the Seattle Case Assignment Area, together with Seattle, Mercer Island, Issaquah, and North Bend. The treasurer’s certificate is still a King County Superior Court matter. KindKey will not tell you which courtroom will hear it, and KindKey will not tell you that Bellevue City Hall is that court. Do not file a King County tax paper in Pierce County because Renton is down the hill, and do not file it in Kitsap County. A Bellevue deed records with the King County Recorder at King Street Center, 201 S. Jackson St., Suite 204, Seattle, WA 98104. That office publishes customer service at (206) 477-6620, in-person hours of Monday through Friday, 8:30 a.m. to 4:30 p.m., and recording until 3:30 p.m. Confirm the hours. The recorder does not collect the tax and does not decide a waiver.',
+        ],
+      },
+      {
+        heading: 'Pay the county, list the house, or sell it as it sits',
+        paragraphs: [
+          'Catching up a small balance can be the right choice if you want to keep the house and you can fund it. A listing can fit a house that is current, or that will be current, and that is easy to show. A buyer using a retail mortgage may still stall while a tax foreclosure is open. Hire a licensed broker in King County if you want that path. Commission is negotiated with that broker and is not set by KindKey. KindKey will not run the listing and will not tell you a listed sale is a mistake. Do not sign two conflicting contracts.',
+          'You do not have to bring the taxes current, repair a roof in Somerset, or clean out a Lake Hills house before you ask for an offer. Tell KindKey the date on any notice and which account is behind. The direct-sale sequence is a call or the cash-offer form, one walkthrough, a written offer, and a closing date you help choose with the closing agent. KindKey’s office is at 640 1st St SW in Auburn. The drive on I-405 does not add a repair requirement, and it does not move a Bellevue parcel into Pierce County. KindKey does not promise a specific number of days. Owners who already have a sale date often need a shorter window. Owners who are still talking with the treasurer, or with an attorney, can ask for longer. ' +
+            closing +
+            ' The offer reflects the house as it sits, so it can be less than a retail price for a house with the taxes already current. You can say no.',
+          'KindKey works to close before a treasurer’s sale when title and the calendar allow it. That is a plan. It is not a promise that the foreclosure will stop. Do not skip a redemption deadline because a buyer is looking at the house. A downtown Bellevue condo, a Factoria house, and a Bridle Trails house are different properties. A Renton tax bill is also King County, with a different city hall if a code letter is in the file. A Pierce County bill, including an Edgewood bill, is a different treasurer. The Edgewood tax guide is that county. If the delinquent account came with a parent’s house, who can sign is a separate question. The estate guide on repairs, mortgages, taxes, and liens is that file. Reach out, and KindKey will help you through the whole process from start to finish, from the bill through the walkthrough, the written offer, and closing. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question:
+          'Does one late Bellevue property-tax installment mean the house is in foreclosure?',
+        answer:
+          'No. King County says tax foreclosure on real property begins when any one tax, assessment, fee, or lien becomes a full three years delinquent. April 30 and October 31 are the installment dates the county publishes, moving to the next business day when they fall on a weekend or a county holiday. Call Treasury Operations at (206) 263-2890 with your parcel number. KindKey does not track the account.',
+      },
+      {
+        question: 'Can I pay the property tax at Bellevue City Hall?',
+        answer:
+          'City Hall takes the city’s utility bill, which is water, wastewater, and stormwater, billed every two months. The city says King County collects the property tax. Do not mail a property-tax payment to the Bellevue City Treasurer PO Box the city prints for utility payments. Use the county’s instructions, or the foreclosure desk at (206) 263-2649 if the parcel is already in foreclosure.',
+      },
+      {
+        question: 'Do I have to pay the back taxes before KindKey will look?',
+        answer:
+          'No. Delinquent taxes that must be paid to close are commonly paid from the sale proceeds and listed on the settlement statement. If the price does not cover them and the other liens, the sale may not close. Call (206) 519-5463 or use the cash-offer form. You can say no.',
+      },
+      {
+        question: 'Will KindKey stop a King County tax foreclosure on a Bellevue house?',
+        answer:
+          'KindKey does not guarantee that. We work to close before the treasurer’s sale when title and the calendar allow it. An offer does not stop the county. The county says removal takes payment of all taxes, fees, interest, penalties, and foreclosure costs. If a mortgage foreclosure is also open, talk with a Washington attorney. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute.',
+      },
+    ],
+    related: [
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'King County and Pierce County, and what RCW 84.64.050 says.',
+      },
+      {
+        href: '/blog/behind-on-property-taxes-edgewood-wa',
+        label: 'Behind on property taxes in Edgewood',
+        description: 'A Pierce County bill. Bellevue is King County.',
+      },
+      {
+        href: '/blog/estate-house-repairs-mortgage-taxes-liens',
+        label: 'Estate houses with taxes or liens',
+        description: 'When the delinquent account came with a parent’s house.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'Who can sign is separate from what the treasurer is owed.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'A mortgage foreclosure is a different notice from a tax sale.',
+      },
+      {
+        href: '/blog/sell-house-before-foreclosure-washington',
+        label: 'Selling before foreclosure in Washington',
+        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+      },
+      {
+        href: '/blog/foreclosure-in-king-county-washington',
+        label: 'Foreclosure in King County',
+        description: 'A Bellevue deed of trust is a King County file.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'You do not have to catch up the taxes before you ask.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'A city fine is not the treasurer’s sale.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'An empty house can still carry a tax bill.',
+      },
+      {
+        href: '/areas/renton',
+        label: 'Sell a house in Renton',
+        description: 'South of Bellevue. Also King County property tax.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-renton-wa',
+        label: 'Code violations in Renton',
+        description: 'A Renton letter is not a Bellevue utility bill.',
+      },
+      {
+        href: '/blog/selling-a-house-during-divorce-seattle-wa',
+        label: 'Divorce sales in Seattle',
+        description: 'Bellevue is in the Seattle case-assignment area. The tax bill is separate.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'The form does not pay the treasurer by itself.',
+      },
+    ],
+    ctaTitle: 'Behind on Bellevue property taxes? Ask for a direct offer',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to pay the treasurer before you ask. We work to close before a tax sale, and we do not guarantee the county will stop. You can say no.',
+  }),
 ];
