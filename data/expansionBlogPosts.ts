@@ -11966,4 +11966,480 @@ export const expansionBlogPosts: BlogPost[] = [
     ctaSubtitle:
       'Call (206) 519-5463 or use the cash-offer form. You do not have to pay the treasurer before you ask. We work to close before a tax sale, and we do not guarantee the county will stop. You can say no.',
   }),
+  post('behind-on-payments-covington-wa', {
+    breadcrumbName: 'Behind on payments in Covington',
+    title: 'Behind on Payments in Covington, WA: Selling Before Foreclosure',
+    description:
+      'How Covington owners who are behind on the mortgage ask for a cash offer before a trustee sale. King County recording. Talk with an attorney. Not legal advice.',
+    h1: 'Behind on Payments in Covington, WA: Selling Before Foreclosure',
+    publishedAt: '2026-12-01',
+    intro: [
+      'You can ask KindKey to buy a Covington house while you are behind on the mortgage, without catching the loan up and without repairing the house first. A written offer is a purchase offer. It does not stop a trustee, and it does not require you to sell. ' +
+        office +
+        ' KindKey is not a trustee, a housing counselor, a foreclosure consultant, or a real estate agent or broker. This article is not legal advice. Talk with a Washington attorney before you sign.',
+      'Covington is an incorporated city in King County, on the Soos Creek plateau between Kent and Maple Valley. Voters approved incorporation in November 1996, and cityhood took effect on August 31, 1997. City Hall does not hold a trustee sale. Auburn, where KindKey’s office is, sits to the southwest. A Covington mailing address is not the city limit, and it is not the recording office. Bring the notice and the address on the tax bill.',
+    ],
+    callout:
+      'You do not have to catch up the payments or finish repairs before you ask. KindKey is the buyer. Asking does not postpone a trustee. Talk with a Washington attorney before you sign. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'City Hall does not hold the sale',
+        paragraphs: [
+          'The City of Covington does not reinstate a deed of trust and does not hold a trustee sale. Covington City Hall is at 16720 SE 271st Street, Suite 100, Covington, WA 98042. The city’s contact page publishes (253) 480-2400 and hours of Monday through Friday, 8 a.m. to 5 p.m., except holidays. Confirm the hours before you go. A conversation at that counter does not stop a sale. KindKey is not that desk and will not call the city, the servicer, or the trustee for you.',
+          'Permit questions use the same building. The city’s permit page says the staff is at City Hall, publishes PermitServices@Covingtonwa.gov, and says to call (253) 480-2400 and ask for permit staff. It also says to call before you come, because visits are by appointment. You do not need that appointment before KindKey looks. A permit counter is not the trustee. A bill from the city, if the house is on a city account, is not a notice of trustee’s sale. Read the header.',
+          'A house inside the City of Covington is a King County recording. The deed records with the King County Recorder at King Street Center, 201 S. Jackson St., Suite 204, Seattle, WA 98104. That office publishes customer service at (206) 477-6620. Its page lists in-person hours of Monday through Friday, 8:30 a.m. to 4:30 p.m., and says recording ends at 3:30 p.m. Confirm the hours. Do not record a King County deed at the Pierce County Auditor in Tacoma because someone in the family drives south, or because Maple Valley feels closer to the plateau than Seattle does. Most of Auburn is King County. A southern slice of Auburn records in Pierce County. Covington is not that slice. If the notice names Pierce County, this Covington page is the wrong file. Use the Pierce County foreclosure guide.',
+          'A case to restrain a sale under RCW 61.24.130 is filed in superior court. For a King County deed, that court is King County Superior Court. The clerk’s offices are at the King County Courthouse, 516 Third Avenue, Room E-609, Seattle, and at the Maleng Regional Justice Center, 401 Fourth Avenue North, Room 2C, Kent. The clerk’s FAQ publishes customer service at (206) 296-9300. King County LCR 82(e)(3) divides the county into a Seattle Case Assignment Area and a Kent Case Assignment Area. The Kent area is King County south of Interstate 90, except the places the rule puts in the Seattle area. Those named cities are Seattle, Mercer Island, Bellevue, Issaquah, and North Bend, together with Vashon and Maury Islands. Covington is south of Interstate 90 and is not one of those cities. For a civil case about title to real property, LCR 82(e)(4) says the designation follows the area where the property is located. KindKey will not mark the cover sheet, will not tell you which courtroom will hear a motion, and will not appear for you. Ask the clerk or a Washington attorney. The courthouse in Kent does not make the City of Kent a party, and it does not make a Covington house a Kent house.',
+        ],
+      },
+      {
+        heading: 'Read the notice before you borrow a number of days',
+        paragraphs: [
+          'Washington foreclosures on a deed of trust are mostly nonjudicial. Unless you were served with a summons, the file is chapter 61.24 RCW, the Deed of Trust Act, not a judicial foreclosure under chapter 61.12 RCW. KindKey will not tell you which caption you have. Read the paper. The King County foreclosure guide on this site walks the same statute for the county. Your notice still controls. KindKey will not count the days on it. This site does not publish a Covington foreclosure rate, and KindKey will not invent one.',
+          'For the loans RCW 61.24.030(8) covers, a written notice of default goes out at least 30 days before a notice of sale is recorded, transmitted, or served. The form that subsection requires says that failure to cure within 30 days of the mailing, or of personal service, may lead to a notice of sale, and that the property may be sold at a date no less than 120 days in the future, or no less than 150 days in the future if the borrower received a letter under RCW 61.24.031. Many loans also get that contact letter first. RCW 61.24.040 says the trustee records the notice of sale at least 90 days before the sale, or at least 120 days before the sale if a letter under RCW 61.24.031 is required. The same section says the sale shall not take place less than 190 days from the date of default. A trustee can postpone. RCW 61.24.090 lets a borrower cure until the eleventh day before the sale date in the recorded notice, or the eleventh day before the actual sale if the trustee continues it, by paying the trustee the amount the trustee states. Do not count any of those periods from a missed payment, from a conversation at City Hall, or from this article. The printed date on your notice is the fact. A housing counselor or a Washington attorney should read it with you.',
+          'Foreclosure Fairness Act mediation is RCW 61.24.163. The program applies to borrowers referred by a housing counselor or an attorney. You do not refer yourself. For a deed of trust, a referral may be made after the notice of default and no later than 90 days before the sale date in the notice of trustee’s sale. The section also describes a shorter window when an amended notice is recorded after a stay. Some loans and some smaller servicers are outside the program. A referral is not a promise that you keep the house. KindKey does not attend mediation and does not call your servicer. The Washington State Department of Commerce publishes a free counseling line at 1-877-894-HOME (4663). Commerce’s program page also points low- and moderate-income homeowners to the statewide civil legal aid line at 1-800-606-4819. Use the number printed on your notice if it differs. Bring the sale date and the eleventh-day cure date. KindKey will not collect a reinstatement.',
+          'Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not tell you whether it applies to your sale. Do not deed the house to anyone outside escrow. Do not sign a contract in a parking lot off Highway 18 because a date is close. Take the offer to a Washington attorney. Asking for a cash offer does not pause the trustee, and it does not extend a cure date.',
+        ],
+      },
+      {
+        heading: 'A Covington mailing address is not the city limit',
+        paragraphs: [
+          'The city’s 2024 comprehensive-plan land-use draft says Covington shares a boundary with Kent on the west, Maple Valley on the east, and unincorporated King County to the north and south. Auburn, where KindKey’s office is, is the city to the southwest. It is not a Covington neighborhood. State Route 516, which is 272nd Street, and Highway 18 are the two corridors that draft names, including Downtown and the Lakepointe Urban Village. Soos Creek and Jenkins Creek are the local drainages. A house on the plateau and a house nearer the Kent line are different properties. KindKey will not draw the city limit from a subdivision name or from a 98042 ZIP code. The closing agent orders the title report.',
+          'Lake Meridian is in Kent, not Covington. The King County historic-context statement prepared for the city says the current limits do not include every place once associated with Covington, including the Lake Meridian area in Kent and the Berrydale area in unincorporated King County. Black Diamond is its own city, reached along the Kent-Black Diamond Road, and it is not a Covington neighborhood. Maple Valley is the incorporated city on the east line. This site does not have a Maple Valley city page. If the tax bill or the notice names Maple Valley, Kent, Auburn, or unincorporated King County, say so. Do not use this page for that parcel.',
+          'Tell KindKey what the notice says and the condition, before anyone schedules a visit. Photos can start the file. If the house is not safe to enter, say so. An exterior look is enough to begin. Do not walk a house that is not safe just to satisfy a buyer. You do not have to catch up a payment, clear a yard, or replace a roof before KindKey looks. A house that has already been left empty is hard to watch. Break-ins and a city or county letter can continue while the payment default continues. Selling the house as it sits can move the property. It does not, by itself, stop the foreclosure.',
+          'If someone still lives there, say so. Do not force an occupant out so the house looks empty for a buyer. A sale does not, by itself, end a tenancy under chapter 59.18 RCW. KindKey will not serve a notice and will not tell you that it does. The statewide tenants page is that question. Covington does not have its own tenants page on this site. If the house is already empty, say that too. The statewide vacant-house page is the empty house. A code letter is a condition fact, not a reason KindKey refuses to look, and it is not a trustee notice. Inside the city, the letterhead should be the City of Covington. Outside the limits, it can be King County. KindKey will not match your letter to an ordinance and does not clear a code case as your representative. The statewide code-violations page is that letter. If a fire is why the payments stopped or why the house is hard to show, say what burned. Puget Sound Regional Fire Authority’s locations page lists Station 78 at 17820 SE 256th St., Covington, WA 98042. The station page says that station is in northeast Covington. The same locations page lists stations in Kent, SeaTac, Tukwila, and Maple Valley. A station address is not a finding that your parcel is inside Covington. Administration publishes (253) 856-4300. KindKey is not the fire authority and does not interpret a run report. The insurance claim stays with your insurer. Covington does not have a separate fire page on this site. The King and Pierce County fire guide is that condition.',
+          'If the owner has died, who can sign is a separate question from the mortgage. A person who lived in Covington lived in King County. Probate is commonly filed with the King County Superior Court clerk in Seattle or at the Maleng Regional Justice Center in Kent, not with the Pierce County clerk in Tacoma, and not at Covington City Hall. KindKey will not file the probate and will not guess which relative can sign. You can ask for an offer while an attorney answers that. Do not sign a deed before the authority exists. The King County estate guide is that file. Covington does not have a separate probate page on this site.',
+        ],
+      },
+      {
+        heading: 'A counselor, a listing, or a direct sale are different paths',
+        paragraphs: [
+          'If you want to keep the house, the counselor and your attorney are the first calls, not a buyer. Reinstatement, a repayment plan, and mediation are their conversation. KindKey will not tell you to skip them. If the house is updated and your attorney says the calendar still allows showings and a financed buyer, a listing can fit. Hire a licensed broker in King County for that path. Commission is negotiated with that broker and is not set by KindKey. KindKey will not run the listing and will not tell you a listed sale is a mistake. Do not sign two conflicting contracts.',
+          'The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey’s office is at 640 1st St SW in Auburn. The drive up to the plateau does not add a repair, and it does not add days to the trustee’s clock. KindKey does not promise a specific number of days. Owners who already live somewhere else often want a shorter window. Owners who still need a relative with a key, or time for an attorney to read the notice, can ask for longer. ' +
+            closing +
+            ' Cash means KindKey is not waiting on a retail buyer’s mortgage. It does not mean a suitcase of money, and it does not erase the loan, a tax bill, a utility balance, or a judgment. If the payoff and the other amounts title requires are higher than the price, the lender has to agree before a sale can close. You see those numbers on the settlement statement before you close. The offer reflects the house as it sits, so it can be less than a retail price for a house that is current and repaired. You can say no. Covington does not have a separate foreclosure page or an as-is page on this site. The statewide foreclosure page and the statewide as-is page are those guides. The Kent foreclosure page is the city immediately west. The Auburn foreclosure page is KindKey’s home city.',
+          'A King County property-tax bill is a different account from the mortgage and from a city bill. KindKey will not calculate the treasurer’s number. The Washington tax-delinquent guide is that sale. Kent, Auburn, Federal Way, and Renton are other King County cities. Tacoma, Puyallup, and Gig Harbor are Pierce County files. If the notice names a different county, follow the notice. Washington’s seller disclosure law is chapter 64.06 RCW. KindKey will not tell you how to mark the form. Answer with what you actually know. Reach out, and KindKey will help you through the whole process from start to finish, from the notice through the walkthrough, the written offer, and closing. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I sell my Covington house if I am behind on payments?',
+        answer:
+          'You can ask for a cash offer without catching the loan up or repairing the house. Whether a sale can still close depends on the notice, the payoff, and the date. Talk with a Washington attorney. Call (206) 519-5463 or use the cash-offer form. You can say no.',
+      },
+      {
+        question: 'Does asking KindKey for an offer stop the trustee sale in Covington?',
+        answer:
+          'No. A finished sale might pay what title requires if the price and the date work. The request itself does not postpone the trustee, and it does not extend a cure date. KindKey will not call your servicer. This article is not legal advice.',
+      },
+      {
+        question: 'Is a Covington foreclosure recorded in Pierce County because Auburn is nearby?',
+        answer:
+          'No. A house inside the City of Covington is a King County recording. The notice of sale is recorded where the deed of trust is of record. The King County Recorder is at King Street Center in Seattle. Do not use the Pierce County Auditor in Tacoma for that deed. If the notice names a different county, follow the notice.',
+      },
+      {
+        question: 'What if I also have tenants, a code letter, or a relative who died?',
+        answer:
+          'Say so. KindKey buys the house as it sits and will not make an occupant leave. A city or county letter is not a trustee notice. Who can sign after a death is a question for a Washington attorney. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute. You can still request a cash offer while you get that advice.',
+      },
+    ],
+    related: [
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'The statewide guide. Covington has no separate foreclosure page.',
+      },
+      {
+        href: '/blog/sell-house-before-foreclosure-washington',
+        label: 'Selling before foreclosure in Washington',
+        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+      },
+      {
+        href: '/blog/foreclosure-in-king-county-washington',
+        label: 'Foreclosure in King County',
+        description: 'Covington, Kent, Auburn, and the rest of the county. Read your notice.',
+      },
+      {
+        href: '/blog/behind-on-mortgage-payments-washington',
+        label: 'Behind on mortgage payments in Washington',
+        description: 'When the cause is a job, a divorce, or medical bills.',
+      },
+      {
+        href: '/blog/notice-of-default-washington',
+        label: 'Notice of default in Washington',
+        description: 'The paper that often comes before a sale notice.',
+      },
+      {
+        href: '/blog/notice-of-trustee-sale-washington',
+        label: 'Notice of trustee sale in Washington',
+        description: 'The sale date and the cure window. Read your notice.',
+      },
+      {
+        href: '/blog/washington-foreclosure-mediation-vs-selling',
+        label: 'Mediation or a sale',
+        description: 'A counselor or an attorney refers you. KindKey does not attend.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description:
+          'Repairs are not a precondition of an offer. Covington has no separate as-is page.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'When the house is already empty and hard to watch.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'A sale does not end a tenancy by itself.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'Who can sign is a separate question from the mortgage.',
+      },
+      {
+        href: '/blog/selling-an-estate-house-in-king-county',
+        label: 'Estate houses in King County',
+        description: 'The clerk is in Seattle or at the Maleng Regional Justice Center in Kent.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'A city or county letter is not a trustee notice.',
+      },
+      {
+        href: '/sell-hoarder-house',
+        label: 'Sell a hoarder or heavy-repair house',
+        description: 'Contents and deferred repairs can stay.',
+      },
+      {
+        href: '/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house',
+        description: 'Covington has no separate fire page. The claim stays with your insurer.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-king-pierce-county',
+        label: 'Fire-damaged houses in King and Pierce County',
+        description: 'When a fire is why the house is hard to show.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'A King County tax bill is a different account from the mortgage.',
+      },
+      {
+        href: '/areas/kent',
+        label: 'Sell a house in Kent',
+        description: 'The city on Covington’s west line. Lake Meridian is Kent.',
+      },
+      {
+        href: '/areas/kent/sell-house-before-foreclosure',
+        label: 'Sell before foreclosure in Kent',
+        description: 'The neighboring city page. Do not use it for a Covington parcel.',
+      },
+      {
+        href: '/blog/behind-on-payments-kent-wa',
+        label: 'Behind on payments in Kent',
+        description: 'The same county, and a different city’s notice.',
+      },
+      {
+        href: '/areas/auburn',
+        label: 'Sell a house in Auburn',
+        description: 'KindKey’s office city, southwest of Covington.',
+      },
+      {
+        href: '/areas/auburn/sell-house-before-foreclosure',
+        label: 'Sell before foreclosure in Auburn',
+        description: 'Most of Auburn is King County. A southern slice is Pierce County.',
+      },
+      {
+        href: '/blog/avoiding-foreclosure-in-auburn-wa',
+        label: 'Avoiding foreclosure in Auburn',
+        description: 'The guide for KindKey’s home city, not for Covington.',
+      },
+      {
+        href: '/areas/federal-way/sell-house-before-foreclosure',
+        label: 'Sell before foreclosure in Federal Way',
+        description: 'Another King County city with its own page.',
+      },
+      {
+        href: '/blog/foreclosure-in-pierce-county-washington',
+        label: 'Foreclosure in Pierce County',
+        description: 'Use this if the notice is Tacoma or Gig Harbor, not Covington.',
+      },
+      {
+        href: '/blog/behind-on-payments-tacoma-wa',
+        label: 'Behind on payments in Tacoma',
+        description: 'A Pierce County file. Do not record a Covington deed there.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Say what the notice says. You do not have to catch up first.',
+      },
+    ],
+    ctaTitle: 'Ask for a Covington offer while you are behind, and review it with an attorney',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to catch up the payments before you ask. Asking does not stop a trustee. Talk with a Washington attorney before you sign. You can say no.',
+  }),
+  post('selling-an-inherited-or-probate-house-gig-harbor-wa', {
+    breadcrumbName: 'Probate houses in Gig Harbor',
+    title: 'Selling an Inherited or Probate House in Gig Harbor, WA',
+    description:
+      'How Gig Harbor families sell an inherited house in a Pierce County probate. The clerk is in Tacoma, not at the Civic Center. Confirm who can sign. Not legal advice.',
+    h1: 'Selling an Inherited or Probate House in Gig Harbor, WA',
+    publishedAt: '2026-12-01',
+    intro: [
+      'You sell an inherited Gig Harbor house by confirming who has authority to sign, then transferring the house as it sits. You do not have to empty it, repair it, clear a code case, or finish a permit before you ask for a number. ' +
+        office +
+        ' KindKey is not a probate attorney, a tax advisor, or a real estate agent or broker. This article is not legal or tax advice.',
+      'Gig Harbor is an incorporated city in Pierce County, on the peninsula across the Tacoma Narrows. The city’s own style guide says the city does not have a city hall. The main place of business is the Civic Center, at 3510 Grandview Street. The city’s city-limits page says those limits are much smaller than many people expect, and that locations in unincorporated Pierce County also use a Gig Harbor mailing address. A mailing city is not the city limit, and it is not the courthouse. Bring the address on the tax bill.',
+    ],
+    callout:
+      'You can ask for a number while your attorney confirms who can sign. Do not sign a deed before that authority exists. KindKey buys the house as it sits. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'The court is in Tacoma, not at the Civic Center',
+        paragraphs: [
+          'If the decedent lived in the City of Gig Harbor, the residence county is Pierce County. Pierce County probate is opened with the Clerk of the Superior Court at the County-City Building, 930 Tacoma Ave. S., Room 110, Tacoma, WA 98402. The clerk’s phone is (253) 798-7455. The clerk’s page lists the public counter as Monday through Friday, 8:30 a.m. to 4:30 p.m., and phone service as Monday through Friday, 8:30 a.m. to 3:30 p.m. Confirm the hours before you go. KindKey will not file the case or stand in line for you. The drive across the Narrows Bridge does not move the file to Kitsap County.',
+          'Pierce County’s probate page says a case is needed when the decedent’s assets exceed $100,000 and/or include any real property. A house is real property. Do not assume a small-estate affidavit can take the place of a deed. The same page, for a self-represented filing, lists a petition, an order, the original will if there is one, a notarized oath, one set of copies, and a filing fee of $290 by cash, debit, money order, or cashier’s check. It lists the better hours to file as 8:30 a.m. to 11:00 a.m. and 1:30 p.m. to 3:00 p.m. Confirm the current fee and the current list with the clerk before you go, because both can change. KindKey will not choose the forms. This article is not a set of instructions for filing. Talk with a Washington attorney before you open a case.',
+          'RCW 11.96A.050, in the Washington Trust and Estate Dispute Resolution Act, lets a petitioner begin in a Washington county they select and lets another party ask the court to move the case. If the decedent lived in Gig Harbor, the residence county under that transfer rule is Pierce County. Kitsap County Superior Court in Port Orchard is the wrong residence county for that decedent, even if the family takes the drive north past the county line or commutes by ferry. King County Superior Court, in Seattle or at the Maleng Regional Justice Center in Kent, is also the wrong courthouse, even though KindKey’s office is in Auburn. The City of Gig Harbor does not appoint a personal representative.',
+          'The Civic Center is at 3510 Grandview Street, Gig Harbor, WA 98335. The city’s contact page publishes (253) 851-8136. Administration lists hours of Monday through Friday, 8 a.m. to 5 p.m. The city’s city-limits page publishes (253) 853-7621 for questions about whether an address is inside the limits, and it points to the city’s boundary map. Confirm the hours before you go. That building does not open a probate. Gig Harbor Municipal Court is in the same building. The court’s page publishes (253) 851-7808 and, effective April 1, 2026, hours of Monday through Friday, 8 a.m. to 4:30 p.m., except legal holidays. The court describes its jurisdiction as misdemeanors, gross misdemeanors, infractions, and parking violations that occur within the city limits. A municipal-court case is not a probate. KindKey will not appear in that court.',
+        ],
+      },
+      {
+        heading: 'Letters, a trust, and a deed are not the same signature',
+        paragraphs: [
+          'The closing agent will ask for letters testamentary or letters of administration, and for the order that says whether the personal representative has nonintervention powers. A will may say “executor.” Washington law uses “personal representative” for the appointed person. If the powers were granted, RCW 11.68.090 gives that person authority to sell the decedent’s real property without a further court order, and without following chapter 11.56 RCW, subject to the will and the representative’s duties. The duties include good faith, honest judgment, and the interests of the beneficiaries. The will can restrict the sale. RCW 11.68.011 is the grant statute. If the powers were not granted, a sale may have to follow the court process in chapter 11.56 RCW. KindKey will not read the letters and tell you which path you are on. Your attorney does that. This is not legal advice.',
+          'An agreement among siblings, including siblings in Tacoma, Port Orchard, Poulsbo, Seattle, or another state, is not a substitute for the signature title requires. One heir’s enthusiasm does not create letters. One heir’s objection does not, by itself, rewrite letters that are already in effect. If someone has filed a petition, ask your attorney whether the personal representative may still sign. Do not accept an offer and sign in the middle of that question because a buyer is ready. You can request a written number so the family can see it. Accepting it is a different step.',
+          'Some parents put the house in a living trust. Some recorded a transfer-on-death deed under chapter 64.80 RCW. Those paths are not a probate while the owner is alive, and a transfer-on-death deed is not letters. A Washington attorney, and then the title company, reads the document that is actually on title. KindKey will not interpret the trust. The deed, once the right person can sign, records with the Pierce County Auditor at 2401 S. 35th St., Room 200, Tacoma, WA 98409. The recorded-documents page publishes (253) 798-7440 and lists Monday through Friday, 8:30 a.m. to 4:30 p.m. The auditor’s office page publishes (253) 798-7427 and lists a midday closure from noon to 1:00. Confirm the hours. Do not record a Pierce County deed at the Kitsap County Auditor in Port Orchard, or at the King County Recorder in Seattle, because the family takes the Narrows or because KindKey’s office is in Auburn.',
+        ],
+      },
+      {
+        heading: 'The harbor, Canterwood, and a Gig Harbor mailing address',
+        paragraphs: [
+          'The incorporated city is the smaller area around the harbor. Harborview Drive, Pioneer Way, and the Civic Center on Grandview Street are the downtown side of that map. The city’s boundary map, dated on the city’s site in May 2026, labels Artondale and Canterwood outside the city boundary, in Pierce County. Pierce County’s Gig Harbor Peninsula community plan describes Canterwood as a residential golf community immediately north of the city limits and east of State Route 16. The Canterwood homeowners’ association describes the community as unincorporated Pierce County. Artondale, Wollochet, Fox Island, Purdy, and the Key Peninsula are names people use on this side of the Narrows. KindKey will not decide from a subdivision name, a golf course, or a Gig Harbor mailing address whether the parcel is inside the city. The closing agent orders the title report. A house inside the city and a house on unincorporated acreage can share a mailing city and still be different properties.',
+          'You do not have to empty the rooms, mow to a listing standard, or fly home for showings before KindKey looks. Take what the family wants. Leave the rest. If a relative still lives in the house, do not force that person out so the house looks vacant. Occupancy belongs with your attorney. You also do not need a building permit before the visit. KindKey does not pull a permit. If the letterhead is Pierce County rather than the City of Gig Harbor, the parcel may be outside the limits even when the mailing city says Gig Harbor. Read the header. KindKey will not match your letter to an ordinance. The statewide code-violations page is that letter. Gig Harbor does not have a separate code page on this site.',
+          'If someone still lives there under a rental agreement, say so. Chapter 59.18 RCW is Washington’s Residential Landlord-Tenant Act. Selling the house does not, by itself, end a tenancy. KindKey will not serve a notice and will not tell you that it does. The statewide tenants page is that file. Gig Harbor does not have its own tenants page on this site. If the house has been empty since the funeral, the statewide vacant-house page is the maintenance question. This page is about who can sign. Furniture and deferred repairs can stay. The statewide heavy-repair page is that condition. A shoreline, a floodplain, standing water, or a drainage question is a disclosure fact, not a diagnosis KindKey will make. On the seller disclosure in RCW 64.06.020, question 7.A asks about flooding, standing water, or drainage problems, and question 7.D asks whether there are shorelines, wetlands, floodplains, or critical areas. KindKey will not tell you how to mark them, whether an exemption applies, or what a prior owner should have disclosed. Ask a Washington real estate attorney if you are unsure. Answer with what you actually know.',
+          'If a fire is why the house is hard to show, say what burned. Gig Harbor Fire & Medic One is Pierce County Fire District 5. Its contact page lists headquarters at 10222 Bujacich Road NW, Gig Harbor, WA 98332, phone (253) 851-3111, with office hours of Monday through Friday, 8 a.m. to 5 p.m. The district’s history describes service to the peninsula, including the city, not a finding that every Gig Harbor mailing address is inside the city limits. KindKey is not the fire district and does not interpret a run report. The insurance claim stays with your insurer. Gig Harbor does not have a separate fire page on this site. The King and Pierce County fire guide is that condition.',
+        ],
+      },
+      {
+        heading: 'A loan, a tax bill, and a direct sale',
+        paragraphs: [
+          'If the estate is also behind on the mortgage, there are two clocks: the court file and the lender’s notice. Asking for an offer does not postpone a trustee. Talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and does not claim an estate sale is exempt. KindKey will not take a deed outside escrow. Gig Harbor does not have a separate foreclosure page on this site. The Pierce County foreclosure guide and the statewide foreclosure guide are that notice. A Pierce County property-tax bill is a different account from a mortgage and from a city utility. KindKey will not calculate the Assessor-Treasurer’s number and will not give tax advice about basis or a gain. Take those questions to a tax professional. The Washington tax-delinquent guide is that bill.',
+          'The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey’s office is at 640 1st St SW in Auburn. The drive across the Narrows does not add a repair requirement. KindKey does not promise a specific number of days. Heirs who already live somewhere else often want a shorter window. A family that still needs to take belongings can ask for longer. ' +
+            closing +
+            ' Cash means KindKey is not waiting on a retail buyer’s mortgage. It does not mean a suitcase of money, and it does not erase a mortgage, a tax bill, or a lien. The offer reflects the house as it sits, so it can be less than a retail price for a repaired, empty house. You see the payoffs on the settlement statement before you close. You can say no. Sign only after your attorney says the signer is clear. Gig Harbor does not have a city page or an inherited-house page on this site. The statewide inherited-house page is that guide. The Tacoma inherited-house page is the city where the clerk sits. It is not a Gig Harbor neighborhood.',
+          'A listing can fit a house that is in good condition if the person with authority can cooperate on showings and a broker will take it. Hire a licensed broker in Pierce County. Commission is negotiated with that broker and is not set by KindKey. KindKey will not run the listing and will not tell you a listed sale is a mistake. Do not sign two conflicting contracts. The comparison of an estate sale and an as-is house sale is the belongings question. KindKey buys the house. KindKey does not run a tag sale.',
+          'A Tacoma house uses the same Pierce County clerk and is still not Gig Harbor. A Port Orchard, Bremerton, Silverdale, or Poulsbo house is a Kitsap County probate, filed in Port Orchard, not in Tacoma. A Sumner or Puyallup house is Pierce County and a different city. An Auburn probate can be King County or Pierce County. Do not use this Gig Harbor page for those files. Reach out, and KindKey will help you through the whole process from start to finish, from the first description of the house through the walkthrough, the written offer, and closing. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Where is a Gig Harbor probate filed?',
+        answer:
+          'If the decedent lived in Gig Harbor, Pierce County is the residence county. Filings go to the Clerk of the Superior Court at 930 Tacoma Ave. S., Room 110, Tacoma, phone (253) 798-7455. The Civic Center does not open the estate, and Gig Harbor Municipal Court does not either. A Kitsap County filing in Port Orchard is the wrong courthouse for a Gig Harbor decedent. Ask a Washington attorney before you file. KindKey will not file.',
+      },
+      {
+        question: 'Can the family sell before probate is finished?',
+        answer:
+          'Sometimes, if the personal representative can sign and any court step your attorney identifies is done. With nonintervention powers, RCW 11.68.090 allows a sale of real property without a further court order, subject to the will and the representative’s duties. Without those powers, chapter 11.56 RCW may apply. This is not legal advice. Call (206) 519-5463 or use the cash-offer form if you want a number to review. Do not sign before the authority exists.',
+      },
+      {
+        question: 'Does a Gig Harbor mailing address mean the house is inside the city?',
+        answer:
+          'No. The city’s city-limits page says the limits are much smaller than many people expect, and that unincorporated Pierce County locations also use a Gig Harbor mailing address. Canterwood and Artondale are labeled outside the city boundary on the city’s map. The closing agent confirms the parcel. You can still ask for a cash offer either way.',
+      },
+      {
+        question: 'Do heirs have to empty the house, and what if a foreclosure notice arrived?',
+        answer:
+          'No. Belongings can stay. An open letter does not have to be finished before KindKey looks. If a foreclosure notice is also in the file, talk with a Washington attorney before you sign. Asking for an offer does not postpone a trustee. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not take a deed outside escrow. You can say no.',
+      },
+    ],
+    related: [
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'The Washington overview. Gig Harbor has no separate city page.',
+      },
+      {
+        href: '/blog/selling-an-estate-house-in-pierce-county',
+        label: 'Estate houses in Pierce County',
+        description: 'The Tacoma clerk, letters, and nonintervention powers.',
+      },
+      {
+        href: '/blog/how-to-sell-an-estate-house-in-washington',
+        label: 'How to sell an estate house in Washington',
+        description: 'The step-by-step guide for the person who can sign.',
+      },
+      {
+        href: '/blog/selling-a-house-in-probate-washington',
+        label: 'Probate sales in Washington',
+        description: 'What to expect before anyone signs a deed.',
+      },
+      {
+        href: '/blog/selling-an-estate-house-when-heirs-disagree',
+        label: 'When heirs disagree',
+        description: 'An objection is not the same thing as authority to sign.',
+      },
+      {
+        href: '/blog/estate-sale-vs-selling-the-house-as-is',
+        label: 'Estate sale versus selling the house as-is',
+        description: 'Belongings can stay. KindKey does not run a tag sale.',
+      },
+      {
+        href: '/blog/estate-house-repairs-mortgage-taxes-liens',
+        label: 'Repairs, a mortgage, taxes, or liens',
+        description: 'Those amounts show on the settlement statement.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'The repair list does not have to be finished first.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'When the house has been empty since the funeral.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'A sale does not end a tenancy by itself.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'A city or county letter is a different file from the probate.',
+      },
+      {
+        href: '/sell-hoarder-house',
+        label: 'Sell a hoarder or heavy-repair house',
+        description: 'Contents and deferred work can stay.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'The statewide guide. Gig Harbor has no separate foreclosure page.',
+      },
+      {
+        href: '/blog/foreclosure-in-pierce-county-washington',
+        label: 'Foreclosure in Pierce County',
+        description: 'A trustee’s notice is a different clock from the court file.',
+      },
+      {
+        href: '/blog/sell-house-before-foreclosure-washington',
+        label: 'Selling before foreclosure in Washington',
+        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+      },
+      {
+        href: '/blog/behind-on-payments-tacoma-wa',
+        label: 'Behind on payments in Tacoma',
+        description: 'The same county, across the Narrows, and a different city.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'A Pierce County tax bill is a different account from the mortgage.',
+      },
+      {
+        href: '/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house',
+        description: 'Gig Harbor has no separate fire page. The claim stays with your insurer.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-king-pierce-county',
+        label: 'Fire-damaged houses in King and Pierce County',
+        description: 'When a fire is why the house is hard to show.',
+      },
+      {
+        href: '/areas/tacoma',
+        label: 'Sell a house in Tacoma',
+        description: 'Where the clerk sits. Not a Gig Harbor neighborhood.',
+      },
+      {
+        href: '/areas/tacoma/sell-inherited-probate-house',
+        label: 'Inherited houses in Tacoma',
+        description: 'The same Pierce County clerk, and a different city.',
+      },
+      {
+        href: '/areas/port-orchard',
+        label: 'Sell a house in Port Orchard',
+        description: 'Kitsap County, north of the peninsula. A different courthouse.',
+      },
+      {
+        href: '/areas/port-orchard/sell-inherited-probate-house',
+        label: 'Inherited houses in Port Orchard',
+        description: 'A Kitsap County probate, filed in Port Orchard.',
+      },
+      {
+        href: '/blog/selling-an-inherited-or-probate-house-bremerton',
+        label: 'Probate houses in Bremerton',
+        description: 'A Kitsap County filing, not a Pierce County filing.',
+      },
+      {
+        href: '/areas/bremerton',
+        label: 'Sell a house in Bremerton',
+        description: 'Kitsap County. Do not use a Gig Harbor page for that house.',
+      },
+      {
+        href: '/blog/selling-an-inherited-or-probate-house-poulsbo-wa',
+        label: 'Probate houses in Poulsbo',
+        description: 'Another Kitsap County estate. The clerk is in Port Orchard.',
+      },
+      {
+        href: '/areas/poulsbo',
+        label: 'Sell a house in Poulsbo',
+        description: 'Kitsap County, not the Gig Harbor peninsula.',
+      },
+      {
+        href: '/blog/sell-house-as-is-kitsap-county',
+        label: 'Selling as-is in Kitsap County',
+        description: 'The county north of Gig Harbor. A different recorder.',
+      },
+      {
+        href: '/blog/selling-an-inherited-or-probate-house-sumner-wa',
+        label: 'Probate houses in Sumner',
+        description: 'Pierce County, in the valley. The same clerk, a different city.',
+      },
+      {
+        href: '/areas/sumner',
+        label: 'Sell a house in Sumner',
+        description: 'A Pierce County city. Not a Gig Harbor mailing address.',
+      },
+      {
+        href: '/areas/auburn',
+        label: 'Sell a house in Auburn',
+        description: 'KindKey’s office city. Most of Auburn is in King County.',
+      },
+      {
+        href: '/blog/selling-an-estate-house-in-king-county',
+        label: 'Estate houses in King County',
+        description: 'The other courthouse, if the decedent did not live in Pierce County.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Ask while your attorney confirms who can sign. You can say no.',
+      },
+    ],
+    ctaTitle: 'Ask for a Gig Harbor number once you know who can sign',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. Your attorney confirms authority. You do not have to empty the house first. You can say no.',
+  }),
 ];
