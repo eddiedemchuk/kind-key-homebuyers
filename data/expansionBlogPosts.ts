@@ -12442,4 +12442,494 @@ export const expansionBlogPosts: BlogPost[] = [
     ctaSubtitle:
       'Call (206) 519-5463 or use the cash-offer form. Your attorney confirms authority. You do not have to empty the house first. You can say no.',
   }),
+  post('sell-house-with-mold-or-water-damage-university-place-wa', {
+    breadcrumbName: 'Mold or water damage in University Place',
+    title: 'Selling a House with Mold or Water Damage in University Place, WA',
+    description:
+      'How University Place owners sell a house with mold, a leak, or wet drywall without testing or remediating first. KindKey buys as a principal. Not a mold inspection.',
+    h1: 'Selling a House with Mold or Water Damage in University Place, WA',
+    publishedAt: '2026-12-02',
+    intro: [
+      'You can sell a University Place house with visible mold, a musty smell, a roof leak, or wet drywall without testing the air, tearing out the ceiling, or finishing a cleanup first. ' +
+        office +
+        ' KindKey is not a mold inspector, a remediation contractor, the Tacoma-Pierce County Health Department, West Pierce Fire & Rescue, or a real estate agent or broker. This article is not a mold test, not cleanup instructions, and not legal or medical advice.',
+      'University Place is an incorporated city in Pierce County, between Puget Sound and Tacoma. The city’s history page says that in 1995 about eight square miles of unincorporated Pierce County incorporated, after a November 1994 ballot measure. City Hall does not test a wall. A University Place mailing address is not the city limit, and it is not the recording office. Bring the address on the tax bill.',
+    ],
+    callout:
+      'You do not have to test the air, patch the leak, or hire a remediation crew before you ask. KindKey is the buyer. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'A bluff house and a bathroom ceiling are different facts',
+        paragraphs: [
+          'Tell KindKey what you have seen, in plain words, before anyone schedules a visit. It may be spots on a bathroom ceiling, a musty closet, staining behind a dresser, a wet crawlspace, a roof that has been dripping since the last storm, or a report a home inspector already wrote. Some of these houses are still lived in. Some are not. The Tacoma-Pierce County Health Department’s mold page says molds grow in homes because of too much water, and that leaky plumbing or a hole in the roof can let that water in. It also says humid air from cooking, breathing, or showering can lead to growth unless damp air is let out. Those are the department’s sentences about how growth starts. They are not a finding about your house.',
+          'People use the words black mold for a dark stain. KindKey will not name a species, will not tell you a stain is mold, and will not tell you that it is not. The department’s page says that if you see or smell mold, or a musty odor, you have a mold problem, and that testing is not usually needed unless you need documentation for medical or legal reasons. That is the department’s sentence. It is not a clearance of your house, and it is not an order from KindKey to buy a test. You do not have to sample the air, open a wall, or pay for a lab before KindKey looks. If a report already exists, bring it. If you do not believe the house is safe to walk, say so. Photos of the ceiling, the closet, the crawlspace access, and any report you already have are enough to start. An exterior look can begin the conversation. Do not scrape, sand, or break material so a buyer can see it.',
+          'The city’s history page describes the land that is now Chambers Bay Golf Course as a lumber site, a railroad center, and a gravel mine before it became the golf course. The same page says the Curran Apple Orchard remains, over seven acres, as a city park. A house above Chambers Bay, a house in the Day Island or Sunset Beach neighborhoods the shoreline code names, and a house nearer the Town Center or 27th Street districts in the city’s 2017 regional growth center plan are different properties. UPMC 18.20.030, in the shoreline code adopted by Ordinance 652 in 2015, lists Day Island and Sunset Beach as shoreline residential neighborhoods, and it lists a separate Day Island Medium Intensity environment for marinas and yacht-club properties on the Day Island waterway. Tacoma’s shoreline materials describe a separate Tacoma piece near Day Island Bridge Road West and Lemmons Beach Road, and they say that piece is separated from the shoreline by a portion of University Place. A Day Island street name is not, by itself, a city. The closing agent confirms the parcel.',
+          'Chambers Creek is the south line. Ordinance 270, an earlier shoreline ordinance the city still posts, says only the north side of Chambers Creek falls within the city limits. A 2013 shoreline report says Chambers Creek Canyon Park continues into Lakewood along the stream’s left bank. The current text of UPMC 18.20.030 describes portions of Chambers Creek to the centerline. KindKey will not survey the bank. A wet crawlspace on the University Place side of that creek is not a Lakewood code case, and a Lakewood letter is not a University Place letter. Read the header. The city’s 2017 regional growth center plan describes University Place between Puget Sound to the west and Tacoma to the north and east, with Fircrest at the northeast city limits and Lakewood to the south. KindKey will not draw that line from a subdivision name. A University Place deed records with the Pierce County Auditor at 2401 S. 35th St., Room 200, Tacoma, WA 98409. The recorded-documents line that office publishes is (253) 798-7440. Confirm the hours. Do not record a Pierce County deed at the King County Recorder in Seattle because KindKey’s office is in Auburn.',
+        ],
+      },
+      {
+        heading: 'The health department does not test it, and the city writes the building rules',
+        paragraphs: [
+          'Household mold is not a permit the health department issues. The Tacoma-Pierce County Health Department’s mold page says the department does not provide mold inspections, testing, cleaning, or repairs, and it tells people to search for those services. The same page publishes a mold phone line for recorded information at (253) 649-1420, option 6. The department’s published address is 3629 S. D St., Tacoma, WA 98418-6813, and the main line on that page is (253) 649-1500. The page says the office is open 8 a.m. to 4:30 p.m., Monday through Friday, except holidays, and that some programs have different hours. Confirm the hours before you go. KindKey is not that office, will not call the line for you, and will not turn a recording into a test of your house.',
+          'The department’s cleanup material says to consider hiring a professional if the area is larger than 10 square feet. The main mold page says not to use bleach to clean mold. The cleanup answers say bleach is not necessary and can be harmful, and they also describe a diluted mix for someone who chooses to use it anyway. Those are the department’s sentences for people who choose to clean. KindKey will not measure the wall, will not tell you that your room is over or under that size, will not tell you what to mix, and will not walk you through a cleanup. The same page says persons most at risk include young children, elderly people, those with compromised immune systems, and people with respiratory conditions such as asthma or chronic obstructive pulmonary disease. That page is not a diagnosis. Ask a doctor if someone in the house is sick. Do not ask KindKey whether the house is safe to sleep in.',
+          'Inside the city limits, the building file is the City of University Place, not the health department and not West Pierce Fire & Rescue. City Hall is at 3609 Market Place West, Suite 200, University Place, WA 98466. The contact block publishes (253) 566-5656, a main-office schedule of Monday through Friday, 9 a.m. to 4 p.m., and Development Services hours of Monday through Wednesday and Friday, 9 a.m. to 4 p.m., and Thursday, 9 a.m. to 3 p.m. Confirm the hours. The city’s permit page says a permit is required any time you construct, enlarge, alter, repair, move, demolish, or change the occupancy of a building or structure, or when you erect, install, enlarge, alter, repair, remove, convert, or replace any electrical, gas, mechanical, or plumbing system. It says to send permit documents to Permits@Cityofup.com. You do not need that permit, and you do not need to patch the leak, before KindKey looks.',
+          'Ordinance 778, passed February 20, 2024, amends chapter 14.05 of the University Place Municipal Code. The exhibit the city posted adopts the 2021 International Property Maintenance Code by reference. That PDF is marked unofficial and shows editing marks. Section 1 says the amendment does not apply to a vested permit application that is entitled to the prior code, or to an enforcement action under the prior code. Section 4 says the ordinance takes effect on the later of five days from publication or March 15, 2024, and the PDF lists a publication date of February 22, 2024. Read the code the city keeps. KindKey will not tell you which edition applies to your ceiling, and KindKey will not decide whether a roof or an interior surface meets the adopted code. You do not have to correct it before KindKey looks.',
+          'A nuisance letter is a different paper from a mold test. The city’s code-enforcement page points to chapter 9.35 UPMC for junk vehicles, abandoned cars, and other nuisances. UPMC 9.35.020 says a person owning, leasing, renting, occupying, or in charge of real property in the city, including a vacant lot, has a duty to maintain it free from junk, trash, yard waste, and any other nuisance defined in that chapter. UPMC 9.35.030(K) lists a fence or structure that is sagging, leaning, fallen, decayed, dangerous, or a fire hazard, and a building determined to be a dangerous building under other city code. UPMC 9.35.030(P) lists a building where construction started and then stopped, and a building constructed or modified without required permits. UPMC 9.35.030(R) lists property maintained in violation of a written order from the city, the health department, or the local fire prevention district. KindKey will not match your stain to one of those letters. If a notice has a hearing or a fine, talk with a Washington attorney. Do not skip a hearing because a buyer is looking.',
+          'UPMC 9.35.035 says the responsible person shall abate a nuisance by removal, trimming, demolition, rehabilitation, or repair, and it authorizes the city to order that work and, if it is not done, to abate it and recover the cost. Subsection (D) cites RCW 35A.21.405 for a special assessment against the property, after notice to the owner and any identifiable mortgage holder. KindKey does not promise that a University Place fine or an abatement cost disappears when you sign. Amounts that must be paid can reduce proceeds the same way a mortgage payoff can. The settlement statement, prepared by the closing agent, is where you see them. The code-enforcement page publishes (253) 798-2273, written there as 253.798.CARE, and codeenforcement@cityofup.com. The city’s who-to-call page publishes (253) 460-2548 for junk, inoperable vehicles, and nuisance complaints. Use the number printed on your notice. KindKey will not call either line for you. The page also says barking dogs are not a code issue. KindKey is not animal control.',
+        ],
+      },
+      {
+        heading: 'A fire call, a rental, and who can sign',
+        paragraphs: [
+          'If the water started as a fire, or as the hoses that put a fire out, say so. The city’s fire page says West Pierce Fire & Rescue is a junior taxing district that provides fire and medical services for Lakewood and University Place. Station 31, which the district lists as headquarters, is at 3631 Drexler Drive West, University Place, WA 98466. The business phone the city and the district publish is (253) 564-1623. Emergencies are 911. KindKey is not the fire district and does not interpret a run report. The insurance claim stays with your insurer. You can ask for an offer while a claim is open, after a denial, or when you never opened one. KindKey will not tell you whether to wait for a check or how to assign the proceeds. West Pierce’s permitting page says its own permitting and code-enforcement services are for projects in the City of Lakewood only, and that University Place permits go to the city at (253) 566-5656. A Lakewood fire permit is not a University Place building permit.',
+          'If someone lives in the house, say so. Do not make an occupant leave so a contractor can open a wall. A sale does not, by itself, end a tenancy under chapter 59.18 RCW. KindKey will not serve a notice and will not tell you that it does. RCW 59.18.060 is the landlord’s duty to keep a dwelling fit for human habitation, including roofs, walls, and a reasonably weathertight condition, and it includes an information duty about indoor-mold hazards. The subsection number for that mold duty has moved in past amendments, and a flood-disclosure duty sits beside it. Read the section in front of you. KindKey will not draft the notice, will not tell you a pamphlet closes a leak, and will not decide who caused the water. Ask a Washington attorney if a tenant has already written about it. University Place does not have its own tenants page on this site. The statewide tenants page is that question. Lakewood, the city on the south line, has a tenants page. It is not a University Place file.',
+          'Washington’s seller disclosure law is chapter 64.06 RCW. RCW 64.06.020 sets out the seller disclosure statement. The form does not use the word mold. It asks, among other things, about a roof leak in the last five years, whether a basement has flooded or leaked, defects in ceilings and interior walls, plumbing defects, flooding or standing water, and other material defects. Question 7.E asks about environmental substances and gives examples that do not include mold. KindKey will not tell you how to mark the boxes, whether a stain is a material defect, or whether an exemption applies. Ask a Washington real estate attorney if you are unsure. Answer with what you actually know. Selling to a cash buyer is not a reason to leave a known leak off the form.',
+          'If the owner has died, who can sign is a probate question, separate from the ceiling. A person who lived in University Place lived in Pierce County. Pierce County probate is opened with the Clerk of the Superior Court at the County-City Building, 930 Tacoma Ave. S., Room 110, Tacoma, WA 98402. The clerk’s phone is (253) 798-7455. Confirm the hours. City Hall on Market Place does not open the estate, and neither does West Pierce. KindKey will not file the probate and will not guess which relative can sign. Do not sign a deed before the authority exists. The Pierce County estate guide is that file. University Place does not have a separate probate page on this site. The Tacoma inherited-house page uses the same clerk and is still a different city.',
+        ],
+      },
+      {
+        heading: 'Clean it and relist, or sell the house as it sits',
+        paragraphs: [
+          'A cleanup can fit if you want to keep the house and you are willing to deal with the water source, the health department’s guidance, and a contractor you choose. A listing can fit after that, if a broker will take the house and you can host the access. A financed buyer may still stall on the same ceiling. Commission is negotiated with that broker and is not set by KindKey. Hire a licensed broker in Pierce County if you want the listing. KindKey will not run it, will not choose your contractor, and will not tell you a listed sale is a mistake. Do not sign two conflicting contracts.',
+          'The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey’s office is at 640 1st St SW in Auburn. The drive to University Place does not add a remediation. KindKey does not promise a specific number of days. Owners who already live somewhere else often want a shorter window. Owners who still need a relative with a key can ask for longer. ' +
+            closing +
+            ' Cash means KindKey is not waiting on a retail buyer’s mortgage. It does not mean a suitcase of money, and it does not erase a mortgage, a tax bill, a utility balance, or a city assessment. The offer reflects the house as it sits, including the ceiling, the crawlspace, and the leak, so it can be less than a retail price for a house where that work has already been done. You see the payoffs on the settlement statement before you close. You can say no.',
+          'University Place does not have a city page, an as-is page, or a mold page on this site. The statewide as-is page is the direct sale in current condition. Tacoma and Lakewood are the neighboring city pages. Use the Tacoma page for a Tacoma house, including the Tacoma piece near Day Island, and the Lakewood page for a house on the Lakewood side of Chambers Creek. Do not use either one for a University Place parcel. If a foreclosure notice is in the file with the inspection report, you have a clock the wall does not pause. Asking for an offer does not postpone a trustee. Talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not take a deed outside escrow. University Place does not have a foreclosure page on this site. The Pierce County foreclosure guide and the Tacoma foreclosure page are that notice. A Pierce County property-tax bill is a different account from a cleanup bid. KindKey will not calculate the treasurer’s number. The Washington tax-delinquent guide is that bill.',
+          'On-site sewage, if the house has it, is a health-department question and not this page. Tell us whether the house is on a public sewer or a private system. KindKey does not certify either. A vacant house is harder to watch while a leak continues. The statewide vacant-house page is that condition. University Place does not have its own vacant page. Reach out, and KindKey will help you through the whole process from start to finish, from the first description of the ceiling or the leak through the walkthrough, the written offer, and closing. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I have to remove mold in a University Place house before KindKey will look?',
+        answer:
+          'No. KindKey buys University Place houses with visible mold, a musty smell, a leak, or an existing report as they sit. You do not have to test the air, tear out drywall, or finish a cleanup first. Call (206) 519-5463 or use the cash-offer form. You can say no.',
+      },
+      {
+        question: 'Will KindKey test the air or tell me whether the stain is black mold?',
+        answer:
+          'No. KindKey does not take samples, name a species, or certify that a house is free of mold. The Tacoma-Pierce County Health Department’s mold page says the department does not provide inspections or testing, and that testing is not usually needed unless you need documentation for medical or legal reasons. Bring any report you already have. You can still request an offer.',
+      },
+      {
+        question: 'Does a University Place mailing address mean the house is inside the city?',
+        answer:
+          'No. Day Island is named in the city’s shoreline code, and Tacoma’s shoreline materials also describe a Tacoma piece near Day Island Bridge Road West. Only the north side of Chambers Creek is inside University Place. The closing agent confirms the parcel. You can still ask for a cash offer either way.',
+      },
+      {
+        question: 'A tenant complained, or a foreclosure notice arrived. Can I still ask?',
+        answer:
+          'Yes. Do not end a tenancy so a contractor can open a wall. A sale does not, by itself, end a tenancy under chapter 59.18 RCW. If a foreclosure notice is also in the file, talk with a Washington attorney before you sign. Asking for an offer does not postpone a trustee. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute. You can say no.',
+      },
+    ],
+    related: [
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'University Place has no separate city page. This is the statewide guide.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'An empty house is harder to watch while a leak continues.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'A University Place nuisance letter is not a mold test.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'A sale does not end a tenancy by itself.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'Who can sign is separate from the ceiling.',
+      },
+      {
+        href: '/blog/selling-an-estate-house-in-pierce-county',
+        label: 'Estate houses in Pierce County',
+        description: 'The clerk is in Tacoma. City Hall does not open the estate.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'University Place has no separate foreclosure page.',
+      },
+      {
+        href: '/blog/foreclosure-in-pierce-county-washington',
+        label: 'Foreclosure in Pierce County',
+        description: 'A trustee’s notice is a different clock from a leak.',
+      },
+      {
+        href: '/blog/sell-house-before-foreclosure-washington',
+        label: 'Selling before foreclosure in Washington',
+        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'A Pierce County tax bill is a different account from a cleanup bid.',
+      },
+      {
+        href: '/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house',
+        description:
+          'University Place has no separate fire page. The claim stays with your insurer.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-king-pierce-county',
+        label: 'Fire-damaged houses in King and Pierce County',
+        description: 'When the water started as firefighting.',
+      },
+      {
+        href: '/sell-hoarder-house',
+        label: 'Sell a hoarder or heavy-repair house',
+        description: 'Contents and deferred repairs can stay.',
+      },
+      {
+        href: '/areas/tacoma',
+        label: 'Sell a house in Tacoma',
+        description: 'North and east of University Place. A different city.',
+      },
+      {
+        href: '/areas/tacoma/sell-house-as-is',
+        label: 'Sell a house as-is in Tacoma',
+        description: 'The neighboring as-is page. Do not use it for a University Place parcel.',
+      },
+      {
+        href: '/areas/tacoma/sell-house-with-code-violations',
+        label: 'Code violations in Tacoma',
+        description: 'A Tacoma letter, including a Tacoma piece near Day Island.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-tacoma',
+        label: 'Tacoma code-violation guide',
+        description: 'The city on the north and east line. Not a University Place notice.',
+      },
+      {
+        href: '/areas/tacoma/sell-fire-damaged-house',
+        label: 'Fire-damaged houses in Tacoma',
+        description: 'Tacoma has a fire page. University Place does not.',
+      },
+      {
+        href: '/areas/tacoma/sell-house-before-foreclosure',
+        label: 'Sell before foreclosure in Tacoma',
+        description: 'The neighboring foreclosure page. Read your own notice.',
+      },
+      {
+        href: '/blog/behind-on-payments-tacoma-wa',
+        label: 'Behind on payments in Tacoma',
+        description: 'The same county, and a different city’s trustee notice.',
+      },
+      {
+        href: '/areas/tacoma/sell-inherited-probate-house',
+        label: 'Inherited houses in Tacoma',
+        description: 'The same Pierce County clerk, and a different city.',
+      },
+      {
+        href: '/areas/lakewood',
+        label: 'Sell a house in Lakewood',
+        description: 'South of Chambers Creek. West Pierce also covers Lakewood.',
+      },
+      {
+        href: '/areas/lakewood/sell-house-as-is',
+        label: 'Sell a house as-is in Lakewood',
+        description: 'The city on the south line. Not a University Place house.',
+      },
+      {
+        href: '/areas/lakewood/sell-house-with-tenants',
+        label: 'Tenants in Lakewood',
+        description: 'University Place has no tenants page. This is the neighbor.',
+      },
+      {
+        href: '/blog/sell-house-with-tenants-lakewood-wa',
+        label: 'Lakewood tenant guide',
+        description: 'A Lakewood rental is not a University Place file.',
+      },
+      {
+        href: '/areas/lakewood/sell-vacant-house',
+        label: 'Vacant houses in Lakewood',
+        description: 'The south-line vacant page. University Place has none.',
+      },
+      {
+        href: '/blog/sell-house-with-mold-edgewood-wa',
+        label: 'Mold in Edgewood',
+        description: 'The same county, a different city, and a different code.',
+      },
+      {
+        href: '/blog/sell-water-damaged-house-edgewood-wa',
+        label: 'Water damage in Edgewood',
+        description: 'A leak in Edgewood is not a University Place ceiling.',
+      },
+      {
+        href: '/areas/auburn',
+        label: 'Sell a house in Auburn',
+        description: 'KindKey’s office city. Most of Auburn is in King County.',
+      },
+      {
+        href: '/blog/sell-house-with-unpermitted-work-enumclaw-wa',
+        label: 'Unpermitted work in Enumclaw',
+        description: 'A King County permit question. Not a University Place mold file.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'No mold test and no repair bid required. You can say no.',
+      },
+    ],
+    ctaTitle: 'Ask for a University Place offer without cleaning the mold first',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to test the air or patch the leak before you ask. You can say no.',
+  }),
+  post('sell-house-with-unpermitted-work-enumclaw-wa', {
+    breadcrumbName: 'Unpermitted work in Enumclaw',
+    title: 'Selling a House with Unpermitted Work in Enumclaw, WA',
+    description:
+      'How Enumclaw owners sell a house with an unpermitted addition, shop, or conversion without permitting it first. KindKey buys as a principal. Not a permit.',
+    h1: 'Selling a House with Unpermitted Work in Enumclaw, WA',
+    publishedAt: '2026-12-02',
+    intro: [
+      'You can sell an Enumclaw house with unpermitted work without drawing the plans, opening the walls, or tearing the work out first. ' +
+        office +
+        ' KindKey is not the Enumclaw building department, not Labor & Industries, not code enforcement, and not a real estate agent or broker. This article is not a permit, and it is not legal advice.',
+      'Enumclaw is an incorporated city in King County, on the plateau at the end of State Route 164 and State Route 410. The city’s transportation element says those highways, with State Route 169, connect Enumclaw to Black Diamond, Auburn, and Buckley. City Hall does not legalize a shop because you asked a buyer to look at it. A 98022 mailing address is not the city limit. Bring the address on the tax bill.',
+    ],
+    callout:
+      'You do not have to permit, legalize, or remove the work before you ask. KindKey buys the house as it sits. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'The permit counter is on Myrtle Avenue, not at KindKey',
+        paragraphs: [
+          'The building department is in the Stevenson/Yerxa Building at 1309 Myrtle Avenue, Enumclaw, WA 98022, one block north of City Hall. The city’s building page says plan review and inspections are provided there. It publishes (360) 825-3593, fax (360) 825-7232, and Permits@ci.enumclaw.wa.us. Hours on that page are Monday through Friday, 9 a.m. to 4:30 p.m., and the permit counter is 9 a.m. to 4 p.m. The page says permit applications and payments cannot be accepted after 4 p.m. at the counter, and that the e-permits portal takes applications anytime. Inspections are offered Tuesday through Friday. The inspection line is (360) 615-5678, and a next-day inspection has to be called in by 3 p.m. Confirm the hours before you go. You do not need that appointment, and you do not need a final inspection, before KindKey looks.',
+          'City Hall is at 1339 Griffin Avenue, Enumclaw, WA 98022. The administration page publishes (360) 615-5608 and hours of Monday through Friday, 9 a.m. to 5 p.m. The city’s report-a-concern page also publishes (360) 825-3591 for a question or comment, and it says illegal construction and code complaints go to the building and planning department. Use the number on the paper you were given. A conversation at either desk does not make past work permitted. KindKey will not stand in that line, will not pull a permit, and will not tell the city the work is fine.',
+          'Code enforcement is a different desk from a purchase. The city’s code-enforcement page says compliance works toward voluntary correction and that fines may be issued when an owner does not correct a violation. The office line published there is (360) 615-5630. The same page says code enforcement does not enforce electrical permitting or electrical violations, and it sends those to the Washington State Department of Labor & Industries at (360) 902-5570. The building page also links electrical permits to Labor & Industries. An Enumclaw building permit is not an electrical permit. The code page says it does not enforce landlord-tenant disputes, homeowners-association covenants, or mold and mildew, which it points to the Puget Sound Clean Air Agency at (206) 343-8800. KindKey is none of those offices. KindKey will not decide which desk has your wire.',
+        ],
+      },
+      {
+        heading: 'A permit, an exemption, and an investigation fee are different papers',
+        paragraphs: [
+          'EMC 16.04.050 says any owner or authorized agent who intends to construct, enlarge, alter, repair, move, demolish, or change the occupancy of a building or structure, or to erect, install, enlarge, alter, repair, remove, convert, or replace any electrical, gas, mechanical, or plumbing system the code regulates, shall first apply to the building official and obtain the required permit. EMC 16.04.140 says a person who builds or alters in violation of the code, the approved plans, or a permit is subject to code enforcement and the penalties in chapter 15.12 EMC. EMC 16.04.150 authorizes a stop-work order. KindKey will not read your framing and tell you the section applies, and KindKey will not tell you it does not. Read the paper. This is not legal advice.',
+          'EMC 16.06.020 is the work-before-permit rule. It says a person who starts work that needs a permit, before obtaining the permits, is subject to an investigation fee in addition to and equal to the permit fee. It says the minimum investigation fee equals the permit fee excluding the plan-check fee set by the city council. It also says paying that fee does not exempt anyone from the rest of the code or from any penalty the law prescribes. KindKey will not calculate the fee, will not pay it for you, and will not tell you that paying it legalizes the shop. If the city has already opened a case, keep the hearing date. Do not skip it because a buyer is looking.',
+          'Some small work is exempt, and an exemption is not a free pass. EMC 16.04.050 says an exemption is not authorization to do work in violation of the code or any other law. The city’s building-permit-exemptions page lists, among other items, a one-story detached accessory structure used as a tool or storage shed, playhouse, or similar use, not greater than 200 square feet for residential or 120 square feet for commercial, and it says you must still meet setbacks. It lists fences not over 7 feet, retaining walls not over 4 feet measured from the bottom of the footing to the top of the wall unless the wall supports a surcharge or impounds listed liquids, and decks not exceeding 200 square feet that are not more than 30 inches above grade at any point, are not attached to a dwelling, and do not serve the required exit door. The page says to call (360) 825-3593 and speak with a planner about setbacks. KindKey will not measure the shed, will not decide that your shop is the exempt one, and will not tell you a deck is under 30 inches. Read the current page. The list can change.',
+          'The building page also points owners to a King County home-improvement exemption for an owner-occupied single-family dwelling under RCW 84.36.400, and it publishes King County customer service at (206) 296-7300 for that question. That exemption is a tax question for the assessor. It is not a building permit, and it is not a cash offer. KindKey does not file it and does not give tax advice. A final inspection, if you choose to chase one, is the city’s process. KindKey does not require it.',
+        ],
+      },
+      {
+        heading: 'A 98022 address is not the city limit',
+        paragraphs: [
+          'The city’s transportation element describes State Route 410 as an east-west arterial through the southern part of Enumclaw. It says the speed limit is 40 mph from the Buckley Bridge over the White River to the east city limits, and it lists signals at Warner Avenue, Garrett Street, Griffin Avenue, Watson Street N, and Farman Street N. Buckley is the Pierce County city on the other side of that bridge. A Buckley house records in Pierce County, not at the King County Recorder, and its permits are not the Myrtle Avenue counter. Bonney Lake, Sumner, and Puyallup are the cities the same element says State Route 410 connects farther west. They are not Enumclaw neighborhoods. This site has city pages for Bonney Lake and Sumner. It does not have an Enumclaw page, a Buckley page, or a Black Diamond page.',
+          'State Route 164 is Griffin Avenue inside the city and SE 436th Street in King County, from State Route 18 in Auburn to State Route 410. The same element says that road serves the White River Amphitheatre and the Muckleshoot Casino on the Muckleshoot Indian Reservation. That sentence is about the highway. It is not a finding that your parcel is on reservation land, and it is not a finding that it is not. KindKey does not interpret tribal jurisdiction. Tell the closing agent if you already know the parcel is inside the reservation boundary. State Route 169 is Porter Street inside the city and continues toward Black Diamond, Maple Valley, and Renton. Maple Valley and Black Diamond do not have city pages on this site. Auburn does. Covington, on the plateau to the northwest, is a different city with its own notice. Do not use this Enumclaw page for those houses.',
+          'Unincorporated King County, including land in the urban growth area outside the city limits, is a county permit, not an Enumclaw permit. The Enumclaw Fire Department’s city page says the department provides fire protection and emergency aid for the city and for 80 square miles of unincorporated King County around it. The department’s own about page describes the district’s area differently. KindKey will not reconcile those two sentences. Station 41 is at 1330 Wells Street, Enumclaw, WA 98022, at Wells and Stevenson. The non-emergency number the city publishes is (360) 825-5544. Station 42, the Cumberland station, is at 35431 Veazie-Cumberland Road and is listed as unstaffed. A station address is not the city limit. KindKey is not the fire department and does not interpret a run report. If a fire is why the addition was never finished, say what burned. The insurance claim stays with your insurer. Enumclaw does not have a fire page on this site. The King and Pierce County fire guide is that condition.',
+          'Inside the city, the deed records with the King County Recorder at King Street Center, 201 S. Jackson St., Suite 204, Seattle, WA 98104. That office publishes customer service at (206) 477-6620. Confirm the hours. Do not record an Enumclaw deed at the Pierce County Auditor in Tacoma because Buckley feels closer, or because someone in the family drives to Bonney Lake. If the notice or the tax bill names Pierce County, this page is the wrong file. The closing agent orders the title report. Tell KindKey what was built, roughly when, and whether the city or the county has already written about it. If you do not know, say so. Photos can start the file. If the house is not safe to enter, say so. An exterior look is enough to begin. Do not open a wall so a buyer can see the wiring.',
+        ],
+      },
+      {
+        heading: 'Disclose what you know, then permit it, list it, or sell it as it sits',
+        paragraphs: [
+          'Washington’s seller disclosure law is chapter 64.06 RCW. The disclosure statement asks about additions, conversions, and remodeling, and about whether permits were obtained. KindKey will not tell you how to answer it or whether an exemption applies. Ask a Washington real estate attorney if you are unsure. Answer with what you actually know. If the house came through an estate, you may not know who built the shop. Saying you do not know is different from saying the work was permitted. A cash buyer is not a reason to leave a known addition off the form.',
+          'If the owner has died, who can sign is separate from the permit. A person who lived in Enumclaw lived in King County. Probate is commonly filed with the King County Superior Court clerk in Seattle or at the Maleng Regional Justice Center in Kent, not at Enumclaw City Hall and not with the Pierce County clerk in Tacoma. KindKey will not file the probate, will not mark a case-assignment sheet, and will not guess which relative can sign. Do not sign a deed before the authority exists. The King County estate guide is that file. Enumclaw does not have a probate page on this site.',
+          'The building page links septic questions to Public Health – Seattle & King County’s on-site sewage program, and it has a note for owners on a septic system. Tell us whether the house is on city sewer or a private system. KindKey does not certify either, and an unpermitted bathroom does not make KindKey the health department. If someone lives in a converted garage or a shop apartment, say so. Do not try to clear that person out so the space looks empty. A sale does not, by itself, end a tenancy under chapter 59.18 RCW. The city’s code-enforcement page says landlord-tenant conflicts are not what that office enforces. KindKey will not serve a notice. The statewide tenants page is that question. Enumclaw does not have its own tenants page.',
+          'Permitting after the fact can mean drawings, opening walls, and bringing old work up to the code the city applies now. Removing the work costs money too. Some owners have the time and the cash for either, and a listing can fit after that. Hire a licensed contractor you choose, and hire a licensed broker in King County if you want the listing. Commission is negotiated with that broker and is not set by KindKey. KindKey will not run the listing and will not tell you a listed sale is a mistake. Do not sign two conflicting contracts.',
+          'If you do not have the time or the cash, selling as-is is the other path. The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey’s office is at 640 1st St SW in Auburn, west of Enumclaw on State Route 164. The drive does not add a permit. KindKey does not promise a specific number of days. ' +
+            closing +
+            ' Cash means KindKey is not waiting on a retail buyer’s mortgage. It does not mean a suitcase of money, and it does not erase a mortgage, a tax bill, a permit fee, or a lien. The offer reflects the house as it sits, so it can be less than a retail price for a house where the work was permitted and finished. You see the payoffs on the settlement statement before you close. You can say no. Enumclaw does not have an as-is page on this site. The statewide as-is page is that guide. The Auburn as-is page is KindKey’s home city. The Bonney Lake as-is page is Pierce County, across the plateau. Do not use them for an Enumclaw parcel.',
+          'If the loan is behind, the trustee’s date matters more than the permit question. Asking for an offer does not postpone a trustee. Talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not take a deed outside escrow. Enumclaw does not have a foreclosure page on this site. The King County foreclosure guide and the statewide foreclosure page are that notice. A Buckley or Bonney Lake notice is a Pierce County file. A King County property-tax bill is a different account from a permit fee. KindKey will not calculate the treasurer’s number. The Washington tax-delinquent guide is that bill. Reach out, and KindKey will help you through the whole process from start to finish, from the first description of the addition through the walkthrough, the written offer, and closing. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I sell my Enumclaw house if the addition or the shop was never permitted?',
+        answer:
+          'Yes. KindKey buys houses with unpermitted work as they sit. You do not have to permit the work or remove it first. Tell KindKey what you know, call (206) 519-5463 or use the cash-offer form, and you can say no to the offer.',
+      },
+      {
+        question: 'Does KindKey pull the Enumclaw permit or call Labor & Industries for me?',
+        answer:
+          'No. KindKey is the buyer. Building questions go to the counter at 1309 Myrtle Avenue, (360) 825-3593. The city’s code-enforcement page says electrical permits and electrical violations are Labor & Industries, (360) 902-5570, not code enforcement. KindKey will not decide which desk has your wire.',
+      },
+      {
+        question: 'Is a 98022 address, or a house near Buckley, an Enumclaw permit?',
+        answer:
+          'Not by itself. Buckley is in Pierce County, across the White River. Unincorporated King County is a county permit. The closing agent confirms the parcel. You can still ask for a cash offer. Say which city or county is on the tax bill.',
+      },
+      {
+        question: 'What if the city already sent a notice, or the loan is behind?',
+        answer:
+          'KindKey can still make an offer. The city still controls its case, so keep any hearing date and talk with a Washington attorney if there is a deadline or a penalty you do not understand. If a foreclosure notice is also in the file, asking for an offer does not postpone the trustee. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute. You can say no.',
+      },
+    ],
+    related: [
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'Enumclaw has no separate city page. This is the statewide guide.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'When the city has already opened a case about the work.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'A sale does not end a tenancy in a converted space.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'An empty house with a half-finished addition.',
+      },
+      {
+        href: '/sell-hoarder-house',
+        label: 'Sell a hoarder or heavy-repair house',
+        description: 'A shop full of contents can stay.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'Who can sign is separate from the permit.',
+      },
+      {
+        href: '/blog/selling-an-estate-house-in-king-county',
+        label: 'Estate houses in King County',
+        description: 'The clerk is in Seattle or at the Maleng Regional Justice Center in Kent.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'Enumclaw has no separate foreclosure page.',
+      },
+      {
+        href: '/blog/foreclosure-in-king-county-washington',
+        label: 'Foreclosure in King County',
+        description: 'An Enumclaw deed of trust is a King County file.',
+      },
+      {
+        href: '/blog/sell-house-before-foreclosure-washington',
+        label: 'Selling before foreclosure in Washington',
+        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+      },
+      {
+        href: '/blog/foreclosure-in-pierce-county-washington',
+        label: 'Foreclosure in Pierce County',
+        description: 'Use this if the notice is Buckley or Bonney Lake, not Enumclaw.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'A King County tax bill is a different account from a permit fee.',
+      },
+      {
+        href: '/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house',
+        description: 'Enumclaw has no separate fire page. The claim stays with your insurer.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-king-pierce-county',
+        label: 'Fire-damaged houses in King and Pierce County',
+        description: 'When a fire is why the addition was never finished.',
+      },
+      {
+        href: '/blog/sell-house-with-unpermitted-work-edgewood-wa',
+        label: 'Unpermitted work in Edgewood',
+        description: 'The same kind of sale in Pierce County, under a different city’s code.',
+      },
+      {
+        href: '/areas/auburn',
+        label: 'Sell a house in Auburn',
+        description: 'KindKey’s office city, west on State Route 164.',
+      },
+      {
+        href: '/areas/auburn/sell-house-as-is',
+        label: 'Sell a house as-is in Auburn',
+        description: 'The home-city as-is page. Not an Enumclaw permit.',
+      },
+      {
+        href: '/areas/auburn/sell-house-with-code-violations',
+        label: 'Code violations in Auburn',
+        description: 'An Auburn letter is not an Enumclaw stop-work order.',
+      },
+      {
+        href: '/areas/auburn/sell-house-before-foreclosure',
+        label: 'Sell before foreclosure in Auburn',
+        description: 'Most of Auburn is King County. A southern slice is Pierce County.',
+      },
+      {
+        href: '/blog/avoiding-foreclosure-in-auburn-wa',
+        label: 'Avoiding foreclosure in Auburn',
+        description: 'The guide for KindKey’s home city, not for Enumclaw.',
+      },
+      {
+        href: '/areas/bonney-lake',
+        label: 'Sell a house in Bonney Lake',
+        description: 'Pierce County, west of Enumclaw. A different recorder.',
+      },
+      {
+        href: '/areas/bonney-lake/sell-house-as-is',
+        label: 'Sell a house as-is in Bonney Lake',
+        description: 'Do not use a Bonney Lake page for an Enumclaw parcel.',
+      },
+      {
+        href: '/blog/selling-an-inherited-or-probate-house-bonney-lake-wa',
+        label: 'Probate houses in Bonney Lake',
+        description: 'A Pierce County estate. The clerk is in Tacoma.',
+      },
+      {
+        href: '/areas/sumner',
+        label: 'Sell a house in Sumner',
+        description: 'Farther west on State Route 410. Pierce County.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-sumner-wa',
+        label: 'Code violations in Sumner',
+        description: 'A Sumner letter is not an Enumclaw building file.',
+      },
+      {
+        href: '/areas/kent',
+        label: 'Sell a house in Kent',
+        description: 'North of the plateau. A different King County city.',
+      },
+      {
+        href: '/areas/kent/sell-house-as-is',
+        label: 'Sell a house as-is in Kent',
+        description: 'Kent has its own as-is page. Enumclaw does not.',
+      },
+      {
+        href: '/blog/behind-on-payments-kent-wa',
+        label: 'Behind on payments in Kent',
+        description: 'The same county, and a different city’s notice.',
+      },
+      {
+        href: '/blog/behind-on-payments-covington-wa',
+        label: 'Behind on payments in Covington',
+        description: 'The plateau city northwest of Enumclaw. Not this permit counter.',
+      },
+      {
+        href: '/blog/sell-house-with-mold-or-water-damage-university-place-wa',
+        label: 'Mold or water damage in University Place',
+        description: 'A Pierce County condition. Not an Enumclaw permit question.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'No permit history required. You can say no.',
+      },
+    ],
+    ctaTitle: 'Ask for an Enumclaw offer without permitting the work first',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. Tell KindKey what was built and what you know. You do not have to finish a permit first. You can say no.',
+  }),
 ];
