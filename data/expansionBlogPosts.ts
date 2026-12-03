@@ -12932,4 +12932,383 @@ export const expansionBlogPosts: BlogPost[] = [
     ctaSubtitle:
       'Call (206) 519-5463 or use the cash-offer form. Tell KindKey what was built and what you know. You do not have to finish a permit first. You can say no.',
   }),
+  post('sell-fire-damaged-house-kirkland-wa', {
+    breadcrumbName: 'Fire damage in Kirkland',
+    title: 'Selling a Fire-Damaged House in Kirkland, WA',
+    description:
+      'How Kirkland owners sell a fire-damaged or smoke-damaged house as-is. Kirkland Fire responds. The permit is the city’s. KindKey buys as a principal. Not insurance advice.',
+    h1: 'Selling a Fire-Damaged House in Kirkland, WA',
+    publishedAt: '2026-12-03',
+    intro: [
+      'You can sell a fire-damaged house in Kirkland without rebuilding the kitchen, replacing smoke-stained drywall, boarding the windows, pulling a reconstruction permit, or waiting for an insurance check. ' +
+        office +
+        ' KindKey is not the Kirkland Fire Department, the fire code official, the building official, an insurance adjuster, or a broker. This article is not insurance advice.',
+      'Kirkland is an incorporated city in King County, on the east shore of Lake Washington. The city’s neighborhood-services page lists 13 neighborhood associations: Central Houghton, Everest, Evergreen Hill, Finn Hill, Highlands, Juanita, Lakeview, Market, Moss Bay, Norkirk, North Rose Hill, South Rose Hill/Bridle Trails, and Totem Lake. The city’s GIS page also publishes separate maps for Bridle Trails and Kingsgate. KindKey will not reconcile those two lists. Evergreen Hill is the association the neighborhood map describes as representing the greater Kingsgate and northeast area. Bellevue, Redmond, Bothell, Kenmore, and Woodinville are neighboring cities, not Kirkland neighborhoods. Bothell sits in both King County and Snohomish County. Seattle is across the lake. A Kirkland mailing address is not the city limit. Bring the address.',
+    ],
+    callout:
+      'You do not have to rebuild, pull a permit, or wait for the insurance check before you ask. KindKey is the buyer. Reach out, and KindKey will help you through the whole process from start to finish. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'Who responded, and which counter the letter belongs to',
+        paragraphs: [
+          'Tell KindKey what burned before anyone schedules a visit. It may be a kitchen, a garage, smoke pulled through the ducts, a roof with a tarp, a boarded window, or water the hoses left in the floors. Some of these houses are still lived in. Some are not. A fire the family already put out, with no city letter, is still a house KindKey will look at. You do not need a notice, a contractor bid, or a certificate of occupancy before you ask. Photos of the room, the roof, and any posting are enough to start. If you do not believe the floor or the roof is safe to walk, say so. An exterior look can begin the conversation. Do not go inside a structure that is not safe just to satisfy a buyer. Furniture and belongings you do not want can stay. Take papers, photos, and what you want to keep before the closing date you agree to.',
+          'The Kirkland Fire Department page lists six stations. Station 21, Forbes Creek, is at 9816 Forbes Creek Drive. Station 22, Houghton, is at 6602 108th Avenue NE. Station 24, North Juanita, is at 9824 NE 132nd Street. Station 25, Finn Hill, is at 12033 76th Place NE. Station 26, North Rose Hill, is at 9930 124th Avenue NE. Station 27, Totem Lake, is at 12127 NE 132nd Street. The department’s 2023 annual report lists Station 27 at 11210 NE 132nd St. KindKey will not decide which door is the current one. A station address is not a finding that your parcel is in that neighborhood. The same page lists the non-emergency main line as (425) 587-3650 and FireAdmin@kirklandwa.gov. Fire prevention and inspections on that page are (425) 587-3661. The development-services page lists a fire-prevention number of (425) 587-3650, which is also the department main line. Use the number printed on the paper you have. KindKey is not the fire department and does not interpret a run report. Emergency calls are 911. The department FAQ says outdoor burning of leaves, yard waste, or garbage is banned in Kirkland, and it publishes (206) 343-8800 for air-quality questions. That ban is not a finding about how your fire started.',
+          'City Hall is at 123 5th Avenue, Kirkland, WA 98033. The city publishes the main line as (425) 587-3000. The Development Services Center is on the upper floor of that building. Planning and building, including code enforcement, publish (425) 587-3600. The development-services page lists hours of 8:00 a.m. to 5:00 p.m. Monday, Tuesday, Thursday, and Friday, and 10:30 a.m. to 5:00 p.m. on Wednesday. It says the center is closed to the public on Wednesday mornings. Confirm the hours before you go. Permits are applied for online through MyBuildingPermit.com. KindKey will not pull a permit, meet a reviewer, or appear for an inspection. You do not need a reconstruction permit before KindKey looks. The code-enforcement page says in-progress work that has to be stopped during those office hours goes to planning and building at (425) 587-3600, and that work-hour complaints under Kirkland Zoning Code 115.25 go to the police non-emergency line at (425) 577-5656. KindKey will not make either call for you.',
+          'A house outside the city limits is not a City of Kirkland permit, even when the mail says Kirkland. Redmond, Bellevue, Bothell, Kenmore, and Woodinville each have their own counters. Unincorporated King County is a county case. Seattle, across the lake, is a different city and a different fire department. This site does not have a Kirkland city page. It does have city pages for Renton and Kent, farther south in King County, and those cities are not this permit counter. Do not take a Kirkland letter to Kent’s permit center, and do not take a Bellevue letter to 123 5th Avenue.',
+        ],
+      },
+      {
+        heading: 'What the Kirkland code does with a house after a fire',
+        paragraphs: [
+          'The publisher’s page for the Kirkland Municipal Code says the code is current through Ordinance 4947, passed September 1, 2026, and that the city clerk’s office has the official version. KMC 21.20.010 adopts the 2021 Edition of the International Fire Code, together with additions, deletions, and exceptions enacted by the state Building Code Council under chapter 51-54A WAC, and the local amendments in that chapter. The adoption is stated to be in accordance with chapter 19.27 RCW. The same section specifically adopts Appendix B, fire-flow requirements, and Appendix C, fire-hydrant locations, and it says one copy is on file with the city’s fire code official. The ordinance note on that section is Ordinance 4889, section 1, 2025. KindKey will not tell you which edition a notice is using if the paper and the code do not match.',
+          'Chapter 21.41 is the Kirkland property maintenance code. KMC 21.41.101 says that is the title, and that the chapter applies to existing residential and nonresidential structures and premises. KMC 21.41.106 says enforcement of a violation of that code is conducted under chapter 1.12. KMC 21.41.108(a) lets the code official condemn a structure the official finds unsafe, unfit for human occupancy, or unlawful. Subsection (a)(5)(C) says a structure or premises is dangerous when any portion has been damaged by fire, earthquake, wind, flood, deterioration, neglect, abandonment, vandalism, or any other cause to such an extent that it is likely to partially or completely collapse, or to become detached or dislodged. That is one item on a longer list. KindKey will not decide that a smoke-stained kitchen, a tarp on a roof, or a soft floor meets it. The code official does.',
+          'KMC 21.41.108(b) covers a vacant structure that is unfit for human habitation and occupancy and is not in danger of structural collapse. The code official may post a placard of condemnation and order the structure closed up so it is not an attractive nuisance. If the owner or the owner’s agent does not close it up within the time in the order, the section says the official shall cause the premises to be closed and secured, and that the cost is charged against the real estate and shall be a lien upon it. KMC 21.41.108(d) says that if the notice is not followed in the time given, the official may post a placard bearing the word “Condemned.” It says any person who defaces or removes a condemnation placard without the code official’s approval is subject to the penalties in the code. Leave a posting where it is. KindKey will not take it down.',
+          'KMC 21.41.109(a) is the imminent-danger section. When, in the opinion of the code official, there is imminent danger of failure or collapse that endangers life, or a part of the structure has fallen and occupation endangers life, or there is actual or potential danger from explosives, fumes, gases, or dangerous equipment, the official may order the occupants to vacate. The section authorizes a notice at each entrance reading: “This Structure Is Unsafe and Its Occupancy Has Been Prohibited by the Code Official.” It says it is unlawful to enter except to secure the structure, make the required repairs, remove the hazardous condition, or demolish it. Do not walk that house to take photos for a buyer. KMC 21.41.109(b) lets the official order temporary work, including boarding openings, whether or not the rest of the legal procedure has started. KMC 21.41.109(e) says costs of emergency work shall be paid by the jurisdiction, and that the city’s legal counsel may bring an action against the owner to recover those costs. KindKey will not tell you the city will absorb that bill, and KindKey will not calculate it. KMC 21.41.109(f) says a person ordered to take emergency measures shall comply forthwith, and that an affected person may then petition the hearing examiner for a hearing under chapter 1.12. KindKey will not file that petition.',
+          'KMC 1.12.040 is the notice and order of civil violation. It can be issued when the city has not secured voluntary correction, and the section also says the city may issue it without that attempt. The notice names the responsible party, the property, the violation, the corrective action, a date to finish it, and the right to request an appeal hearing before the hearing examiner under KMC 1.12.047. It says payment of a civil fine does not relieve the duty to correct. KMC 1.12.045 sets the fine table: unauthorized removal of a posted stop-work or cease-and-desist order is $1,000; noncompliance is $100 per day for days 1 through 15, $250 per day for days 16 through 30, and $500 per day after that. The same section says the total civil fine for each civil violation shall not exceed $50,000 per violation, with a different critical-areas provision KindKey will not apply to a kitchen fire. KindKey will not count the days or quote a balance. If the notice has a hearing, a fine, or an order to vacate, talk with a Washington attorney before you rely on a sale to solve it. Do not skip a hearing because a buyer is looking at the house.',
+        ],
+      },
+      {
+        heading: 'Insurance, a tenant, a death, or a trustee’s date',
+        paragraphs: [
+          'Your insurer is your relationship. You can ask KindKey for an offer while a claim is open, paused, denied, or already settled. KindKey will not tell you whether to wait for the check, whether to cash it, how to assign the proceeds, or what the policy requires while the house sits empty or without power. KindKey does not give insurance advice. Talk with your insurer. If the paperwork is unclear, talk with a Washington attorney.',
+          'Washington’s seller disclosure law is chapter 64.06 RCW. The form asks about the property, including damage. KindKey will not tell you how to mark it, whether smoke in the ducts is something you must disclose, or whether an exemption applies. Ask a Washington real estate attorney if you are unsure. The closing agent handles the form that applies to your file. Answer with what you actually know. Selling to KindKey is not a reason to leave a known fire off the form.',
+          'If someone still lives in the house, say so. Do not make an occupant leave so the house looks empty or so a contractor can start a tear-out. A sale does not, by itself, end a tenancy under chapter 59.18 RCW. KindKey will not serve a notice and will not tell you that it does. The statewide tenants page is that file. This site does not have a Kirkland tenants page. You can still ask for an offer while an attorney reads a letter the tenant already sent about the fire, the heat, or a place to stay. If nobody lives there, the statewide vacant-house page is that fact. A fire and a vacancy can be the same building.',
+          'If the owner died, the person who can sign is a probate question, whether the fire came before the death or after it. KindKey will not file the probate and will not guess which relative can sign. A decedent who lived in Kirkland lived in King County. King County Superior Court sits at the King County Courthouse, 516 Third Avenue, Seattle, and at the Maleng Regional Justice Center in Kent. The county’s family-law instructions, which the Seattle divorce guide also cites for the clerk’s counters, say originals can go to room E-609 in Seattle or room 2C in Kent. Those instructions are not a probate filing, and City Hall at 123 5th Avenue does not open an estate. Do not open the estate at the Pierce County courthouse in Tacoma, or at the Kitsap County courthouse in Port Orchard, because someone in the family takes a ferry. Ask a Washington attorney before anyone signs a deed. The Washington probate guide is that signature. Accept an offer only when your attorney says the signer is clear.',
+          'If a trustee’s notice arrived with the fire, you have a clock the insurance claim does not pause. Asking for an offer does not postpone the trustee. Talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not take a deed outside escrow. The King County foreclosure guide and the statewide guide on selling before foreclosure are that notice. A Kirkland deed records with the King County Recorder at King Street Center, 201 S. Jackson St., Suite 204, Seattle, WA 98104. That office publishes customer service at (206) 477-6620. Its page lists in-person hours of Monday through Friday, 8:30 a.m. to 4:30 p.m., and says recording ends at 3:30 p.m. Confirm the hours. The recorder does not close an insurance claim. Do not record a King County deed at the Pierce County Auditor in Tacoma. A King County property-tax bill is a different account from a City of Kirkland utility bill. The Washington tax-delinquent guide is that bill. The Bellevue tax guide is the same county account in the city to the south. The closing agent confirms the parcel.',
+        ],
+      },
+      {
+        heading: 'Rebuild and list, or sell the fire damage as it sits',
+        paragraphs: [
+          'Rebuilding can fit if you want to keep the house and you can fund the work. A listing can fit after the house is safe to show and someone local can host the access. A financed buyer may still stall on the same fire, the same roof, or an open permit. Commission is negotiated in the listing agreement with that broker and is not set by KindKey. Hire a licensed broker in King County if you want the listing. KindKey will not run it, will not choose your contractor, and will not tell you a listed sale is a mistake. Do not sign two conflicting contracts. You do not have to finish an inspector’s list before KindKey looks.',
+          'The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey’s office is at 640 1st St SW in Auburn. The drive from Kirkland does not add a repair requirement, and it does not move the house to Pierce County. KindKey does not promise a specific number of days. Owners who already live somewhere else often want a shorter window. Owners who still need a relative with a key, or who are waiting on an attorney for authority to sign, can ask for longer. ' +
+            closing +
+            ' The offer reflects the house as it sits, including the fire, the smoke, and the water you know about, so it can be less than a retail price for a house where that work has already been done. You see the payoffs on the settlement statement before you close. You can say no. Amounts the city or a lienholder must be paid can reduce proceeds the same way a mortgage payoff can. KindKey does not promise that a posted order disappears when you sign.',
+          'A Juanita or Finn Hill house, a Totem Lake or Rose Hill house, a Moss Bay or Norkirk house, and a Houghton house near the lake are different properties. Tell us which one burned, and whether the damage is the house, a garage, or both. A fire in Kent is a different fire authority and a different city’s permit. The Kent fire guide is that page, and Puget Sound Fire is not the Kirkland Fire Department. A fire in Auburn is the Auburn fire guide. Most of Auburn records in King County. A southern slice of Auburn can be Pierce County. A fire in Bellevue or Seattle is a different city. This site does not have a Bellevue fire page. The Bellevue guide that does exist is about property taxes. A fire in Tacoma, Puyallup, or Lakewood is a Pierce County file. The King and Pierce County fire guide is the wider page when the house is not only a Kirkland letter. Reach out, and KindKey will help you through the whole process from start to finish, from the first description of what burned through the walkthrough, the written offer, and closing. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I sell my Kirkland house before the insurance claim is paid?',
+        answer:
+          'Yes. You can ask KindKey for a cash offer while a claim is open, paused, denied, or already settled. KindKey does not advise you on the claim. Talk with your insurer, and with a Washington attorney if the paperwork is unclear. Call (206) 519-5463 or use the cash-offer form. You can say no.',
+      },
+      {
+        question: 'Do I need a City of Kirkland rebuild permit before KindKey will look?',
+        answer:
+          'No. You do not have to pull a reconstruction permit, finish repairs, or clear a certificate of occupancy first. If the parcel is inside the city and you choose to rebuild, the Development Services Center is on the upper floor of City Hall at 123 5th Avenue and publishes (425) 587-3600. KindKey will not pull the permit. A house outside the city limits is not this city’s counter.',
+      },
+      {
+        question: 'Kirkland Fire has six stations. Does the station decide the permit?',
+        answer:
+          'The permit follows the parcel, not the station. The department page lists stations in Forbes Creek, Houghton, North Juanita, Finn Hill, North Rose Hill, and Totem Lake. A house inside the City of Kirkland uses Kirkland’s permit counter. Read the header on the letter. You can still request a cash offer either way. Call (206) 519-5463 or use the cash-offer form.',
+      },
+      {
+        question: 'A notice is posted, or a foreclosure letter arrived. Can I still ask?',
+        answer:
+          'Yes. Leave a city posting where it is. KMC 21.41.108 says removing a condemnation placard without the code official’s approval is subject to the penalties in the code. KindKey will not calculate a fine under KMC 1.12.045. If a foreclosure notice is also in the file, talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute. You can say no.',
+      },
+    ],
+    related: [
+      {
+        href: '/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house',
+        description: 'The statewide page. The insurance claim stays with your insurer.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-king-pierce-county',
+        label: 'Fire-damaged houses in King and Pierce County',
+        description: 'When the house is not only a Kirkland letter.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'The fire damage can stay as it is.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'Many fire-damaged houses are empty.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'A sale does not, by itself, end a tenancy.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'An open city case after the fire, or a different letter.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'Authority to sign, confirmed with an attorney.',
+      },
+      {
+        href: '/blog/selling-a-house-in-probate-washington',
+        label: 'Probate sales in Washington',
+        description: 'When a death and a fire are in the same house.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'A trustee’s notice is a different deadline from the insurance claim.',
+      },
+      {
+        href: '/blog/sell-house-before-foreclosure-washington',
+        label: 'Selling before foreclosure in Washington',
+        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+      },
+      {
+        href: '/blog/foreclosure-in-king-county-washington',
+        label: 'Foreclosure in King County',
+        description: 'A Kirkland deed of trust is a King County file.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'A King County tax bill is a different account from a city utility bill.',
+      },
+      {
+        href: '/blog/behind-on-property-taxes-bellevue-wa',
+        label: 'Property taxes in Bellevue',
+        description: 'The city to the south. The same county treasurer, a different city hall.',
+      },
+      {
+        href: '/blog/selling-a-house-during-divorce-seattle-wa',
+        label: 'Divorce sales in Seattle',
+        description: 'Across the lake. Seattle Fire is not Kirkland Fire.',
+      },
+      {
+        href: '/areas/renton',
+        label: 'Sell a house in Renton',
+        description: 'A King County city page. Renton is not a Kirkland neighborhood.',
+      },
+      {
+        href: '/areas/renton/sell-house-as-is',
+        label: 'Sell a house as-is in Renton',
+        description: 'Renton has its own as-is page. Kirkland does not.',
+      },
+      {
+        href: '/areas/kent',
+        label: 'Sell a house in Kent',
+        description: 'Farther south in the valley. A different fire authority.',
+      },
+      {
+        href: '/areas/kent/sell-fire-damaged-house',
+        label: 'Fire-damaged houses in Kent',
+        description: 'Puget Sound Fire responds there. Kirkland Fire responds in Kirkland.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-kent-wa',
+        label: 'Fire damage in Kent',
+        description: 'The Kent code, not chapter 21.41 of the Kirkland code.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-auburn-wa',
+        label: 'Fire damage in Auburn',
+        description: 'KindKey’s home city. Most of Auburn is King County.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'No rebuild and no insurance check required. You can say no.',
+      },
+    ],
+    ctaTitle: 'Ask for a Kirkland offer without rebuilding first',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. Tell KindKey what burned and whether anyone can safely go inside. You do not have to pull a permit first. You can say no.',
+  }),
+  post('sell-house-with-septic-or-well-issues-bainbridge-island-wa', {
+    breadcrumbName: 'Septic or well issues on Bainbridge Island',
+    title: 'Selling a House with Septic or Well Issues on Bainbridge Island, WA',
+    description:
+      'How Bainbridge Island owners sell a house with a failed septic system, a private well, or no city-sewer connection. KindKey buys as a principal. Not health advice.',
+    h1: 'Selling a House with Septic or Well Issues on Bainbridge Island, WA',
+    publishedAt: '2026-12-03',
+    intro: [
+      'You can ask KindKey for a cash offer on a Bainbridge Island house with a failing septic system, a drainfield that stays wet, a sewer the city has not connected, or a private well that is a problem, without replacing the system, pumping the tank, passing an inspection, or connecting to city sewer first. Asking does not close a health-district file, and it does not waive a city connection rule. ' +
+        office +
+        ' KindKey is not the Kitsap Public Health District, the city’s public works department, the building official, or a broker. KindKey does not inspect, pump, design, or certify a septic system or a well. This article is not health advice.',
+      'Bainbridge Island is an incorporated city in Kitsap County. The island is the city. Winslow, Eagle Harbor, Fletcher Bay, Rockaway Beach, Lynnwood Center, Point White, Pleasant Beach, and Fort Ward are places the city’s water and sewer pages name. Poulsbo is the city across the bridge at the north end of the island. Kingston, Silverdale, and Bremerton are not on the island. A ferry to Seattle does not move the deed to King County. A mailing city is not a substitute for the parcel. Bring the address on the tax bill.',
+    ],
+    callout:
+      'You do not have to replace the drainfield, drill a well, or connect to city sewer before you ask. The health district and the city still control their own rules. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'The letter is from the health district, the city, or both',
+        paragraphs: [
+          'Read the header before you decide which counter wrote the letter. On-site sewage in Kitsap County, including on Bainbridge Island, is handled by the Kitsap Public Health District. The district publishes its office at 345 6th Street, Suite 300, Bremerton, WA 98337. The published phone is (360) 728-2235. The published office hours are Monday through Friday, 9 a.m. to 4 p.m. That office is in Bremerton. It is not Bainbridge Island City Hall, and it is not the Kitsap County building counter in Port Orchard. KindKey is none of those offices. A city letter about a side sewer, a building permit, or a yard is a different file from a septic letter.',
+          'City Hall is at 280 Madison Avenue North, Bainbridge Island, WA 98110. The city hall page publishes (206) 842-7633 and hours of Monday through Friday, 8 a.m. to 4 p.m. Public works, which handles water and sewer availability, publishes (206) 842-2016 at the same street address, and the availability page lists pwpermits@bainbridgewa.gov. That page’s development-engineering block lists an inspection line at (206) 780-3788. The building division is also at 280 Madison Avenue North. It publishes (206) 780-3750 and bldpermit@bainbridgewa.gov. Its open-counter hours are Monday through Friday, 8:00 a.m. to 12:00 p.m. and 1:00 p.m. to 3:00 p.m. The same division page lists a building inspection line at (206) 780-3789. The city’s who-to-call page lists building-permit status at (206) 780-3770. KindKey will not tell you which of those lines answers a septic question. Use the number on the paper you were given. Code compliance publishes (206) 780-3794 and codecompliance@bainbridgewa.gov. KindKey will not stand in any of those lines, and KindKey will not pull a permit.',
+          'A building permit on the island is a City of Bainbridge Island matter, because the island is incorporated. The building division page says projects must comply with the 2021 International Building Codes, including the International Residential Code, the International Fire Code, the Washington State Energy Code, and the Wildland Urban Interface Code. It says the 2021 building code and the 2021 fire code, adopted under Ordinance 2024-06 and Ordinance 2024-07, are effective as of March 27, 2024. A separate building page says those 2021 codes are effective March 15, 2024. KindKey will not reconcile the two dates. Read the current page. The building division page also says the Department of Labor & Industries is responsible for electrical permits. KindKey will not pull an electrical permit. Most permit applications, that page says, are reviewed by building, planning, public works, the Bainbridge Island Fire Department, or the Kitsap Public Health District, or by more than one of them. A health-district review of a permit is not the same paper as a property-conveyance inspection. You do not need either one before KindKey looks.',
+          'Deeds for a Bainbridge Island house record with the Kitsap County Auditor in Port Orchard. The auditor’s mailing address is 614 Division St., MS-31, Port Orchard, WA 98366. The physical address the auditor publishes is 619 Division St., Port Orchard, WA 98366. Recording’s published phone is (360) 337-4935. The auditor’s published hours are Monday through Friday, 8:00 a.m. to 4:30 p.m. The auditor does not inspect a drainfield and does not decide a sewer connection. Do not record a Kitsap deed at the King County Recorder, or at the Pierce County Auditor in Tacoma, because you take the ferry or because KindKey’s office is in Auburn. This site does not have a Bainbridge Island city page. Poulsbo, Silverdale, Bremerton, and Port Orchard do. Do not use a Poulsbo letter, or a Silverdale letter, as if it were this city’s.',
+        ],
+      },
+      {
+        heading: 'City sewer, city water, and a tank in the yard are three different facts',
+        paragraphs: [
+          'The city’s water and sewer availability page describes two sewer systems, and they are not the whole island. The Winslow sewer service area is irregularly shaped. The page says it includes downtown Winslow, stretching north from Eagle Harbor, generally east of Sportsman Club Road and south of New Brooklyn Road. That collection system flows to the Winslow Wastewater Treatment Plant in Eagle Harbor, which the city owns and operates. The page says residents inside the area shown on the city’s sewer service area map can apply for connection at any time. The South Island sewer system serves Lynnwood Center, Point White, Pleasant Beach, Emerald Heights, Blakely School, and Rockaway Beach. That collection system flows to the Fort Ward Wastewater Treatment Plant, which the page says is owned and operated by Kitsap County Sewer District #7. The city contracts with that district for treatment. The same page says the city has contracted to distribute a limited number of South Island connections in 2025, 2026, and 2027, during an annual open-call period, and that residents in the gray or pink areas of the South Island map are eligible to apply during that open call only. KindKey will not tell you whether a given year’s call is still open, and KindKey will not color in the map. Read the current page and bring the address.',
+          'City water is a different map from city sewer. The same availability page says the Winslow water system serves downtown Winslow and the Fletcher Bay area, the Rockaway Beach water system serves customers along Rockaway Beach Road, and a separate system serves the city’s operations and maintenance facility near Hidden Cove. The utility-billing page says there are over 100 independent water systems on the island, and that a property may be served by the city or by a community well or a larger system. A house on city sewer can still be on a well. A house on city water can still be on a septic tank. The neighborhood name does not decide it. Say what you know, including if you do not know. KindKey does not test the water and does not certify the well.',
+          'BIMC 13.12.010 is the connection section, as published in the municipal code. Subsection A says the owner of property within the city’s sewer service area, as identified in the comprehensive plan, requiring sewer service shall not be allowed to install a septic system if the distance from the property to an existing sewer main with capacity to serve the property is 300 feet or less, except as described in subsection D. It says the distance is a straight-line distance from the end of the main to the nearest corner or edge of the property. It also says an owner of property with a building for human occupancy inside the present or future sewer service area, within 300 feet of a sewer main, which the local health office has certified as a health hazard, shall apply to the city, extend the main, and connect. KindKey will not measure the 300 feet, will not decide that your parcel is inside the service area, and will not extend a main. Subsection B says an owner requesting sewer service may, but is not required to, extend a main when the distance is more than 300 feet. Subsection D is a narrow exception that lets an owner who meets subsection A install an on-site system only if the owner installs a composting toilet and gray-water system, or a blackwater system the section describes, that the health district approves, plus a stub-out or an easement, a notice recorded with the Kitsap County auditor, and the participation and connection fees that apply when a connection is later required. The same subsection limits the number of those blackwater systems in the sewer service area to 100 equivalent residential units. KindKey will not tell you that your tank is that exception.',
+          'The published text of BIMC 13.12.010 says the on-site system in that exception is approved by the “Kitsap County Health District.” The district’s own materials use the name Kitsap Public Health District. KindKey will not tell you those labels are two agencies or one. Use the name on the letter you received. The section’s ordinance note runs through Ordinance 2019-05. The city clerk’s copy is the official one if a later ordinance changed the sentence. BIMC 13.12.020 says that when a connection is required, the city engineer serves a written notice, and that the time to connect shall not be more than 60 days from delivery. If the owner does not connect in that time, the section says the city may hire a licensed contractor and charge the cost plus 25 percent, or, as an alternative, impose a penalty equal to the sewer charge that would apply if the property were connected. KindKey will not count the 60 days, will not hire that contractor, and will not calculate either number. A house that is not inside the sewer service area is not this connection sentence. KindKey will not make that finding for the city.',
+        ],
+      },
+      {
+        heading: 'What a transfer asks of an on-site system, and of a well',
+        paragraphs: [
+          'The Kitsap septic guide is the county page for the health district’s rules. It covers Ordinance 2025-01, the on-site sewage regulations the district publishes, effective March 17, 2025, including the conveyance rules in Section 13.D. This Bainbridge page does not replace that guide. The short version, which the county guide states from the ordinance, is that an owner who intends to convey property that uses an on-site sewage system shall submit an application to the health officer at least 30 days before the transfer, to request an inspection and a written evaluation. KindKey will not count those 30 days, will not file the application, will not draw the record, and will not tell you a cash buyer is outside the sentence. If the district’s selling page and the ordinance use labels that do not match, the county guide says to use the citation printed on your letter and to ask the district. KindKey will not sort a failing system from a note that can wait.',
+          'A private well is a separate fact from the drainfield. The county guide reports what the district’s page on selling property says: effective March 4, 2019, properties served by a private or Group B water system are required to have a Water Status Report from the district before they are sold, and those applications should be submitted 30 days before the transfer. KindKey will not tell you whether your well is a one-party well, a two-party well, Group A, or Group B. A dry well, a well that has not been run because the house is empty, and a shared well you do not want to explain can all be described in plain words. KindKey does not sample the water.',
+          'You do not have to pump the tank, locate every line, or mow the field before a walkthrough. Photos of the house and of any letter are enough to start. If the ground is soft, or a tank lid is not safe to walk, say so. An exterior look can begin the conversation. A shop, a driveway, or a pasture over the drainfield is a fact to say out loud. You do not have to tear the shop down before you ask. Washington’s seller disclosure law is chapter 64.06 RCW. KindKey will not tell you how to mark the form, and KindKey will not prepare it. Ask a Washington attorney or the closing agent what the form requires. Answer with what you actually know.',
+        ],
+      },
+      {
+        heading: 'A direct sale does not replace the district or the city',
+        paragraphs: [
+          'You do not have to replace the field, drill a well, connect to the Winslow plant or the Fort Ward plant, or create a record drawing before KindKey looks. Take papers, photos, and what you want to keep before the closing date you agree to. Leave the rest. If the house is full, you do not have to empty it. The Kitsap as-is guide is the condition page for this side of the water. After the deed records, repairs KindKey chooses to make are KindKey’s work as the new owner. KindKey does not clear the district’s file as your representative, and KindKey does not promise what the health officer or the city engineer will accept. Until recording, a deadline on a health letter or a connection notice is still yours.',
+          'If the house is vacant because a parent died, or because everyone moved, say so. You do not have to put the system back in service so the house looks lived in. If the decedent lived on Bainbridge Island, the residence county for the probate question families take to a lawyer is Kitsap County. The superior court sits in Port Orchard, at 614 Division Street. The Kitsap County Clerk publishes the clerk’s office at 614 Division Street, Room 202, Port Orchard, WA 98366, phone (360) 337-7164. City Hall on Madison Avenue does not open the estate. Do not open it at the King County courthouse in Seattle because the ferry lands there. KindKey will not file the probate and will not guess who can sign. The Poulsbo probate guide is the nearest city page for that signature question. Accept an offer only when your attorney says the signer is clear. If someone still lives in the house, including a tenant, say so. Do not force that person out so the yard looks empty. A tenant’s rights come from the rental agreement and from Washington law, including chapter 59.18 RCW. KindKey will not serve a notice and will not tell you to end a tenancy. The Kitsap vacant-house guide is the empty-house page when the septic is not the only fact.',
+          'If a foreclosure notice is also in the file, talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute. A request for an offer does not postpone a trustee. The Kitsap foreclosure guide is that clock. A Kitsap County property-tax bill is a different account from a city utility bill and from a health-district fee. The statewide tax-delinquent guide is that distinction. KindKey will not calculate the treasurer’s number. An unpermitted bathroom, a garage with plumbing the district did not review, or a code-compliance letter can sit next to the drainfield. You do not have to close the permit or attend a hearing before you ask. KindKey will not appear for you. Keep the hearing date if you already have one.',
+          'The sequence is a call or the cash-offer form, one walkthrough, a written offer, and a closing date you help choose with the closing agent. KindKey is based at 640 1st St SW in downtown Auburn. The ferry does not add a repair requirement. KindKey does not promise a specific number of days. ' +
+            closing +
+            ' Cash means KindKey is not waiting on a retail buyer’s mortgage, which is often the path that stops when a septic inspection fails. It does not mean a suitcase of money. It does not erase a mortgage, a tax bill, a code fine, a lien, or a health-district order. The offer reflects the house as it sits, so it can be less than a retail price for a house with a passed system and a passed well report. You see payoffs on the settlement statement, prepared by the closing agent, before you close. You can say no.',
+          'Replacing the system, connecting to sewer, and keeping the house can be the right path if you want to stay and you can fund the work. A listing can fit a house that is safe to show and that a broker will take with the system as it is, or after a repair. Hire a licensed broker in Kitsap County for a listing. KindKey will not run the listing and will not tell you a listed sale is a mistake. Do not sign two conflicting contracts. A septic question in Poulsbo, Silverdale, Bremerton, Port Orchard, Kingston, or Seabeck is the Kitsap septic guide, not a Bainbridge sewer map. An Edgewood drainfield is a Pierce County file and goes to the Tacoma-Pierce County Health Department. The Edgewood septic guide is that house. A Puyallup drainfield is the Puyallup septic guide. Reach out, and KindKey will help you through the whole process from start to finish, from the first description of the tank, the field, the well, or the missing sewer connection through the walkthrough, the written offer, and closing.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question:
+          'Can I sell a Bainbridge Island house before the septic is replaced or the sewer is connected?',
+        answer:
+          'Yes. KindKey will look without a new drainfield, a pumped tank, or a city-sewer connection. The health district and the city still control their own rules. BIMC 13.12.010 is the city’s connection section. KindKey will not measure the 300 feet or tell you an exception applies. Call (206) 519-5463 or use the cash-offer form. You can say no.',
+      },
+      {
+        question: 'Does a Winslow address mean the house is on city sewer?',
+        answer:
+          'No. The city’s availability page describes a Winslow sewer area and a separate South Island sewer area, and it describes city water areas that are not the same map. The utility-billing page says there are over 100 independent water systems on the island. Tell KindKey what you know. A neighborhood name is not a system.',
+      },
+      {
+        question: 'Who inspects the septic, the city or the health district?',
+        answer:
+          'On-site sewage is the Kitsap Public Health District, at 345 6th Street, Suite 300, in Bremerton, (360) 728-2235. City sewer availability is public works at 280 Madison Avenue North, (206) 842-2016. A building permit is the building division at (206) 780-3750. KindKey is none of those offices and will not file a conveyance application. The Kitsap septic guide is the county page for the district’s transfer rules.',
+      },
+      {
+        question:
+          'A connection notice, a well report, or a foreclosure letter arrived. Can I still ask?',
+        answer:
+          'Yes. Keep the date on the notice. KindKey will not count the 60 days in BIMC 13.12.020 or calculate a cost-plus-25-percent charge. If a foreclosure notice is also in the file, talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute. You can say no.',
+      },
+    ],
+    related: [
+      {
+        href: '/blog/sell-house-with-septic-or-well-issues-kitsap-county',
+        label: 'Septic or well issues in Kitsap County',
+        description: 'The county guide, including Ordinance 2025-01 and the conveyance rules.',
+      },
+      {
+        href: '/blog/sell-house-as-is-kitsap-county',
+        label: 'Sell a house as-is in Kitsap County',
+        description: 'The condition page for this side of the water.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'No repair list before a direct sale.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'You do not have to put the system back in service first.',
+      },
+      {
+        href: '/blog/selling-a-vacant-house-kitsap-county',
+        label: 'Vacant houses in Kitsap County',
+        description: 'An empty island house is still a Kitsap deed.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'Authority to sign, confirmed with an attorney.',
+      },
+      {
+        href: '/blog/selling-a-house-in-probate-washington',
+        label: 'Probate sales in Washington',
+        description: 'The superior court for a Bainbridge estate sits in Port Orchard.',
+      },
+      {
+        href: '/blog/selling-an-inherited-or-probate-house-poulsbo-wa',
+        label: 'Probate houses in Poulsbo',
+        description: 'The next city across the bridge. A different city hall.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'A trustee’s notice is a different deadline from a health letter.',
+      },
+      {
+        href: '/blog/sell-house-before-foreclosure-kitsap-county',
+        label: 'Foreclosure in Kitsap County',
+        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'A Kitsap County tax bill is a different account from a city utility bill.',
+      },
+      {
+        href: '/areas/poulsbo',
+        label: 'Sell a house in Poulsbo',
+        description: 'The nearest city page. Poulsbo is not a Bainbridge neighborhood.',
+      },
+      {
+        href: '/areas/poulsbo/sell-house-as-is',
+        label: 'Sell a house as-is in Poulsbo',
+        description: 'Poulsbo has its own as-is page. Bainbridge Island does not.',
+      },
+      {
+        href: '/areas/silverdale',
+        label: 'Sell a house in Silverdale',
+        description: 'Unincorporated Kitsap. Silverdale has no city hall.',
+      },
+      {
+        href: '/areas/bremerton',
+        label: 'Sell a house in Bremerton',
+        description: 'The health district’s office is in Bremerton. The house may not be.',
+      },
+      {
+        href: '/areas/port-orchard',
+        label: 'Sell a house in Port Orchard',
+        description: 'The county seat. The auditor and the superior court sit here.',
+      },
+      {
+        href: '/blog/sell-house-with-septic-or-well-issues-edgewood-wa',
+        label: 'Septic or well issues in Edgewood',
+        description: 'A Pierce County file. A different health department.',
+      },
+      {
+        href: '/blog/sell-house-with-septic-or-drainfield-puyallup-wa',
+        label: 'Septic or drainfield issues in Puyallup',
+        description: 'Pierce County, not Kitsap.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'No septic replacement and no sewer connection required. You can say no.',
+      },
+    ],
+    ctaTitle: 'Ask for a Bainbridge Island offer without replacing the system',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. Tell KindKey whether the house is on a tank, a well, or a city sewer, and what you do not know. You do not have to fix it first. You can say no.',
+  }),
 ];
