@@ -13311,4 +13311,429 @@ export const expansionBlogPosts: BlogPost[] = [
     ctaSubtitle:
       'Call (206) 519-5463 or use the cash-offer form. Tell KindKey whether the house is on a tank, a well, or a city sewer, and what you do not know. You do not have to fix it first. You can say no.',
   }),
+  post('sell-house-with-septic-or-well-issues-maple-valley-wa', {
+    breadcrumbName: 'Septic or well issues in Maple Valley',
+    title: 'Selling a House with Septic or Well Issues in Maple Valley, WA',
+    description:
+      'How Maple Valley owners sell a house with a failing septic system, a private well, or a sewer question. Public Health handles the tank. KindKey buys as a principal. Not health advice.',
+    h1: 'Selling a House with Septic or Well Issues in Maple Valley, WA',
+    publishedAt: '2026-12-04',
+    intro: [
+      'You can ask KindKey for a cash offer on a Maple Valley house with a failing septic system, a drainfield that stays wet, a private well, or a public sewer you have not connected, without replacing the system, pumping the tank, drilling a well, or connecting first. Asking does not close a health file, and it does not waive a connection rule. ' +
+        office +
+        ' KindKey is not Public Health – Seattle & King County, Soos Creek Water & Sewer District, the City of Maple Valley, or a broker. KindKey does not inspect, pump, design, or certify a septic system or a well. This article is not health advice.',
+      'Maple Valley is an incorporated city in King County. The city’s about page says it incorporated on August 31, 1997, describes the city as 5.8 square miles, and places it east of Kent and Covington and north of Black Diamond. The same page separates housing inside the city from the greater Maple Valley area, where larger acreage is more common. SR 169, the Maple Valley Highway, and SR 516, Kent-Kangley Road, are the state routes the city’s right-of-way notes name. Four Corners is the southern commercial area a Puget Sound Fire station page uses to locate itself. Lake Wilderness Park is a city park, not a separate city. A Maple Valley mailing address is not the city limit. Bring the address on the tax bill.',
+    ],
+    callout:
+      'You do not have to replace the drainfield, drill a well, or connect to sewer before you ask. The health officer and the sewer utility still control their own rules. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'The letter is from public health, the city, the county, or a sewer district',
+        paragraphs: [
+          'Read the header before you decide which counter wrote the letter. On-site sewage in King County, including inside the City of Maple Valley and on unincorporated parcels that use a Maple Valley mailing address, is handled by Public Health – Seattle & King County. The county’s septic page publishes Environmental Health Services at (206) 477-8050, by phone only, Monday, Wednesday, and Friday from 8 a.m. to 3 p.m., and Tuesday and Thursday from 10:30 a.m. to 3 p.m. It also publishes a septic line for technical questions at (206) 477-8177 and says that line is voicemail. KindKey is not that office and will not leave the message for you. A city letter about a building, a yard, or a right-of-way is a different file from a septic letter.',
+          'The Board of Health code the county publishes as Title 13 is titled the Board of Health On-site Sewage Regulations. Section 13.04.030 says the title applies to the location, design, installation, alteration, addition, repair, relocation, replacement, maintenance, monitoring, and use of on-site sewage systems except as the title itself provides. Section 13.04.040 says it applies to lots, parcels, and tracts not served by public sewers. Section 13.08.200 defines the health officer as the director of the Seattle-King County department of public health or that director’s authorized representative. The PDF of Title 13 is labeled updated June 11, 2025. The county’s septic page says the codes were revised effective April 1, 2025. KindKey will not tell you which sentence controls if the page and the PDF do not match. Use the citation printed on your letter and ask the health officer. KindKey will not decide that a wet spot in a yard meets the code’s definition of failure.',
+          'A City of Maple Valley code letter is not a septic inspection. The city’s code-enforcement page says the office enforces building, zoning, and public-nuisance ordinances, and it lists complaints that include rubbish, dangerous buildings, unpermitted structures, and inoperable vehicles. The contact page lists City Hall at 22017 SE Wax Rd, Ste 200, Maple Valley, WA 98038, phone (425) 413-8800. The same website’s footer lists Suite 101 at that street address. KindKey will not tell you which door to use. Call the published number. The mailing address on the contact page is P.O. Box 320, Maple Valley, WA 98038. The site lists city business hours of Monday through Friday, 8:00 a.m. to 5:00 p.m. The permit page lists Community Development hours of Monday through Thursday, 9 a.m. to noon and 1 p.m. to 4 p.m., and it says to call (425) 413-8800 and ask for the planner on duty before you visit. Complaints on the code-enforcement page go through SeeClickFix. KindKey will not file one. Police at Suite 100, (425) 413-5158, and the non-emergency dispatch number the code page publishes, (206) 296-3311, are not the health officer.',
+          'The permit page says not every Maple Valley address is inside the city. It tells owners to use the King County Parcel Viewer, and it says an address the viewer shows as King County is unincorporated and should go to King County for permitting. The phone that page publishes for the county is (206) 296-6600. King County’s code-enforcement page is a different line. It says the county investigates complaints under King County Code Title 23 only in unincorporated King County, publishes (206) 296-6680, and lists a mailing address of King County Local Services Permitting Division, 919 SW Grady Way, Suite 300, Renton, WA 98057. A city notice and a county notice are not interchangeable. This site does not have a Maple Valley city page. It does have city pages for Kent, Renton, and Auburn. Do not take a Maple Valley letter to Kent’s permit center. A Maple Valley deed records with the King County Recorder at King Street Center, 201 S. Jackson St., Suite 204, Seattle, WA 98104. That office publishes customer service at (206) 477-6620. Its page lists in-person hours of Monday through Friday, 8:30 a.m. to 4:30 p.m., and says recording ends at 3:30 p.m. Confirm the hours. The recorder does not inspect a drainfield. Do not record a King County deed at the Pierce County Auditor in Tacoma.',
+        ],
+      },
+      {
+        heading: 'Sewer, a tank, and a well are three different facts',
+        paragraphs: [
+          'Soos Creek Water & Sewer District is a sewer and water utility, not City Hall and not Public Health. The State Auditor’s report for the district, covering 2021 and 2022 and published June 17, 2024, says the district’s service area includes portions of Black Diamond, Covington, Kent, Maple Valley, Renton, and unincorporated King County. The district’s sewer page says it transports wastewater to King County’s South Treatment Plant in Renton. A sentence about a service area is not proof that your house is connected, and it is not proof that a neighbor’s house is on a tank. The district’s contact page lists the office at 14616 SE 192nd Street, Renton, WA 98058, phone (253) 630-9900, with a 24-hour emergency option on that same number. It lists office hours of Monday through Thursday, 10 a.m. to 4 p.m., and Friday, 10 a.m. to 1 p.m., and phone hours of Monday through Thursday, 8 a.m. to 4:45 p.m., and Friday, 8 a.m. to 3:45 p.m. Availability is a district form, not a step KindKey requires. KindKey will not request the certificate for you.',
+          'Board of Health section 13.04.050 is the connection section, as published in the June 11, 2025 Title 13 text. Subsection A says the owner of land inside the Urban Growth Area who is undertaking new residential or nonresidential construction, a short subdivision, or a subdivision from which sewage will originate shall connect to a public sewer if the sewer utility permits the connection. It says that inside an incorporated city the connection follows the policies of that city or the local sewer utility. Subsection B says that for existing development inside the Urban Growth Area and within two hundred feet of a public sewer, where an on-site system is operating, the owner shall abandon the system in accordance with WAC 246-272A-0300 and connect when the sewering authority permits the connection and when either a repair, modification, or replacement is necessary, or the system has failed and a fully conforming system cannot be designed and installed, or additional construction that affects the system is proposed. Subsection C says that distance is calculated along the shortest route in road rights-of-way and easements. KindKey will not measure the two hundred feet, will not decide that your parcel is inside the Urban Growth Area, and will not extend a main. A house that is not on a public sewer is not this connection sentence. KindKey will not make that finding.',
+          'Section 13.08.152 defines failure as a condition of an on-site system or component that threatens the public health by inadequately treating sewage or by creating a potential for direct or indirect contact between sewage and the public. The examples in that definition include sewage on the surface of the ground, sewage backing up into a structure caused by slow soil absorption of septic tank effluent, sewage leaking from a sewage tank or collection system, and other conditions the definition lists. Section 13.04.060 says an owner may not allow an on-site system, a component, or a side sewer to remain in a condition of failure, and that the owner must cause it to be repaired or replaced, or the property to be connected to public sewer, as applicable. KindKey will not decide that your yard, your smell, or your soft ground meets that definition. The health officer does. You can ask for an offer while you ask the health officer. You do not have to finish the repair before KindKey looks.',
+          'A private well is a separate fact from the drainfield. Some houses are on a public water system. Some use a well. The city name does not decide it, and a failed drainfield does not decide it. Section 13.04.070 says no on-site system may be constructed or expanded if the fixtures draining to it are not supplied from an approved source, and it describes a public water source and, on the conditions that section lists, a private individual well. KindKey will not decide that your well meets those conditions, will not test the water, and will not tell you the well is safe. You can ask the health officer or a licensed well professional. You can also ask KindKey to price the house as it sits while you do that. Say what you know, including if you do not know where the tank is or whether anyone has used the well since the house emptied.',
+        ],
+      },
+      {
+        heading: 'What a transfer asks of an on-site system',
+        paragraphs: [
+          'Section 13.60.030 is the time-of-sale section in that same Title 13 text. Subsection A says the seller or grantor of any single-family or multiple-family residential property served by an on-site system shall, prior to transfer of title, have a property transfer monitoring and performance inspection performed by a licensed OSM, and that the licensed OSM shall file an on-site system report and the applicable fee. Subsection D says that inspection is not required if one was performed within the previous twelve months, provided the property has not been transferred since the most recent inspection. The county’s sales-and-transfers page uses different words. It says King County properties with a septic system must be inspected by a certified on-site system maintainer before transfer of title, and it lists waiver paths that include an operation and performance monitoring report within the last six months when reports have been filed regularly, new construction that has never been occupied, a permitted system whose first inspection is not yet due, and a system abandoned because the house connected to public sewer. KindKey will not reconcile the twelve-month sentence in the code with the six-month path on the webpage. Ask Public Health which paper applies to your file. KindKey will not tell you a cash buyer is outside the sentence, will not perform the inspection, and will not file the report.',
+          'Section 13.56.054 says that before sale or transfer, if the building is served by an on-site system and the notice on title that section describes has not been recorded, the owner shall record it, and that at the time of sale the seller shall obtain the buyer’s signature acknowledging receipt. The sales-and-transfers page calls a related recording a Notice of On-site Sewage System Operation and Maintenance Requirements, also known as Northwest Multiple Listing Service form 22U, and it says the seller records it at the King County Recorder’s Office unless it is already on title. KindKey will not tell you those labels are one form or two. KindKey will not prepare the notice. Washington’s seller disclosure law is chapter 64.06 RCW. KindKey will not tell you how to mark the form and will not prepare it. Ask a Washington attorney or the closing agent what the form requires. Answer with what you actually know. The same code section says the buyer or transferee forwards a fee and a signed copy of the notice to the health officer. KindKey will not tell you who writes that check in your file. The closing agent and the health officer apply the sentence. You can still ask for an offer before those papers are finished.',
+          'You do not have to pump the tank, locate every line, or mow the field before a walkthrough. Photos of the house, the yard, and any letter are enough to start. If the ground is soft, or a tank lid is not safe to walk, say so. An exterior look can begin the conversation. A shop, a driveway, or a pasture over the drainfield or the reserve area is a fact to say out loud. Section 13.08.142 defines expansion to include a change that reduces the treatment or disposal capability of an existing system or the reserve area, and the examples include a building addition placed over or directly downslope from system components, including the reserve area. KindKey will not decide that your shop is that expansion. You do not have to tear it down before you ask. Take papers, photos, and what you want to keep before the closing date you agree to. Leave the rest.',
+        ],
+      },
+      {
+        heading: 'A direct sale does not replace the health officer',
+        paragraphs: [
+          'You do not have to replace the field, drill a well, or connect to the South Treatment Plant before KindKey looks. After the deed records, repairs KindKey chooses to make are KindKey’s work as the new owner. KindKey does not clear the health officer’s file as your representative, and KindKey does not promise what the health officer or the sewer district will accept. Until recording, a deadline on a health letter or a connection notice is still yours. If the house is vacant because a parent died, or because everyone moved, say so. You do not have to put the system back in service so the house looks lived in. If the decedent lived in Maple Valley, the residence county families take to a lawyer is King County. King County Superior Court sits at the King County Courthouse, 516 Third Avenue, Seattle, and at the Maleng Regional Justice Center in Kent. City Hall on Wax Road does not open the estate. Do not open it at the Pierce County courthouse in Tacoma, or at the Kitsap County courthouse in Port Orchard. KindKey will not file the probate and will not guess who can sign. Ask a Washington attorney before anyone signs a deed. The Washington probate guide is that signature. Accept an offer only when your attorney says the signer is clear.',
+          'If someone still lives in the house, including a tenant, say so. Do not force that person out so the yard looks empty. A tenant’s rights come from the rental agreement and from Washington law, including chapter 59.18 RCW. KindKey will not serve a notice and will not tell you to end a tenancy. The statewide tenants page is that file. This site does not have a Maple Valley tenants page. If a foreclosure notice is also in the file, talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute. A request for an offer does not postpone a trustee. The King County foreclosure guide is that clock. Covington, the city to the west, has its own page about being behind on payments. This Maple Valley page is not that notice. A King County property-tax bill is a different account from a health-district fee and from a sewer bill. The statewide tax-delinquent guide is that distinction. KindKey will not calculate the treasurer’s number.',
+          'An unpermitted bathroom, a garage with plumbing the health officer did not review, or a city code letter can sit next to the drainfield. You do not have to close the permit or attend a hearing before you ask. KindKey will not appear for you. Keep the hearing date if you already have one. The city’s permit page says electrical permits go to the Department of Labor & Industries at (360) 902-5269. KindKey will not pull that permit. An Enumclaw unpermitted-work letter is a different city’s code. A Kent code letter is a different counter even when the mailing cities feel close. If the damage is from a fire rather than a failed field, Puget Sound Regional Fire Authority’s station list includes three Maple Valley addresses: Station 80 at 23775 SE 264th St., which that station’s page describes as toward the southern edge of the city near Four Corners Square; Station 81 at 22225 SE 231st St., which that page describes as on the northern edge off Highway 18; and Station 83 at 27250 216th Ave SE. A station address is not a finding that your parcel is inside the city. The same authority covers Kent. The Kent fire guide is that city’s permit counter, not this health file. KindKey is not the fire department and does not interpret a run report.',
+          'The sequence is a call or the cash-offer form, one walkthrough, a written offer, and a closing date you help choose with the closing agent. KindKey’s office is at 640 1st St SW in Auburn. The drive from Maple Valley does not add a repair requirement, and it does not move the house to Pierce County. KindKey does not promise a specific number of days. ' +
+            closing +
+            ' The offer reflects the house as it sits, including the tank, the well, and the sewer question you know about, so it can be less than a retail price for a house where that work has already been done. You see the payoffs on the settlement statement before you close. You can say no. A Lake Wilderness house, a house near Four Corners, a house on the plateau toward Hobart that is actually unincorporated, and a house on SR 169 are different properties. Hobart is not a Maple Valley neighborhood. Tell us the street address. The Kent, Renton, and Auburn city pages are other King County pages on this site. They are not this parcel. A septic question in Puyallup, Spanaway, Edgewood, or on Bainbridge Island is a different county or a different health district. Do not use those pages as the code for a King County tank. Reach out, and KindKey will help you through the whole process from start to finish, from the first description of the yard through the walkthrough, the written offer, and closing. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question:
+          'Do I have to replace a failing septic system before KindKey will look at a Maple Valley house?',
+        answer:
+          'No. KindKey buys the house as it sits. You do not have to pump the tank, replace the drainfield, connect to sewer, or pass an inspection before you ask. Public Health still controls its file. Call (206) 519-5463 or use the cash-offer form. You can say no.',
+      },
+      {
+        question: 'Is every Maple Valley address inside the city and on Soos Creek sewer?',
+        answer:
+          'No. The city’s permit page says a Maple Valley mailing address can be unincorporated King County. Soos Creek’s service area, as the State Auditor’s report describes it, includes portions of Maple Valley and of neighboring cities. It does not decide your parcel. Use the address. The closing agent confirms it.',
+      },
+      {
+        question:
+          'Does the time-of-sale septic inspection have to be finished before I ask for an offer?',
+        answer:
+          'You can ask for an offer while that question is open. Board of Health section 13.60.030 says the seller shall have a property transfer inspection before title transfers, with a twelve-month exception the section states. The county’s sales page describes waiver paths in different words, including a six-month report. KindKey will not reconcile them and will not tell you a cash sale skips the sentence. Ask Public Health. KindKey will not file the report.',
+      },
+      {
+        question: 'A foreclosure notice arrived, or the owner died. Can I still ask?',
+        answer:
+          'Yes. Talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute. If the question is who can sign after a death, ask the attorney. KindKey will not file a probate. You can say no after you see the offer.',
+      },
+    ],
+    related: [
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'The tank, the well, or the missing sewer connection can stay as it is.',
+      },
+      {
+        href: '/areas/kent',
+        label: 'Sell a house in Kent',
+        description: 'The city to the west. Kent is not a Maple Valley neighborhood.',
+      },
+      {
+        href: '/areas/kent/sell-house-as-is',
+        label: 'Sell a house as-is in Kent',
+        description: 'Kent has its own as-is page. Maple Valley does not.',
+      },
+      {
+        href: '/areas/renton',
+        label: 'Sell a house in Renton',
+        description: 'Soos Creek’s office is in Renton. The house may not be.',
+      },
+      {
+        href: '/areas/renton/sell-house-as-is',
+        label: 'Sell a house as-is in Renton',
+        description: 'A different King County permit counter.',
+      },
+      {
+        href: '/areas/auburn',
+        label: 'Sell a house in Auburn',
+        description: 'KindKey’s home city, southwest of Maple Valley.',
+      },
+      {
+        href: '/areas/auburn/sell-house-as-is',
+        label: 'Sell a house as-is in Auburn',
+        description: 'Most of Auburn is King County. This is not the Maple Valley parcel.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'A city or county nuisance letter is a different file from the tank.',
+      },
+      {
+        href: '/areas/kent/sell-house-with-code-violations',
+        label: 'Code violations in Kent',
+        description: 'Kent’s counter. Do not take a Maple Valley letter there.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-renton-wa',
+        label: 'Code violations in Renton',
+        description: 'Another King County city. A different letterhead.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'An empty house does not have to be put back in service first.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'Authority to sign, confirmed with an attorney.',
+      },
+      {
+        href: '/blog/selling-a-house-in-probate-washington',
+        label: 'Probate sales in Washington',
+        description: 'Who can sign is a lawyer’s question. KindKey will not file.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'A trustee’s notice is a different deadline from a health letter.',
+      },
+      {
+        href: '/blog/foreclosure-in-king-county-washington',
+        label: 'Foreclosure in King County',
+        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+      },
+      {
+        href: '/blog/behind-on-payments-covington-wa',
+        label: 'Behind on payments in Covington',
+        description: 'The city to the west. A mortgage notice, not a drainfield.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'A King County tax bill is a different account from a sewer bill.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'A sale does not, by itself, end a tenancy.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-kent-wa',
+        label: 'Fire damage in Kent',
+        description: 'The same fire authority lists Kent stations. The permit counter is Kent’s.',
+      },
+      {
+        href: '/areas/kent/sell-fire-damaged-house',
+        label: 'Fire-damaged houses in Kent',
+        description: 'Puget Sound Fire responds in both cities. The city hall is not the same.',
+      },
+      {
+        href: '/blog/sell-house-with-unpermitted-work-enumclaw-wa',
+        label: 'Unpermitted work in Enumclaw',
+        description: 'A different city’s building letter, farther southeast.',
+      },
+      {
+        href: '/blog/sell-house-with-septic-or-well-issues-bainbridge-island-wa',
+        label: 'Septic or well issues on Bainbridge Island',
+        description: 'Kitsap County. A different health district.',
+      },
+      {
+        href: '/blog/sell-house-with-septic-or-drainfield-puyallup-wa',
+        label: 'Septic or drainfield issues in Puyallup',
+        description: 'Pierce County, not King County.',
+      },
+      {
+        href: '/blog/sell-house-with-septic-or-well-issues-spanaway-wa',
+        label: 'Septic or well issues in Spanaway',
+        description: 'Unincorporated Pierce County. A different health department.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'No septic replacement and no sewer connection required. You can say no.',
+      },
+    ],
+    ctaTitle: 'Ask for a Maple Valley offer without replacing the system',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. Tell KindKey whether the house is on a tank, a well, or a public sewer, and what you do not know. You do not have to fix it first. You can say no.',
+  }),
+  post('sell-house-with-code-violations-shoreline-wa', {
+    breadcrumbName: 'Code violations in Shoreline',
+    title: 'Selling a House with Code Violations in Shoreline, WA',
+    description:
+      'How Shoreline owners sell a house with an open code case without finishing the city’s list first. KindKey buys as-is. Not legal advice.',
+    h1: 'Selling a House with Code Violations in Shoreline, WA',
+    publishedAt: '2026-12-04',
+    intro: [
+      'You can sell a house with open code violations in Shoreline without finishing the city’s repair list first. ' +
+        office +
+        ' KindKey is not Shoreline code enforcement, the hearing examiner, or a real estate broker. This article is not legal advice.',
+      'Shoreline is an incorporated city in the northwestern corner of King County, along Puget Sound. The city’s quick-facts page says the incorporation date is August 31, 1995. The city’s about page says that before then the area was unincorporated King County, with Seattle, Edmonds, Woodway, and Lake Forest Park as the older cities around it. Edmonds and Woodway are in Snohomish County. Lake Forest Park is a different King County city. Seattle is south. The city’s neighborhood page says Shoreline is made up of 14 neighborhoods: Ballinger, Briarcrest, Echo Lake, Highland Terrace, Hillwood, Innis Arden, Meridian Park, North City, Parkwood, Richmond Beach, Richmond Highlands, Ridgecrest, The Highlands, and Westminster Triangle. A Shoreline mailing address is not the city limit. Bring the address.',
+    ],
+    callout:
+      'You do not have to fix the violations. KindKey buys the problem house as-is. Reach out, and KindKey will help you through the whole process from start to finish. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'Read the header before you assume it is Shoreline',
+        paragraphs: [
+          'City Hall is at 17500 Midvale Avenue N, Shoreline, WA 98133-4905. The city publishes the main line as (206) 801-2700 and hours of Monday through Friday, 8:00 a.m. to 5:00 p.m. The code-enforcement page says the city investigates a complaint, contacts the resident if a violation exists, and works with the resident to correct it. The page says that work usually fixes the problem within thirty days, and that some problems take longer. That is the page’s description of its own process. It is not a deadline KindKey will count for you, and it is not a promise that your letter follows that pace. Read the paper you were served. To report a problem, the page says to call (206) 801-2700 or submit the concern online, and it says your name, address, and telephone number are essential to the investigation. KindKey will not make that call.',
+          'The Customer Response Team page says the city has personnel on standby 24 hours a day for emergency issues that do not require police, fire, or medical response, at the same (206) 801-2700 number. It lists crteam@shorelinewa.gov for business-hours contacts. KindKey is not that team. A Seattle notice, a Lake Forest Park notice, an Edmonds notice, and a Woodway notice are different cities. Unincorporated King County is a county case under King County Code Title 23, not a Shoreline case, even when the mail says Shoreline. King County’s code-enforcement page says the county’s authority is unincorporated King County and publishes (206) 296-6680. If the letterhead does not say City of Shoreline, do not treat this page as if it did.',
+          'This site does not have a Shoreline city page. It does have city pages, and code-violation pages, for Burien, Tukwila, and Renton, farther south in King County. Those counters are not 17500 Midvale Avenue N. Do not take a Shoreline letter to Burien City Hall because both cities face the Sound. A Shoreline deed records with the King County Recorder at King Street Center, 201 S. Jackson St., Suite 204, Seattle, WA 98104. That office publishes customer service at (206) 477-6620. Its page lists in-person hours of Monday through Friday, 8:30 a.m. to 4:30 p.m., and says recording ends at 3:30 p.m. Confirm the hours. Shoreline Municipal Code section 20.30.760 says the director may file a copy of a notice and order with the King County Office of Records and Elections. KindKey will not tell you that name is the same window as the recorder’s counter today. The closing agent records the deed. The recorder does not close a code case, and recording the deed does not, by itself, withdraw a notice.',
+        ],
+      },
+      {
+        heading: 'What a Shoreline notice is actually doing',
+        paragraphs: [
+          'Subchapter 9 of Shoreline Municipal Code chapter 20.30 is the city’s code-enforcement subchapter. Section 20.30.730 says that, for that subchapter, any person who causes or maintains a code violation, and the owner, lessor, tenant, or other person entitled to control, use, or occupy the property, is a responsible party. It also says payment of fines, applications for permits, acknowledgment of stop-work orders, and compliance with other remedies do not substitute for the corrective work. Section 20.30.740 declares a code violation to be a public nuisance and lists what that includes: city land-use and development ordinances or public-health ordinances; a public nuisance under chapters 7.48 and 9.66 RCW; a violation of the codes adopted in chapter 15.05; a violation of chapter 12.15 on use of the right-of-way; accumulation of refuse, except as chapter 13.14 provides; nuisance vegetation; discarding or dumping material onto a public right-of-way, waterway, or other public property; a violation of the surface-water utility in chapter 13.10; and a violation of the floodplain rules in chapter 13.12. The same section says no act done or maintained under the express authority of a statute or ordinance shall be deemed a public nuisance. KindKey will not decide which of those lines your letter is using.',
+          'Section 20.30.760 authorizes the director to issue a notice and order when the director has reason to believe a code violation exists or has occurred. It says a stop-work order is a notice and order. Subsection C says any person identified as a responsible party may appeal within 14 days of service, under sections 20.30.220 and 20.30.790, and that failure to appeal within 14 days of issuance renders the notice and order a final determination. The list of what the notice itself must say includes a statement that an appeal to the hearing examiner may be filed within 14 days of the date of issuance. Those phrases are not identical. KindKey will not count the days, will not file the appeal, and will not tell you whether an appeal is worth making. If the notice has a hearing, a fine, or an order you do not understand, talk with a Washington attorney. Do not skip a hearing because a buyer is looking at the house.',
+          'Section 20.30.770 states a civil penalty of $500 for violation of the terms of a notice and order. It says that initial penalty applies for the first 14-day period following the violation of the order if no appeal is filed, that the next 14-day period is 150 percent of the initial penalties, and that the period after that, and each period or portion after that, is double the initial penalties. The notice-and-order section says payment of penalties does not relieve the duty to cure, abate, or stop the violation, and that unpaid amounts can be charged as a lien against the property. KindKey will not calculate a balance and will not tell you a lien will disappear when you sign. Subsection B of the enforcement section says a person who willfully or knowingly causes, aids, or abets a code violation is guilty of a misdemeanor, punishable by a fine not to exceed $1,000, imprisonment in the county jail for a term not to exceed 90 days, or both, and that each week the violation continues is a separate offense. KindKey will not tell you that a yard notice is that offense. That question is for a Washington attorney.',
+          'Section 20.30.750 is the junk-vehicle section. It says storing junk vehicles on private property inside the city is a nuisance, with exceptions the section lists for a vehicle fully enclosed in a building or not visible, and for a licensed dismantler or dealer fenced as RCW 46.80.130 describes. Subsection B says that once a vehicle has been certified as a junk vehicle under RCW 46.55.230, the last registered owner, if that person can be identified, and the landowner are given notice that a hearing before the hearing examiner may be requested, and that if no hearing is requested within 14 days from service the city shall remove the vehicle. KindKey will not request that hearing and will not certify the vehicle. Subsection G of that section points at a hearing “as specified in SMC 20.30.760(E).” After the code was renumbered, 20.30.760(E) is the list of what a notice and order contains, and the landowner’s chance to deny responsibility is in 20.30.750(E). KindKey will not reconcile that cross-reference. Read the paper you have. Chapter 15.05 adopts the current International Property Maintenance Code and deletes a list of model sections, including model notice, penalty, and appeal sections. A new sentence in the property-maintenance amendments points imminent nuisance and summary abatement back to subchapter 9 of chapter 20.30. KindKey will not tell you a deleted model section still applies. The director decides. KindKey will not.',
+        ],
+      },
+      {
+        heading: 'Houses this sale fits, from Richmond Beach to Ridgecrest',
+        paragraphs: [
+          'A Richmond Beach house, a house in The Highlands or Innis Arden, a North City or Ridgecrest house, an Echo Lake or Ballinger house, and a Meridian Park or Parkwood house are different properties. The notice can be about any of them: an unpermitted addition, a garage converted to a room, a yard full of debris, vegetation the city calls a nuisance, a vehicle the city has certified, or a structure posted after a fire. A retail lender often will not close while that file is open. You do not need a contractor bid, a permit in hand, or a clean-out before KindKey will look. Photos of the posting and of the condition are enough to start. If the structure is not safe to enter, say so. An exterior look can begin the conversation. Do not walk a house that is not safe just to satisfy a buyer. Leave a posted notice where it is. KindKey will not take it down.',
+          'After the deed records, the house is KindKey’s to deal with. That includes repairs, permits KindKey chooses to pull, and the open case that came with the property. We handle that as the new owner. We do not clear the citation as your representative, and we do not guarantee what a hearing examiner, an inspector, or a code official will do. Until recording, deadlines on the notice are still yours. ' +
+            closing +
+            ' The offer reflects the remaining work, so it can be less than a retail price for a violation-free house. You can say no. Amounts that must be paid can reduce proceeds the same way a mortgage payoff can. The settlement statement, prepared by the closing agent, is where you see them.',
+          'If someone still lives in the house, say so. Do not make an occupant leave so the house looks empty. A sale does not, by itself, end a tenancy under chapter 59.18 RCW. KindKey will not serve a notice and will not tell you that it does. The statewide tenants page is that file. This site does not have a Shoreline tenants page. Section 20.30.770 also mentions relocation assistance the city may advance to displaced tenants under RCW 59.18.085, and a later daily penalty if a landlord does not repay it. KindKey will not tell you that sentence applies to your tenant and will not calculate it. If nobody lives there, the statewide vacant-house page is that fact. You do not have to mow the yard or haul the furniture before a walkthrough.',
+        ],
+      },
+      {
+        heading: 'Fix the list, list the house, or sell the problem house as-is',
+        paragraphs: [
+          'Curing a small yard notice can be the right choice if you want to keep the house and the work is actually small. It is a poor fit when the letter requires a new roof, removal of an unpermitted unit, or a clean-out you cannot staff, and you already live somewhere else. A listing still means showings, disclosures, and buyers who may ask for the violation to be cured before they close. Commission is negotiated in the listing agreement with that broker and is not set by KindKey. Hire a licensed broker in King County if you want that path. KindKey will not run the listing and will not tell you a listed sale is a mistake. Do not sign two conflicting contracts.',
+          'A fire often produces the code letter. Shoreline Fire Department is not the code-enforcement team. The department’s station page lists headquarters, Station 61, at 17525 Aurora Ave N, and four other Shoreline stations: Station 62 at 1851 NW 195th St, Station 63 at 1410 NE 180th St, Station 64 at 719 N 185th St, and Station 65 at 145 NE 155th St. The same page lists stations in Kenmore and Lake Forest Park. A September 8, 2025 city council memo says the department’s service area covers Shoreline, Lake Forest Park, Kenmore, and the Town of Woodway. A station address is not a finding that your parcel is in Shoreline. The department publishes a main line of (206) 533-6500. KindKey is not the fire department and does not interpret a run report. Your insurer is your relationship. You can ask for an offer while a claim is open. KindKey will not tell you whether to wait for the check. The statewide fire-damage page is that overlap. The Kent fire guide is a different fire authority, farther south.',
+          'If the code case is also sitting next to a foreclosure notice, talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not take a deed outside escrow. Asking for an offer does not postpone the trustee. The King County foreclosure guide and the statewide guide on selling before foreclosure are that notice. A King County property-tax bill is a different account from a City of Shoreline penalty. The Washington tax-delinquent guide is that bill. If the owner died, the person who can sign is a probate question. KindKey will not file the probate and will not guess which relative can sign. A decedent who lived in Shoreline lived in King County. King County Superior Court sits in Seattle and at the Maleng Regional Justice Center in Kent. City Hall on Midvale does not open an estate. Do not open it in Snohomish County because Edmonds is the next city north. Ask a Washington attorney before anyone signs. The Washington probate guide is that signature.',
+          'The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey’s office is at 640 1st St SW in Auburn. The drive from Shoreline does not add a repair requirement. KindKey does not promise a specific number of days. You do not have to fix the violations. Reach out, and KindKey will help you through the whole process from start to finish, from the letter through the walkthrough, the written offer, and closing. You can say no. A code case in Burien, Tukwila, or Renton is a different city’s municipal code. Seattle, across the city line at 145th, is not this counter. The Seattle page on this site is about selling during a divorce, not about a Shoreline notice. Call (206) 519-5463 or use the cash-offer form and say what the letter says.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I sell a Shoreline house before the code case is closed?',
+        answer:
+          'Yes. KindKey buys Shoreline houses with open violations and does not require you to finish the city’s list first. The city still controls its case until it says otherwise. Call (206) 519-5463 or use the cash-offer form. You can say no.',
+      },
+      {
+        question: 'Do I have to fix the violations before KindKey will look?',
+        answer:
+          'No. KindKey buys the problem house as-is. You do not need a contractor bid, a permit, or a clean-out first. Tell us if a walkthrough has to stay outside.',
+      },
+      {
+        question: 'Does KindKey speak to Shoreline code enforcement for me?',
+        answer:
+          'No. KindKey is the buyer. The city’s code-enforcement page says to call (206) 801-2700 or report the concern online. Bring the notice to your conversation with KindKey, and take legal questions to a Washington attorney.',
+      },
+      {
+        question: 'What if a foreclosure notice or a tax bill arrived with the city letter?',
+        answer:
+          'Talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34 that KindKey will not interpret. A city penalty and a King County tax bill are different accounts. You can still request a cash offer while you get that advice.',
+      },
+    ],
+    related: [
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'The statewide page. The city still controls its own case.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-washington',
+        label: 'Code violations in Washington',
+        description: 'When the notice is not only a Shoreline letter.',
+      },
+      {
+        href: '/areas/burien',
+        label: 'Sell a house in Burien',
+        description: 'Another King County city on the Sound. Not a Shoreline neighborhood.',
+      },
+      {
+        href: '/areas/burien/sell-house-with-code-violations',
+        label: 'Code violations in Burien',
+        description: 'Burien has its own code page. Shoreline does not.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-burien-wa',
+        label: 'Code violations in Burien, the article',
+        description: 'A different municipal code, south of Seattle.',
+      },
+      {
+        href: '/areas/tukwila',
+        label: 'Sell a house in Tukwila',
+        description: 'Farther south in King County.',
+      },
+      {
+        href: '/areas/tukwila/sell-house-with-code-violations',
+        label: 'Code violations in Tukwila',
+        description: 'Tukwila’s counter. Do not take a Shoreline letter there.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-tukwila-wa',
+        label: 'Code violations in Tukwila, the article',
+        description: 'A valley city. A different letterhead.',
+      },
+      {
+        href: '/areas/renton',
+        label: 'Sell a house in Renton',
+        description: 'A King County city page. Renton is not Shoreline.',
+      },
+      {
+        href: '/areas/renton/sell-house-with-code-violations',
+        label: 'Code violations in Renton',
+        description: 'Renton has its own code page on this site.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-renton-wa',
+        label: 'Code violations in Renton, the article',
+        description: 'The Renton code, not chapter 20.30 of the Shoreline code.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'The open case can stay open while you ask.',
+      },
+      {
+        href: '/areas/burien/sell-house-as-is',
+        label: 'Sell a house as-is in Burien',
+        description: 'The nearest as-is city page on this site. Burien is not Shoreline.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'An empty Shoreline house does not have to be cleaned out first.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'A sale does not, by itself, end a tenancy.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'Authority to sign, confirmed with an attorney.',
+      },
+      {
+        href: '/blog/selling-a-house-in-probate-washington',
+        label: 'Probate sales in Washington',
+        description: 'City Hall on Midvale does not open the estate.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'A trustee’s notice is a different deadline from a code case.',
+      },
+      {
+        href: '/blog/sell-house-before-foreclosure-washington',
+        label: 'Selling before foreclosure in Washington',
+        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+      },
+      {
+        href: '/blog/foreclosure-in-king-county-washington',
+        label: 'Foreclosure in King County',
+        description: 'A Shoreline deed of trust is a King County file.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'A King County tax bill is a different account from a city penalty.',
+      },
+      {
+        href: '/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house',
+        description: 'The insurance claim stays with your insurer.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-king-pierce-county',
+        label: 'Fire-damaged houses in King and Pierce County',
+        description: 'Shoreline Fire is not Puget Sound Fire.',
+      },
+      {
+        href: '/blog/selling-a-house-during-divorce-seattle-wa',
+        label: 'Divorce sales in Seattle',
+        description: 'The city to the south. Seattle is not this code counter.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'No repair bid required. You can say no.',
+      },
+    ],
+    ctaTitle: 'We will buy the Shoreline house as-is, violations and all',
+    ctaSubtitle:
+      'You do not have to fix the violations. Call (206) 519-5463 or use the cash-offer form. Tell KindKey what the letter says. You can say no.',
+  }),
 ];
