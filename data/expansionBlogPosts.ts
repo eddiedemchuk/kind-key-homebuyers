@@ -13736,4 +13736,488 @@ export const expansionBlogPosts: BlogPost[] = [
     ctaSubtitle:
       'You do not have to fix the violations. Call (206) 519-5463 or use the cash-offer form. Tell KindKey what the letter says. You can say no.',
   }),
+  post('selling-an-inherited-or-probate-house-issaquah-wa', {
+    breadcrumbName: 'Probate houses in Issaquah',
+    title: 'Selling an Inherited or Probate House in Issaquah, WA',
+    description:
+      'How Issaquah families sell an inherited house in a King County probate. The clerk is in Seattle or Kent, not at City Hall. Confirm who can sign. Not legal advice.',
+    h1: 'Selling an Inherited or Probate House in Issaquah, WA',
+    publishedAt: '2026-12-05',
+    intro: [
+      'You sell an inherited Issaquah house by confirming who has authority to sign, then transferring the house as it sits. You do not have to empty it, repair it, clear a code case, or finish a permit before you ask for a number. ' +
+        office +
+        ' KindKey is not a probate attorney, a tax advisor, or a real estate agent or broker. This article is not legal or tax advice.',
+      'Issaquah is an incorporated city in King County, between Lake Sammamish and the Issaquah Alps. Bellevue, Sammamish, Renton, Newcastle, Snoqualmie, and North Bend are neighboring cities, not Issaquah neighborhoods. City Hall does not open a probate. A mailing city, including a 98027 label that still says Issaquah, is not the city limit and it is not the courthouse. Bring the address on the tax bill.',
+    ],
+    callout:
+      'You can ask for a number while your attorney confirms who can sign. Do not sign a deed before that authority exists. KindKey buys the house as it sits. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'The court is in Seattle or Kent, not at City Hall',
+        paragraphs: [
+          'If the decedent lived in the City of Issaquah, the residence county is King County. King County probate is opened with the Clerk of the Superior Court. The clerk’s offices are at the King County Courthouse, 516 Third Avenue, Room E-609, Seattle, and at the Maleng Regional Justice Center, 401 Fourth Avenue North, Room 2C, Kent. The clerk’s filing page publishes customer service at (206) 296-9300, with phone hours of 9:00 a.m. to 4:30 p.m., Monday through Friday. Confirm the hours before you go. KindKey will not file the case, choose the forms, or stand in line for you. The drive down Interstate 90 does not move the file to Pierce County.',
+          'The clerk’s fee page lists a probate filing of $290 and cites RCW 36.18.020. Confirm the current fee with the clerk before anyone relies on that figure, because fees change. A house is real property. Do not assume a small-estate affidavit can take the place of a deed. This article is not a set of instructions for opening a case. Talk with a Washington attorney before you file.',
+          'RCW 11.96A.050, in the Washington Trust and Estate Dispute Resolution Act, lets a petitioner begin in a Washington county they select and lets another party ask the court to move the case. If the decedent lived in Issaquah, the residence county under that transfer rule is King County. Snohomish County Superior Court in Everett is the wrong residence county for that decedent, even when a relative lives in Bothell or the family drives north. Pierce County Superior Court, at 930 Tacoma Ave. S. in Tacoma, is also the wrong courthouse, even though KindKey’s office is in Auburn and a southern slice of Auburn records in Pierce County. Issaquah is not that slice. The City of Issaquah does not appoint a personal representative.',
+          'King County LCR 82(e)(3) divides the county into a Seattle Case Assignment Area and a Kent Case Assignment Area. The Seattle area is all of King County north of Interstate 90, including the Interstate 90 right-of-way; all of the cities of Seattle, Mercer Island, Bellevue, Issaquah, and North Bend; and all of Vashon and Maury Islands. The Kent area is everything south of Interstate 90 that the rule does not put in the Seattle area. LCR 82(e)(4) says that for a probate, the designation follows the area where the decedent principally resided, or, if the decedent did not reside in King County, the area where any part of the estate may be. KindKey will not mark the cover sheet, will not tell you which courtroom will hear a matter, and will not appear for you. Ask the clerk or a Washington attorney. A hearing at the Maleng Regional Justice Center does not make an Issaquah house a Kent house.',
+          'Issaquah Municipal Court is a different court. The city’s court page says that as of February 11, 2026, the court sits in Courtroom 2 at 5415 220th Ave. SE, Issaquah, WA 98029. It publishes (425) 837-3170 and hours of 9 a.m. to 4 p.m., Monday through Friday. The page describes a court of limited jurisdiction over misdemeanors, gross misdemeanors, and traffic, non-traffic, and parking infractions occurring in Issaquah, Duvall, North Bend, and Snoqualmie. A municipal-court case is not a probate. KindKey will not appear there. City Hall remains at 130 E Sunset Way, Issaquah, WA 98027. The city’s staff directory publishes (425) 837-3000 and hours of Monday through Friday, 9 a.m. to 4 p.m. Confirm the hours. That building does not open an estate.',
+        ],
+      },
+      {
+        heading: 'Letters, a trust, and a deed are not the same signature',
+        paragraphs: [
+          'The closing agent will ask for letters testamentary or letters of administration, and for the order that says whether the personal representative has nonintervention powers. A will may say “executor.” Washington law uses “personal representative” for the appointed person. If the powers were granted, RCW 11.68.090 gives that person authority to sell the decedent’s real property without a further court order, and without following chapter 11.56 RCW, subject to the will and the representative’s duties. The duties include good faith, honest judgment, and the interests of the beneficiaries. The will can restrict the sale. RCW 11.68.011 is the grant statute. If the powers were not granted, or a later order restricts them, a sale may have to follow the court process in chapter 11.56 RCW. KindKey will not read the letters and tell you which path you are on. Your attorney does that. This is not legal advice.',
+          'An agreement among siblings, including siblings in Bellevue, Sammamish, Seattle, Renton, or another state, is not a substitute for the signature title requires. One heir’s enthusiasm does not create letters. One heir’s objection does not, by itself, rewrite letters that are already in effect. If someone has filed a petition, ask your attorney whether the personal representative may still sign. Do not accept an offer and sign in the middle of that question because a buyer is ready. You can request a written number so the family can see it. Accepting it is a different step.',
+          'Some parents put the house in a living trust. Some recorded a transfer-on-death deed under chapter 64.80 RCW. Those paths are not a probate while the owner is alive, and a transfer-on-death deed is not letters. A Washington attorney, and then the title company, reads the document that is actually on title. KindKey will not interpret the trust. The deed, once the right person can sign, records with the King County Recorder at King Street Center, 201 S. Jackson St., Suite 204, Seattle, WA 98104. That office publishes customer service at (206) 477-6620. Its page lists in-person hours of Monday through Friday, 8:30 a.m. to 4:30 p.m., and says recording ends at 3:30 p.m. Confirm the hours. Do not record a King County deed at the Pierce County Auditor in Tacoma, or at the Snohomish County Auditor in Everett, because someone in the family lives there or because KindKey’s office is in Auburn.',
+        ],
+      },
+      {
+        heading: 'Olde Town, the Highlands, and an Issaquah mailing address',
+        paragraphs: [
+          'The city publishes neighborhood pages for Olde Town, Issaquah Highlands, Talus, and Squak Mountain. KindKey will not treat that list as the city limit or as every place inside it. Olde Town is the older downtown. The city’s downtown streetscape plan describes Front Street between Bush Street and Gilman Boulevard, and the short stretch of East and West Sunset Way, as the historic center. City Hall is on East Sunset Way. The Highlands page describes an urban village whose first residents moved in during 1998, with Blakely Hall and a fire station. The Talus page describes a master-planned community on Cougar Mountain. The Squak Mountain page describes a residential area beside Squak Mountain State Park. A house on one of those pages, and a house the pages do not name, can still be inside the city or outside it. The closing agent orders the title report.',
+          'Klahanie is not an Issaquah neighborhood. The City of Sammamish says residents of Klahanie and adjoining neighborhoods voted on April 28, 2015, to annex to Sammamish, and that the annexation became official on January 1, 2016. The same page says a mailing address that still says Issaquah can keep working, because delivery follows the street address and the ZIP code. Do not use this page for a Klahanie house. Sammamish, Bellevue, Renton, Newcastle, Snoqualmie, and North Bend are separate cities. Preston and Hobart are not City of Issaquah neighborhoods. If the tax bill or the notice names one of those places, say so. This site does not have an Issaquah city page or an Issaquah inherited-house page. It does have a Renton city page, to the southwest, and a Kent city page, farther down the Green River valley. Those counters are not 130 E Sunset Way.',
+          'You do not have to empty the rooms, mow to a listing standard, or fly home for showings before KindKey looks. Take what the family wants. Leave the rest. If a relative still lives in the house, do not force that person out so the house looks vacant. Occupancy belongs with your attorney. You also do not need a building permit before the visit. KindKey does not pull a permit. The city’s code-enforcement page says the division enforces dangerous or substandard buildings, environmental violations, zoning and land use, junk vehicles on private property, trash and debris, unpermitted construction, and other nuisances, and that the city does not enforce property-line disputes, hazardous trees on a neighbor’s lot, or tenant and landlord issues. The page publishes (425) 837-3107. Abandoned vehicles in the public right-of-way go to the Issaquah Police Department at (425) 837-3200. KindKey will not make those calls and will not match your letter to an ordinance. If the letterhead is King County rather than the City of Issaquah, the parcel may be outside the limits even when the mail says Issaquah. King County’s code-enforcement page says the county’s authority is unincorporated King County and publishes (206) 296-6680. Read the header. The statewide code-violations page is that letter. Issaquah does not have a separate code page on this site.',
+          'If someone still lives there under a rental agreement, say so. Chapter 59.18 RCW is Washington’s Residential Landlord-Tenant Act. Selling the house does not, by itself, end a tenancy. KindKey will not serve a notice and will not tell you that it does. The statewide tenants page is that file. Issaquah does not have its own tenants page on this site. If the house has been empty since the funeral, the statewide vacant-house page is the maintenance question. This page is about who can sign. Furniture and deferred repairs can stay. The statewide heavy-repair page is that condition. A creek, a steep driveway, standing water, or a slope is a disclosure fact, not a diagnosis KindKey will make. Washington’s seller disclosure law is chapter 64.06 RCW. KindKey will not tell you how to mark the form, whether an exemption applies, or what a prior owner should have disclosed. Ask a Washington real estate attorney if you are unsure. Answer with what you actually know.',
+          'If a fire is why the house is hard to show, say what burned. Eastside Fire & Rescue’s station page lists headquarters at 175 Newport Way NW, Issaquah, WA 98027, and publishes (425) 313-3200. In Issaquah it lists Station 71, Sunset Way, at 190 E Sunset Way; Station 72, Maple Street, at 1575 NW Maple Street; and Station 73, Issaquah Highlands, at 1280 NE Park Drive. The same page lists stations in Sammamish, May Valley, North Bend, Carnation, Duvall, Mercer Island, and Woodinville. The city’s 2044 comprehensive-plan fire section says fire protection is provided by Eastside Fire & Rescue, and that the partners include Issaquah, Sammamish, North Bend, Fire District 10, and Fire District 38, with contract service that the plan describes for Mercer Island, Woodinville, and the Snoqualmie Tribe. A station address is not a finding that your parcel is inside Issaquah. KindKey is not the fire department and does not interpret a run report. The insurance claim stays with your insurer. Issaquah does not have a separate fire page on this site. The King and Pierce County fire guide is that condition. The Kirkland fire guide is a different department, on the lake.',
+        ],
+      },
+      {
+        heading: 'A loan, a tax bill, and a direct sale',
+        paragraphs: [
+          'If the estate is also behind on the mortgage, there are two clocks: the court file and the lender’s notice. Asking for an offer does not postpone a trustee. Talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and does not claim an estate sale is exempt. KindKey will not take a deed outside escrow. Issaquah does not have a separate foreclosure page on this site. The King County foreclosure guide and the statewide foreclosure guide are that notice. A King County property-tax bill is a different account from a mortgage and from a city utility. KindKey will not calculate the treasurer’s number and will not give tax advice about basis or a gain. Take those questions to a tax professional. The Washington tax-delinquent guide is that bill. The Bellevue tax guide is the neighboring city, not this parcel.',
+          'The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey’s office is at 640 1st St SW in Auburn. The drive up Interstate 90 does not add a repair requirement. KindKey does not promise a specific number of days. Heirs who already live somewhere else often want a shorter window. A family that still needs to take belongings can ask for longer. ' +
+            closing +
+            ' Cash means KindKey is not waiting on a retail buyer’s mortgage. It does not mean a suitcase of money, and it does not erase a mortgage, a tax bill, or a lien. The offer reflects the house as it sits, so it can be less than a retail price for a repaired, empty house. You see the payoffs on the settlement statement before you close. You can say no. Sign only after your attorney says the signer is clear. The statewide inherited-house page is the general guide. The Renton inherited-house page is the nearest city page on this site. Renton is not an Issaquah neighborhood.',
+          'A listing can fit a house that is in good condition if the person with authority can cooperate on showings and a broker will take it. Hire a licensed broker in King County. Commission is negotiated with that broker and is not set by KindKey. KindKey will not run the listing and will not tell you a listed sale is a mistake. Do not sign two conflicting contracts. The comparison of an estate sale and an as-is house sale is the belongings question. KindKey buys the house. KindKey does not run a tag sale.',
+          'A Renton or Kent house uses the same King County clerk and is still not Issaquah. A Bellevue, Sammamish, or Kirkland house is a different city. A Seattle house is King County and a different municipal court. A Covington house is south of Interstate 90 and is not in the Seattle Case Assignment Area the way Issaquah is. A Gig Harbor or Tacoma house is a Pierce County probate, filed in Tacoma. Do not use this Issaquah page for those files. Reach out, and KindKey will help you through the whole process from start to finish, from the first description of the house through the walkthrough, the written offer, and closing. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Where is an Issaquah probate filed?',
+        answer:
+          'If the decedent lived in Issaquah, King County is the residence county. Filings go to the Clerk of the Superior Court in Seattle, at 516 Third Avenue, Room E-609, or at the Maleng Regional Justice Center in Kent, phone (206) 296-9300. City Hall on Sunset Way does not open the estate, and Issaquah Municipal Court does not either. LCR 82(e)(3) names Issaquah in the Seattle Case Assignment Area. Ask a Washington attorney before you file. KindKey will not file.',
+      },
+      {
+        question: 'Can the family sell before probate is finished?',
+        answer:
+          'Sometimes, if the personal representative can sign and any court step your attorney identifies is done. With nonintervention powers, RCW 11.68.090 allows a sale of real property without a further court order, subject to the will and the representative’s duties. Without those powers, chapter 11.56 RCW may apply. This is not legal advice. Call (206) 519-5463 or use the cash-offer form if you want a number to review. Do not sign before the authority exists.',
+      },
+      {
+        question: 'Does an Issaquah mailing address mean the house is inside the city?',
+        answer:
+          'No. The City of Sammamish says Klahanie annexed to Sammamish on January 1, 2016, and that a mailing address which still says Issaquah can keep working. Sammamish, Bellevue, Renton, Newcastle, Snoqualmie, and North Bend are separate cities. The closing agent confirms the parcel. You can still ask for a cash offer either way.',
+      },
+      {
+        question: 'Do heirs have to empty the house, and what if a foreclosure notice arrived?',
+        answer:
+          'No. Belongings can stay. An open letter does not have to be finished before KindKey looks. If a foreclosure notice is also in the file, talk with a Washington attorney before you sign. Asking for an offer does not postpone a trustee. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not take a deed outside escrow. You can say no.',
+      },
+    ],
+    related: [
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'The statewide page. Issaquah has no separate inherited-house page.',
+      },
+      {
+        href: '/blog/selling-a-house-in-probate-washington',
+        label: 'Probate sales in Washington',
+        description: 'Letters, and why City Hall does not open the estate.',
+      },
+      {
+        href: '/blog/how-to-sell-an-estate-house-in-washington',
+        label: 'How to sell an estate house in Washington',
+        description: 'The order of the work, from the petition to the deed.',
+      },
+      {
+        href: '/blog/selling-an-estate-house-in-king-county',
+        label: 'Estate houses in King County',
+        description: 'The clerk is in Seattle or at the Maleng Regional Justice Center in Kent.',
+      },
+      {
+        href: '/blog/estate-sale-vs-selling-the-house-as-is',
+        label: 'Estate sale or sell the house as-is',
+        description: 'Keepsakes first. KindKey buys the house, not the tag sale.',
+      },
+      {
+        href: '/blog/selling-an-estate-house-when-heirs-disagree',
+        label: 'When heirs disagree',
+        description: 'A family vote is not the signature title requires.',
+      },
+      {
+        href: '/blog/estate-house-repairs-mortgage-taxes-liens',
+        label: 'Repairs, a mortgage, taxes, and liens',
+        description: 'A bad roof does not create letters. A new roof does not either.',
+      },
+      {
+        href: '/areas/renton',
+        label: 'Sell a house in Renton',
+        description: 'The nearest city page on this site. Renton is not an Issaquah neighborhood.',
+      },
+      {
+        href: '/areas/renton/sell-inherited-probate-house',
+        label: 'Inherited houses in Renton',
+        description: 'The matching Renton page. Do not use it for an Issaquah parcel.',
+      },
+      {
+        href: '/blog/selling-an-inherited-or-probate-house-renton-wa',
+        label: 'Inherited houses in Renton, the article',
+        description: 'The same King County clerk, and a different city.',
+      },
+      {
+        href: '/areas/kent',
+        label: 'Sell a house in Kent',
+        description: 'Farther down the valley. The Kent courthouse is not City Hall.',
+      },
+      {
+        href: '/areas/kent/sell-inherited-probate-house',
+        label: 'Inherited houses in Kent',
+        description: 'Another King County inherited-house page. Kent is not Issaquah.',
+      },
+      {
+        href: '/areas/renton/sell-house-as-is',
+        label: 'Sell a house as-is in Renton',
+        description: 'The nearest as-is city page. Issaquah does not have one.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'Repairs are not a precondition of an offer.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'An empty Issaquah house does not have to be cleaned out first.',
+      },
+      {
+        href: '/areas/renton/sell-vacant-house',
+        label: 'Vacant houses in Renton',
+        description: 'The nearest vacant-house city page on this site.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'A sale does not, by itself, end a tenancy.',
+      },
+      {
+        href: '/sell-hoarder-house',
+        label: 'Sell a hoarder or heavy-repair house',
+        description: 'Contents and deferred repairs can stay.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'Issaquah code enforcement is not the probate court.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-washington',
+        label: 'Code violations in Washington',
+        description: 'When the notice is a city letter or a King County letter.',
+      },
+      {
+        href: '/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house',
+        description: 'The insurance claim stays with your insurer.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-king-pierce-county',
+        label: 'Fire-damaged houses in King and Pierce County',
+        description: 'Eastside Fire & Rescue is not a finding of the city limit.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-kirkland-wa',
+        label: 'Fire-damaged houses in Kirkland',
+        description: 'A different fire department, on Lake Washington.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'A trustee’s notice is a different clock from the probate.',
+      },
+      {
+        href: '/blog/sell-house-before-foreclosure-washington',
+        label: 'Selling before foreclosure in Washington',
+        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+      },
+      {
+        href: '/blog/foreclosure-in-king-county-washington',
+        label: 'Foreclosure in King County',
+        description: 'An Issaquah deed of trust is a King County file.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'A King County tax bill is a different account from the mortgage.',
+      },
+      {
+        href: '/blog/behind-on-property-taxes-bellevue-wa',
+        label: 'Property taxes in Bellevue',
+        description: 'The city to the west. Bellevue is not this probate.',
+      },
+      {
+        href: '/blog/behind-on-payments-redmond-wa',
+        label: 'Behind on payments in Redmond',
+        description: 'The city to the north. A trustee’s notice is not a probate.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'No clean-out and no repair bid required. You can say no.',
+      },
+    ],
+    ctaTitle: 'Ask for an Issaquah number once you know who can sign',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. Your attorney confirms authority. You do not have to empty the house first. You can say no.',
+  }),
+  post('behind-on-payments-redmond-wa', {
+    breadcrumbName: 'Behind on payments in Redmond',
+    title: 'Behind on Payments in Redmond, WA: Selling Before Foreclosure',
+    description:
+      'How Redmond owners who are behind on the mortgage ask for a cash offer before a trustee sale. King County recording. Talk with an attorney. Not legal advice.',
+    h1: 'Behind on Payments in Redmond, WA: Selling Before Foreclosure',
+    publishedAt: '2026-12-05',
+    intro: [
+      'You can ask KindKey to buy a Redmond house while you are behind on the mortgage, without catching the loan up and without repairing the house first. A written offer is a purchase offer. It does not stop a trustee, and it does not require you to sell. ' +
+        office +
+        ' KindKey is not a trustee, a housing counselor, a foreclosure consultant, or a real estate agent or broker. This article is not legal advice. Talk with a Washington attorney before you sign.',
+      'Redmond is an incorporated city in King County, north of Interstate 90, between Kirkland, Bellevue, Sammamish, and Woodinville. The city’s neighborhoods page says Redmond has ten neighborhoods. City Hall does not hold a trustee sale. A Redmond mailing address is not the city limit, and it is not the recording office. Bring the notice and the address on the tax bill.',
+    ],
+    callout:
+      'You do not have to catch up the payments or finish repairs before you ask. KindKey is the buyer. Asking does not postpone a trustee. Talk with a Washington attorney before you sign. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'City Hall does not hold the sale',
+        paragraphs: [
+          'The City of Redmond does not reinstate a deed of trust and does not hold a trustee sale. Redmond City Hall is at 15670 NE 85th Street, Redmond, WA 98052. The city’s facilities page publishes (425) 556-2900 and hours of Monday through Friday, 8 a.m. to 5 p.m. Confirm the hours before you go. A conversation at that counter does not stop a sale. KindKey is not that desk and will not call the city, the servicer, or the trustee for you.',
+          'A remodel question is a different counter. The city’s welcome guide publishes (425) 556-2494 for permits when you plan to remodel, build, or change the use of a property. You do not need that call before KindKey looks. A permit counter is not the trustee. A city utility bill, if the house is on a city account, is not a notice of trustee’s sale. Read the header.',
+          'A house inside the City of Redmond is a King County recording. The deed records with the King County Recorder at King Street Center, 201 S. Jackson St., Suite 204, Seattle, WA 98104. That office publishes customer service at (206) 477-6620. Its page lists in-person hours of Monday through Friday, 8:30 a.m. to 4:30 p.m., and says recording ends at 3:30 p.m. Confirm the hours. Do not record a King County deed at the Snohomish County Auditor because Woodinville or Bothell is the next city north, and do not record it at the Pierce County Auditor in Tacoma because KindKey’s office is in Auburn. Most of Auburn is King County. A southern slice of Auburn records in Pierce County. Redmond is not that slice. If the notice names a different county, follow the notice.',
+          'A case to restrain a sale under RCW 61.24.130 is filed in superior court. For a King County deed, that court is King County Superior Court. The clerk’s offices are at the King County Courthouse, 516 Third Avenue, Room E-609, Seattle, and at the Maleng Regional Justice Center, 401 Fourth Avenue North, Room 2C, Kent. The clerk’s filing page publishes customer service at (206) 296-9300. King County LCR 82(e)(3) puts all of King County north of Interstate 90, including the Interstate 90 right-of-way, in the Seattle Case Assignment Area, together with all of Seattle, Mercer Island, Bellevue, Issaquah, and North Bend, and Vashon and Maury Islands. Redmond is north of Interstate 90. For a civil case about title to real property, LCR 82(e)(4) says the designation follows the area where the property is located. KindKey will not mark the cover sheet, will not tell you which courtroom will hear a motion, and will not appear for you. Ask the clerk or a Washington attorney. City Hall on NE 85th Street is not that court.',
+        ],
+      },
+      {
+        heading: 'Read the notice before you borrow a number of days',
+        paragraphs: [
+          'Washington foreclosures on a deed of trust are mostly nonjudicial. Unless you were served with a summons, the file is chapter 61.24 RCW, the Deed of Trust Act, not a judicial foreclosure under chapter 61.12 RCW. KindKey will not tell you which caption you have. Read the paper. The King County foreclosure guide on this site walks the same statute for the county. Your notice still controls. KindKey will not count the days on it. This site does not publish a Redmond foreclosure rate, and KindKey will not invent one.',
+          'For the loans RCW 61.24.030(8) covers, a written notice of default goes out at least 30 days before a notice of sale is recorded, transmitted, or served. The form that subsection requires says that failure to cure within 30 days of the mailing, or of personal service, may lead to a notice of sale, and that the property may be sold at a date no less than 120 days in the future, or no less than 150 days in the future if the borrower received a letter under RCW 61.24.031. Many loans also get that contact letter first. RCW 61.24.040 says the trustee records the notice of sale at least 90 days before the sale, or at least 120 days before the sale if a letter under RCW 61.24.031 is required. The same section says the sale shall not take place less than 190 days from the date of default. A trustee can postpone. RCW 61.24.090 lets a borrower cure until the eleventh day before the sale date in the recorded notice, or the eleventh day before the actual sale if the trustee continues it, by paying the trustee the amount the trustee states. Do not count any of those periods from a missed payment, from a conversation at City Hall, or from this article. The printed date on your notice is the fact. A housing counselor or a Washington attorney should read it with you.',
+          'Foreclosure Fairness Act mediation is RCW 61.24.163. The program applies to borrowers referred by a housing counselor or an attorney. You do not refer yourself. For a deed of trust, a referral may be made after the notice of default and no later than 90 days before the sale date in the notice of trustee’s sale. The section also describes a shorter window when an amended notice is recorded after a stay. Some loans and some smaller servicers are outside the program. A referral is not a promise that you keep the house. KindKey does not attend mediation and does not call your servicer. The Washington State Department of Commerce publishes a free counseling line at 1-877-894-HOME (4663). Commerce’s program page also points low- and moderate-income homeowners to the statewide civil legal aid line at 1-800-606-4819. Use the number printed on your notice if it differs. Bring the sale date and the eleventh-day cure date. KindKey will not collect a reinstatement.',
+          'Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not tell you whether it applies to your sale. Do not deed the house to anyone outside escrow. Do not sign a contract in a parking lot off Redmond Way or Avondale Road because a date is close. Take the offer to a Washington attorney. Asking for a cash offer does not pause the trustee, and it does not extend a cure date.',
+        ],
+      },
+      {
+        heading: 'Ten neighborhoods, and a Redmond mailing address',
+        paragraphs: [
+          'The city’s neighborhoods page says Redmond consists of ten neighborhoods. Downtown and Overlake are the two urban centers. Bear Creek, Sammamish Valley, Southeast Redmond, and Willows / Rose Hill include business parks, industrial land, and houses. Education Hill, Grass Lawn, Idylwood, and North Redmond are described as mostly residential. Kirkland, Bellevue, Sammamish, and Woodinville are neighboring cities, not Redmond neighborhoods. Bothell sits in both King County and Snohomish County. KindKey will not draw the city limit from a subdivision name, a park, or a 98052 or 98053 ZIP code. The closing agent orders the title report.',
+          'Redmond Fire Department’s station locator is a service map, not a city-limit map. It lists Station 11, the headquarters, at 8450 161 Avenue NE, serving Downtown, Education Hill, Sammamish Valley, Willows, and Marymoor Park. It lists Station 12 at 4211 148 Avenue NE, serving Overlake, Viewpoint, Grass Lawn, and Rose Hill within the City of Redmond. Viewpoint is a name on that locator. It is not one of the ten neighborhoods on the city’s neighborhoods page. KindKey will not add it or drop it. Station 16, at 6502 185 Avenue NE, is described as located in Southeast Redmond. Station 17, at 16917 NE 116 Street, serves North Redmond. Station 13, at 8701 208 Avenue NE, is described as serving the Union Hill neighborhood within King County Fire District 34 and the northern Avondale corridor inside the city, which the locator calls Redmond’s Bear Creek neighborhood. Station 18, at 22710 NE Alder Crest Drive, is described as serving Redmond Ridge, Trilogy, and Redmond Ridge East within King County Fire District 34. The Redmond Ridge Residential Owners Association describes that community as unincorporated King County. A station address is not a finding that your parcel is inside the city. The department publishes headquarters at (425) 556-2200 and fire prevention at (425) 556-2237. Its page says the service area includes the City of Redmond and unincorporated King County inside Fire District 34. KindKey is not the fire department.',
+          'Tell KindKey what the notice says and the condition, before anyone schedules a visit. Photos can start the file. If the house is not safe to enter, say so. An exterior look is enough to begin. Do not walk a house that is not safe just to satisfy a buyer. You do not have to catch up a payment, clear a yard, or replace a roof before KindKey looks. A house that has already been left empty is hard to watch. Break-ins and a city or county letter can continue while the payment default continues. Selling the house as it sits can move the property. It does not, by itself, stop the foreclosure.',
+          'If someone still lives there, say so. Do not force an occupant out so the house looks empty for a buyer. A sale does not, by itself, end a tenancy under chapter 59.18 RCW. KindKey will not serve a notice and will not tell you that it does. The statewide tenants page is that question. Redmond does not have its own tenants page on this site. The city’s code-enforcement page publishes (425) 556-2474 and says the city does not intervene in property-line disputes, hazardous trees on a neighbor’s lot, or tenant and landlord issues. It also says the city does not oversee ordinary maintenance such as mold, pests, odors, or a broken appliance, and that those are civil matters unless the condition meets the page’s description of substandard or dangerous housing. KindKey will not decide that question and will not clear a code case as your representative. Inside the city, the letterhead should be the City of Redmond. Outside the limits, it can be King County. King County’s code-enforcement page says the county’s authority is unincorporated King County, under King County Code Title 23, and publishes (206) 296-6680. The statewide code-violations page is that letter. If the house is already empty, the statewide vacant-house page is that fact.',
+          'If a fire is why the payments stopped or why the house is hard to show, say what burned. The insurance claim stays with your insurer. Redmond does not have a separate fire page on this site. The King and Pierce County fire guide is that condition. The Kirkland fire guide is the city next door, and a different department. If the owner has died, who can sign is a separate question from the mortgage. A person who lived in Redmond lived in King County. Probate is commonly filed with the King County Superior Court clerk in Seattle or at the Maleng Regional Justice Center in Kent, not at Redmond City Hall, and not with the Snohomish County clerk. KindKey will not file the probate and will not guess which relative can sign. You can ask for an offer while an attorney answers that. Do not sign a deed before the authority exists. The King County estate guide is that file. The Issaquah probate guide on this site is the city to the southeast. Redmond does not have a separate probate page.',
+        ],
+      },
+      {
+        heading: 'A counselor, a listing, or a direct sale are different paths',
+        paragraphs: [
+          'If you want to keep the house, the counselor and your attorney are the first calls, not a buyer. Reinstatement, a repayment plan, and mediation are their conversation. KindKey will not tell you to skip them. If the house is updated and your attorney says the calendar still allows showings and a financed buyer, a listing can fit. Hire a licensed broker in King County for that path. Commission is negotiated with that broker and is not set by KindKey. KindKey will not run the listing and will not tell you a listed sale is a mistake. Do not sign two conflicting contracts.',
+          'The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey’s office is at 640 1st St SW in Auburn. The drive from Auburn does not add a repair, and it does not add days to the trustee’s clock. KindKey does not promise a specific number of days. Owners who already live somewhere else often want a shorter window. Owners who still need a relative with a key, or time for an attorney to read the notice, can ask for longer. ' +
+            closing +
+            ' Cash means KindKey is not waiting on a retail buyer’s mortgage. It does not mean a suitcase of money, and it does not erase the loan, a tax bill, a utility balance, or a judgment. If the payoff and the other amounts title requires are higher than the price, the lender has to agree before a sale can close. You see those numbers on the settlement statement before you close. The offer reflects the house as it sits, so it can be less than a retail price for a house that is current and repaired. You can say no. Redmond does not have a separate foreclosure page or an as-is page on this site. The statewide foreclosure page and the statewide as-is page are those guides. The Kent foreclosure page is the nearest foreclosure city page on this site. Kent is not a Redmond neighborhood. The Renton city page is another King County page. Renton does not have a foreclosure page on this site.',
+          'A King County property-tax bill is a different account from the mortgage and from a city bill. KindKey will not calculate the treasurer’s number. The Washington tax-delinquent guide is that sale. The Bellevue tax guide is the city on Redmond’s south line, and a different account from your notice. Kirkland, Sammamish, and Woodinville are other neighbors. Covington, Kent, Auburn, and Issaquah are farther south in King County. Tacoma and Gig Harbor are Pierce County files. If the notice names a different county, follow the notice. Washington’s seller disclosure law is chapter 64.06 RCW. KindKey will not tell you how to mark the form. Answer with what you actually know. Reach out, and KindKey will help you through the whole process from start to finish, from the notice through the walkthrough, the written offer, and closing. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I sell my Redmond house if I am behind on payments?',
+        answer:
+          'You can ask for a cash offer without catching the loan up or repairing the house. Whether a sale can still close depends on the notice, the payoff, and the date. Talk with a Washington attorney. Call (206) 519-5463 or use the cash-offer form. You can say no.',
+      },
+      {
+        question: 'Does asking KindKey for an offer stop the trustee sale in Redmond?',
+        answer:
+          'No. A finished sale might pay what title requires if the price and the date work. The request itself does not postpone the trustee, and it does not extend a cure date. KindKey will not call your servicer. This article is not legal advice.',
+      },
+      {
+        question:
+          'Is a Redmond foreclosure filed in Snohomish County because Woodinville is next door?',
+        answer:
+          'No. A house inside the City of Redmond is a King County recording. The notice of sale is recorded where the deed of trust is of record. The King County Recorder is at King Street Center in Seattle. Redmond is north of Interstate 90, in the Seattle Case Assignment Area under LCR 82(e)(3). If the notice names a different county, follow the notice.',
+      },
+      {
+        question: 'What if I also have tenants, a code letter, or a relative who died?',
+        answer:
+          'Say so. KindKey buys the house as it sits and will not make an occupant leave. A city or county letter is not a trustee notice. Who can sign after a death is a question for a Washington attorney. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute. You can still request a cash offer while you get that advice.',
+      },
+    ],
+    related: [
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'The statewide guide. Redmond has no separate foreclosure page.',
+      },
+      {
+        href: '/blog/sell-house-before-foreclosure-washington',
+        label: 'Selling before foreclosure in Washington',
+        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+      },
+      {
+        href: '/blog/foreclosure-in-king-county-washington',
+        label: 'Foreclosure in King County',
+        description: 'Redmond, Kirkland, Bellevue, and the rest of the county. Read your notice.',
+      },
+      {
+        href: '/blog/behind-on-mortgage-payments-washington',
+        label: 'Behind on mortgage payments in Washington',
+        description: 'When the cause is a job, a divorce, or medical bills.',
+      },
+      {
+        href: '/blog/notice-of-default-washington',
+        label: 'Notice of default in Washington',
+        description: 'The paper that often comes before a sale notice.',
+      },
+      {
+        href: '/blog/notice-of-trustee-sale-washington',
+        label: 'Notice of trustee sale in Washington',
+        description: 'The sale date and the cure window. Read your notice.',
+      },
+      {
+        href: '/blog/washington-foreclosure-mediation-vs-selling',
+        label: 'Mediation or a sale',
+        description: 'A counselor or an attorney refers you. KindKey does not attend.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description:
+          'Repairs are not a precondition of an offer. Redmond has no separate as-is page.',
+      },
+      {
+        href: '/areas/renton',
+        label: 'Sell a house in Renton',
+        description: 'A King County city page south of Bellevue. Renton is not Redmond.',
+      },
+      {
+        href: '/areas/renton/sell-house-as-is',
+        label: 'Sell a house as-is in Renton',
+        description: 'A nearby as-is city page. Do not use it for a Redmond parcel.',
+      },
+      {
+        href: '/areas/kent',
+        label: 'Sell a house in Kent',
+        description: 'Farther south in King County. The Kent courthouse is not City Hall.',
+      },
+      {
+        href: '/areas/kent/sell-house-before-foreclosure',
+        label: 'Sell before foreclosure in Kent',
+        description: 'The nearest foreclosure city page on this site. Kent is not Redmond.',
+      },
+      {
+        href: '/blog/behind-on-payments-kent-wa',
+        label: 'Behind on payments in Kent',
+        description: 'The same county, and a different city’s notice.',
+      },
+      {
+        href: '/blog/behind-on-payments-covington-wa',
+        label: 'Behind on payments in Covington',
+        description: 'South of Interstate 90. A different case-assignment area from Redmond.',
+      },
+      {
+        href: '/areas/auburn',
+        label: 'Sell a house in Auburn',
+        description: 'KindKey’s office city. Most of Auburn is King County.',
+      },
+      {
+        href: '/areas/auburn/sell-house-before-foreclosure',
+        label: 'Sell before foreclosure in Auburn',
+        description: 'The guide for KindKey’s home city, not for Redmond.',
+      },
+      {
+        href: '/blog/avoiding-foreclosure-in-auburn-wa',
+        label: 'Avoiding foreclosure in Auburn',
+        description: 'A southern slice of Auburn can record in Pierce County. Redmond does not.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'When the house is already empty and hard to watch.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'A sale does not end a tenancy by itself.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'Who can sign is a separate question from the mortgage.',
+      },
+      {
+        href: '/blog/selling-an-estate-house-in-king-county',
+        label: 'Estate houses in King County',
+        description: 'The clerk is in Seattle or at the Maleng Regional Justice Center in Kent.',
+      },
+      {
+        href: '/blog/selling-an-inherited-or-probate-house-issaquah-wa',
+        label: 'Inherited houses in Issaquah',
+        description: 'The city to the southeast. City Hall there does not open the estate either.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'A city or county letter is not a trustee notice.',
+      },
+      {
+        href: '/sell-hoarder-house',
+        label: 'Sell a hoarder or heavy-repair house',
+        description: 'Contents and deferred repairs can stay.',
+      },
+      {
+        href: '/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house',
+        description: 'Redmond has no separate fire page. The claim stays with your insurer.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-king-pierce-county',
+        label: 'Fire-damaged houses in King and Pierce County',
+        description: 'When a fire is why the house is hard to show.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-kirkland-wa',
+        label: 'Fire-damaged houses in Kirkland',
+        description: 'The neighboring city. Kirkland Fire is not Redmond Fire.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'A King County tax bill is a different account from the mortgage.',
+      },
+      {
+        href: '/blog/behind-on-property-taxes-bellevue-wa',
+        label: 'Property taxes in Bellevue',
+        description: 'The city on Redmond’s south line. A tax bill is not a trustee notice.',
+      },
+      {
+        href: '/blog/foreclosure-in-pierce-county-washington',
+        label: 'Foreclosure in Pierce County',
+        description: 'Use this if the notice is Tacoma or Gig Harbor, not Redmond.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Say what the notice says. You do not have to catch up first.',
+      },
+    ],
+    ctaTitle: 'Ask for a Redmond offer while you are behind, and review it with an attorney',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to catch up the payments before you ask. Asking does not stop a trustee. Talk with a Washington attorney before you sign. You can say no.',
+  }),
 ];
