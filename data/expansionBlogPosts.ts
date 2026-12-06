@@ -14220,4 +14220,481 @@ export const expansionBlogPosts: BlogPost[] = [
     ctaSubtitle:
       'Call (206) 519-5463 or use the cash-offer form. You do not have to catch up the payments before you ask. Asking does not stop a trustee. Talk with a Washington attorney before you sign. You can say no.',
   }),
+  post('behind-on-payments-mercer-island-wa', {
+    breadcrumbName: 'Behind on payments on Mercer Island',
+    title: 'Behind on Payments on Mercer Island, WA: Selling Before Foreclosure',
+    description:
+      'How Mercer Island owners who are behind on the mortgage ask for a cash offer before a trustee sale. King County recording. Talk with an attorney. Not legal advice.',
+    h1: 'Behind on Payments on Mercer Island, WA: Selling Before Foreclosure',
+    publishedAt: '2026-12-06',
+    intro: [
+      'You can ask KindKey to buy a Mercer Island house while you are behind on the mortgage, without catching the loan up and without repairing the house first. A written offer is a purchase offer. It does not stop a trustee, and it does not require you to sell. ' +
+        office +
+        ' KindKey is not a trustee, a housing counselor, a foreclosure consultant, or a real estate agent or broker. This article is not legal advice. Talk with a Washington attorney before you sign.',
+      'Mercer Island is an incorporated city in King County, in Lake Washington between Seattle and Bellevue. City Hall does not hold a trustee sale. Interstate 90 crosses the island, and that crossing does not move the deed to another county. A mailing address is not the city limit. Bring the notice and the address on the tax bill.',
+    ],
+    callout:
+      'You do not have to catch up the payments or finish repairs before you ask. KindKey is the buyer. Asking does not postpone a trustee. Talk with a Washington attorney before you sign. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'City Hall does not hold the sale',
+        paragraphs: [
+          'The City of Mercer Island does not reinstate a deed of trust and does not hold a trustee sale. City Hall is at 9611 SE 36th Street, Mercer Island, WA 98040. Customer service publishes (206) 275-7600 and hours of Monday through Friday, 8:30 a.m. to 5:00 p.m., except holidays. The city’s contact page also publishes an after-hours, non-emergency dispatch number at (425) 577-5656. Emergencies are 911. Confirm the hours before you go. A conversation at that counter does not stop a sale. KindKey is not that desk and will not call the city, the servicer, or the trustee for you.',
+          'A permit question is a different counter in the same building. Community Planning and Development is at 9611 SE 36th Street and publishes (206) 275-7605 and epermit.tech@mercerisland.gov. Its page says the department reviews construction and development permits. You do not need that call before KindKey looks. A permit counter is not the trustee. A city utility bill is not a notice of trustee’s sale. Read the header.',
+          'A house inside the City of Mercer Island is a King County recording. The deed records with the King County Recorder at King Street Center, 201 S. Jackson St., Suite 204, Seattle, WA 98104. That office publishes customer service at (206) 477-6620. Its page lists in-person hours of Monday through Friday, 8:30 a.m. to 4:30 p.m., and says recording ends at 3:30 p.m. Confirm the hours. Do not record a King County deed at the Pierce County Auditor in Tacoma because KindKey’s office is in Auburn. Most of Auburn is King County. A southern slice of Auburn records in Pierce County. Mercer Island is not that slice. If the notice names a different county, follow the notice.',
+          'The auction is held at the time and place the notice prints. KindKey will not tell you that place is City Hall on SE 36th Street. A case to restrain a sale under RCW 61.24.130 is filed in superior court. For a King County deed, that court is King County Superior Court. The clerk’s offices are at the King County Courthouse, 516 Third Avenue, Room E-609, Seattle, and at the Maleng Regional Justice Center, 401 Fourth Avenue North, Room 2C, Kent. The clerk’s filing page publishes customer service at (206) 296-9300. King County LCR 82(e)(3) puts all of the City of Mercer Island in the Seattle Case Assignment Area, together with all of King County north of Interstate 90, including the Interstate 90 right-of-way, and the cities of Seattle, Bellevue, Issaquah, and North Bend. For a civil case about title to real property, LCR 82(e)(4) says the designation follows the area where the property is located. KindKey will not mark the cover sheet and will not appear for you. Ask the clerk or a Washington attorney.',
+          'Mercer Island Municipal Court is a different court, and it is not on the island. The city’s court page says the court sits at Newcastle City Hall, 12835 Newcastle Way, Suite 301, Newcastle, WA 98056, phone (206) 275-7604, email court@mercerisland.gov, with hours of 9:00 a.m. to 4:00 p.m., Monday through Thursday, and closed Friday. That court hears municipal matters. It does not open a case to restrain a trustee sale, and a hearing in Newcastle does not make a Mercer Island house a Newcastle house. KindKey will not appear there.',
+        ],
+      },
+      {
+        heading: 'Read the notice before you borrow a number of days',
+        paragraphs: [
+          'Washington foreclosures on a deed of trust are mostly nonjudicial. Unless you were served with a summons, the file is chapter 61.24 RCW, the Deed of Trust Act, not a judicial foreclosure under chapter 61.12 RCW. KindKey will not tell you which caption you have. Read the paper. The King County foreclosure guide on this site walks the same statute for the county. Your notice still controls. KindKey will not count the days on it. This site does not publish a Mercer Island foreclosure rate, and KindKey will not invent one.',
+          'For the loans RCW 61.24.030(8) covers, a written notice of default goes out at least 30 days before a notice of sale is recorded, transmitted, or served. The form that subsection requires says that failure to cure within 30 days of the mailing, or of personal service, may lead to a notice of sale, and that the property may be sold at a date no less than 120 days in the future, or no less than 150 days in the future if the borrower received a letter under RCW 61.24.031. Many loans also get that contact letter first. RCW 61.24.040 says the trustee records the notice of sale at least 90 days before the sale, or at least 120 days before the sale if a letter under RCW 61.24.031 is required. The same section says the sale shall not take place less than 190 days from the date of default. A trustee can postpone. RCW 61.24.090 lets a borrower cure until the eleventh day before the sale date in the recorded notice, or the eleventh day before the actual sale if the trustee continues it, by paying the trustee the amount the trustee states. Do not count any of those periods from a missed payment, from a conversation at City Hall, or from this article. The printed date on your notice is the fact. A housing counselor or a Washington attorney should read it with you.',
+          'Foreclosure Fairness Act mediation is RCW 61.24.163. The program applies to borrowers referred by a housing counselor or an attorney. You do not refer yourself. For a deed of trust, a referral may be made after the notice of default and no later than 90 days before the sale date in the notice of trustee’s sale. The section also describes a shorter window when an amended notice is recorded after a stay. Some loans and some smaller servicers are outside the program. A referral is not a promise that you keep the house. KindKey does not attend mediation and does not call your servicer. The Washington State Department of Commerce publishes a free counseling line at 1-877-894-HOME (4663). Commerce’s program page also points low- and moderate-income homeowners to the statewide civil legal aid line at 1-800-606-4819. Use the number printed on your notice if it differs. Bring the sale date and the eleventh-day cure date. KindKey will not collect a reinstatement.',
+          'Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not tell you whether it applies to your sale. Do not deed the house to anyone outside escrow. Do not sign a contract in a parking lot off Interstate 90 or SE 36th Street because a date is close. Take the offer to a Washington attorney. Asking for a cash offer does not pause the trustee, and it does not extend a cure date.',
+        ],
+      },
+      {
+        heading: 'North end, south end, and a Mercer Island address',
+        paragraphs: [
+          'Eastside Fire & Rescue’s station list names Station 91 as North Mercer Island, at 3030 78th Ave SE, Mercer Island, WA 98040, and Station 92 as South Mercer Island, at 8473 SE 68th St, Mercer Island, WA 98040. Headquarters is at 175 Newport Way NW, Issaquah, WA 98027, phone (425) 313-3200. The department’s stations page also lists Sammamish, Issaquah, and other Eastside cities. A station address is not a finding that your parcel is inside Mercer Island, and it is not a finding that the house is in Bellevue or Seattle. KindKey is not the fire department. Seattle is west, across the channel. Bellevue is east. Newcastle is on the mainland, south of the island, and it is where the municipal court sits. Renton is farther south and has a city page on this site. Mercer Island does not. KindKey will not draw the shoreline from a subdivision name or from a 98040 label. The closing agent orders the title report.',
+          'Tell KindKey what the notice says and the condition, before anyone schedules a visit. Photos can start the file. If the house is not safe to enter, say so. An exterior look is enough to begin. Do not walk a house that is not safe just to satisfy a buyer. You do not have to catch up a payment, clear a yard, or replace a roof before KindKey looks. A house that has already been left empty is hard to watch. Break-ins and a city letter can continue while the payment default continues. Selling the house as it sits can move the property. It does not, by itself, stop the foreclosure.',
+          'If someone still lives there, say so. Do not force an occupant out so the house looks empty for a buyer. A sale does not, by itself, end a tenancy under chapter 59.18 RCW. KindKey will not serve a notice and will not tell you that it does. Mercer Island does not have its own tenants page on this site. The statewide tenants page is that question. If the house is already empty, the statewide vacant-house page is that fact.',
+          'The city’s code-compliance page says the officer enforces city building, development, utility, and nuisance codes, and publishes (206) 275-7605 at the same 9611 SE 36th Street address, with epermit.tech@mercerisland.gov. Community Planning and Development’s page says the code-compliance team responds to questions and complaints about zoning, building, and nuisance violations. KindKey will not decide which sentence fits your letter and will not clear a code case as your representative. If the letterhead is King County rather than the City of Mercer Island, the parcel may be off the island. King County’s code-enforcement page says the county’s authority is unincorporated King County and publishes (206) 296-6680. Read the header. The statewide code-violations page is that letter. Mercer Island does not have a separate code page on this site.',
+          'If a fire is why the payments stopped or why the house is hard to show, say what burned. KindKey does not interpret a run report. The insurance claim stays with your insurer. Mercer Island does not have a separate fire page on this site. The King and Pierce County fire guide is that condition. The Kirkland fire guide is a different department, on the lake. If the owner has died, who can sign is a separate question from the mortgage. A person who lived on Mercer Island lived in King County. Probate is commonly filed with the King County Superior Court clerk in Seattle or at the Maleng Regional Justice Center in Kent, not at the municipal court in Newcastle. KindKey will not file the probate and will not guess which relative can sign. You can ask for an offer while an attorney answers that. Do not sign a deed before the authority exists. The King County estate guide is that file. The Issaquah probate guide is the city the fire department’s headquarters sits in. Mercer Island does not have a separate probate page.',
+        ],
+      },
+      {
+        heading: 'A counselor, a listing, or a direct sale are different paths',
+        paragraphs: [
+          'If you want to keep the house, the counselor and your attorney are the first calls, not a buyer. Reinstatement, a repayment plan, and mediation are their conversation. KindKey will not tell you to skip them. If the house is updated and your attorney says the calendar still allows showings and a financed buyer, a listing can fit. Hire a licensed broker in King County for that path. Commission is negotiated with that broker and is not set by KindKey. KindKey will not run the listing and will not tell you a listed sale is a mistake. Do not sign two conflicting contracts.',
+          'The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey’s office is at 640 1st St SW in Auburn. The drive from Auburn does not add a repair, and it does not add days to the trustee’s clock. KindKey does not promise a specific number of days. Owners who already live somewhere else often want a shorter window. Owners who still need a relative with a key, or time for an attorney to read the notice, can ask for longer. ' +
+            closing +
+            ' Cash means KindKey is not waiting on a retail buyer’s mortgage. It does not mean a suitcase of money, and it does not erase the loan, a tax bill, a utility balance, or a judgment. If the payoff and the other amounts title requires are higher than the price, the lender has to agree before a sale can close. You see those numbers on the settlement statement before you close. The offer reflects the house as it sits, so it can be less than a retail price for a house that is current and repaired. You can say no. Mercer Island does not have a city page, a foreclosure page, or an as-is page on this site. The statewide foreclosure page and the statewide as-is page are those guides. The Kent foreclosure page is a King County foreclosure city page. Kent is not on the island. The Renton city page is another King County page. Renton does not have a foreclosure page on this site.',
+          'A King County property-tax bill is a different account from the mortgage and from a city bill. KindKey will not calculate the treasurer’s number. The Washington tax-delinquent guide is that sale. The Bellevue tax guide is the city on the east side of the channel, and a different account from your notice. A divorce in the same house is a different signature question. The Sammamish divorce guide is the plateau city to the east, not this island. Seattle is the city to the west and uses the same superior court. If the notice names Pierce County, use the Pierce County foreclosure guide. Washington’s seller disclosure law is chapter 64.06 RCW. KindKey will not tell you how to mark the form. Answer with what you actually know. Reach out, and KindKey will help you through the whole process from start to finish, from the notice through the walkthrough, the written offer, and closing. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I sell my Mercer Island house if I am behind on payments?',
+        answer:
+          'You can ask for a cash offer without catching the loan up or repairing the house. Whether a sale can still close depends on the notice, the payoff, and the date. Talk with a Washington attorney. Call (206) 519-5463 or use the cash-offer form. You can say no.',
+      },
+      {
+        question: 'Does asking KindKey for an offer stop the trustee sale on Mercer Island?',
+        answer:
+          'No. A finished sale might pay what title requires if the price and the date work. The request itself does not postpone the trustee, and it does not extend a cure date. KindKey will not call your servicer. This article is not legal advice.',
+      },
+      {
+        question: 'Is a Mercer Island foreclosure filed at the court in Newcastle?',
+        answer:
+          'No. Mercer Island Municipal Court sits at Newcastle City Hall, 12835 Newcastle Way, Suite 301, and that court is for municipal matters. A house on Mercer Island is a King County recording. The notice of sale is recorded with the King County Recorder in Seattle. A case about the sale under RCW 61.24.130 is a superior-court matter. LCR 82(e)(3) names the City of Mercer Island in the Seattle Case Assignment Area. If the notice names a different county, follow the notice.',
+      },
+      {
+        question: 'What if I also have tenants, a code letter, or a relative who died?',
+        answer:
+          'Say so. KindKey buys the house as it sits and will not make an occupant leave. A city or county letter is not a trustee notice. Who can sign after a death is a question for a Washington attorney. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute. You can still request a cash offer while you get that advice.',
+      },
+    ],
+    related: [
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'The statewide guide. Mercer Island has no separate foreclosure page.',
+      },
+      {
+        href: '/blog/sell-house-before-foreclosure-washington',
+        label: 'Selling before foreclosure in Washington',
+        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+      },
+      {
+        href: '/blog/foreclosure-in-king-county-washington',
+        label: 'Foreclosure in King County',
+        description: 'Mercer Island, Bellevue, and the rest of the county. Read your notice.',
+      },
+      {
+        href: '/blog/behind-on-mortgage-payments-washington',
+        label: 'Behind on mortgage payments in Washington',
+        description: 'When the cause is a job, a divorce, or medical bills.',
+      },
+      {
+        href: '/blog/notice-of-default-washington',
+        label: 'Notice of default in Washington',
+        description: 'The paper that often comes before a sale notice.',
+      },
+      {
+        href: '/blog/notice-of-trustee-sale-washington',
+        label: 'Notice of trustee sale in Washington',
+        description: 'The sale date and the cure window. Read your notice.',
+      },
+      {
+        href: '/blog/washington-foreclosure-mediation-vs-selling',
+        label: 'Mediation or a sale',
+        description: 'A counselor or an attorney refers you. KindKey does not attend.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description:
+          'Repairs are not a precondition of an offer. Mercer Island has no separate as-is page.',
+      },
+      {
+        href: '/areas/renton',
+        label: 'Sell a house in Renton',
+        description: 'A King County city page south of Bellevue. Renton is not Mercer Island.',
+      },
+      {
+        href: '/areas/renton/sell-house-as-is',
+        label: 'Sell a house as-is in Renton',
+        description: 'A nearby as-is city page. Do not use it for a Mercer Island parcel.',
+      },
+      {
+        href: '/areas/kent',
+        label: 'Sell a house in Kent',
+        description: 'Farther south in King County. The Kent courthouse is not City Hall.',
+      },
+      {
+        href: '/areas/kent/sell-house-before-foreclosure',
+        label: 'Sell before foreclosure in Kent',
+        description: 'A King County foreclosure city page. Kent is not Mercer Island.',
+      },
+      {
+        href: '/blog/behind-on-payments-redmond-wa',
+        label: 'Behind on payments in Redmond',
+        description: 'Another King County notice, north of Bellevue. Redmond is not the island.',
+      },
+      {
+        href: '/blog/behind-on-property-taxes-bellevue-wa',
+        label: 'Property taxes in Bellevue',
+        description: 'The city to the east. A tax bill is not a trustee notice.',
+      },
+      {
+        href: '/blog/selling-a-house-during-divorce-sammamish-wa',
+        label: 'Divorce sales in Sammamish',
+        description: 'A different signature question, on the plateau east of the lake.',
+      },
+      {
+        href: '/blog/selling-an-inherited-or-probate-house-issaquah-wa',
+        label: 'Inherited houses in Issaquah',
+        description: 'Who can sign is separate from the mortgage. Issaquah is not the island.',
+      },
+      {
+        href: '/areas/auburn',
+        label: 'Sell a house in Auburn',
+        description: 'KindKey’s office city. Most of Auburn is King County.',
+      },
+      {
+        href: '/areas/auburn/sell-house-before-foreclosure',
+        label: 'Sell before foreclosure in Auburn',
+        description: 'The guide for KindKey’s home city, not for Mercer Island.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'When the house is already empty and hard to watch.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'A sale does not end a tenancy by itself.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'A city or county letter is not a trustee notice.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'Who can sign is a separate question from the mortgage.',
+      },
+      {
+        href: '/blog/selling-an-estate-house-in-king-county',
+        label: 'Estate houses in King County',
+        description: 'The clerk is in Seattle or at the Maleng Regional Justice Center in Kent.',
+      },
+      {
+        href: '/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house',
+        description: 'Mercer Island has no separate fire page. The claim stays with your insurer.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-king-pierce-county',
+        label: 'Fire-damaged houses in King and Pierce County',
+        description: 'When a fire is why the house is hard to show.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-kirkland-wa',
+        label: 'Fire-damaged houses in Kirkland',
+        description: 'A different department, farther north on the lake.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'A King County tax bill is a different account from the mortgage.',
+      },
+      {
+        href: '/blog/foreclosure-in-pierce-county-washington',
+        label: 'Foreclosure in Pierce County',
+        description: 'Use this if the notice is Tacoma or Gig Harbor, not Mercer Island.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Say what the notice says. You do not have to catch up first.',
+      },
+    ],
+    ctaTitle: 'Ask for a Mercer Island offer while you are behind, and review it with an attorney',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to catch up the payments before you ask. Asking does not stop a trustee. Talk with a Washington attorney before you sign. You can say no.',
+  }),
+  post('selling-a-house-during-divorce-sammamish-wa', {
+    breadcrumbName: 'Divorce sales in Sammamish',
+    title: 'Selling a House During a Divorce in Sammamish, WA',
+    description:
+      'How Sammamish spouses sell a house during a divorce once an attorney confirms who can sign. King County Superior Court, not City Hall. Not legal advice.',
+    h1: 'Selling a House During a Divorce in Sammamish, WA',
+    publishedAt: '2026-12-06',
+    intro: [
+      'You can sell a house in Sammamish during a divorce without listing it, repairing it, or hosting showings, once the people with authority to sign are ready to sign. ' +
+        office +
+        ' KindKey is not a divorce attorney, a mediator, a real estate agent, or a broker. This article is not legal advice. Talk with a Washington family-law attorney before you sign a deed.',
+      'Sammamish is an incorporated city in King County, on the plateau east of Lake Sammamish. The city incorporated in 1999. Redmond is to the north. Issaquah is to the south. Bellevue is across the lake. City Hall does not file a dissolution. A mailing city, including a label that still says Issaquah, is not the city limit and it is not the courthouse. Bring the address on the tax bill.',
+    ],
+    callout:
+      'You do not have to list the Sammamish house. KindKey can buy it off market and as-is. There is no yard sign, no open house, and no repair list to finish first. Your attorneys confirm who can sign. You can say no.',
+    sections: [
+      {
+        heading: 'City Hall on 228th does not file the divorce',
+        paragraphs: [
+          'Sammamish City Hall is at 801 228th Ave SE, Sammamish, WA 98075. The city’s city hall page publishes (425) 295-0500 and hours of Monday through Friday, 8:30 a.m. to 5:00 p.m., and says the permit center closes at 4:00 p.m. The permit center’s published line is (425) 295-0531. Confirm the hours before you go. That building is the municipal government. A dissolution is not a permit, a passport appointment, or a city-council matter. Walking into City Hall does not open a divorce. KindKey will not file the petition and will not stand in that lobby for you.',
+          'A dissolution, a legal separation, or a case about the validity of a marriage is a superior-court case. RCW 26.09.010 says that kind of case may be filed in the superior court of the county where the petitioner resides. A person who lives in the City of Sammamish lives in King County. King County filings go to the Clerk of the Superior Court at the King County Courthouse, 516 Third Avenue, Room E-609, Seattle, or at the Maleng Regional Justice Center, 401 Fourth Avenue North, Room 2C, Kent. The clerk’s filing page publishes customer service at (206) 296-9300. KindKey will not choose between those rooms, serve the other spouse, or mark a cover sheet. A spouse who has already moved to Issaquah, Redmond, Bellevue, or another state does not move the house. The deed still records where the parcel sits.',
+          'King County LCR 82(e)(3) divides the county into a Seattle Case Assignment Area and a Kent Case Assignment Area. The Seattle area is all of King County north of Interstate 90, including the Interstate 90 right-of-way; all of the cities of Seattle, Mercer Island, Bellevue, Issaquah, and North Bend; and all of Vashon and Maury Islands. The Kent area is everything south of Interstate 90 that the rule does not put in the Seattle area. Sammamish is not one of the cities that sentence names. City Hall’s own driving directions start at Interstate 90 and go north, up to 228th Avenue SE. For family-law cases other than adoption and paternity, LCR 82(e)(4) says the designation follows the area where either the petitioner or the respondent resides. If neither person lives in King County, the rule points to the Seattle area. If one spouse lives in Sammamish and the other lives south of Interstate 90, outside the cities the rule names with Seattle, KindKey will not pick the box. Ask your attorney or the clerk.',
+          'A Sammamish municipal case is a different court. King County District Court’s locations page lists the Issaquah courthouse at 5415 220th Ave. S.E., Issaquah, WA 98029, phone (206) 205-9200, and says that location provides municipal court services for Carnation and Sammamish. The district court’s contact page lists operating hours of 8:30 a.m. to 4:30 p.m., Monday through Friday. Confirm the hours. That is not King County Superior Court, and it is not where a dissolution is filed. Issaquah Municipal Court also uses a courtroom in that building for other cities. Read the caption. KindKey will not tell you which courtroom is yours, and KindKey will not appear there.',
+        ],
+      },
+      {
+        heading: 'One name on the deed is not permission to sell alone',
+        paragraphs: [
+          'Washington is a community-property state. A house the marriage acquired is generally community real property even when only one spouse is named on the deed. A house owned before the marriage, or received by gift or inheritance, can be separate property, and shared payments can blur that line. Your attorney reads the deed. KindKey will not.',
+          'RCW 26.16.030 says neither spouse shall sell, convey, or encumber community real property unless the other spouse joins in the deed or other instrument, and both acknowledge it. A text message, a verbal yes in a kitchen off 228th, or one signature on a purchase agreement is not that joinder. Title will ask for the missing signature or for a court order. KindKey cannot waive a signature the title company requires. RCW 26.16.050 is a different path: one spouse may deed a community interest directly to the other, and the grantor signs without the grantee joining. That transfer is between the two of you. It is not a sale to KindKey.',
+          'RCW 26.09.080 tells the court to divide property and liabilities in a way that is just and equitable, considering the community property, the separate property, the length of the marriage, and each spouse’s economic circumstances, including whether the family home should go for a time to the parent the children live with most of the time. KindKey will not predict that division and will not tell you what equitable means in your case. A buyout, often by refinancing, is one path when one spouse wants to keep the house. If a buyout is not realistic, a sale turns the house into money your attorneys can divide. The spouse who still lives there does not have to move out so the house looks vacant. Occupancy stays with your lawyers and with any order already entered.',
+          'RCW 26.09.060 allows temporary orders while the case is open, including orders about property. Read every order before you sign a purchase agreement. If an order restrains a sale, a cash offer does not lift it. Do not deed the Sammamish house to a relative, or into one name, to keep it out of the case. KindKey will not participate in a transfer meant to hide the house from the other spouse or from the court. Accept an offer only when your attorney says the signer is clear.',
+        ],
+      },
+      {
+        heading: 'Klahanie mail, Pine Lake, and a Sammamish address',
+        paragraphs: [
+          'The City of Sammamish says residents of Klahanie and several adjacent neighborhoods voted on April 28, 2015, to annex to Sammamish, and that the annexation became official on January 1, 2016. The same page says Klahanie remains a neighborhood name and that the people who live there are residents of the city of Sammamish. It says a mailing address that still says Issaquah can keep working, because delivery follows the street address and the ZIP code. Do not use the Issaquah probate guide for a Klahanie house. Klahanie is not an Issaquah neighborhood. The annexation page places that area at the southeast edge of Sammamish, along Issaquah-Pine Lake Road, Southeast 32nd Street, and Issaquah-Beaver Lake Road. KindKey will not decide a borderline parcel from a neighborhood sign. The closing agent orders the title report.',
+          'Pine Lake Park is at 2401 228th Ave SE, Sammamish, WA 98075. The city’s park page says the park transferred to the city when Sammamish incorporated in 1999. Eastside Fire & Rescue’s station list names three Sammamish stations: Station 81, Pine Lake, at 2030 212th Avenue SE, Sammamish, WA 98075; Station 82, Sahalee, at 1851 228th Ave NE, Sammamish, WA 98074; and Station 83, Klahanie, at 3425 Issaquah-Pine Lake Road SE, Sammamish, WA 98075. Headquarters is at 175 Newport Way NW, Issaquah, WA 98027, phone (425) 313-3200. A station address is not the city limit. Sahalee Way and the Sammamish Highlands shopping center appear in City Hall’s driving directions from State Route 520. They are landmarks, not a finding about your deed. Redmond, Issaquah, and Bellevue are separate cities. Woodinville is farther north. Newcastle and Renton are farther southwest. This site does not have a Sammamish city page. It does have a Renton city page. That counter is not 801 228th Ave SE.',
+          'You do not have to empty the rooms, repair a deck, or host showings before KindKey looks. Take what you want to keep. Leave the rest. If one spouse still lives in the house, do not force that person out so the house looks vacant. If a tenant lives there, say so. Chapter 59.18 RCW is Washington’s Residential Landlord-Tenant Act. Selling the house does not, by itself, end a tenancy. KindKey will not serve a notice and will not tell you that it does. Sammamish does not have its own tenants page on this site. The statewide tenants page is that file. If the house has been empty, the statewide vacant-house page is the maintenance question.',
+          'The city’s code-compliance page says the division enforces chapters of the Sammamish Municipal Code on zoning, dangerous and abandoned buildings, environmental violations, vegetation removal, and junk vehicles on private property. Questions go to codecompliance@sammamish.us. General city questions go to City Hall at (425) 295-0500. The city’s contact page lists a Sammamish Police non-emergency line at (206) 296-3311 and a business office at (425) 295-0770, Monday through Friday, 8:30 a.m. to 5:00 p.m. Emergency calls are 911. KindKey will not make those calls and will not match your letter to an ordinance. If the letterhead is King County rather than the City of Sammamish, the parcel may be outside the limits even when the mail says Sammamish. King County’s code-enforcement page says the county’s authority is unincorporated King County and publishes (206) 296-6680. Read the header. The statewide code-violations page is that letter. Sammamish does not have a separate code page on this site.',
+          'If a fire is why the house is hard to show, say what burned. KindKey is not Eastside Fire & Rescue and does not interpret a run report. The insurance claim stays with your insurer. Sammamish does not have a separate fire page on this site. The King and Pierce County fire guide is that condition. The Kirkland fire guide is a different department. If a parent’s death is in the same file, who can sign is a probate question on top of the divorce. KindKey will not file that probate. The King County estate guide and the Issaquah probate guide are that signature for a different city. A Klahanie house is this Sammamish page, not the Issaquah one.',
+        ],
+      },
+      {
+        heading: 'A listing asks for showings. A direct sale does not.',
+        paragraphs: [
+          'A listing asks both of you to agree on price, photos, repairs, and the days strangers walk through the house. A house near Pine Lake, a house in Klahanie, and a house off Sahalee Way are different properties, and each one is hard to show while a case is open. A financed buyer can still stall on condition, on an open permit, or on a signature that is not ready. Commission is negotiated in the listing agreement with that broker and is not set by KindKey. Hire a licensed broker in King County if you want the listing. KindKey will not run it and will not tell you a listed sale is a mistake. Do not sign two conflicting contracts.',
+          'The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey’s office is at 640 1st St SW in Auburn. The drive up from Auburn does not add a repair requirement, and it does not move the case to Pierce County. KindKey does not promise a specific number of days. Cash means the purchase is not waiting on a retail buyer’s mortgage approval. It does not mean the divorce is over, and it does not mean a suitcase of money. There is no public listing and no open house. The recorded deed is a public record. The marketing stays between you, your spouse, your attorneys, and the closing agent. If nobody can safely go inside, say so. Photos can start the conversation.',
+          'A decree can assign the monthly payment to one spouse. The promissory note is a contract with the lender, and the decree does not rewrite it. Until the loan is paid off, refinanced, or assumed with the lender’s agreement, both names can remain on the debt. Confirm that with your attorney and the servicer. KindKey will not interpret the note. When the price covers the payoff and the other amounts due, closing pays the loan. If it does not, your lawyers and the lender need to resolve the gap before a deed is signed. If payments are already late, talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute. Sammamish does not have a separate foreclosure page on this site. The King County foreclosure guide, the statewide guide on selling before foreclosure, and the Redmond payments guide are that notice. Asking for an offer does not postpone a trustee. KindKey buys the house. KindKey does not split the proceeds. The closing agent follows the decree, a written agreement your attorneys approve, or closing instructions they provide. ' +
+            closing +
+            ' A King County property-tax bill is a different account from the divorce. KindKey will not calculate the treasurer’s number and will not give tax advice. The Washington tax-delinquent guide is that bill. The Bellevue tax guide is the city across the lake, not this parcel.',
+          'A Sammamish deed records with the King County Recorder at King Street Center, 201 S. Jackson St., Suite 204, Seattle, WA 98104. That office publishes customer service at (206) 477-6620. Its page lists in-person hours of Monday through Friday, 8:30 a.m. to 4:30 p.m., and says recording ends at 3:30 p.m. Confirm the hours. Do not record a King County deed at the Pierce County Auditor in Tacoma, or at the Snohomish County Auditor in Everett, because someone in the family lives there or because KindKey’s office is in Auburn. Washington’s seller disclosure law is chapter 64.06 RCW. KindKey will not tell you how to mark the form. Answer with what you actually know. A Seattle divorce is the same superior court and a different city. An Auburn divorce can involve a Pierce County parcel. A Sammamish parcel is King County. Reach out, and KindKey will help you through the whole process from start to finish, from the first description of the house through the walkthrough, the written offer, and closing. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can we sell the Sammamish house before the divorce is final?',
+        answer:
+          'Sometimes, if both spouses can sign or a court order allows it. KindKey does not decide that. Ask your attorney, then call (206) 519-5463 or use the cash-offer form if a sale is allowed. You can decline.',
+      },
+      {
+        question: 'Where is a Sammamish divorce filed?',
+        answer:
+          'In King County Superior Court if the petitioner lives in King County, under RCW 26.09.010. Filings go to the clerk in room E-609 at 516 Third Avenue in Seattle, or room 2C at the Maleng Regional Justice Center in Kent, phone (206) 296-9300. City Hall at 801 228th Ave SE does not file the case. King County District Court in Issaquah handles Sammamish municipal matters. That is not the divorce court. LCR 82 puts King County north of Interstate 90 in the Seattle Case Assignment Area. Sammamish is not one of the cities the rule names. Ask a lawyer. KindKey will not choose the courthouse.',
+      },
+      {
+        question: 'Does one name on the deed mean only one signature?',
+        answer:
+          'Not by itself. RCW 26.16.030 requires both spouses to join in a deed of community real property unless another statute or a court order applies. Your attorney and the title company make that call. KindKey cannot waive the missing signature.',
+      },
+      {
+        question: 'Does an Issaquah mailing address mean the house is in Issaquah?',
+        answer:
+          'No. The City of Sammamish says Klahanie annexed on January 1, 2016, and that a mailing address which still says Issaquah can keep working because delivery follows the street address and the ZIP code. Klahanie residents are Sammamish residents. The closing agent confirms the parcel. You can still ask for a cash offer either way. KindKey will not split the proceeds. Your lawyers do that.',
+      },
+    ],
+    related: [
+      {
+        href: '/blog/sell-house-during-divorce-without-listing-washington',
+        label: 'Sell privately during a Washington divorce',
+        description: 'The statewide guide. Your attorney still confirms who can sign.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description:
+          'No repairs and no showings before a direct sale. Sammamish has no separate as-is page.',
+      },
+      {
+        href: '/blog/cash-buyer-vs-listing-with-an-agent',
+        label: 'Cash buyer vs. listing with an agent',
+        description: 'A listing needs a licensed broker. KindKey will not run one.',
+      },
+      {
+        href: '/blog/selling-a-house-during-divorce-seattle-wa',
+        label: 'Divorce sales in Seattle',
+        description: 'The same King County Superior Court, and a different city.',
+      },
+      {
+        href: '/blog/selling-a-house-during-divorce-auburn-wa',
+        label: 'Divorce sales in Auburn',
+        description:
+          'KindKey’s home city. Some Auburn parcels are in Pierce County. Sammamish is not.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'A trustee’s notice is a different deadline from the divorce.',
+      },
+      {
+        href: '/blog/sell-house-before-foreclosure-washington',
+        label: 'Selling before foreclosure in Washington',
+        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+      },
+      {
+        href: '/blog/foreclosure-in-king-county-washington',
+        label: 'Foreclosure in King County',
+        description: 'A Sammamish deed of trust is a King County file.',
+      },
+      {
+        href: '/blog/behind-on-payments-redmond-wa',
+        label: 'Behind on payments in Redmond',
+        description: 'The city to the north. A trustee’s notice is not a divorce.',
+      },
+      {
+        href: '/blog/selling-a-house-in-probate-washington',
+        label: 'Probate sales in Washington',
+        description: 'When a death and a divorce are in the same house.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'Authority to sign, confirmed with an attorney.',
+      },
+      {
+        href: '/blog/selling-an-inherited-or-probate-house-issaquah-wa',
+        label: 'Inherited houses in Issaquah',
+        description: 'The city to the south. A Klahanie house is not this file.',
+      },
+      {
+        href: '/blog/selling-an-estate-house-in-king-county',
+        label: 'Estate houses in King County',
+        description: 'The clerk is in Seattle or at the Maleng Regional Justice Center in Kent.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'A King County tax bill is a different account from the case.',
+      },
+      {
+        href: '/blog/behind-on-property-taxes-bellevue-wa',
+        label: 'Property taxes in Bellevue',
+        description: 'The city across Lake Sammamish. Bellevue is not Sammamish.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'Do not force a move-out so the house looks empty.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'A sale does not, by itself, end a tenancy.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'A Sammamish or King County letter is not the divorce.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-washington',
+        label: 'Code violations in Washington',
+        description: 'When the notice is a city letter or a King County letter.',
+      },
+      {
+        href: '/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house',
+        description: 'Sammamish has no separate fire page. The claim stays with your insurer.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-king-pierce-county',
+        label: 'Fire-damaged houses in King and Pierce County',
+        description: 'Eastside Fire & Rescue is not a finding of the city limit.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-kirkland-wa',
+        label: 'Fire-damaged houses in Kirkland',
+        description: 'A different fire department, on Lake Washington.',
+      },
+      {
+        href: '/areas/renton',
+        label: 'Sell a house in Renton',
+        description: 'The nearest city page on this site. Renton is not a Sammamish neighborhood.',
+      },
+      {
+        href: '/areas/renton/sell-house-as-is',
+        label: 'Sell a house as-is in Renton',
+        description: 'A nearby as-is city page. Do not use it for a Sammamish parcel.',
+      },
+      {
+        href: '/areas/renton/sell-inherited-probate-house',
+        label: 'Sell an inherited house in Renton',
+        description: 'The nearest inherited-house city page. The signer question is still yours.',
+      },
+      {
+        href: '/areas/kent',
+        label: 'Sell a house in Kent',
+        description: 'Farther south in King County. The Kent courthouse is not City Hall.',
+      },
+      {
+        href: '/areas/auburn',
+        label: 'Sell a house in Auburn',
+        description: 'KindKey’s office city. Most of Auburn is King County.',
+      },
+      {
+        href: '/areas/auburn/sell-house-as-is',
+        label: 'Sell a house as-is in Auburn',
+        description: 'The as-is page for KindKey’s home city, not for Sammamish.',
+      },
+      {
+        href: '/blog/behind-on-payments-mercer-island-wa',
+        label: 'Behind on payments on Mercer Island',
+        description:
+          'A King County trustee notice is not a divorce. Mercer Island is not Sammamish.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for a Sammamish number once you know who can sign',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. Your attorney confirms authority. You do not have to list the house. You can say no.',
+  }),
 ];
