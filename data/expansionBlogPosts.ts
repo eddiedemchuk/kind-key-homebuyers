@@ -14697,4 +14697,421 @@ export const expansionBlogPosts: BlogPost[] = [
     ctaSubtitle:
       'Call (206) 519-5463 or use the cash-offer form. Your attorney confirms authority. You do not have to list the house. You can say no.',
   }),
+  post('sell-house-with-tenants-south-hill-wa', {
+    breadcrumbName: 'Tenants on South Hill',
+    title: 'Selling a House with Tenants on South Hill, WA',
+    description:
+      'How owners on unincorporated South Hill sell a house with tenants in place. A Puyallup letter is a different file. KindKey buys as a principal. Not legal advice.',
+    h1: 'Selling a House with Tenants on South Hill, WA',
+    publishedAt: '2026-12-07',
+    intro: [
+      'You can sell a house on South Hill with the tenants still living there. You do not have to evict them, empty the rooms, or deliver the house vacant before you ask for an offer. ' +
+        office +
+        ' KindKey is not a property manager, a landlord-tenant lawyer, or a real estate agent or broker. This article is not legal advice.',
+      'South Hill is not an incorporated city. There is no South Hill city hall and no South Hill rental license to renew. The name is the plateau south of the Puyallup valley. Meridian Avenue E is State Route 161. Shaw Road is the other everyday corridor. Many South Hill addresses use a Puyallup mailing city even when the parcel is unincorporated Pierce County. A mailing city does not decide which office controls the house. This page is the unincorporated rental. If the letterhead says City of Puyallup, use the Puyallup pages. Bring the address on the tax bill.',
+    ],
+    callout:
+      'You do not have to deliver the South Hill house vacant before you ask. KindKey is the buyer. The tenant can stay. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'Say who lives there before anyone treats this as a city rental',
+        paragraphs: [
+          'Tell KindKey who is in the house before anyone schedules a visit. It may be one household on a written lease, a month-to-month tenant, a person in a room, or someone who was never given a written agreement. Rent may be current. It may have stopped. You may still be holding a deposit, or you may not remember the amount. KindKey prices the house you describe. Photos and a plain description can start the conversation if a walkthrough has to wait. If a floor or a room is not safe to enter, say so. An exterior look can begin it. Do not walk a house that is not safe just to satisfy a buyer. Do not change the locks so the house looks empty.',
+          'There is no municipal counter on the plateau that issues a South Hill rental license. Pierce County’s code-enforcement page is written for unincorporated Pierce County, and it says landlord-tenant conflicts are civil disputes outside that office. The list on that page includes non-payment, title disputes, foreclosure issues, and breach of contract, along with landlord-tenant conflicts. KindKey will not decide whether your disagreement with the occupant is one of those sentences. KindKey will not file the county’s complaint form for you, and KindKey will not tell you that a code case replaces a lease. If you have a lease, a text thread, or only a handshake, say which one. If you do not know, say that.',
+          'The same county page publishes code enforcement at 2401 S 35th St, Room 2, Tacoma, WA 98409, phone (253) 798-4636, and PCResponds@piercecountywa.gov. It lists hours of Monday through Friday, 7 a.m. to 2:30 p.m., closed on major holidays. Confirm the hours before you go. That desk looks up enforcement history in unincorporated Pierce County. It does not collect rent and it does not end a tenancy. The page also lists a non-emergency number, (253) 287-4455, for incidents that are not in progress, and a Development Center line, (253) 798-3739, for building and land-use questions. Emergency calls are 911. KindKey will not make those calls and will not match your letter to an ordinance.',
+          'The closing agent confirms the parcel. A South Hill deed in unincorporated Pierce County records with the Pierce County Auditor at 2401 S 35th St, Room 200, Tacoma, WA 98409. The phone that office publishes for questions about requesting recorded documents is (253) 798-7440. The auditor’s published counter hours are Monday through Friday, 8:30 a.m. to 12:00 p.m. and 1:00 p.m. to 4:30 p.m. Confirm the hours. The auditor does not inspect a rental and does not decide a tenancy. Do not record a Pierce County deed at the King County Recorder because KindKey’s office is in Auburn, or at the Kitsap County Auditor in Port Orchard. Spanaway, Parkland, Midland, Summit, Frederickson, and Graham are other unincorporated communities. Puyallup, Bonney Lake, Edgewood, and Tacoma are cities. Read the header.',
+        ],
+      },
+      {
+        heading: 'A Puyallup letter, a county maintenance letter, and a lease are different papers',
+        paragraphs: [
+          'Pierce County’s code-enforcement page tells you the service is for unincorporated Pierce County and points complaints inside a city to that city. The same page lists the City of Puyallup at (253) 841-4321. That number is not the county line. A notice on City of Puyallup letterhead is a city file even when the owner thinks of the house as South Hill. KindKey will not decide the city limit from Meridian, from Shaw Road, or from a Puyallup ZIP code. The Puyallup tenants page is the city rental. This page is the county parcel. Do not hand a city inspector a county complaint, and do not hand the county a city notice, and expect either office to adopt the other’s file.',
+          'A property-maintenance complaint is still not the lease. The county’s code-enforcement page lists property maintenance, solid waste, junk vehicles, building without permits, and an occupied RV among the complaints it does take. It also says public-health questions, including mold, wells, and septic systems, are not that desk. KindKey will not tell you that tall grass, a full yard, or a wet spot cancels the tenancy, and KindKey will not pump a tank or haul the junk before an offer. Chapter 59.18 RCW is Washington’s Residential Landlord-Tenant Act. It includes landlord duties to keep a rented premises fit for human habitation. KindKey does not interpret that statute and will not tell you whether a particular leak, a missing lock, or a cold room meets it. Ask a Washington attorney, or the tenant’s attorney, before you treat a repair demand as something a sale erases.',
+          'Lakewood, Tacoma, and other incorporated cities have their own rental chapters. Those chapters are not a South Hill ordinance. Do not copy a Lakewood rental-license rule, or a fine printed in a Tacoma letter, onto a house the tax bill places in unincorporated Pierce County. KindKey will not register the house with a city it does not sit in. If the only paper you have is the lease, you do not need a city license number before KindKey looks. If a county notice is also open, you can still ask. Do not skip a hearing because a buyer is looking at the house. Until recording, deadlines on a notice are still yours. KindKey will not appear at the hearing for you.',
+          'Central Pierce Fire & Rescue, also called Pierce County Fire District 6, publishes an about page that lists South Hill among the communities it serves, together with Puyallup, Spanaway, Summit, Parkland, Midland, Frederickson, Graham, Elk Plain, and Orting. The same page says the district was formed in 1996 after a merger that included Fire District 9, which that page identifies as Summit/South Hill, and that the City of Puyallup joined in 2009. The administration and operations center is at 1015 39th Ave SE, Suite 120, Puyallup, WA 98374. The published phone is (253) 538-6400, and the published email is info@centralpiercefire.org. The mailing address is PO Box 940, Spanaway, WA 98387. A station that answers a call is not the city limit, and it is not a finding that the house is on city sewer. KindKey is not the fire department and does not interpret a run report. If a fire is why the tenants left or why a room is closed, say what burned. The insurance claim stays with your insurer. The Puyallup fire page is the city page. The statewide fire page is the condition.',
+        ],
+      },
+      {
+        heading: 'A sale does not end the tenancy',
+        paragraphs: [
+          'Selling the house does not, by itself, cancel a lease or a month-to-month tenancy. KindKey will not tell you that it does. The tenant can still be in the house on the day the deed records. The offer can assume the tenant stays. You do not have to stage the rooms or promise vacant possession at closing. A walkthrough is one visit, not a string of showings. Arrange it with whatever notice your attorney says the lease and chapter 59.18 RCW require. KindKey will not tell you to enter without that notice, will not serve a termination notice, and will not change the locks. If access will take time, photos and a description can start the file. Bring the lease if you have it, the rent, whether rent is current, and the deposit amount. Unpaid rent, a deposit you still hold, and prepaid rent can show on the settlement statement. KindKey does not calculate what the tenant is owed.',
+          'An inherited South Hill rental often means heirs in Puyallup, Tacoma, King County, or another state, a tenant who was already there, and a house nobody in the family has walked since the death. Who can sign is a probate question. If the decedent lived on that unincorporated parcel, the residence county is Pierce County. Pierce County probate is opened with the Clerk of the Superior Court at the County-City Building, 930 Tacoma Ave S, Room 110, Tacoma, WA 98402. The clerk’s phone is (253) 798-7455. That counter is not a Puyallup permit desk, and it is not the King County courthouse in Seattle or the Maleng Regional Justice Center in Kent. Ask a Washington attorney before you file. KindKey will not file the probate and will not guess which relative can sign. You can ask for an offer while the attorney finishes that question. Do not sign a deed before the authority exists. Do not force the tenant, or a relative who still lives there, to leave so the house looks vacant. The Puyallup inherited-house page is the nearest city page for that signature. It is not a South Hill city hall.',
+          'If a foreclosure notice is also in the file, you have a clock the tenancy does not pause. Asking for an offer does not postpone a trustee. Talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not take a deed outside escrow. South Hill does not have a separate foreclosure page on this site. The Pierce County foreclosure guide is that file. The Puyallup foreclosure page is the city page, for a parcel the closing agent places inside Puyallup. A Pierce County property-tax bill is a different account from the rent and from a county penalty. KindKey will not calculate the treasurer’s number. The Washington tax-delinquent guide is that bill.',
+          'If nobody lives in the house, this is the wrong page. A vacant house is not a house with a tenant who has not answered the phone. The Puyallup vacant guide already covers empty houses on this plateau, including the difference between a city notice and a county notice. The statewide vacant-house page is the same question without the city name. Some unincorporated houses are on septic or a private well, and some are in a Pierce County sewer area. KindKey does not inspect, pump, or certify either system. The Puyallup septic guide is that letter. You do not have to replace a drainfield so a tenant’s yard looks listed.',
+        ],
+      },
+      {
+        heading: 'Keep managing it, list it, or sell it with the tenants in place',
+        paragraphs: [
+          'Staying the landlord can be the right path if you want the income and the work is work you can still do. A listing can fit a house the occupants will allow buyers to see. Hire a licensed broker in Pierce County for that listing. Commission is negotiated with the broker and is not set by KindKey. KindKey will not run the listing and will not tell you a listed sale is a mistake. A financed buyer can still stall on condition, on an open county case, or on a tenant who will not agree to a string of showings. Do not sign two conflicting contracts.',
+          'The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey’s office is at 640 1st St SW in Auburn. The drive down from the plateau does not add a repair requirement, and it does not move a Pierce County parcel into King County. Most of Auburn is King County. A southern slice of Auburn records in Pierce County. South Hill is not that slice. KindKey does not promise a specific number of days. Cash means the purchase is not waiting on a retail buyer’s mortgage approval. It does not mean the tenant has moved, and it does not mean a suitcase of money. There is no public listing and no open house. ' +
+            closing +
+            ' The offer reflects the house as it sits, with the tenant in place and the work that remains, so it can be less than a retail price for a vacant house a retail buyer can finance. You see the payoffs on the settlement statement before you close. You can say no.',
+          'Washington’s seller disclosure law is chapter 64.06 RCW. KindKey will not tell you how to mark the form. Answer with what you actually know, including who lives there and what you know about the rent. A tenant in Spanaway, Parkland, Frederickson, or Graham is another unincorporated Pierce County rental, not a South Hill city file, because there is no South Hill city file. A tenant in Puyallup, Bonney Lake, Edgewood, Lakewood, or Tacoma is a different city’s chapter. A Milton rental can sit in King County or Pierce County. A Bremerton rental is Kitsap County. Do not copy a notice from any of those articles onto this lease. Reach out, and KindKey will help you through the whole process from start to finish, from the first description of who lives there through the walkthrough, the written offer, and closing. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do South Hill tenants have to move out before KindKey buys the house?',
+        answer:
+          'No. KindKey buys unincorporated South Hill houses with tenants in place. A sale does not, by itself, end the tenancy. Call (206) 519-5463 or use the cash-offer form and say who lives there. You can say no.',
+      },
+      {
+        question: 'Is there a South Hill rental license I have to renew first?',
+        answer:
+          'South Hill is not an incorporated city, and this page is the unincorporated parcel. Pierce County’s code-enforcement page says landlord-tenant conflicts are civil disputes outside that office. KindKey does not require a city rental license before an offer and will not apply a Puyallup, Lakewood, or Tacoma license rule to a county parcel. If your letterhead says City of Puyallup, use the Puyallup tenants page. You can still request a cash offer.',
+      },
+      {
+        question: 'The county sent a property-maintenance notice. Can I still ask?',
+        answer:
+          'Yes. You can ask while that notice is open. Code enforcement publishes (253) 798-4636 for unincorporated Pierce County. KindKey will not appear at a hearing, will not clear the citation as your representative, and will not tell you the notice ends the lease. Talk with a Washington attorney. Do not skip a hearing because a buyer is looking.',
+      },
+      {
+        question: 'What if the rental is an estate, or a foreclosure notice arrived too?',
+        answer:
+          'Talk with a Washington attorney before you sign. KindKey will not file a probate or guess who can sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not stop a trustee. South Hill does not have a separate foreclosure page on this site. You can still request a cash offer while you get that advice. You can say no.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/puyallup/sell-house-with-tenants',
+        label: 'Sell a house with tenants in Puyallup',
+        description: 'The city rental page. Use it when the letterhead is the City of Puyallup.',
+      },
+      {
+        href: '/areas/puyallup',
+        label: 'Sell a house in Puyallup',
+        description: 'The nearest city page. Downtown is not the unincorporated plateau.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'A sale does not end a tenancy by itself.',
+      },
+      {
+        href: '/areas/puyallup/sell-house-as-is',
+        label: 'Sell a house as-is in Puyallup',
+        description: 'The nearest as-is city page. Repairs do not have to be finished first.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'The statewide page for houses sold in their current condition.',
+      },
+      {
+        href: '/areas/puyallup/sell-my-house-fast',
+        label: 'Sell my house fast in Puyallup',
+        description: 'One walkthrough. The tenant can stay.',
+      },
+      {
+        href: '/areas/spanaway/sell-house-with-tenants',
+        label: 'Houses with tenants in Spanaway',
+        description: 'The next unincorporated community. A different address, the same county.',
+      },
+      {
+        href: '/areas/spanaway',
+        label: 'Sell a house in Spanaway',
+        description: 'Unincorporated Pierce County, southwest of this plateau.',
+      },
+      {
+        href: '/areas/bonney-lake/sell-house-with-tenants',
+        label: 'Houses with tenants in Bonney Lake',
+        description: 'An incorporated city to the east. Do not use the Bonney Lake chapter here.',
+      },
+      {
+        href: '/areas/puyallup/sell-vacant-house',
+        label: 'Vacant houses in Puyallup',
+        description: 'Use the vacant guide when nobody lives there.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'A house with a tenant is not a vacant delivery.',
+      },
+      {
+        href: '/blog/selling-a-vacant-house-puyallup-wa',
+        label: 'Vacant houses in Puyallup and on South Hill',
+        description: 'That guide is the empty house. This one is the occupied rental.',
+      },
+      {
+        href: '/areas/puyallup/sell-inherited-probate-house',
+        label: 'Inherited houses in Puyallup',
+        description:
+          'The nearest inherited-house city page. Who signs is still your attorney’s question.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'Authority to sign, confirmed with an attorney.',
+      },
+      {
+        href: '/areas/puyallup/sell-house-with-code-violations',
+        label: 'Code violations in Puyallup',
+        description: 'A city notice. An unincorporated notice is a Pierce County file.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'A county maintenance letter is not the lease.',
+      },
+      {
+        href: '/areas/puyallup/sell-house-before-foreclosure',
+        label: 'Sell before foreclosure in Puyallup',
+        description: 'The city page. A trustee’s notice is a different deadline from the rent.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'The statewide guide. Asking does not postpone a trustee.',
+      },
+      {
+        href: '/blog/foreclosure-in-pierce-county-washington',
+        label: 'Foreclosure in Pierce County',
+        description: 'An unincorporated South Hill deed of trust is a Pierce County file.',
+      },
+      {
+        href: '/blog/sell-house-before-foreclosure-washington',
+        label: 'Selling before foreclosure in Washington',
+        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'A Pierce County tax bill is a different account from the rent.',
+      },
+      {
+        href: '/blog/sell-house-with-septic-or-drainfield-puyallup-wa',
+        label: 'Septic and drainfields in Puyallup and on South Hill',
+        description: 'That guide is the tank and the field. This one is who lives there.',
+      },
+      {
+        href: '/areas/puyallup/sell-fire-damaged-house',
+        label: 'Fire-damaged houses in Puyallup',
+        description: 'The city fire page. The insurance claim stays with your insurer.',
+      },
+      {
+        href: '/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house',
+        description: 'South Hill has no separate fire page. Central Pierce is not KindKey.',
+      },
+      {
+        href: '/blog/sell-house-with-tenants-lakewood-wa',
+        label: 'Tenants in Lakewood',
+        description: 'A city rental-license chapter. Do not copy it onto this plateau.',
+      },
+      {
+        href: '/blog/sell-rental-property-with-tenants-milton-wa',
+        label: 'Tenants in Milton',
+        description: 'Milton can be King County or Pierce County. South Hill is Pierce County.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Say who lives there. You do not have to deliver the house vacant.',
+      },
+    ],
+    ctaTitle: 'Ask for a South Hill offer with the tenants still in the house',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to evict anyone before you ask. You can say no.',
+  }),
+  post('behind-on-property-taxes-bothell-wa', {
+    breadcrumbName: 'Property taxes in Bothell',
+    title: 'Behind on Property Taxes in Bothell, WA',
+    description:
+      'How Bothell owners sell a house that is behind on property taxes. The bill is King County or Snohomish County. KindKey buys as a principal. Not tax advice.',
+    h1: 'Behind on Property Taxes in Bothell, WA',
+    publishedAt: '2026-12-07',
+    intro: [
+      'You can sell a house in Bothell that is behind on property taxes without paying the treasurer in full before you ask for an offer. Taxes the title company requires can be paid from the proceeds at closing. ' +
+        office +
+        ' KindKey is not the King County Treasurer, the Snohomish County Treasurer, the City of Bothell, a tax advisor, a real estate agent, or a broker. This article is not tax advice and not legal advice.',
+      'Bothell is an incorporated city that sits in both King County and Snohomish County. The city’s property-tax page says taxpayers pay King County or Snohomish County depending on which county the property is located in, and that the City of Bothell portion is only a small part of the overall bill. City Hall does not run a tax foreclosure. Kenmore, Woodinville, and Kirkland are neighboring cities, not Bothell neighborhoods. A Bothell mailing address is not the city limit, and it is not the treasurer. Bring the bill and the address.',
+    ],
+    callout:
+      'Behind on Bothell property taxes? KindKey can buy the house directly. We work to close before a tax foreclosure, and we do not guarantee the county will stop. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'City Hall does not collect the property tax',
+        paragraphs: [
+          'Bothell City Hall is at 18415 101st Avenue NE, Bothell, WA 98011. The city publishes (425) 806-6100, citystaff@bothellwa.gov, City Hall hours of 8 a.m. to 5 p.m. on weekdays, and Permit Center hours of 9 a.m. to 4 p.m. on weekdays. Confirm the hours before you go. That building can be the place for a city question. It does not collect the county property tax, and it does not run a tax foreclosure. KindKey is not that counter and will not stand in the lobby for you.',
+          'The city’s property-tax page says each county has a different tax rate made up of many taxing entities, and that other entities include each county, the state, and school districts. The same page lists four city levies: a Safe Streets and Sidewalks levy, a Public Safety levy, a general-obligation bond levy for a fire station, and the city’s regular levy. It says the first three pay into a restricted fund, and that those four city levies are the same rate for properties in either county. Taxpayers in each county also pay an EMS levy, which the page says varies between counties. KindKey will not quote a rate, will not tell you which levy line on your bill is which, and will not tell you that paying a city account pays the county. Read the bill. The parcel number on it is the one to use when you call.',
+          'A bill from the City of Bothell, if the house is on a city utility account, is a different piece of paper from the county property-tax statement. Read the header before you mail a payment. KindKey will not tell you that a utility balance and a delinquent tax year are the same debt. The city’s page points senior, disability, and fixed-income relief to the county where the property sits. King County and Snohomish County each publish their own programs. KindKey does not decide eligibility for any of them. Call the treasurer named on your statement.',
+          'The city’s Canyon Park subarea plan says that subarea is entirely in Snohomish County. It places Canyon Park between Crystal Springs and Canyon Creek, names Thrasher’s Corner, and describes the north city-limit boundary along 208th Street SE, also called Filbert Road and Maltby Road, with Bothell-Everett Highway, State Route 527, as the main north-south road. That plan is a planning document. It is not a survey of your lot, and KindKey will not use it to pick your treasurer. The city also publishes a map of the King County and Snohomish County divisions inside the city limits. A map is not a title report. Downtown streets such as Main Street and Bothell Way do not, by themselves, tell you the county. North Creek is a name people use. It is not a second city. The closing agent orders the title report.',
+        ],
+      },
+      {
+        heading: 'One late installment is not the treasurer’s sale',
+        paragraphs: [
+          'King County’s property-tax FAQ says the tax is paid in two installments, the first half due on April 30 and the second half due on October 31, and that if one of those dates falls on a weekend or a King County holiday the tax is due the next business day. The county’s payment page says first-half taxes must be paid or postmarked by April 30 or the full year becomes delinquent on May 1, and that second-half taxes must be paid or postmarked by October 31 or they become delinquent on November 1. It says late charges are calculated under RCW 84.56.020. KindKey will not compute them and does not interpret that statute. Treasury Operations customer service is (206) 263-2890. In-person payments go to the King County Customer Service Center at 201 S. Jackson St., second floor, in Seattle, weekdays from 8:30 a.m. to 4:30 p.m. Confirm the hours. Do not take a Snohomish County bill to that counter.',
+          'King County’s tax-foreclosure page says the process on real property begins when any one tax, assessment, fee, or lien becomes a full three years delinquent, and that properties in that process are subject to sale at auction. It says this is not the same as a mortgage or loan foreclosure, which a lender conducts. The page says the county holds its tax foreclosure auction in September of each year and prints that year’s dates. A date on the webpage can already have passed. The notice in your hand, and a call to the foreclosure unit at (206) 263-2649 or TaxForeclosures@kingcounty.gov, control. The page says removal takes payment of all taxes, fees, interest, penalties, and foreclosure costs. KindKey will not carry that payment to the treasurer for you, and an offer does not make the payment by itself.',
+          'Snohomish County’s treasurer is a different office for a parcel north of the county line. The contact page lists property-tax payment hours of Monday through Friday, 9 a.m. to 5 p.m., closed holidays, at the first floor of the Robert J. Drewel Building, Administration East, 3000 Rockefeller, Everett. The mailing address is Snohomish County Treasurer, 3000 Rockefeller, M/S 501, Everett, WA 98201-4046. The main phone is (425) 388-3366. The foreclosure page says the treasurer conducts an annual delinquent-tax sale under chapter 84.64 RCW when property taxes have been delinquent for three full years. It prints the current year’s filing date, payment deadline, and auction date, and it says the final sale date is set by the court’s order. Those printed dates can change. Do not treat a date on the webpage as your deadline if your notice says something else. Homeowners are told to call the foreclosure revenue officer at (425) 388-3606 or contact.foreclosure@snoco.org. The same pages say that once a parcel is in the foreclosure process, payment is by certified funds and online payment is not available. KindKey will not calculate the payoff and will not deliver a certified check.',
+          'Many owners are one installment behind and are still years away from either sale. Paying the county, asking about a program you might qualify for, and selling the house are different choices. KindKey will not tell you which county’s three-year description controls your parcel. Read the statement. If the header is King County, use the King County desk. If the header is Snohomish County, use the Snohomish County desk. Two houses that both say Bothell can have different treasurers. KindKey will not draw that line, and KindKey cannot move either date.',
+        ],
+      },
+      {
+        heading: 'Liens the settlement statement has to show',
+        paragraphs: [
+          'Delinquent property tax is a lien on the parcel. A mortgage, a judgment, a homeowner-association claim, and a city utility balance are different accounts. KindKey will not tell you that one of them pays another, and KindKey will not tell you which of them has to be paid for a deed to record. If you accept an offer, the closing agent orders title. Amounts that have to be paid to deliver the title the contract requires are commonly paid from the purchase price at closing, the same way a mortgage payoff is paid. Interest and costs the treasurer requires through closing are part of that figure. You see them on the settlement statement before you sign the deed. If the price does not cover the taxes and the other liens, the sale may not close unless those lienholders agree to different numbers. KindKey will not negotiate with either treasurer, or with a lender, as your representative.',
+          'A signed purchase agreement does not, by itself, remove a parcel from a certificate of delinquency. The account changes when the county that issued the certificate receives the payment it requires, including a payment made through closing. King County files that certificate in King County Superior Court. The clerk’s filing locations the King County estate guide uses are room E-609 at 516 Third Avenue in Seattle and room 2C at the Maleng Regional Justice Center, 401 Fourth Avenue North, in Kent. The clerk’s filing page publishes customer service at (206) 296-9300. Snohomish County files its certificate in Snohomish County Superior Court in Everett. KindKey will not tell you which courtroom will hear it, and KindKey will not tell you that Bothell City Hall is that court. Do not file a King County tax paper in Everett because Canyon Park is the next neighborhood north, and do not file a Snohomish County tax paper in Kent because KindKey’s office is in Auburn.',
+          'If a trustee’s notice arrived with the tax bill, you have a second clock. Talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not take a deed outside escrow. A mortgage foreclosure follows chapter 61.24 RCW. A tax sale follows chapter 84.64 RCW. Read the caption. Bothell does not have a separate foreclosure page on this site. The King County foreclosure guide is the mortgage notice for a King County parcel. The Redmond payments guide is the city to the south, not this bill. Asking for an offer does not postpone a trustee and does not postpone a treasurer.',
+          'Who can sign is a separate question when the delinquent account came with a parent’s house. KindKey will not file a probate and will not guess which relative can sign. The statewide guide on estate houses with repairs, a mortgage, back taxes, or liens is that file. The King County estate guide is the clerk for a King County decedent. A Snohomish County decedent is not that courthouse. You can ask for an offer while an attorney answers the signature. Do not sign a deed before the authority exists.',
+        ],
+      },
+      {
+        heading: 'The county on the bill is the county on the deed',
+        paragraphs: [
+          'A house the title report places in King County records with the King County Recorder at King Street Center, 201 S. Jackson St., Suite 204, Seattle, WA 98104. That office publishes customer service at (206) 477-6620. Its page lists in-person hours of Monday through Friday, 8:30 a.m. to 4:30 p.m., and says recording ends at 3:30 p.m. Confirm the hours. The recorder does not collect the tax. The treasurer’s customer-service counter in that building is not the recording counter. Do not record a King County deed at the Snohomish County Auditor in Everett, and do not record it at the Pierce County Auditor in Tacoma because KindKey’s office is in Auburn.',
+          'A house the title report places in Snohomish County records with Snohomish County Recording at 3000 Rockefeller Avenue, on the first floor of the Robert J. Drewel Building in Everett, WA 98201. That office publishes (425) 388-3483, recording@snoco.gov, and hours of Monday through Friday, 9 a.m. to 5 p.m., and it asks you to allow 30 minutes to finish a transaction before closing. Confirm the hours. The recording page says certain deeds have to be reviewed by the Snohomish County Treasurer for real-estate excise tax before they can be recorded, and that a document cannot be recorded until excise tax that is owed is paid. KindKey will not calculate excise tax and will not give tax advice about it. The closing agent handles that review. The treasurer’s payment counter and the recording counter are different windows even when the campus is the same. The excise-tax counter’s published hours are Monday through Friday, 9 a.m. to 3 p.m. Confirm them.',
+          'Catching up a small balance can be the right choice if you want to keep the house and you can fund it. A listing can fit a house that is current, or that will be current, and that is easy to show. A buyer using a retail mortgage may still stall while a tax foreclosure is open. Hire a licensed broker in the county where the house sits if you want that path. Commission is negotiated with that broker and is not set by KindKey. KindKey will not run the listing and will not tell you a listed sale is a mistake. Do not sign two conflicting contracts.',
+          'You do not have to bring the taxes current, repair a roof, or clean the house out before you ask for an offer. Tell KindKey which county is on the bill and the date on any notice. The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey’s office is at 640 1st St SW in Auburn. The drive on I-405 does not add a repair requirement, and it does not move a Bothell parcel into Pierce County. This site does not have a Bothell city page. It does have a Renton city page, farther south in King County. That counter is not 18415 101st Avenue NE. KindKey does not promise a specific number of days. Owners who already have a sale date often need a shorter window. Owners who are still talking with the treasurer, or with an attorney, can ask for longer. ' +
+            closing +
+            ' The offer reflects the house as it sits, so it can be less than a retail price for a house with the taxes already current. Cash means the purchase is not waiting on a retail buyer’s mortgage approval. It does not mean the treasurer has stopped, and it does not mean a suitcase of money. KindKey works to close before a treasurer’s sale when title and the calendar allow it. That is a plan. It is not a promise that the foreclosure will stop. Do not skip a redemption deadline because a buyer is looking at the house. Washington’s seller disclosure law is chapter 64.06 RCW. KindKey will not tell you how to mark the form. Answer with what you actually know. Reach out, and KindKey will help you through the whole process from start to finish, from the bill through the walkthrough, the written offer, and closing. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I pay Bothell property tax at City Hall?',
+        answer:
+          'No. The city’s property-tax page says you pay King County or Snohomish County, depending on the parcel. City Hall is at 18415 101st Avenue NE, phone (425) 806-6100. King County Treasury customer service is (206) 263-2890. Snohomish County Treasurer’s main line is (425) 388-3366. KindKey does not collect either bill.',
+      },
+      {
+        question: 'Does one late installment mean the house is in tax foreclosure?',
+        answer:
+          'Not by itself. King County says tax foreclosure on real property begins when any one tax, assessment, fee, or lien becomes a full three years delinquent. Snohomish County describes an annual sale under chapter 84.64 RCW after taxes have been delinquent for three full years. KindKey will not count the years. Call the foreclosure desk named on your bill: (206) 263-2649 in King County, or (425) 388-3606 in Snohomish County.',
+      },
+      {
+        question: 'Do I have to pay the back taxes before KindKey will look?',
+        answer:
+          'No. Delinquent taxes that must be paid to close are commonly paid from the sale proceeds and listed on the settlement statement. If the price does not cover them and the other liens, the sale may not close. Call (206) 519-5463 or use the cash-offer form. You can say no.',
+      },
+      {
+        question: 'Will KindKey stop a tax foreclosure on a Bothell house?',
+        answer:
+          'KindKey does not guarantee that. We work to close before the treasurer’s sale when title and the calendar allow it. An offer does not stop the county. If a mortgage foreclosure is also open, talk with a Washington attorney. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute.',
+      },
+    ],
+    related: [
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'The statewide guide. Your bill still names the county.',
+      },
+      {
+        href: '/blog/behind-on-property-taxes-bellevue-wa',
+        label: 'Property taxes in Bellevue',
+        description:
+          'A King County bill, south of Bothell. Bellevue City Hall is not this treasurer.',
+      },
+      {
+        href: '/blog/behind-on-property-taxes-edgewood-wa',
+        label: 'Property taxes in Edgewood',
+        description: 'A Pierce County bill. Do not use it for a Bothell parcel.',
+      },
+      {
+        href: '/blog/estate-house-repairs-mortgage-taxes-liens',
+        label: 'Estate houses with taxes or liens',
+        description: 'When the delinquent account came with a parent’s house.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'Who can sign is separate from what the treasurer is owed.',
+      },
+      {
+        href: '/blog/selling-an-estate-house-in-king-county',
+        label: 'Estate houses in King County',
+        description: 'The clerk is in Seattle or at the Maleng Regional Justice Center in Kent.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'A mortgage foreclosure is a different notice from a tax sale.',
+      },
+      {
+        href: '/blog/sell-house-before-foreclosure-washington',
+        label: 'Selling before foreclosure in Washington',
+        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+      },
+      {
+        href: '/blog/foreclosure-in-king-county-washington',
+        label: 'Foreclosure in King County',
+        description: 'A King County Bothell deed of trust. Not the treasurer’s sale.',
+      },
+      {
+        href: '/blog/behind-on-payments-redmond-wa',
+        label: 'Behind on payments in Redmond',
+        description: 'The city to the south. A trustee’s notice is not a tax bill.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'You do not have to catch up the taxes before you ask.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'An empty house can still carry a tax bill.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'A city fine is not the treasurer’s sale.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'A sale does not, by itself, end a tenancy.',
+      },
+      {
+        href: '/areas/renton',
+        label: 'Sell a house in Renton',
+        description: 'The nearest city page on this site. Renton is not a Bothell neighborhood.',
+      },
+      {
+        href: '/areas/renton/sell-house-as-is',
+        label: 'Sell a house as-is in Renton',
+        description: 'A nearby as-is city page. Do not use it for a Bothell parcel.',
+      },
+      {
+        href: '/areas/renton/sell-inherited-probate-house',
+        label: 'Sell an inherited house in Renton',
+        description: 'The nearest inherited-house city page. The signer question is still yours.',
+      },
+      {
+        href: '/areas/kent',
+        label: 'Sell a house in Kent',
+        description: 'Farther south in King County. The Kent courthouse is not City Hall.',
+      },
+      {
+        href: '/areas/auburn',
+        label: 'Sell a house in Auburn',
+        description: 'KindKey’s office city. Most of Auburn is King County. Bothell is not.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-kirkland-wa',
+        label: 'Fire-damaged houses in Kirkland',
+        description: 'The city to the south. A fire claim is not the tax bill.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'The form does not pay the treasurer by itself.',
+      },
+    ],
+    ctaTitle: 'Behind on Bothell property taxes? Ask for a direct offer',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to pay the treasurer before you ask. We work to close before a tax sale, and we do not guarantee the county will stop. You can say no.',
+  }),
 ];
