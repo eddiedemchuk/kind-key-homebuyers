@@ -15177,7 +15177,8 @@ export const expansionBlogPosts: BlogPost[] = [
           'No. A finished sale might pay what title requires if the price and the date work. The request itself does not postpone the trustee, and it does not extend a cure date. KindKey will not call your servicer. KindKey Home Buyers are foreclosure professionals and work to close before the sale date when title and the calendar allow it. That is not a guarantee the sale will stop. This article is not legal advice.',
       },
       {
-        question: 'Is an Everett foreclosure recorded in King County because the buyer’s office is in Auburn?',
+        question:
+          'Is an Everett foreclosure recorded in King County because the buyer’s office is in Auburn?',
         answer:
           'No. A house inside the City of Everett is a Snohomish County recording. The notice of sale is recorded where the deed of trust is of record. Snohomish County Recording is at 3000 Rockefeller Avenue in Everett, phone (425) 388-3483. Do not take that deed to the King County Recorder in Seattle or the Pierce County Auditor in Tacoma. If the notice names a different county, follow the notice.',
       },
@@ -15449,7 +15450,8 @@ export const expansionBlogPosts: BlogPost[] = [
       {
         href: '/areas/tacoma/sell-inherited-probate-house',
         label: 'Inherited houses in Tacoma',
-        description: 'The nearest inherited-house city page. Who signs is still your attorney’s question.',
+        description:
+          'The nearest inherited-house city page. Who signs is still your attorney’s question.',
       },
       {
         href: '/sell-inherited-probate-house',
