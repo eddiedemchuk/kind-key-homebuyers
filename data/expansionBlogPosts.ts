@@ -15114,4 +15114,411 @@ export const expansionBlogPosts: BlogPost[] = [
     ctaSubtitle:
       'Call (206) 519-5463 or use the cash-offer form. You do not have to pay the treasurer before you ask. We work to close before a tax sale, and we do not guarantee the county will stop. You can say no.',
   }),
+
+  post('behind-on-payments-everett-wa', {
+    breadcrumbName: 'Behind on payments in Everett',
+    title: 'Behind on Payments in Everett, WA: Selling Before Foreclosure',
+    description:
+      'How Everett owners who are behind on the mortgage ask for a cash offer before a trustee sale. Snohomish County recording. Talk with an attorney. Not legal advice.',
+    h1: 'Behind on Payments in Everett, WA: Selling Before Foreclosure',
+    publishedAt: '2026-12-08',
+    intro: [
+      `You can ask KindKey to buy an Everett house while you are behind on the mortgage, without catching the loan up and without repairing the house first. A written offer is a purchase offer. It does not stop a trustee, and it does not require you to sell. ${office} KindKey is not a trustee, a housing counselor, a foreclosure consultant, or a real estate agent or broker. This article is not legal advice. Talk with a Washington attorney before you sign.`,
+      'Everett is an incorporated city and the county seat of Snohomish County. The city sits in Snohomish County only. Marysville, Mukilteo, Mill Creek, and Lynnwood are neighboring cities, not Everett neighborhoods. A mailing city of Everett is not the city limit, and it is not the recording office. City Hall does not hold a trustee sale. Bring the notice and the address on the tax bill.',
+    ],
+    callout:
+      'KindKey Home Buyers are foreclosure professionals. We have bought hundreds of houses facing foreclosure, and we work to close before the foreclosure sale date. Asking does not postpone a trustee, and we do not guarantee the sale will stop. Talk with a Washington attorney before you sign. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'The municipal building does not hold the sale',
+        paragraphs: [
+          'The City of Everett does not reinstate a deed of trust and does not hold a trustee sale. The Everett Municipal Building is at 2930 Wetmore Avenue, Everett, WA 98201. The city publishes (425) 257-8700. The building page says floors 1 and 2 are open to the public during posted business hours and include Permit Services, Utility Billing, and the City Clerk. Floors 3 through 10 are secured. Confirm the hours before you go. A conversation at that counter does not stop a sale. KindKey is not that desk and will not call the city, the servicer, or the trustee for you.',
+          'A permit question is a different counter in the same building. You do not need a remodel permit before KindKey looks. A permit counter is not the trustee. A city utility bill is not a notice of trustee’s sale. The city’s code-enforcement page is a third file. It says that unit enforces chapters of the Everett Municipal Code on rubbish, other nuisances, vegetation, zoning, dangerous buildings, environmental violations, and junk vehicles on private property, and it points to EMC Chapter 1.20. The published code-enforcement phone is (425) 257-8560, and the published email is codeenforcement@everettwa.gov. KindKey will not decide whether your letter is one of those categories, will not clear a citation as your representative, and will not appear at a hearing for you. Read the header.',
+          'A house inside the City of Everett is a Snohomish County recording. The deed records with the Snohomish County Auditor’s recording office at 3000 Rockefeller Avenue, on the first floor of the Robert J. Drewel Administration Building, Everett, WA 98201. That office publishes (425) 388-3483 and recording@snoco.gov. Its pages list hours of Monday through Friday, 9 a.m. to 5 p.m., and they ask you to allow 30 minutes to finish a transaction before closing. Confirm the hours. Do not record a Snohomish County deed at the King County Recorder in Seattle because KindKey’s office is in Auburn, and do not record it at the Pierce County Auditor in Tacoma. Most of Auburn is King County. A southern slice of Auburn records in Pierce County. Everett is not that slice. If the notice names a different county, follow the notice.',
+          'A case to restrain a sale is filed in superior court, not at the municipal building on Wetmore. For a Snohomish County deed, that court is Snohomish County Superior Court. The clerk’s contact page lists the County Clerk’s Office at 3000 Rockefeller Avenue, M/S 605, Room M206, Everett, WA 98201, phone (425) 388-3466. It lists customer-service hours of Monday through Friday, 8:30 a.m. to 4:30 p.m., closed from 12:00 p.m. to 12:45 p.m. Confirm the hours. KindKey will not file that case, will not mark a cover sheet, and will not appear for you. Ask the clerk or a Washington attorney. The county campus on Rockefeller is not 2930 Wetmore Avenue, even though both buildings are in Everett.',
+        ],
+      },
+      {
+        heading: 'Read the notice before you borrow a number of days',
+        paragraphs: [
+          'Washington foreclosures on a deed of trust are mostly nonjudicial. Unless you were served with a summons, the file is chapter 61.24 RCW, the Deed of Trust Act, not a judicial foreclosure under chapter 61.12 RCW. KindKey will not tell you which caption you have. Read the paper. This site’s Washington foreclosure guide walks the same statute without an Everett city name. Your notice still controls. KindKey will not count the days on it. This site does not publish an Everett foreclosure rate, and KindKey will not invent one.',
+          'For the loans RCW 61.24.030(8) covers, a written notice of default goes out at least 30 days before a notice of sale is recorded, transmitted, or served. The statement that subsection requires says that failure to cure within 30 days of mailing, or of personal service, may lead to a notice of sale, and that the property may be sold at a date no less than 120 days in the future, or no less than 150 days in the future if the borrower received a letter under RCW 61.24.031. RCW 61.24.040 says the trustee records the notice of sale at least 90 days before the sale, or at least 120 days before the sale if a letter under RCW 61.24.031 is required. The same section says the sale shall not take place less than 190 days from the date of default. A trustee can postpone. RCW 61.24.090 lets a borrower cure until the eleventh day before the sale date in the recorded notice, or the eleventh day before the actual sale if the trustee continues it, by paying the trustee the amount the trustee states. Do not count any of those periods from a missed payment, from a conversation at the municipal building, or from this article. The printed date on your notice is the fact. A housing counselor or a Washington attorney should read it with you.',
+          'Foreclosure Fairness Act mediation is RCW 61.24.163. The Washington State Department of Commerce says homeowners cannot refer themselves. A housing counselor or an attorney makes the referral. Commerce’s program page says the referral is submitted after a notice of default and no later than 90 days before the sale date in the notice of trustee’s sale. The same page says that if an amended notice of trustee’s sale is recorded, and the borrower has not yet been referred on the current notice of default, the request must be made no later than 25 days before the sale date in the amended notice. Some loans and some smaller institutions are outside the program. A referral is not a promise that you keep the house. KindKey does not attend mediation and does not call your servicer. Commerce publishes a free counseling line at 1-877-894-HOME (4663). The same page points low- and moderate-income homeowners to the statewide civil legal aid line at 1-800-606-4819. Use the number printed on your notice if it differs. Bring the sale date and the eleventh-day cure date. KindKey will not collect a reinstatement.',
+          'Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not tell you whether it applies to your sale. Do not deed the house to anyone outside escrow. Do not sign a contract in a parking lot off Evergreen Way, Broadway, or Casino Road because a date is close. Take the offer to a Washington attorney. Asking for a cash offer does not pause the trustee, and it does not extend a cure date.',
+        ],
+      },
+      {
+        heading: 'An Everett mailing address is not the city limit',
+        paragraphs: [
+          'The city’s design element says Everett has identified nineteen neighborhoods, some containing smaller communities. The neighborhood maps page is the lookup, and a map is not a title report. That element describes Bayside as encompassing much of the downtown core, with apartments, condominiums, and single-family houses among the downtown buildings. It describes Port Gardner as the south side of downtown, between Possession Sound and the Snohomish River, and it says that neighborhood is home to City of Everett and Snohomish County offices and Angel of the Winds Arena. It describes Cascade View as sitting between Evergreen Way, Everett Mall Way, and the Boeing Freeway, State Route 526. Silver Lake, Riverside, Lowell, Boulevard Bluffs, and Pinehurst-Beverly Park are other names on the maps page. KindKey will not decide your city limit from a neighborhood name, a park, or a 98201, 98203, 98204, or 98208 ZIP code. The closing agent orders the title report.',
+          'Tell KindKey what the notice says and the condition, before anyone schedules a visit. Photos can start the file. If the house is not safe to enter, say so. An exterior look is enough to begin. Do not walk a house that is not safe just to satisfy a buyer. You do not have to catch up a payment, clear a yard, or replace a roof before KindKey looks. A house that has already been left empty is hard to watch. Break-ins and a city or county letter can continue while the payment default continues. Selling the house as it sits can move the property. It does not, by itself, stop the foreclosure.',
+          'If someone still lives there, say so. Do not force an occupant out so the house looks empty for a buyer. A sale does not, by itself, end a tenancy under chapter 59.18 RCW. KindKey will not serve a notice and will not tell you that it does. The statewide tenants page is that question. Everett does not have its own tenants page on this site. If nobody lives in the house, the statewide vacant-house page is that fact. A vacant house is not a house with a tenant who has not answered the phone. If a fire is why the payments stopped or why the house is hard to show, say what burned. The insurance claim stays with your insurer. Everett does not have a separate fire page on this site. The statewide fire page is that condition.',
+          'If the owner has died, who can sign is a separate question from the mortgage. A person who lived in Everett lived in Snohomish County. KindKey will not file a probate and will not guess which relative can sign. You can ask for an offer while an attorney answers that. Do not sign a deed before the authority exists. The statewide inherited-house page is that file. A Snohomish County probate is not the King County clerk in Seattle or at the Maleng Regional Justice Center in Kent, and it is not the Pierce County clerk in Tacoma. A Snohomish County property-tax bill is a different account from the mortgage and from a city utility bill. KindKey will not calculate the treasurer’s number. The Washington tax-delinquent guide is that sale. A tax foreclosure and a mortgage foreclosure are different notices.',
+        ],
+      },
+      {
+        heading: 'A counselor, a listing, or a direct sale',
+        paragraphs: [
+          'If you want to keep the house, the counselor and your attorney are the first calls, not a buyer. Reinstatement, a repayment plan, and mediation are their conversation. KindKey will not tell you to skip them. If the house is updated and your attorney says the calendar still allows showings and a financed buyer, a listing can fit. Hire a licensed broker in Snohomish County for that path. Commission is negotiated with that broker and is not set by KindKey. KindKey will not run the listing and will not tell you a listed sale is a mistake. Do not sign two conflicting contracts.',
+          `The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey’s office is at 640 1st St SW in Auburn. The drive on I-5 does not add a repair requirement, and it does not move a Snohomish County parcel into King County or Pierce County. KindKey does not promise a specific number of days. Owners who already have a sale date often need a shorter window. Owners who are still talking with a counselor, or with an attorney, can ask for longer. ${closing} The offer reflects the house as it sits, so it can be less than a retail price for a house that is current and repaired. Cash means the purchase is not waiting on a retail buyer’s mortgage approval. It does not mean a suitcase of money, and it does not erase the loan, a tax bill, a utility balance, or a judgment. If the payoff and the other amounts title requires are higher than the price, the lender has to agree before a sale can close. You see those numbers on the settlement statement before you close. You can say no.`,
+          'KindKey Home Buyers are foreclosure professionals. We have bought hundreds of houses facing foreclosure, and we work to close before the foreclosure sale date when title and the calendar allow it. That is a plan. It is not a promise that the trustee will stop. Do not skip a cure date or a court date because a buyer is looking at the house. Everett does not have a city page or a foreclosure page on this site. The statewide foreclosure page and the statewide as-is page are those guides. The Kent foreclosure page is a King County page. The Tacoma foreclosure page is a Pierce County page. Neither city is an Everett neighborhood. Washington’s seller disclosure law is chapter 64.06 RCW. KindKey will not tell you how to mark the form. Answer with what you actually know. Reach out, and KindKey will help you through the whole process from start to finish, from the notice through the walkthrough, the written offer, and closing. We have done hundreds of these deals. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I sell my Everett house if I am behind on payments?',
+        answer:
+          'You can ask for a cash offer without catching the loan up or repairing the house. Whether a sale can still close depends on the notice, the payoff, and the date. Talk with a Washington attorney. Call (206) 519-5463 or use the cash-offer form. You can say no.',
+      },
+      {
+        question: 'Does asking KindKey for an offer stop the trustee sale in Everett?',
+        answer:
+          'No. A finished sale might pay what title requires if the price and the date work. The request itself does not postpone the trustee, and it does not extend a cure date. KindKey will not call your servicer. KindKey Home Buyers are foreclosure professionals and work to close before the sale date when title and the calendar allow it. That is not a guarantee the sale will stop. This article is not legal advice.',
+      },
+      {
+        question: 'Is an Everett foreclosure recorded in King County because the buyer’s office is in Auburn?',
+        answer:
+          'No. A house inside the City of Everett is a Snohomish County recording. The notice of sale is recorded where the deed of trust is of record. Snohomish County Recording is at 3000 Rockefeller Avenue in Everett, phone (425) 388-3483. Do not take that deed to the King County Recorder in Seattle or the Pierce County Auditor in Tacoma. If the notice names a different county, follow the notice.',
+      },
+      {
+        question: 'What if I also have a code letter, tenants, or a relative who died?',
+        answer:
+          'Say so. KindKey buys the house as it sits and will not make an occupant leave. A city or county letter is not a trustee notice. Who can sign after a death is a question for a Washington attorney. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute. You can still request a cash offer while you get that advice.',
+      },
+    ],
+    related: [
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'The statewide guide. Everett has no separate foreclosure page.',
+      },
+      {
+        href: '/blog/sell-house-before-foreclosure-washington',
+        label: 'Selling before foreclosure in Washington',
+        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+      },
+      {
+        href: '/blog/notice-of-default-washington',
+        label: 'Notice of default in Washington',
+        description: 'The earlier paper. Your notice still controls the dates.',
+      },
+      {
+        href: '/blog/notice-of-trustee-sale-washington',
+        label: 'Notice of trustee sale in Washington',
+        description: 'The recorded sale notice. KindKey will not count the days.',
+      },
+      {
+        href: '/blog/washington-foreclosure-mediation-vs-selling',
+        label: 'Foreclosure mediation or a sale',
+        description: 'A counselor or an attorney refers you. KindKey does not attend.',
+      },
+      {
+        href: '/blog/behind-on-mortgage-payments-washington',
+        label: 'Behind on mortgage payments in Washington',
+        description: 'The statewide payments guide, without an Everett city name.',
+      },
+      {
+        href: '/blog/foreclosure-in-king-county-washington',
+        label: 'Foreclosure in King County',
+        description: 'A different county. Do not use it for a Snohomish County deed.',
+      },
+      {
+        href: '/areas/kent/sell-house-before-foreclosure',
+        label: 'Sell before foreclosure in Kent',
+        description: 'A King County foreclosure page. Kent is not an Everett neighborhood.',
+      },
+      {
+        href: '/areas/kent',
+        label: 'Sell a house in Kent',
+        description: 'The nearest foreclosure city hub on this site. It is King County.',
+      },
+      {
+        href: '/areas/kent/sell-house-as-is',
+        label: 'Sell a house as-is in Kent',
+        description: 'A King County as-is page. Repairs do not have to be finished first.',
+      },
+      {
+        href: '/areas/tacoma/sell-house-before-foreclosure',
+        label: 'Sell before foreclosure in Tacoma',
+        description: 'A Pierce County foreclosure page. The recorder is not in Everett.',
+      },
+      {
+        href: '/areas/tacoma',
+        label: 'Sell a house in Tacoma',
+        description: 'A Pierce County city page. Tacoma is not a Snohomish County neighborhood.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'You do not have to catch up the loan or finish repairs before you ask.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'A city letter is not a notice of trustee’s sale.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-washington',
+        label: 'Code violations in Washington',
+        description: 'The statewide code guide. Everett code enforcement is a different desk.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'An empty house can still have a sale date.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'A sale does not, by itself, end a tenancy.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'Who can sign is separate from what the lender is owed.',
+      },
+      {
+        href: '/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house',
+        description: 'The insurance claim stays with your insurer.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'A Snohomish County tax bill is a different account from the mortgage.',
+      },
+      {
+        href: '/blog/behind-on-payments-redmond-wa',
+        label: 'Behind on payments in Redmond',
+        description: 'A King County trustee notice. Redmond is not Everett.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'The form does not postpone a trustee.',
+      },
+    ],
+    ctaTitle: 'Behind on Everett payments? Ask for a direct offer',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to catch up the loan before you ask. We work to close before the sale date, and we do not guarantee the trustee will stop. Talk with an attorney. You can say no.',
+  }),
+  post('sell-house-with-code-violations-olympia-wa', {
+    breadcrumbName: 'Code violations in Olympia',
+    title: 'Selling a House with Code Violations in Olympia, WA',
+    description:
+      'How Olympia owners sell a house with an open code case without finishing the city’s list first. KindKey buys as-is. Not legal advice.',
+    h1: 'Selling a House with Code Violations in Olympia, WA',
+    publishedAt: '2026-12-08',
+    intro: [
+      `You can sell a house with open code violations in Olympia without finishing the city’s repair list first. KindKey Home Buyers LLC buys that house as a principal. ${office} KindKey is not code enforcement, a permit expediter, the City of Olympia, or a real estate agent or broker. This article is not legal advice.`,
+      'Olympia is an incorporated city in Thurston County. Lacey and Tumwater are neighboring cities, not Olympia neighborhoods. A mailing city of Olympia is not the city limit. The city’s code-enforcement page says many complaints are not violations of the Olympia Municipal Code, and it sends code issues outside the city limits, including the urban growth area, to Thurston County. Bring the letter and the address.',
+    ],
+    callout:
+      'You do not have to fix the violations. KindKey buys the property as-is with the violations. Reach out, and KindKey will help you through the whole process from start to finish. We have done hundreds of these deals.',
+    sections: [
+      {
+        heading: 'City Hall is not Lacey, and it is not the county',
+        paragraphs: [
+          'Olympia City Hall is at 601 4th Avenue E. The city’s code-enforcement page prints that address as Olympia, WA 98507-1967. The contact page publishes a mailing address of P.O. Box 1967, Olympia, WA 98507-1967, and City Hall walk-in hours of Monday through Thursday, 9 a.m. to 4 p.m., closed Fridays, and closed on city-recognized holidays. Confirm the hours before you go. Code enforcement publishes (360) 753-8487 and cpdce@ci.olympia.wa.us. That desk is not the Thurston County Auditor, and it is not a Lacey or Tumwater counter. KindKey is not that phone line and will not stand in the lobby for you.',
+          'Read the letterhead before you assume the City of Olympia wrote it. The city’s code page lists Thurston County at (360) 709-3083 for code-enforcement issues outside the city limits, including the urban growth area. A notice on City of Lacey or City of Tumwater letterhead is a different city’s file even when the owner thinks of the house as Olympia. KindKey will not draw the city limit from Capitol Way, from Martin Way, from a lake name, or from a ZIP code. The closing agent orders the title report.',
+          'Other desks on the same code page are not the violation case. The page lists Animal Services at (360) 352-2510, the Fire Marshal at (360) 753-8348 for dry vegetation that may be a fire hazard, Parking Services at (360) 753-8017 for a vehicle on the public right-of-way, the Police Department at (360) 753-8300 for a past crime or a noise complaint, and Public Works at (360) 753-8333 for debris on public property. Emergency calls are 911. Building permits, planning, and zoning publish (360) 753-8314. KindKey will not match your letter to one of those lines and will not make the call for you.',
+          'A house the title report places in Olympia records with the Thurston County Auditor. Recording is at 3000 Pacific Avenue SE, Suite 130, Olympia, WA 98501. That office publishes (360) 786-5405 and recording@co.thurston.wa.us. The auditor’s contact page lists recording hours of Monday through Friday, 8 a.m. to 4:30 p.m. Confirm the hours. The auditor is open on a Friday when City Hall’s published walk-in hours are not. They are different counters. Do not record a Thurston County deed at the Pierce County Auditor in Tacoma, at the King County Recorder in Seattle, or at the Snohomish County Auditor in Everett because KindKey’s office is in Auburn. Most of Auburn is King County. A southern slice of Auburn records in Pierce County. Olympia is not either of those.',
+        ],
+      },
+      {
+        heading: 'What the city page says happens after a complaint',
+        paragraphs: [
+          'The city’s code-enforcement page says an officer typically visits within 48 hours of a complaint, looks at the situation, and decides whether a violation has occurred. It says the format can vary with the severity, and that the goal described on the page is compliance. If the page’s process is the one on your letter, it describes a courtesy notice asking for correction within 14 days, then a notice of violation sent by certified mail, also giving 14 days, posted on the property, and then a civil infraction. KindKey will not count those days for you and will not tell you that every letter in a drawer follows that sequence. Read the paper you were served. Do not skip a hearing because a buyer is looking at the house.',
+          'The same page says civil infractions and criminal citations are administered by Olympia Municipal Court. It describes a civil infraction as noncriminal, with a chance to ask for a contested or mitigated hearing, and a criminal citation as a summons that requires an appearance. It says first offenses are a Class III infraction with a $50 fine, later violations a Class II infraction with a $125 fine and a Class I infraction with a $250 fine, and that a criminal citation can follow if the violations continue. It also says that if the violations are corrected by the hearing date, the judge may reduce or dismiss the fines. KindKey will not tell you which class you are in, will not tell you the judge will dismiss anything, and will not appear for you. Municipal Court is at 900 Plum Street SE. The contact page publishes court services at (360) 753-8312. Confirm the hours. Talk with a Washington attorney if the notice has a hearing or a fine you do not understand.',
+          'A more serious paper can be an abatement order. The city’s page says the building official may issue an abatement order with a date to finish the work, and that a lien may be placed on the property. It says that if the work is still not done, the city may do the work and recover the cost, and that unpaid penalties and abatement costs may be collected in more than one way, including a lien. KindKey does not promise that an Olympia fine or an abatement cost disappears when you sign. Amounts that have to be paid can reduce proceeds the same way a mortgage payoff can. The settlement statement, prepared by the closing agent, is where you see them. KindKey does not negotiate the citation and will not calculate the city’s number.',
+          'The page’s list of common issues includes zoning or land-use violations, substandard or dangerous buildings, dangerous property conditions, accumulated garbage, trash, junk, or recyclables, an inoperable or unlicensed vehicle on private property for more than 30 days, a structure that fails minimum exterior standards, vegetation in the right-of-way, and construction without a building permit. KindKey will not decide whether your house meets any of those sentences. An open case does not, by itself, stop a deed. It also does not close because you requested an offer. Until recording, deadlines on the notice are still yours.',
+        ],
+      },
+      {
+        heading: 'A Westside house and a capitol-area house are different files',
+        paragraphs: [
+          'The city’s contact page labels Fire Station 2 as the Westside station, at 330 Kenyon Street NW, and Fire Station 4 as the Northeast station, at 3525 Stoll Road SE. It labels Station 3 as Eastside and lists Station 1, the main station, at 100 Eastside Street NE. Those labels are a service map, not a survey of your lot, and KindKey is not the fire department. Downtown, the blocks around the capitol campus, the Westside, the Eastside, and the Northeast are different parts of one city. A house near the capitol and a house on the Westside are not the same repair. Lacey, to the east, and Tumwater, to the south, are other cities. KindKey will not use a station address to pick your letterhead.',
+          'Photos of the posting and of the condition are enough to start. If the structure is not safe to enter, say so. An exterior look can begin the conversation. Do not walk a house that is not safe just to satisfy a buyer. You do not need a contractor bid or a permit in hand before KindKey will look. After the deed records, the house is KindKey’s to deal with, including repairs and permits KindKey chooses to pull. KindKey does not clear the citation as your representative and does not guarantee what a judge, an inspector, or a code officer will do.',
+          'A fire often produces a dangerous-building letter. The insurance claim stays with your insurer. Olympia does not have a separate fire page on this site. The statewide fire page is that condition. The Tacoma fire page is a Pierce County city page, and a different department. If the code case is also sitting next to a foreclosure notice, talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not take a deed outside escrow. Olympia does not have a foreclosure page on this site. The statewide foreclosure guide is that notice. A Thurston County property-tax bill is a different clock from a city penalty. KindKey will not calculate the treasurer’s number. The Washington tax-delinquent guide covers a treasurer’s sale.',
+          'If someone still lives in the house, say so. Do not force an occupant out so the house looks empty. A sale does not, by itself, end a tenancy under chapter 59.18 RCW. KindKey will not serve a notice and will not tell you that it does. The statewide tenants page is that question. If the owner has died, who can sign is a probate question. KindKey will not file a probate and will not guess which relative can sign. A person who lived in Olympia lived in Thurston County. You can ask for an offer while an attorney answers that. Do not sign a deed before the authority exists. The statewide inherited-house page is that file.',
+        ],
+      },
+      {
+        heading: 'Finish the list, list the house, or sell it with the violations open',
+        paragraphs: [
+          'Curing a small yard notice can be the right choice if you want to keep the house and the work is actually small. It is a poor fit when the letter requires a new roof, removal of work done without a permit, or a clean-out you cannot staff, and you already live somewhere else. A listing still means showings, disclosures, and buyers who may ask for the violation to be cured before they close. Hire a licensed broker in Thurston County if you want that path. Commission is negotiated with that broker and is not set by KindKey. KindKey will not run the listing and will not tell you a listed sale is a mistake. Do not sign two conflicting contracts.',
+          `You do not have to fix the violations. KindKey buys the property as-is with the violations. The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey’s office is at 640 1st St SW in Auburn. The drive does not add a repair requirement, and it does not move a Thurston County parcel into Pierce County. KindKey does not promise a specific number of days. The city’s deadline and the closing date are two different clocks. ${closing} The offer reflects the remaining work, so it can be less than a retail price for a house with no open case. Cash means the purchase is not waiting on a retail buyer’s mortgage approval. It does not mean the city has closed its file, and it does not mean a suitcase of money. You can say no.`,
+          'This site does not have an Olympia city page. The Lakewood code-violations page and the Tacoma code-violations page are Pierce County pages. Lakewood sits south of Tacoma, toward the Thurston County line. It is not an Olympia neighborhood, and a Lakewood letter is not an Olympia letter. The statewide code-violations page is the same kind of notice without a city name. The statewide as-is page is the sale in current condition. Washington’s seller disclosure law is chapter 64.06 RCW. KindKey will not tell you how to mark the form. Answer with what you actually know, including the open case. Reach out, and KindKey will help you through the whole process from start to finish, from the letter through the walkthrough, the written offer, and closing. We have done hundreds of these deals. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I sell an Olympia house before the code case is closed?',
+        answer:
+          'Yes. KindKey buys Olympia houses with open violations and does not require you to finish the city’s list first. The city still controls its case until it says otherwise. Call (206) 519-5463 or use the cash-offer form. You can say no.',
+      },
+      {
+        question: 'Do I have to pay the fine or finish the repairs before KindKey will look?',
+        answer:
+          'No. You can ask while the notice is open. The city’s code page describes courtesy notices, a notice of violation, infractions, and abatement. KindKey will not appear at a hearing and will not clear the citation as your representative. Amounts that must be paid can show on the settlement statement. Talk with a Washington attorney if you have a hearing.',
+      },
+      {
+        question: 'The letter says Lacey, or Thurston County. Is this the right page?',
+        answer:
+          'Only if the letterhead is the City of Olympia. The city’s page sends code issues outside the city limits, including the urban growth area, to Thurston County at (360) 709-3083. A City of Lacey or City of Tumwater letter is a different file. KindKey will not decide the city limit from a ZIP code. You can still request a cash offer.',
+      },
+      {
+        question: 'Will the Olympia violations disappear when the deed records?',
+        answer:
+          'KindKey does not promise that. The city still controls its case. A fine or an abatement cost that has to be paid can reduce proceeds, the same way a mortgage payoff can. You see those amounts on the settlement statement before you close. KindKey buys the property as-is with the violations.',
+      },
+    ],
+    related: [
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'The statewide guide. Olympia has no separate code page on this site.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-washington',
+        label: 'Code violations in Washington',
+        description: 'The same kind of notice, without an Olympia city name.',
+      },
+      {
+        href: '/areas/lakewood/sell-house-with-code-violations',
+        label: 'Code violations in Lakewood',
+        description: 'A Pierce County code page. Lakewood is not an Olympia neighborhood.',
+      },
+      {
+        href: '/areas/lakewood',
+        label: 'Sell a house in Lakewood',
+        description: 'The Pierce County city page south of Tacoma, toward the county line.',
+      },
+      {
+        href: '/areas/lakewood/sell-house-as-is',
+        label: 'Sell a house as-is in Lakewood',
+        description: 'A nearby as-is city page. Do not use it for an Olympia parcel.',
+      },
+      {
+        href: '/areas/tacoma/sell-house-with-code-violations',
+        label: 'Code violations in Tacoma',
+        description: 'A City of Tacoma notice. It is not an Olympia file.',
+      },
+      {
+        href: '/areas/tacoma',
+        label: 'Sell a house in Tacoma',
+        description: 'The larger Pierce County city page. Tacoma is not Thurston County.',
+      },
+      {
+        href: '/areas/tacoma/sell-house-as-is',
+        label: 'Sell a house as-is in Tacoma',
+        description: 'Another Pierce County as-is page. The parcel still has to match.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'You do not have to finish the city’s list before you ask.',
+      },
+      {
+        href: '/areas/lakewood/sell-hoarder-house',
+        label: 'Hoarder houses in Lakewood',
+        description: 'A heavy clean-out is a different page from an Olympia code letter.',
+      },
+      {
+        href: '/sell-hoarder-house',
+        label: 'Sell a hoarder or heavy-repair house',
+        description: 'The statewide page for a house that is full or needs major work.',
+      },
+      {
+        href: '/areas/lakewood/sell-vacant-house',
+        label: 'Vacant houses in Lakewood',
+        description: 'Use a vacant page when nobody lives there. Lakewood is Pierce County.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'An empty Olympia house can still have an open code case.',
+      },
+      {
+        href: '/areas/tacoma/sell-inherited-probate-house',
+        label: 'Inherited houses in Tacoma',
+        description: 'The nearest inherited-house city page. Who signs is still your attorney’s question.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'Authority to sign, confirmed with an attorney.',
+      },
+      {
+        href: '/areas/lakewood/sell-house-with-tenants',
+        label: 'Houses with tenants in Lakewood',
+        description: 'A Pierce County rental page. A sale does not end a tenancy by itself.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'Say who lives there. KindKey will not serve a notice.',
+      },
+      {
+        href: '/areas/tacoma/sell-fire-damaged-house',
+        label: 'Fire-damaged houses in Tacoma',
+        description: 'A Pierce County fire page. The insurance claim stays with your insurer.',
+      },
+      {
+        href: '/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house',
+        description: 'Olympia has no separate fire page. The claim is not the code case.',
+      },
+      {
+        href: '/areas/tacoma/sell-house-before-foreclosure',
+        label: 'Sell before foreclosure in Tacoma',
+        description: 'A trustee’s notice is a different deadline from a city letter.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'The statewide guide. Asking does not postpone a trustee.',
+      },
+      {
+        href: '/blog/sell-house-before-foreclosure-washington',
+        label: 'Selling before foreclosure in Washington',
+        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-tacoma',
+        label: 'Code violations in Tacoma, the article',
+        description: 'A City of Tacoma case. Do not copy it onto an Olympia letter.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'A Thurston County tax bill is a different account from a city fine.',
+      },
+      {
+        href: '/blog/foreclosure-in-pierce-county-washington',
+        label: 'Foreclosure in Pierce County',
+        description: 'The next county north. An Olympia deed is a Thurston County file.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Say what the letter says. You do not have to fix the violations first.',
+      },
+    ],
+    ctaTitle: 'Sell an Olympia house with the code case still open',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to finish the city’s list before you ask. KindKey buys the property as-is with the violations. You can say no.',
+  }),
 ];
