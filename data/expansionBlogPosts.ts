@@ -15523,4 +15523,432 @@ export const expansionBlogPosts: BlogPost[] = [
     ctaSubtitle:
       'Call (206) 519-5463 or use the cash-offer form. You do not have to finish the city’s list before you ask. KindKey buys the property as-is with the violations. You can say no.',
   }),
+  post('selling-an-inherited-or-probate-house-lynnwood-wa', {
+    breadcrumbName: 'Probate houses in Lynnwood',
+    title: 'Selling an Inherited or Probate House in Lynnwood, WA',
+    description:
+      'How Lynnwood families sell an inherited house in a Snohomish County probate. The clerk is in Everett, not at Lynnwood City Hall. Confirm who can sign. Not legal advice.',
+    h1: 'Selling an Inherited or Probate House in Lynnwood, WA',
+    publishedAt: '2026-12-09',
+    intro: [
+      'You sell an inherited Lynnwood house by confirming who has authority to sign, then transferring the house as it sits. You do not have to empty it, repair it, clear a code case, or finish a permit before you ask for a number. ' +
+        office +
+        ' KindKey is not a probate attorney, a tax advisor, or a real estate agent or broker. This article is not legal or tax advice.',
+      'Lynnwood is an incorporated city in Snohomish County. The city’s comprehensive plan says the city was incorporated in 1959, and that Edmonds and Mountlake Terrace lie adjacent to the west and south. Everett, Mukilteo, and Mill Creek are other cities, not Lynnwood neighborhoods. A mailing city of Lynnwood is not the city limit, and it is not the courthouse. The city publishes a “Do I Live in Lynnwood” map. Bring the address on the tax bill.',
+    ],
+    callout:
+      'You can ask for a number while your attorney confirms who can sign. Do not sign a deed before that authority exists. KindKey buys the house as it sits. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'The court is in Everett, not at Lynnwood City Hall',
+        paragraphs: [
+          'If the decedent lived in the City of Lynnwood, the residence county is Snohomish County. Snohomish County probate is opened with the Superior Court Clerk. The clerk’s contact page lists the office at 3000 Rockefeller Avenue, M/S 605, Room M206, Everett, WA 98201, phone (425) 388-3466, and contact.clerk@snoco.org. It lists customer-service hours of Monday through Friday, 8:30 a.m. to 4:30 p.m., closed from 12:00 p.m. to 12:45 p.m., excluding holidays. Confirm the hours before you go. KindKey will not file the case or stand in line for you. The drive south on I-5 does not move the file to King County.',
+          'The clerk’s probate page says probate is not always necessary, but in some situations it may be required. It says any person who has custody or control of an original will after the testator has died must file the will within 40 days at the clerk’s office of the superior court of the resident’s county at death. It lists a $20 fee to file a will, and it says that if a probate case is opened at the same time, the full filing fee of $290 must be charged. It also says the office does not provide the forms or the instructions for filing a probate, and that the resources on the page do not take the place of an attorney. Confirm the current fee with the clerk before you go, because a fee can change. This article is not a set of instructions for filing. Talk with a Washington attorney before you open a case. KindKey will not choose the forms. Do not assume a small-estate affidavit takes the place of a deed to the house.',
+          'RCW 11.96A.050, in the Washington Trust and Estate Dispute Resolution Act, lets a petitioner begin in a Washington county they select and lets another party ask the court to move the case. If the decedent lived in Lynnwood, the residence county under that transfer rule is Snohomish County. King County Superior Court, in Seattle or at the Maleng Regional Justice Center in Kent, is the wrong residence county for that decedent, even though KindKey’s office is in Auburn. Pierce County Superior Court in Tacoma is also the wrong courthouse. The City of Lynnwood does not appoint a personal representative.',
+          'Lynnwood City Hall is at 19100 44th Avenue W, Lynnwood, WA 98036. The city’s contact page lists City Hall hours of Monday through Friday, 8:30 a.m. to 4:00 p.m., and the phone (425) 670-5000. Confirm the hours before you go. That building does not open a probate. Municipal Court publishes (425) 670-5100. The same contact page lists the Community Justice Center at 19321 44th Avenue W, with building hours of Monday and Tuesday, 8:00 a.m. to 1:00 p.m., Wednesday, 8:00 a.m. to 8:00 p.m., and Thursday and Friday, 8:00 a.m. to 3:00 p.m. A municipal-court case is not a probate. KindKey will not appear in that court. Development and Business Services publishes (425) 670-5400. A permit question is a different counter. You do not need a building permit before KindKey looks.',
+        ],
+      },
+      {
+        heading: 'Letters, a trust, and a deed are not the same signature',
+        paragraphs: [
+          'The closing agent will ask for letters testamentary or letters of administration, and for the order that says whether the personal representative has nonintervention powers. A will may say “executor.” Washington law uses “personal representative” for the appointed person. If the powers were granted, RCW 11.68.090 gives that person authority to sell the decedent’s real property without a further court order, and without following chapter 11.56 RCW, subject to the will and the representative’s duties. The duties include good faith, honest judgment, and the interests of the beneficiaries. The will can restrict the sale. RCW 11.68.011 is the grant statute. If the powers were not granted, a sale may have to follow the court process in chapter 11.56 RCW. KindKey will not read the letters and tell you which path you are on. Your attorney does that. This is not legal advice.',
+          'An agreement among siblings, including siblings in Everett, Edmonds, Seattle, or another state, is not a substitute for the signature title requires. One heir’s enthusiasm does not create letters. One heir’s objection does not, by itself, rewrite letters that are already in effect. If someone has filed a petition, ask your attorney whether the personal representative may still sign. Do not accept an offer and sign in the middle of that question because a buyer is ready. You can request a written number so the family can see it. Accepting it is a different step.',
+          'Some parents put the house in a living trust. Some recorded a transfer-on-death deed under chapter 64.80 RCW. Those paths are not a probate while the owner is alive, and a transfer-on-death deed is not letters. A Washington attorney, and then the title company, reads the document that is actually on title. KindKey will not interpret the trust. The deed, once the right person can sign, records with Snohomish County Recording at 3000 Rockefeller Avenue, on the first floor of the Robert J. Drewel Building, Everett, WA 98201. That office publishes (425) 388-3483 and recording@snoco.gov. Its pages list hours of Monday through Friday, 9 a.m. to 5 p.m., and they ask you to allow 30 minutes to finish a transaction before closing. Confirm the hours. The recording counter is not the clerk’s counter in Room M206, even though both are on the Rockefeller campus. Do not record a Snohomish County deed at the King County Recorder in Seattle, or at the Pierce County Auditor in Tacoma, because the family drives south or because KindKey’s office is in Auburn.',
+        ],
+      },
+      {
+        heading: 'A Lynnwood mailing address is not the city limit',
+        paragraphs: [
+          'The city’s comprehensive plan says the municipal urban growth area is to the north and east of the city. A house people still call Lynnwood can sit in that growth area, or in unincorporated Snohomish County, and use a Lynnwood mailing address. The City Center and Alderwood subarea plan, which the council adopted on June 23, 2025, describes that subarea as about 15 percent of the city’s land, bordered by I-5 and I-405, with Alderwood to the northeast and City Center to the southwest. The plan includes the Alderwood Mall area. The same comprehensive plan describes a Highway 99 corridor. Those are planning names. They are not a survey of your lot. KindKey will not decide the city limit from the mall, from Highway 99, from a park, or from the ZIP code printed on City Hall’s address. Use the city’s map. The closing agent orders the title report.',
+          'You do not have to empty the rooms, mow to a listing standard, or fly home for showings before KindKey looks. Take what the family wants. Leave the rest. If a relative still lives in the house, do not force that person out so the house looks vacant. Occupancy belongs with your attorney. If the letterhead is Snohomish County rather than the City of Lynnwood, the parcel may be outside the limits even when the mailing city says Lynnwood. Read the header. KindKey will not match your letter to an ordinance. The statewide code-violations page is that letter. Lynnwood does not have a separate code page on this site.',
+          'If someone still lives there under a rental agreement, say so. Chapter 59.18 RCW is Washington’s Residential Landlord-Tenant Act. Selling the house does not, by itself, end a tenancy. KindKey will not serve a notice and will not tell you that it does. The statewide tenants page is that file. Lynnwood does not have its own tenants page on this site. If the house has been empty since the funeral, the statewide vacant-house page is the maintenance question. This page is about who can sign. Furniture and deferred repairs can stay. The statewide heavy-repair page is that condition. If a fire is why the house is hard to show, say what burned. The insurance claim stays with your insurer. Lynnwood does not have a separate fire page on this site. The statewide fire page is that condition. KindKey is not the fire department and does not interpret a run report.',
+          'Washington’s seller disclosure law is chapter 64.06 RCW. KindKey will not tell you how to mark the form, whether an exemption applies, or what a prior owner should have disclosed. Ask a Washington real estate attorney if you are unsure. Answer with what you actually know.',
+        ],
+      },
+      {
+        heading: 'A loan, a tax bill, and a direct sale',
+        paragraphs: [
+          'If the estate is also behind on the mortgage, there are two clocks: the court file and the lender’s notice. Asking for an offer does not postpone a trustee. Talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and does not claim an estate sale is exempt. KindKey will not take a deed outside escrow. Lynnwood does not have a separate foreclosure page on this site. The statewide foreclosure guide is that notice. The Everett payments guide is the neighboring city in the same county, and a different house. A King County foreclosure guide is the wrong county for a Lynnwood deed of trust. A Snohomish County property-tax bill is a different account from a mortgage and from a city utility bill. KindKey will not calculate the treasurer’s number and will not give tax advice about basis or a gain. Take those questions to a tax professional. The Washington tax-delinquent guide is that bill.',
+          'The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey’s office is at 640 1st St SW in Auburn. The drive on I-5 does not add a repair requirement, and it does not move a Snohomish County parcel into King County or Pierce County. Most of Auburn is King County. A southern slice of Auburn records in Pierce County. Lynnwood is not that slice. KindKey does not promise a specific number of days. Heirs who already live somewhere else often want a shorter window. A family that still needs to take belongings can ask for longer. ' +
+            closing +
+            ' Cash means KindKey is not waiting on a retail buyer’s mortgage. It does not mean a suitcase of money, and it does not erase a mortgage, a tax bill, or a lien. The offer reflects the house as it sits, so it can be less than a retail price for a repaired, empty house. You see the payoffs on the settlement statement before you close. You can say no. Sign only after your attorney says the signer is clear.',
+          'A listing can fit a house that is in good condition if the person with authority can cooperate on showings and a broker will take it. Hire a licensed broker in Snohomish County. Commission is negotiated with that broker and is not set by KindKey. KindKey will not run the listing and will not tell you a listed sale is a mistake. Do not sign two conflicting contracts. The comparison of an estate sale and an as-is house sale is the belongings question. KindKey buys the house. KindKey does not run a tag sale. Lynnwood does not have a city page or an inherited-house page on this site. The statewide inherited-house page is that guide. The Kent inherited-house page is a King County city page. It is not a Lynnwood neighborhood.',
+          'An Everett house uses the same Snohomish County clerk and is still not Lynnwood. A Bothell house can sit in King County or Snohomish County. A Seattle, Shoreline, or Bellevue house is King County. A Tacoma house is Pierce County. Do not use this Lynnwood page for those files. Reach out, and KindKey will help you through the whole process from start to finish, from the first description of the house through the walkthrough, the written offer, and closing. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Where is a Lynnwood probate filed?',
+        answer:
+          'If the decedent lived in Lynnwood, Snohomish County is the residence county. Filings go to the Superior Court Clerk at 3000 Rockefeller Avenue, Room M206, Everett, phone (425) 388-3466. Lynnwood City Hall does not open the estate, and Lynnwood Municipal Court does not either. A King County filing in Seattle or Kent, or a Pierce County filing in Tacoma, is the wrong courthouse for a Lynnwood decedent. Ask a Washington attorney before you file. KindKey will not file.',
+      },
+      {
+        question: 'Can the family sell before probate is finished?',
+        answer:
+          'Sometimes, if the personal representative can sign and any court step your attorney identifies is done. With nonintervention powers, RCW 11.68.090 allows a sale of real property without a further court order, subject to the will and the representative’s duties. Without those powers, chapter 11.56 RCW may apply. This is not legal advice. Call (206) 519-5463 or use the cash-offer form if you want a number to review. Do not sign before the authority exists.',
+      },
+      {
+        question: 'Does a Lynnwood mailing address mean the house is inside the city?',
+        answer:
+          'No. The city’s comprehensive plan places the municipal urban growth area to the north and east, and unincorporated addresses can still say Lynnwood. The city publishes a “Do I Live in Lynnwood” map. The closing agent confirms the parcel. You can still ask for a cash offer either way.',
+      },
+      {
+        question: 'Do heirs have to empty the house, and what if a foreclosure notice arrived?',
+        answer:
+          'No. Belongings can stay. An open letter does not have to be finished before KindKey looks. If a foreclosure notice is also in the file, talk with a Washington attorney before you sign. Asking for an offer does not postpone a trustee. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not take a deed outside escrow. You can say no.',
+      },
+    ],
+    related: [
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'The Washington overview. Lynnwood has no separate city page.',
+      },
+      {
+        href: '/blog/how-to-sell-an-estate-house-in-washington',
+        label: 'How to sell an estate house in Washington',
+        description: 'The step-by-step guide for the person who can sign.',
+      },
+      {
+        href: '/blog/selling-a-house-in-probate-washington',
+        label: 'Probate sales in Washington',
+        description: 'What to expect before anyone signs a deed.',
+      },
+      {
+        href: '/blog/selling-an-estate-house-when-heirs-disagree',
+        label: 'When heirs disagree',
+        description: 'An objection is not the same thing as authority to sign.',
+      },
+      {
+        href: '/blog/estate-sale-vs-selling-the-house-as-is',
+        label: 'Estate sale versus selling the house as-is',
+        description: 'Belongings can stay. KindKey does not run a tag sale.',
+      },
+      {
+        href: '/blog/estate-house-repairs-mortgage-taxes-liens',
+        label: 'Repairs, a mortgage, taxes, or liens',
+        description: 'Those amounts show on the settlement statement.',
+      },
+      {
+        href: '/blog/selling-an-estate-house-in-king-county',
+        label: 'Estate houses in King County',
+        description: 'The other courthouse, if the decedent did not live in Snohomish County.',
+      },
+      {
+        href: '/blog/selling-an-estate-house-in-pierce-county',
+        label: 'Estate houses in Pierce County',
+        description: 'A Tacoma filing. Do not use it for a Lynnwood decedent.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'The repair list does not have to be finished first.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'When the house has been empty since the funeral.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'A sale does not end a tenancy by itself.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'A city or county letter is a different file from the probate.',
+      },
+      {
+        href: '/sell-hoarder-house',
+        label: 'Sell a hoarder or heavy-repair house',
+        description: 'Contents and deferred work can stay.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'The statewide guide. Lynnwood has no separate foreclosure page.',
+      },
+      {
+        href: '/blog/sell-house-before-foreclosure-washington',
+        label: 'Selling before foreclosure in Washington',
+        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+      },
+      {
+        href: '/blog/behind-on-mortgage-payments-washington',
+        label: 'Behind on mortgage payments in Washington',
+        description: 'The statewide payments guide, without a Lynnwood city name.',
+      },
+      {
+        href: '/blog/behind-on-payments-everett-wa',
+        label: 'Behind on payments in Everett',
+        description: 'The same county, and a different city. The clerk sits in Everett.',
+      },
+      {
+        href: '/blog/foreclosure-in-king-county-washington',
+        label: 'Foreclosure in King County',
+        description: 'A different county. Do not use it for a Snohomish County deed.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'A Snohomish County tax bill is a different account from the mortgage.',
+      },
+      {
+        href: '/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house',
+        description: 'Lynnwood has no separate fire page. The claim stays with your insurer.',
+      },
+      {
+        href: '/areas/kent',
+        label: 'Sell a house in Kent',
+        description: 'A King County city page. Kent is not a Lynnwood neighborhood.',
+      },
+      {
+        href: '/areas/kent/sell-inherited-probate-house',
+        label: 'Inherited houses in Kent',
+        description: 'A King County probate page. The clerk is not in Everett.',
+      },
+      {
+        href: '/areas/kent/sell-house-as-is',
+        label: 'Sell a house as-is in Kent',
+        description: 'A King County as-is page. Repairs do not have to be finished first.',
+      },
+      {
+        href: '/areas/kent/sell-house-before-foreclosure',
+        label: 'Sell before foreclosure in Kent',
+        description: 'A King County foreclosure page. A trustee’s notice is a different clock.',
+      },
+      {
+        href: '/areas/tacoma/sell-inherited-probate-house',
+        label: 'Inherited houses in Tacoma',
+        description: 'A Pierce County probate. The clerk is in Tacoma, not Everett.',
+      },
+      {
+        href: '/areas/auburn',
+        label: 'Sell a house in Auburn',
+        description: 'KindKey’s office city. Most of Auburn is in King County.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Ask while your attorney confirms who can sign. You can say no.',
+      },
+    ],
+    ctaTitle: 'Ask for a Lynnwood number once you know who can sign',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. Your attorney confirms authority. You do not have to empty the house first. You can say no.',
+  }),
+  post('sell-house-with-tenants-lacey-wa', {
+    breadcrumbName: 'Tenants in Lacey',
+    title: 'Selling a House with Tenants in Lacey, WA',
+    description:
+      'How Lacey owners who are tired of being the landlord sell with the tenants still in the house. The city’s registration page is for larger complexes. KindKey buys as a principal. Not legal advice.',
+    h1: 'Selling a House with Tenants in Lacey, WA',
+    publishedAt: '2026-12-09',
+    intro: [
+      'You can sell a house in Lacey with the tenants still living there. You do not have to evict them, empty the rooms, or deliver the house vacant before you ask for an offer. ' +
+        office +
+        ' KindKey is not a property manager, a landlord-tenant lawyer, or a real estate agent or broker. This article is not legal advice.',
+      'Lacey is an incorporated city in Thurston County. Olympia and Tumwater are neighboring cities, not Lacey neighborhoods. A mailing city of Lacey is not the city limit, and it is not the lease. The city’s planning materials describe a central area, Hawks Prairie, and Tanglewilde as different planning areas. A plan is not the parcel. Bring the address on the tax bill.',
+    ],
+    callout:
+      'You do not have to deliver the Lacey house vacant before you ask. KindKey is the buyer. The tenant can stay. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'Say who lives there before anyone treats City Hall as the landlord',
+        paragraphs: [
+          'Tell KindKey who is in the house before anyone schedules a visit. It may be one household on a written lease, a month-to-month tenant, a person in a room, or someone who was never given a written agreement. Rent may be current. It may have stopped. You may still be holding a deposit, or you may not remember the amount. KindKey prices the house you describe. Photos and a plain description can start the conversation if a walkthrough has to wait. If a floor or a room is not safe to enter, say so. An exterior look can begin it. Do not walk a house that is not safe just to satisfy a buyer. Do not change the locks so the house looks empty.',
+          'Lacey City Hall is at 420 College Street SE, Lacey, WA 98503. The city’s contact page lists hours of Monday through Friday, 9 a.m. to 5 p.m., closed on holidays, and the phone (360) 491-3214. Confirm the hours before you go. That counter does not collect the rent and does not end a tenancy. KindKey is not that desk and will not stand in the lobby for you.',
+          'Read the letterhead before you assume the City of Lacey wrote it. A notice on City of Olympia or City of Tumwater letterhead is a different city’s file even when the owner thinks of the house as Lacey. Olympia’s code page sends code issues outside the Olympia city limits, including Olympia’s urban growth area, to Thurston County. That sentence is about Olympia’s letter, not a finding that your Lacey house is an Olympia case. KindKey will not draw the city limit from Martin Way, from College Street, from Marvin Road, from I-5, or from a ZIP code. The closing agent orders the title report.',
+          'A Lacey deed records with the Thurston County Auditor. Recording is at 3000 Pacific Avenue SE, Suite 130, Olympia, WA 98501. That office publishes (360) 786-5405 and recording@co.thurston.wa.us. The auditor’s pages list recording hours of Monday through Friday, 8 a.m. to 4:30 p.m., and they say the office opens at 9 a.m. on the first Wednesday of each month. Confirm the hours. The auditor does not inspect a rental and does not decide a tenancy. Do not record a Thurston County deed at the Pierce County Auditor in Tacoma, at the King County Recorder in Seattle, or at the Snohomish County Auditor in Everett because KindKey’s office is in Auburn.',
+        ],
+      },
+      {
+        heading: 'The registration page and a one-tenant house are different papers',
+        paragraphs: [
+          'The city’s residential rental registration page says properties in Lacey with five or more rental dwelling units in the same complex need to be registered annually. It also says all new buildings are required to be registered during the final inspection or certificate of occupancy process. It lists a fee of $5 per unit annually, with a maximum fee of $500 per complex, and it says a change in ownership requires a new registration. If the owner’s principal residence is outside a fifty-mile radius measured from Lacey City Hall, that page asks for one local agent’s name, mailing address, and telephone number. KindKey will not measure the fifty miles, will not decide whether your house is in that program, and will not file the form. A house with one tenant is not, on the face of the five-unit sentence, a complex of five units. KindKey will not tell you that your house is outside the “new buildings” sentence either. Ask the city if you are unsure. You do not need a registration number before KindKey looks.',
+          'The contact on that registration page is Kevin Zwink, code compliance officer, at (360) 438-2695 and Kevin.Zwink@CityofLacey.org. Community and Economic Development publishes build@cityoflacey.org and (360) 491-5642, with hours of Monday through Friday, 9 a.m. to 5 p.m., at City Hall. The city’s code-enforcement page says enforcement is typically complaint-initiated, and that an officer investigates when the city receives a complaint. It lists property maintenance, substandard or dangerous buildings, junk vehicles, housing standards, and construction without a permit among common complaints. For building questions, that page lists (360) 491-5642, 8 a.m. to 5 p.m., Monday through Friday. Confirm the hours. A maintenance letter is not the lease. KindKey will not match your letter to a code section, will not clear a citation as your representative, and will not appear at a hearing. Do not skip a hearing because a buyer is looking at the house.',
+          'Chapter 59.18 RCW is Washington’s Residential Landlord-Tenant Act. It includes landlord duties to keep a rented premises fit for human habitation. KindKey does not interpret that statute and will not tell you whether a particular leak, a missing lock, or a cold room meets it. Ask a Washington attorney before you treat a repair demand as something a sale erases. Lakewood and Tacoma have their own rental pages on this site. Those chapters are not a Lacey ordinance. Do not copy a Lakewood rental rule, or a fine printed in a Tacoma letter, onto a house the title report places in Lacey. The Olympia code article is the neighboring city, and a different letter.',
+        ],
+      },
+      {
+        heading: 'A sale does not end the tenancy',
+        paragraphs: [
+          'Selling the house does not, by itself, cancel a lease or a month-to-month tenancy. KindKey will not tell you that it does. The tenant can still be in the house on the day the deed records. The offer can assume the tenant stays. You do not have to stage the rooms or promise vacant possession at closing. A walkthrough is one visit, not a string of showings. Arrange it with whatever notice your attorney says the lease and chapter 59.18 RCW require. KindKey will not tell you to enter without that notice, will not serve a termination notice, and will not change the locks. If access will take time, photos and a description can start the file. Bring the lease if you have it, the rent, whether rent is current, and the deposit amount. Unpaid rent, a deposit you still hold, and prepaid rent can show on the settlement statement. KindKey does not calculate what the tenant is owed.',
+          'An inherited Lacey rental often means heirs in Olympia, Tacoma, King County, or another state, a tenant who was already there, and a house nobody in the family has walked since the death. Who can sign is a probate question. If the decedent lived in Lacey, the residence county is Thurston County. The clerk describes two counters. Civil and criminal filings are at 2000 Lakeridge Drive SW, Building 2, Olympia, WA 98502. The clerk’s general-information page says the family, juvenile, and probate division is at the Family and Juvenile Court facility. The superior court’s page lists probate among the matters heard at that court, at 2801 32nd Avenue SW, Tumwater, WA 98512, and publishes court administration at (360) 709-3201. The clerk’s contact page lists counter hours of Monday through Friday, 8 a.m. to 4 p.m. Confirm the hours, and ask the clerk which counter takes a new probate, before you go. KindKey will not choose the counter. Do not file that case at Lacey City Hall, and do not file it with the Pierce County clerk in Tacoma or the King County clerk in Seattle or Kent. Ask a Washington attorney before you file. KindKey will not file the probate and will not guess which relative can sign. You can ask for an offer while the attorney finishes that question. Do not sign a deed before the authority exists. Do not force the tenant, or a relative who still lives there, to leave so the house looks vacant. The statewide inherited-house page is that signature. Lacey does not have its own inherited-house page on this site.',
+          'If a foreclosure notice is also in the file, you have a clock the tenancy does not pause. Asking for an offer does not postpone a trustee. Talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not take a deed outside escrow. Lacey does not have a separate foreclosure page on this site. The statewide foreclosure guide is that file. A Pierce County foreclosure guide is the wrong county for a Lacey deed of trust. A Thurston County property-tax bill is a different account from the rent and from a city penalty. KindKey will not calculate the treasurer’s number. The Washington tax-delinquent guide is that bill.',
+          'If nobody lives in the house, this is the wrong page. A vacant house is not a house with a tenant who has not answered the phone. The statewide vacant-house page is that fact. The city’s planning-areas text has described most of the Hawks Prairie planning area as inside the city limits, and most of the Tanglewilde and Thompson Place planning area as outside the incorporated limits. The same text describes those two neighborhoods as served by Thurston PUD No. 1 water and individual septic systems. Annexation can change a line, and a plan is not a finding about your tank. KindKey will not survey the lot and will not inspect, pump, or certify a septic system or a well. You do not have to replace a drainfield so a tenant’s yard looks listed. Tell KindKey what the house uses.',
+        ],
+      },
+      {
+        heading: 'Keep managing it, list it, or sell it with the tenants in place',
+        paragraphs: [
+          'Staying the landlord can be the right path if you want the income and the work is work you can still do. A listing can fit a house the occupants will allow buyers to see. Hire a licensed broker in Thurston County for that listing. Commission is negotiated with the broker and is not set by KindKey. KindKey will not run the listing and will not tell you a listed sale is a mistake. A financed buyer can still stall on condition, on an open city case, or on a tenant who will not agree to a string of showings. Do not sign two conflicting contracts.',
+          'The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey’s office is at 640 1st St SW in Auburn. The drive does not add a repair requirement, and it does not move a Thurston County parcel into Pierce County. KindKey does not promise a specific number of days. Cash means the purchase is not waiting on a retail buyer’s mortgage approval. It does not mean the tenant has moved, and it does not mean a suitcase of money. There is no public listing and no open house. ' +
+            closing +
+            ' The offer reflects the house as it sits, with the tenant in place and the work that remains, so it can be less than a retail price for a vacant house a retail buyer can finance. You see the payoffs on the settlement statement before you close. You can say no.',
+          'Washington’s seller disclosure law is chapter 64.06 RCW. KindKey will not tell you how to mark the form. Answer with what you actually know, including who lives there and what you know about the rent. This site does not have a Lacey city page. The Olympia code article is the neighboring city and a different letter. The Lakewood and Tacoma tenants pages are Pierce County pages. South Hill is unincorporated Pierce County. Do not copy a notice from any of those articles onto this lease. Reach out, and KindKey will help you through the whole process from start to finish, from the first description of who lives there through the walkthrough, the written offer, and closing. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do Lacey tenants have to move out before KindKey buys the house?',
+        answer:
+          'No. KindKey buys Lacey houses with tenants in place. A sale does not, by itself, end the tenancy. Call (206) 519-5463 or use the cash-offer form and say who lives there. You can say no.',
+      },
+      {
+        question: 'Does every Lacey rental have to be registered with the city before I can ask?',
+        answer:
+          'The city’s registration page says complexes of five or more rental units register annually, and it also says new buildings register at final inspection or certificate of occupancy. The fee it lists is $5 per unit each year, up to $500 per complex. KindKey will not decide whether a one-tenant house is in that program and does not require a registration number before an offer. Ask the city at (360) 491-5642 if you are unsure. You can still request a cash offer.',
+      },
+      {
+        question: 'The city sent a property-maintenance notice. Can I still ask?',
+        answer:
+          'Yes. You can ask while that notice is open. Code enforcement is typically complaint-initiated, and building questions on that page go to (360) 491-5642. KindKey will not appear at a hearing, will not clear the citation as your representative, and will not tell you the notice ends the lease. Talk with a Washington attorney. Do not skip a hearing because a buyer is looking.',
+      },
+      {
+        question: 'What if the rental is an estate, or a foreclosure notice arrived too?',
+        answer:
+          'Talk with a Washington attorney before you sign. KindKey will not file a probate or guess who can sign. Thurston County probate is not filed at Lacey City Hall. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not stop a trustee. Lacey does not have a separate foreclosure page on this site. You can still request a cash offer while you get that advice. You can say no.',
+      },
+    ],
+    related: [
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'The statewide guide. Lacey has no separate city page.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'The repair list does not have to be finished first.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'Use the vacant guide when nobody lives there.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'Who can sign is a separate question from who lives there.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'A maintenance letter is not the lease.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-washington',
+        label: 'Code violations in Washington',
+        description: 'The same kind of notice, without a Lacey city name.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-olympia-wa',
+        label: 'Code violations in Olympia',
+        description: 'The neighboring city. An Olympia letter is not a Lacey letter.',
+      },
+      {
+        href: '/sell-hoarder-house',
+        label: 'Sell a hoarder or heavy-repair house',
+        description: 'Contents and deferred work can stay with the tenant in place.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'The statewide guide. Asking does not postpone a trustee.',
+      },
+      {
+        href: '/blog/sell-house-before-foreclosure-washington',
+        label: 'Selling before foreclosure in Washington',
+        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+      },
+      {
+        href: '/blog/foreclosure-in-pierce-county-washington',
+        label: 'Foreclosure in Pierce County',
+        description: 'The next county north. A Lacey deed is a Thurston County file.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'A Thurston County tax bill is a different account from the rent.',
+      },
+      {
+        href: '/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house',
+        description: 'Lacey has no separate fire page. The claim stays with your insurer.',
+      },
+      {
+        href: '/areas/lakewood/sell-house-with-tenants',
+        label: 'Houses with tenants in Lakewood',
+        description: 'A Pierce County rental page. Lakewood is not a Lacey neighborhood.',
+      },
+      {
+        href: '/areas/lakewood',
+        label: 'Sell a house in Lakewood',
+        description: 'A Pierce County city page, north of the Thurston County line.',
+      },
+      {
+        href: '/areas/lakewood/sell-house-as-is',
+        label: 'Sell a house as-is in Lakewood',
+        description: 'A Pierce County as-is page. Do not use it for a Lacey parcel.',
+      },
+      {
+        href: '/areas/lakewood/sell-inherited-probate-house',
+        label: 'Inherited houses in Lakewood',
+        description: 'A Pierce County probate. The clerk is not the Thurston County clerk.',
+      },
+      {
+        href: '/areas/tacoma/sell-house-with-tenants',
+        label: 'Houses with tenants in Tacoma',
+        description: 'Another Pierce County rental chapter. Do not copy it onto Lacey.',
+      },
+      {
+        href: '/areas/tacoma',
+        label: 'Sell a house in Tacoma',
+        description: 'Pierce County. Tacoma is not an Olympia or Lacey neighborhood.',
+      },
+      {
+        href: '/areas/tacoma/sell-house-before-foreclosure',
+        label: 'Sell before foreclosure in Tacoma',
+        description: 'A Pierce County foreclosure page. A Lacey notice is a different county.',
+      },
+      {
+        href: '/blog/sell-house-with-tenants-lakewood-wa',
+        label: 'Tenants in Lakewood, the article',
+        description: 'A city rental chapter in Pierce County. Lacey is Thurston County.',
+      },
+      {
+        href: '/blog/sell-house-with-tenants-south-hill-wa',
+        label: 'Tenants on South Hill',
+        description: 'Unincorporated Pierce County. There is no South Hill city hall.',
+      },
+      {
+        href: '/areas/auburn',
+        label: 'Sell a house in Auburn',
+        description: 'KindKey’s office city. Most of Auburn is in King County.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Say who lives there. You do not have to deliver the house vacant.',
+      },
+    ],
+    ctaTitle: 'Ask for a Lacey offer with the tenants still in the house',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to evict anyone before you ask. You can say no.',
+  }),
 ];
