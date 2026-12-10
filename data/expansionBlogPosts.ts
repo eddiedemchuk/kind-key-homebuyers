@@ -15951,4 +15951,482 @@ export const expansionBlogPosts: BlogPost[] = [
     ctaSubtitle:
       'Call (206) 519-5463 or use the cash-offer form. You do not have to evict anyone before you ask. You can say no.',
   }),
+  post('selling-an-inherited-or-probate-house-lakewood-wa', {
+    breadcrumbName: 'Probate houses in Lakewood',
+    title: 'Selling an Inherited or Probate House in Lakewood, WA',
+    description:
+      'How Lakewood families sell an inherited house in a Pierce County probate. The clerk is in Tacoma, not at City Hall. Confirm who can sign with an attorney. Not legal advice.',
+    h1: 'Selling an Inherited or Probate House in Lakewood, WA',
+    publishedAt: '2026-12-10',
+    intro: [
+      'You sell an inherited Lakewood house by confirming who has authority to sign, then transferring the house as it sits. You do not have to empty it, repair it, renew a rental license, or finish probate paperwork before you ask for a number. Do not sign a deed before that authority exists. ' +
+        office +
+        ' KindKey is not a probate attorney, the superior court clerk, the city’s Rental Housing Safety Program, or a real estate agent or broker. This article is not legal or tax advice.',
+      'Lakewood is an incorporated city in Pierce County, south of Tacoma along I-5. Tillicum, Lakeview, Oakbrook, Springbrook, Lake City, and Bridgeport are neighborhoods. American Lake, Gravelly Lake, and Lake Steilacoom are part of the geography. Joint Base Lewis-McChord is next door. It is not city hall, and a base address is not a Lakewood parcel. Steilacoom and University Place are separate cities. Spanaway, to the east, is unincorporated Pierce County. A Lakewood mailing address is not the city limit, and it is not the courthouse. Bring the address on the tax bill.',
+    ],
+    callout:
+      'You can ask for a number while your attorney confirms who can sign. Do not sign a deed before that authority exists. KindKey buys the house as it sits. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'The court is in Tacoma, not at Lakewood City Hall',
+        paragraphs: [
+          'If the decedent lived in the City of Lakewood, the residence county is Pierce County. Pierce County probate is opened with the Clerk of the Superior Court at the County-City Building, 930 Tacoma Ave. S., Room 110, Tacoma, WA 98402. The clerk’s phone is (253) 798-7455. The clerk’s page lists the public counter as Monday through Friday, 8:30 a.m. to 4:30 p.m., and phone service as Monday through Friday, 8:30 a.m. to 3:30 p.m. The same page publishes pcclerk@piercecountywa.gov. Confirm the hours before you go. KindKey will not file the case, choose the forms, or stand in line for you.',
+          'Pierce County’s probate page says a case is needed when the decedent’s assets exceed $100,000 and/or include any real property. A house is real property. Do not assume a small-estate affidavit can take the place of a deed. The same page, for a self-represented filing, lists a petition, an order, the original will if there is one, a notarized oath, one set of copies, and a filing fee of $290 by cash, debit, money order, or cashier’s check. It lists the better hours to file as 8:30 a.m. to 11:00 a.m. and 1:30 p.m. to 3:00 p.m. Confirm the current fee and the current list with the clerk before you go, because both can change. KindKey will not deliver the will.',
+          'Lakewood City Hall does not appoint a personal representative. City Hall is at 6000 Main St. SW, Lakewood, WA 98499. The city publishes the main line as (253) 589-2489, City Hall hours of Monday through Friday, 8:30 a.m. to 5:00 p.m., and Permit Center hours of Monday through Friday, 8:30 a.m. to 4:00 p.m. The city clerk’s page lists (253) 983-7705 at that same address. That office keeps council records and the municipal code. It does not open a probate. Lakewood Municipal Court is on the first floor of City Hall. Its FAQ lists the counter as Monday through Thursday, 9:00 a.m. to 12:00 p.m. and 1:00 p.m. to 4:00 p.m., and Friday, 9:00 a.m. to 12:00 p.m., with the phone (253) 512-2258 and the email citycourt@cityoflakewood.us. Municipal court is a city court. It does not issue letters testamentary. Confirm the hours. Do not file a Pierce County probate at the rental-housing desk, and do not file it on the base.',
+          'RCW 11.96A.050, in the Washington Trust and Estate Dispute Resolution Act, lets a petitioner begin in a Washington county they select and lets another party ask the court to move the case. If the decedent lived in Lakewood, the residence county under that transfer rule is Pierce County. King County Superior Court, at the King County Courthouse, 516 Third Avenue, Room E-609, Seattle, or at the Norm Maleng Regional Justice Center, 401 Fourth Avenue N, Room 2C, Kent, is the wrong residence county for that decedent. Kitsap County Superior Court in Port Orchard is also the wrong courthouse. Do not file in Seattle or Kent because KindKey’s office is in Auburn, or because a relative lives in King County. Most of Auburn is King County. A southern slice of Auburn can be Pierce County. The Auburn address does not move a Lakewood decedent. A person who lived in Spanaway, Parkland, Tacoma, University Place, or Steilacoom also lived in Pierce County. The clerk can still be the same office. The city on the tax bill is a different question from the county of residence. Ask a Washington attorney before anyone files.',
+        ],
+      },
+      {
+        heading: 'Letters, a trust, and a Pierce County deed are not the same signature',
+        paragraphs: [
+          'The closing agent will ask for letters testamentary or letters of administration, and for the order that says whether the personal representative has nonintervention powers. A will may say “executor.” Washington law uses “personal representative” for the appointed person. If the powers were granted, RCW 11.68.090 gives that person authority to sell the decedent’s real property without a further court order, and without following chapter 11.56 RCW, subject to the will and the representative’s duties. The duties include good faith, honest judgment, and the interests of the beneficiaries. The will can restrict the sale. RCW 11.68.011 is the grant statute. If the powers were not granted, a sale may have to follow the court process in chapter 11.56 RCW. KindKey will not read the letters and tell you which path you are on. Your attorney does that. This article is not legal advice.',
+          'An agreement among siblings, including siblings in Tacoma, University Place, King County, or another state, is not a substitute for the signature title requires. One heir’s enthusiasm does not create letters. One heir’s objection does not, by itself, rewrite letters that are already in effect. If someone has filed a petition, ask your attorney whether the personal representative may still sign. Do not accept an offer and sign in the middle of that question because a buyer is ready. You can request a written number so the family can see it. Accepting it is a different step. The step-by-step guide for executors on this site walks the petition in more detail. The Pierce County estate guide is the county picture those families share with Tacoma, Puyallup, and Sumner. This page is the Lakewood house.',
+          'Some parents put the house in a living trust. Some recorded a transfer-on-death deed under chapter 64.80 RCW. Those paths are not a probate while the owner is alive, and a transfer-on-death deed is not letters. A Washington attorney, and then the title company, reads the document that is actually on title. KindKey will not interpret the trust or the deed. The deed, once the right person can sign, records with the Pierce County Auditor at 2401 S. 35th St., Room 200, Tacoma, WA 98409. The auditor’s page lists (253) 798-7427 and hours of Monday through Friday, 8:30 a.m. to 12:00 p.m. and 1:00 p.m. to 4:30 p.m. The recorded-documents page publishes (253) 798-7440 for questions about requesting recorded documents. Confirm the hours. The auditor does not appoint a personal representative and does not decide who can sign. Do not record a Pierce County deed at the King County Recorder in Seattle because the family lives in Kent, or at the Kitsap County Auditor in Port Orchard.',
+        ],
+      },
+      {
+        heading: 'Tillicum, the lakes, and what you do not have to finish',
+        paragraphs: [
+          'Tell KindKey the address, who can sign, and the condition, before anyone schedules a visit. A house on Gravelly Lake or American Lake, an Oakbrook or Lake City house, a Springbrook or Lakeview rambler, and a Tillicum house are not the same repair and not the same street. Photos can start the file. If the house is not safe to enter, say so. An exterior look is enough to begin. Do not walk a house that is not safe just to satisfy a buyer. Furniture and a lifetime of belongings can stay. Take papers, photos, and what the family wants to keep before the closing date you agree to. You do not have to hold an estate sale of the contents before KindKey looks. The guide that compares an estate sale of belongings with an as-is sale of the house is that choice. KindKey buys the house. KindKey does not run a tag sale.',
+          'If someone still lives there, say so. It may be a relative, a tenant, or a person who was never given a written lease. Do not change the locks so the house looks empty. A sale does not, by itself, end a tenancy under chapter 59.18 RCW. KindKey will not serve a notice and will not tell you that it does. The Lakewood tenants page, and the Lakewood tenants article, are that question. A rental-housing license under the city’s program is not the signature on the deed. You do not have to obtain or renew that license before KindKey looks. If the house has been empty since the funeral, the Lakewood vacant-house page is the empty house. A city code letter, an open permit, or a yard the city has written about is a condition fact, not a reason KindKey refuses to look. The Lakewood code-violations page is that letter. KindKey does not clear a city case as your representative. A heavy clean-out can stay. The Lakewood hoarder page is that repair. Lakewood does not have a separate fire-damage page on this site. If a fire is why the house is for sale, say what burned. The insurance claim stays with the insurer. The statewide fire-damage page is that condition.',
+          'You do not have to catch up a mortgage, replace a roof, or make the house show-ready before an offer. If you do not know whether a past owner pulled a permit, say that. Washington’s seller disclosure law is chapter 64.06 RCW. KindKey will not tell you how to mark the form, whether an exemption in RCW 64.06.010 applies, or what a prior owner should have disclosed. Ask a Washington real estate attorney if you are unsure. Answer with what you actually know. A move connected to the base is a reason some families are selling a parent’s house from another state. It is not a separate legal process, and it does not move the house onto the base. The closing agent confirms the parcel. A Spanaway or Parkland address can use a nearby mailing city and still be unincorporated Pierce County. The probate county can still be Pierce County. The permit counter is not City Hall. Read the tax bill.',
+        ],
+      },
+      {
+        heading: 'A loan, a tax bill, and a direct sale',
+        paragraphs: [
+          'If the estate is also behind on the mortgage, there are two clocks: the court file and the lender’s notice. Asking for an offer does not postpone a trustee. Talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and does not claim an estate sale is exempt. KindKey will not take a deed outside escrow. Lakewood does not have a separate foreclosure page on this site. The Pierce County foreclosure guide and the statewide foreclosure guide are that file. A Pierce County property-tax bill is a different account from a mortgage and from a city penalty. KindKey will not calculate the treasurer’s number and will not give tax advice about basis or a gain. Take those questions to a tax professional. The Washington tax-delinquent guide is that bill. Heirs who disagree, or who live out of state, are a separate question from the condition of the house. KindKey will not guess which relative can sign. The guide on heirs who disagree is that file.',
+          'The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey’s office is at 640 1st St SW in Auburn. The drive does not add a repair, and it does not create authority to sign. KindKey does not promise a specific number of days. Families who already live somewhere else often want a shorter window. Families who still need a relative with a key, or time for an attorney to issue letters, can ask for longer. Accept and sign only after your attorney says the signer has authority. ' +
+            closing +
+            ' Cash means KindKey is not waiting on a retail buyer’s mortgage. It does not mean a suitcase of money, and it does not erase a mortgage, a tax bill, a deposit, or a city fine. The offer reflects the house as it sits, so it can be less than a retail price for a house that has been emptied and repaired. You see the payoffs on the settlement statement before you close. You can say no.',
+          'A listing can fit a Lakewood house that is in good condition if the person with authority can cooperate on showings and a broker will take it. Hire a licensed broker in Pierce County. Commission is negotiated with that broker and is not set by KindKey. KindKey will not run the listing and will not tell you a listed sale is a mistake. Do not sign two conflicting contracts. KindKey is the buyer on a direct sale. KindKey is not your agent.',
+          'A Tacoma house to the north, a University Place house, a Steilacoom house, and a Spanaway house are different cities or unincorporated county, even when the clerk is still in Tacoma. An Auburn house can be King County or Pierce County. A Port Orchard, Bremerton, Silverdale, or Poulsbo house is a Kitsap County probate, filed in Port Orchard, not in Tacoma. Do not use this Lakewood page for those files. Reach out, and KindKey will help you through the whole process from start to finish, from the question of who can sign through the walkthrough, the written offer, and closing. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Where is a Lakewood probate filed?',
+        answer:
+          'If the decedent lived in Lakewood, Pierce County is the residence county. Filings go to the Clerk of the Superior Court at 930 Tacoma Ave. S., Room 110, Tacoma, phone (253) 798-7455. Lakewood City Hall at 6000 Main St. SW does not open the estate. Municipal court, on the first floor, does not issue letters. Ask a Washington attorney before you file. KindKey will not file.',
+      },
+      {
+        question: 'Can the family sell a Lakewood house before probate is finished?',
+        answer:
+          'Sometimes, if the personal representative can sign and any court step your attorney identifies is done. With nonintervention powers, RCW 11.68.090 allows a sale of real property without a further court order, subject to the will and the representative’s duties. Without those powers, chapter 11.56 RCW may apply. This is not legal advice. Call (206) 519-5463 or use the cash-offer form if you want a number to review. Do not sign before the authority exists.',
+      },
+      {
+        question: 'Do heirs have to empty the house or move a tenant out first?',
+        answer:
+          'No. Belongings can stay. A tenant does not have to leave so the house looks vacant. A sale does not, by itself, end a tenancy. You do not have to renew a rental license or finish repairs before KindKey looks. You can say no after you see the offer.',
+      },
+      {
+        question: 'What if a foreclosure notice arrived while the estate is open?',
+        answer:
+          'Talk with a Washington attorney before you sign. Asking for an offer does not postpone a trustee. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not take a deed outside escrow. Lakewood does not have a separate foreclosure page on this site. You can still request a cash offer while you get that advice. You can say no.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/lakewood/sell-inherited-probate-house',
+        label: 'Inherited houses in Lakewood',
+        description: 'The Lakewood probate sale page. Your attorney confirms who can sign.',
+      },
+      {
+        href: '/areas/lakewood',
+        label: 'Sell a house in Lakewood',
+        description: 'Tillicum, Lakeview, Oakbrook, and the lakes.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'The statewide page on authority to sign.',
+      },
+      {
+        href: '/blog/selling-an-estate-house-in-pierce-county',
+        label: 'Estate houses in Pierce County',
+        description: 'The Tacoma clerk, letters, and nonintervention powers.',
+      },
+      {
+        href: '/blog/how-to-sell-an-estate-house-in-washington',
+        label: 'How to sell an estate house in Washington',
+        description: 'The step-by-step guide for the person who can sign.',
+      },
+      {
+        href: '/blog/selling-a-house-in-probate-washington',
+        label: 'Probate sales in Washington',
+        description: 'What to expect before anyone signs a deed.',
+      },
+      {
+        href: '/blog/selling-an-estate-house-when-heirs-disagree',
+        label: 'When heirs disagree',
+        description: 'An objection is not the same thing as authority to sign.',
+      },
+      {
+        href: '/blog/estate-sale-vs-selling-the-house-as-is',
+        label: 'Estate sale versus selling the house as-is',
+        description: 'Belongings can stay. KindKey does not run a tag sale.',
+      },
+      {
+        href: '/blog/estate-house-repairs-mortgage-taxes-liens',
+        label: 'Repairs, a mortgage, taxes, or liens',
+        description: 'Those amounts show on the settlement statement.',
+      },
+      {
+        href: '/areas/lakewood/sell-house-as-is',
+        label: 'Sell a house as-is in Lakewood',
+        description: 'The contents and the repairs do not have to be finished first.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'The service page for houses sold in their current condition.',
+      },
+      {
+        href: '/areas/lakewood/sell-my-house-fast',
+        label: 'Sell my house fast in Lakewood',
+        description: 'A direct sale once the signer is clear.',
+      },
+      {
+        href: '/areas/lakewood/sell-vacant-house',
+        label: 'Vacant houses in Lakewood',
+        description: 'When the house has been empty since the funeral.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'The overview for empty houses.',
+      },
+      {
+        href: '/areas/lakewood/sell-house-with-tenants',
+        label: 'Houses with tenants in Lakewood',
+        description: 'Do not make an occupant leave so the house looks vacant.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'A sale does not end a tenancy by itself.',
+      },
+      {
+        href: '/blog/sell-house-with-tenants-lakewood-wa',
+        label: 'Tenants in Lakewood, the article',
+        description: 'A rental license is a different paper from letters testamentary.',
+      },
+      {
+        href: '/areas/lakewood/sell-house-with-code-violations',
+        label: 'Code violations in Lakewood',
+        description: 'A city letter is a different file from the probate.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'Open notices that can travel with the house.',
+      },
+      {
+        href: '/areas/lakewood/sell-hoarder-house',
+        label: 'Heavy-repair houses in Lakewood',
+        description: 'A long occupancy can stay in the house.',
+      },
+      {
+        href: '/sell-hoarder-house',
+        label: 'Sell a hoarder or heavy-repair house',
+        description: 'Contents and heavy repairs can stay.',
+      },
+      {
+        href: '/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house',
+        description: 'Lakewood has no separate fire page. The claim stays with your insurer.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'The statewide guide. Lakewood has no separate foreclosure page.',
+      },
+      {
+        href: '/blog/foreclosure-in-pierce-county-washington',
+        label: 'Foreclosure in Pierce County',
+        description: 'A trustee’s notice is a different clock from the court file.',
+      },
+      {
+        href: '/blog/sell-house-before-foreclosure-washington',
+        label: 'Selling before foreclosure in Washington',
+        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'A Pierce County tax bill is a different account from the estate.',
+      },
+      {
+        href: '/areas/tacoma/sell-inherited-probate-house',
+        label: 'Inherited houses in Tacoma',
+        description: 'The next city north. The clerk is the same building. The city is not.',
+      },
+      {
+        href: '/areas/spanaway/sell-inherited-probate-house',
+        label: 'Inherited houses in Spanaway',
+        description: 'Unincorporated Pierce County, east of Lakewood. Still not City Hall.',
+      },
+      {
+        href: '/blog/selling-an-inherited-or-probate-house-bonney-lake-wa',
+        label: 'Inherited houses in Bonney Lake',
+        description: 'Another Pierce County probate. The clerk is still in Tacoma.',
+      },
+      {
+        href: '/areas/auburn',
+        label: 'Sell a house in Auburn',
+        description: 'KindKey’s office city. Most of Auburn is in King County.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Ask while your attorney confirms who can sign. You can say no.',
+      },
+    ],
+    ctaTitle: 'Ask for a Lakewood number once you know who can sign',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. Your attorney confirms authority. You do not have to empty the house first. You can say no.',
+  }),
+  post('sell-house-with-code-violations-fife-wa', {
+    breadcrumbName: 'Code violations in Fife',
+    title: 'Selling a House with Code Violations in Fife, WA',
+    description:
+      'How Fife owners sell a house with an open code case without finishing the city’s list first. KindKey buys as a principal. Not legal advice.',
+    h1: 'Selling a House with Code Violations in Fife, WA',
+    publishedAt: '2026-12-10',
+    intro: [
+      'You can ask KindKey to buy a Fife house with an open code case without finishing the city’s list, pulling the missing permit, or clearing the yard first. ' +
+        office +
+        ' KindKey is not code enforcement, the hearing examiner, the police chief, or a real estate agent or broker. This article is not legal advice.',
+      'Fife is an incorporated city in Pierce County, in the Puyallup River valley along I-5, between Tacoma and the Milton and Edgewood side of the valley. Much of the city is commercial. Residential streets are a smaller part of the map. The Port of Tacoma is adjacent, not the same city. Milton, next door, can be King County or Pierce County. Edgewood is the city on the hill to the east. A Fife mailing address is not the city limit. Bring the letter and the address on the tax bill.',
+    ],
+    callout:
+      'You do not have to fix the violations, pull the permit, or clear the yard before you ask. KindKey is the buyer. Reach out, and KindKey will help you through the whole process from start to finish. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'Read the header before you treat City Hall as the whole file',
+        paragraphs: [
+          'City Hall is at 5411 23rd Street E, Fife, WA 98424. The city publishes the main line as (253) 922-2489 and hours of Monday through Friday, 8:30 a.m. to 5:00 p.m. The city’s map gallery publishes Community Development at comdev@cityoffife.org and (253) 922-9625 for questions about city maps. That counter is not automatically the desk that wrote your letter. Use the number printed on the paper. KindKey is not that desk and will not file a complaint or answer one. Confirm the hours before you go.',
+          'A City of Fife letter, a Pierce County letter, and a Port of Tacoma document are not the same file. Pierce County code enforcement’s page says its service is for unincorporated Pierce County. A house inside the Fife city limits is not that county file. A house with a Fife mailing address can still sit in Tacoma, Milton, or unincorporated county. Milton can be King County or Pierce County. Read the header. The closing agent confirms the parcel. A parcel near the Puyallup Indian Reservation boundary, or inside it, is a title question. KindKey does not interpret tribal jurisdiction.',
+          'A Fife deed records with the Pierce County Auditor at 2401 S. 35th St., Room 200, Tacoma, WA 98409. The auditor’s page lists (253) 798-7427 and hours of Monday through Friday, 8:30 a.m. to 12:00 p.m. and 1:00 p.m. to 4:30 p.m. The recorded-documents page publishes (253) 798-7440 for questions about requesting recorded documents. Confirm the hours. The auditor does not inspect a yard and does not decide a violation. Do not record a Pierce County deed at the King County Recorder in Seattle because KindKey’s office is in Auburn. The Port of Tacoma is not City Hall. KindKey is not the Port.',
+        ],
+      },
+      {
+        heading: 'A yard notice under Title 19 is not every letter the city can send',
+        paragraphs: [
+          'FMC 19.68.030(E) says required structures, yards, parking areas, and other open areas on site shall be maintained in a neat and orderly manner appropriate for the zoning district, and that yards and open areas shall be maintained, as the property owner’s responsibility, free of hazards to health or safety. It says dumping or storage of junk or debris, including junk vehicles or wrecked vehicles, is prohibited. KindKey will not decide that a yard, a car, or a pile of lumber meets that sentence. You do not have to clear it before KindKey looks. Read the section number on the letter. If the header cites a different title, this paragraph is not the rule.',
+          'FMC 19.96.020 says the director, the code enforcement officer, or another city employee the director designates enforces Title 19, and that the enforcing official shall investigate property the director reasonably believes does not comply. FMC 19.96.010 says it is a violation to use, or to maintain the use of, a structure, land, or property without the permits and authorizations the title requires, and that it is a violation to fail to comply with the title. KindKey will not tell you an unpermitted room is a Title 19 case rather than a building-code case. The section cited on your paper is the one to read. KindKey will not pull the permit and will not appear at a hearing as your representative.',
+          'FMC 19.96.030 says that after a violation of the title is determined, the enforcing official shall contact the property owner and may contact any other person who commits, initiates, assists in, participates in, or maintains the violation. A cease-and-desist order, an administrative order, a civil-penalty fine, a criminal penalty, or another enforcement proceeding must be subsequent to or concurrent with a notice of violation. The notice, as that section describes it, should identify the parties, describe the violation and the dates it was observed, identify the property and the sections, say the decision is appealable and identify the appeal, ask the recipient to contact the official within a specified time, and say that a failure to resolve the violation may result in enforcement. The time is whatever the notice prints. KindKey will not invent a number of days the section does not print, and KindKey will not count the days on the paper you have.',
+          'The civil-penalty sentence in FMC 19.96.030(B)(4) says a violation of the title subjects the offender to a civil penalty of $100 for each of the first five days the violation exists and $500 for each subsequent day from the sixth day. It says each person who commits, initiates, assists in, participates in, or maintains the violation may be charged separately. It says the penalty is a personal obligation, collectible as any other civil debt owing to the city, and that the city is entitled to recover its attorneys’ fees and costs if litigation is necessary to collect it. It also says payment does not relieve the duty to bring the use, land, property, or structure into compliance. FMC 19.96.030(B)(5) says a person who violates the title and has had a civil penalty entered under subsection (B)(4) within the past five years shall be guilty of a misdemeanor, and that each day is a separate offense. KindKey will not decide that either sentence applies, will not calculate the product, and will not tell you a fine from a different chapter uses these numbers. A code can be amended. Read the schedule printed on the notice. If the paper names a crime, a hearing, or a fine, talk with a Washington attorney. Do not skip a hearing because a buyer is looking at the house. Amounts that must be paid can reduce proceeds the same way a mortgage payoff can. The settlement statement, prepared by the closing agent, is where you see them. KindKey does not promise that a Fife fine disappears when you sign.',
+        ],
+      },
+      {
+        heading: 'A chronic-nuisance declaration and a vehicle letter are different papers',
+        paragraphs: [
+          'FMC 8.06 is a police process, not the yard sentence in Title 19. FMC 8.06.010(D) defines a chronic nuisance property to include property, other than a transient accommodation, with three or more nuisance activities in any 60-day period, or seven or more in any 12-month period. It also prints different ratios for a transient accommodation, and a separate search-warrant path. FMC 8.06.030(A) says the chief of police may declare a property a chronic nuisance property when specific facts document that it meets that definition, and that written notice goes to the persons in charge by first-class mail or personal service, with a copy by certified mail. KindKey will not count the incidents, will not decide that a house meets the definition, and will not tell you a grass letter is this declaration. Read the header and the chapter number.',
+          'FMC 8.06.050(A) says the person in charge is subject to a penalty of up to $500 per day from the date of the notice until the chief of police confirms the property is no longer a chronic nuisance property, except as that section provides. FMC 8.06.050(C) says an owner who fails to comply with FMC 8.06.035 is subject to a civil penalty of up to $25,000. FMC 8.06.035 says an owner who receives that notice, when someone else is the person in charge, shall promptly take all reasonable steps the chief requests in writing, and it names remedies available under a lease that are consistent with state and local law, including pursuing eviction. KindKey will not tell you to evict anyone. A sale does not, by itself, end a tenancy under chapter 59.18 RCW. KindKey does not interpret that statute and will not serve a notice. FMC 8.06.085 says that if a court orders a person in charge to cease renting, the court may order relocation assistance not to exceed $3,000 to a tenant who must relocate because of the order and whom the court finds did not cause or participate in the nuisance activities. The section uses the word “tenant” as RCW 59.18.030 uses it. KindKey does not interpret that statute and will not calculate the assistance. Do not force an occupant out so the yard looks empty. The Fife tenants page is that file.',
+          'FMC 8.16.010(D) defines “junk vehicle” as a vehicle certified under RCW 46.55.230 as meeting all of these: it is three years old or older; it is extensively damaged, with examples that include a broken window or windshield or missing wheels, tires, motor, or transmission; it is apparently inoperable; it is without a valid, current registration plate; and its approximate fair market value equals only the approximate scrap value. KindKey will not certify a vehicle and will not price the scrap. FMC 8.16.080(A) says it is unlawful to place or keep an abandoned, wrecked, dismantled, or inoperative vehicle, or an automobile hulk or part, on a public street, highway, or alley, or on private property without the consent of the owner of that private property. That private-property sentence is about consent. It is not the same sentence as FMC 19.68.030(E), which prohibits dumping or storage of junk or debris, including junk vehicles or wrecked vehicles, in the yards and open areas that section covers. KindKey will not tell you which sentence a car in a driveway meets. A vehicle in the street can be a police question under chapter 8.16. A vehicle in the yard can be the Title 19 letter. Read the header.',
+          'If the structure is not safe to enter, say so. Photos of the front, the yard, and any posting are enough to start. Do not go inside a house that is not safe just to satisfy a buyer. Leave a posted notice where the city put it. KindKey will not take it down. Until the deed records, deadlines on the notice are still yours. After recording, the house is KindKey’s to deal with, including repairs and permits KindKey chooses to pull. KindKey handles that as the new owner. KindKey does not clear the citation as your representative and does not guarantee what an officer, a hearing examiner, or a court will do.',
+        ],
+      },
+      {
+        heading: 'Finish the list, or sell the house as it sits',
+        paragraphs: [
+          'Curing a small yard notice can fit if you want to keep the house and the work is actually small. A listing can fit after the case is one a broker will take. A financed buyer may still stall on an open permit, a posted order, or a notice that has to be cleared before a loan. Commission is negotiated with that broker and is not set by KindKey. Hire a licensed broker in Pierce County if you want the listing. KindKey will not run it, will not choose your contractor, and will not tell you a listed sale is a mistake. Do not sign two conflicting contracts. You do not need a contractor bid or a permit in hand before KindKey looks.',
+          'Tell KindKey what the letter describes, in plain words, before anyone schedules a visit. A residential street in the valley and a house next to a commercial block are different properties. The notice may be a yard the maintenance sentence describes, a vehicle, an unpermitted use, or a heavier chronic-nuisance file. Furniture you do not want can stay. Take papers and what you want to keep before the closing date you agree to. If someone still lives there, say so. The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey’s office is at 640 1st St SW in Auburn, a short drive up the valley. The drive does not add a repair. KindKey does not promise a specific number of days. ' +
+            closing +
+            ' Cash means KindKey is not waiting on a retail buyer’s mortgage. It does not mean a suitcase of money, and it does not erase a mortgage, a tax bill, a utility balance, or a city assessment. The offer reflects the house as it sits, including the open case, so it can be less than a retail price for a house with the violations already closed. You can say no.',
+          'Washington’s seller disclosure law is chapter 64.06 RCW. KindKey will not tell you how to mark the form, whether an exemption in RCW 64.06.010 applies, or what a prior owner should have disclosed. Ask a Washington real estate attorney if you are unsure. Answer with what you actually know, including the letter. If a foreclosure notice is in the file with the city letter, you have a clock the code case does not pause. Asking for an offer does not postpone a trustee. Talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not take a deed outside escrow. The Fife foreclosure article and the Pierce County foreclosure guide are that notice. Fife does not have a separate foreclosure page on this site. A Pierce County property-tax bill is a different account from a city penalty. The Washington tax-delinquent guide is the treasurer’s sale. If the owner has died, who can sign is a probate question. A person who lived in Fife lived in Pierce County. The Clerk of the Superior Court is at the County-City Building, 930 Tacoma Ave. S., Room 110, Tacoma, phone (253) 798-7455. KindKey will not file the probate and will not guess which relative can sign. Do not sign before the authority exists. The Fife inherited-house page is that question.',
+          'Fife does not have a separate fire-damage page on this site. If a fire is why the city wrote, say what burned. The insurance claim stays with your insurer. The statewide fire-damage page is that condition. A Tacoma letter, an Edgewood letter, a Milton letter, and a Puyallup letter are different cities. Do not copy a deadline from one of those articles onto a Fife notice. Reach out, and KindKey will help you through the whole process from start to finish, from the letter through the walkthrough, the written offer, and closing. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I have to fix Fife code violations before KindKey will look?',
+        answer:
+          'No. KindKey buys Fife houses with open violations and unpermitted work as they sit. You do not have to finish the city’s list, hire a contractor, or clear the yard first. Call (206) 519-5463 or use the cash-offer form. You can say no.',
+      },
+      {
+        question: 'Where do I take a Fife code letter?',
+        answer:
+          'Read the header. City Hall is at 5411 23rd Street E, Fife, WA 98424, and the published main line is (253) 922-2489, Monday through Friday, 8:30 a.m. to 5:00 p.m. Use the number on your letter. A Pierce County letter is a different file. The Port of Tacoma is not City Hall. KindKey is not those desks.',
+      },
+      {
+        question: 'What does the Title 19 civil penalty print?',
+        answer:
+          'FMC 19.96.030(B)(4) prints $100 for each of the first five days a Title 19 violation exists and $500 for each day from the sixth day. Payment does not, under that sentence, erase the duty to comply. KindKey will not tell you a different chapter uses those numbers and will not calculate an invoice. If the notice has a hearing or a fine, talk with a Washington attorney. You can still request a cash offer.',
+      },
+      {
+        question: 'A foreclosure notice or a probate is also in the file. Can I still ask?',
+        answer:
+          'Yes. Talk with a Washington attorney before you sign. Asking does not postpone a trustee. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not guess who can sign. Fife does not have a separate foreclosure page on this site. Do not sign a deed before the authority exists. You can say no.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/fife/sell-house-with-code-violations',
+        label: 'Code violations in Fife',
+        description: 'The Fife situation page for an open city case.',
+      },
+      {
+        href: '/areas/fife',
+        label: 'Sell a house in Fife',
+        description: 'The valley city between Tacoma and Milton.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'Open notices that can travel with the house.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-washington',
+        label: 'Code violations in Washington',
+        description: 'When the notice is not only a Fife letter.',
+      },
+      {
+        href: '/areas/fife/sell-house-as-is',
+        label: 'Sell a house as-is in Fife',
+        description: 'The repair list does not have to be finished first.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'The service page for houses sold in their current condition.',
+      },
+      {
+        href: '/areas/fife/sell-my-house-fast',
+        label: 'Sell my house fast in Fife',
+        description: 'A direct sale without a permit on the calendar.',
+      },
+      {
+        href: '/areas/fife/sell-hoarder-house',
+        label: 'Heavy-repair houses in Fife',
+        description: 'When the notice is one part of a larger repair.',
+      },
+      {
+        href: '/sell-hoarder-house',
+        label: 'Sell a hoarder or heavy-repair house',
+        description: 'Contents and heavy repairs can stay.',
+      },
+      {
+        href: '/areas/fife/sell-vacant-house',
+        label: 'Vacant houses in Fife',
+        description: 'When nobody is there to meet the inspector.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'The overview for empty houses.',
+      },
+      {
+        href: '/areas/fife/sell-house-with-tenants',
+        label: 'Houses with tenants in Fife',
+        description: 'Do not make an occupant leave so the yard looks empty.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'A sale does not end a tenancy by itself.',
+      },
+      {
+        href: '/areas/fife/sell-inherited-probate-house',
+        label: 'Inherited houses in Fife',
+        description: 'Who can sign is separate from the code letter.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'Authority to sign, confirmed with an attorney.',
+      },
+      {
+        href: '/blog/selling-an-estate-house-in-pierce-county',
+        label: 'Estate houses in Pierce County',
+        description: 'The clerk is in Tacoma, not at Fife City Hall.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'The statewide guide. Fife has no separate foreclosure page.',
+      },
+      {
+        href: '/blog/behind-on-payments-fife-wa',
+        label: 'Behind on payments in Fife',
+        description: 'A trustee’s notice is a different deadline from a code case.',
+      },
+      {
+        href: '/blog/foreclosure-in-pierce-county-washington',
+        label: 'Foreclosure in Pierce County',
+        description: 'Talk with an attorney. The notice still controls.',
+      },
+      {
+        href: '/blog/sell-house-before-foreclosure-washington',
+        label: 'Selling before foreclosure in Washington',
+        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'A Pierce County tax bill is a different account from a city penalty.',
+      },
+      {
+        href: '/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house',
+        description: 'Fife has no separate fire page. The claim stays with your insurer.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-king-pierce-county',
+        label: 'Fire-damaged houses in King and Pierce County',
+        description: 'A city letter can follow a fire. The insurer is a different file.',
+      },
+      {
+        href: '/areas/tacoma',
+        label: 'Sell a house in Tacoma',
+        description: 'West of Fife. The Port of Tacoma is not the City of Fife.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-tacoma',
+        label: 'Code violations in Tacoma',
+        description: 'A different city’s notice. Do not copy a Tacoma deadline onto Fife.',
+      },
+      {
+        href: '/areas/edgewood',
+        label: 'Sell a house in Edgewood',
+        description: 'The city on the hill to the east. A different permit counter.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-edgewood-wa',
+        label: 'Code violations in Edgewood',
+        description: 'Do not use an Edgewood letter as the rule for a Fife house.',
+      },
+      {
+        href: '/areas/milton',
+        label: 'Sell a house in Milton',
+        description: 'Next door. Milton can be King County or Pierce County.',
+      },
+      {
+        href: '/areas/auburn',
+        label: 'Sell a house in Auburn',
+        description: 'KindKey’s office city. Most of Auburn is in King County.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Say what the letter says. You do not have to finish the list first.',
+      },
+    ],
+    ctaTitle: 'Ask for a Fife offer with the code case left open',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to finish the city’s list before you ask. Talk with a Washington attorney before you sign. You can say no.',
+  }),
 ];
