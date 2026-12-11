@@ -16429,4 +16429,514 @@ export const expansionBlogPosts: BlogPost[] = [
     ctaSubtitle:
       'Call (206) 519-5463 or use the cash-offer form. You do not have to finish the city’s list before you ask. Talk with a Washington attorney before you sign. You can say no.',
   }),
+  post('selling-an-inherited-or-probate-house-des-moines-wa', {
+    breadcrumbName: 'Probate houses in Des Moines',
+    title: 'Selling an Inherited or Probate House in Des Moines, WA',
+    description:
+      'How Des Moines, Washington families sell an inherited house in a King County probate. The clerk is in Seattle or Kent, not at City Hall. Not Iowa. Not legal advice.',
+    h1: 'Selling an Inherited or Probate House in Des Moines, WA',
+    publishedAt: '2026-12-11',
+    intro: [
+      'You sell an inherited house in Des Moines, Washington, by confirming who has authority to sign, then transferring the house as it sits. You do not have to empty it, repair it, rebuild after a fire, or finish the probate paperwork before you ask for a number. Do not sign a deed before that authority exists. ' +
+        office +
+        ' KindKey is not a probate attorney, the superior court clerk, the Des Moines city clerk, the municipal court, or a real estate agent or broker. This article is not legal or tax advice.',
+      'This is Des Moines, Washington, on Puget Sound in King County, between SeaTac and Federal Way. It is not Des Moines, Iowa. The marina district, Redondo, Zenith, North Hill, Woodmont, and Pacific Ridge are the local areas. Saltwater State Park is on the water. North Hill in Des Moines is not North Hill in Edgewood. Those are different counties. Redondo is in Des Moines. Federal Way is the city to the south. A Des Moines mailing address is not the city limit, and it is not the courthouse. Bring the address on the tax bill.',
+    ],
+    callout:
+      'You can ask for a number while your attorney confirms who can sign. Do not sign a deed before that authority exists. KindKey buys the house as it sits. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'The probate is opened in Seattle or in Kent, not at Des Moines City Hall',
+        paragraphs: [
+          'If the decedent lived in the City of Des Moines, the residence county is King County. Probate is a superior court case. King County Superior Court Clerk counters are at the King County Courthouse, 516 Third Avenue, Room E-609, Seattle, WA 98104, and at the Norm Maleng Regional Justice Center, 401 Fourth Avenue N, Room 2C, Kent, WA 98032. The clerk’s locations page lists both counters as 8:30 a.m. to 4:30 p.m., Monday through Friday, with limited services from 8:30 a.m. to 9:00 a.m. and from 12:15 p.m. to 1:15 p.m. The same page publishes customer service at (206) 296-9300, from 9:00 a.m. to 4:30 p.m., Monday through Friday, and the email clerksofficecustomerservice@kingcounty.gov. The superior court’s contact page lists an Ex Parte and Probate Department line at (206) 477-2517. Confirm the hours and which counter applies before you go. KindKey will not file the case, choose the courthouse, or stand in line for you.',
+          'Des Moines City Hall does not appoint a personal representative. The city’s footer prints City Hall at 21630 11th Avenue S, Suite A, Des Moines, WA 98198, phone (206) 878-4595. The city clerk’s page prints that same Suite A address, phone (206) 870-6552, and hours of Monday through Friday, 8:00 a.m. to 4:30 p.m. That office keeps ordinances, resolutions, agendas, and minutes. It does not open a probate. The building division is a different suite. The building division page publishes (206) 870-7576 and 21630 11th Ave. S, Suite D. A permit counter is not the superior court. You do not need a building permit before KindKey looks. Confirm the hours before you go.',
+          'Des Moines Municipal Court’s contact block prints 21610 11th Avenue S, Suite C, Des Moines, WA 98198, phone (206) 878-4597, and lobby hours of Monday through Friday, 8:00 a.m. to 4:00 p.m. That page says the court handles misdemeanors, traffic infractions, and city code violations. The staff directory for the same court prints Suite C at 21630 11th Avenue South. The footer on the court page still prints City Hall at 21630 11th Avenue S, Suite A. Confirm which door you need. KindKey will not choose it. Municipal court does not issue letters testamentary. Do not file a King County probate at the marina, at Saltwater State Park, or at a South King Fire station. South King Fire covers Des Moines and Federal Way. The district does not open an estate. The Des Moines fire article is the house that burned. This page is who can sign.',
+          'RCW 11.96A.050, in the Washington Trust and Estate Dispute Resolution Act, lets a petitioner begin in a Washington county they select and lets another party ask the court to move the case. If the decedent lived in Des Moines, Washington, the residence county under that transfer rule is King County. Pierce County Superior Court, at the County-City Building, 930 Tacoma Ave. S., Room 110, Tacoma, is the wrong residence county for that decedent. Kitsap County Superior Court in Port Orchard is also the wrong courthouse. Do not file in Tacoma because Federal Way is on the way south, or because KindKey’s office is in Auburn. Most of Auburn is King County. A southern slice of Auburn can be Pierce County. The Auburn address does not move a Des Moines decedent. A person who lived in SeaTac, Burien, Federal Way, or Normandy Park also lived in King County if the house is inside those cities. The clerk can still be the same King County office. The city on the tax bill is a different question. Ask a Washington attorney before anyone files.',
+        ],
+      },
+      {
+        heading: 'Letters, a trust, and a King County deed are not the same signature',
+        paragraphs: [
+          'The closing agent will ask for letters testamentary or letters of administration, and for the order that says whether the personal representative has nonintervention powers. A will may say “executor.” Washington law uses “personal representative” for the appointed person. If the powers were granted, RCW 11.68.090 gives that person authority to sell the decedent’s real property without a further court order, and without following chapter 11.56 RCW, subject to the will and the representative’s duties. The duties include good faith, honest judgment, and the interests of the beneficiaries. The will can restrict the sale. RCW 11.68.011 is the grant statute. If the powers were not granted, a sale may have to follow the court process in chapter 11.56 RCW. KindKey will not read the letters and tell you which path you are on. Your attorney does that. This article is not legal advice.',
+          'An agreement among siblings, including siblings in Federal Way, SeaTac, Seattle, or another state, is not a substitute for the signature title requires. One heir’s enthusiasm does not create letters. One heir’s objection does not, by itself, rewrite letters that are already in effect. If someone has filed a petition, ask your attorney whether the personal representative may still sign. Do not accept an offer and sign in the middle of that question because a buyer is ready. You can request a written number so the family can see it. Accepting it is a different step. Do not assume a small-estate affidavit can take the place of a deed when the estate includes a house. The step-by-step guide for executors on this site walks the petition in more detail. The King County estate guide is the county picture those families share with Federal Way, Renton, and Seattle. This page is the Des Moines house.',
+          'Some parents put the house in a living trust. Some recorded a transfer-on-death deed under chapter 64.80 RCW. Those paths are not a probate while the owner is alive, and a transfer-on-death deed is not letters. A Washington attorney, and then the title company, reads the document that is actually on title. KindKey will not interpret the trust or the deed. You can ask for an offer while that reading happens. Do not sign before the person with authority is identified.',
+          'The deed, once the right person can sign, records with the King County Recorder at King Street Center, 201 S. Jackson St., Suite 204, Seattle, WA 98104. That office publishes customer service at (206) 477-6620. Its page lists in-person hours of Monday through Friday, 8:30 a.m. to 4:30 p.m., and says recording ends at 3:30 p.m. Phone service on that page is 9 a.m. to 2 p.m. on weekdays. Confirm the hours. The recorder does not appoint a personal representative and does not decide who can sign. Do not record a King County deed at the Pierce County Auditor in Tacoma, or at the Kitsap County Auditor in Port Orchard, because the drive from Redondo runs south. The closing agent confirms the parcel. A house with a Des Moines mailing address can still sit in unincorporated King County, in Federal Way, or in SeaTac. The county of recording is King County either way when the parcel is in those places. The city limit matters for a building permit or a code letter. It does not turn the probate into a City of Des Moines case.',
+        ],
+      },
+      {
+        heading: 'The marina, Redondo, and North Hill are different houses',
+        paragraphs: [
+          'Tell KindKey the address, who can sign, and the condition, before anyone schedules a visit. A marina or downtown house, a Redondo rambler, a Zenith or Woodmont house, a Pacific Ridge house, and an inland North Hill house are not the same repair and not the same street. A view lot and an inland lot should not be described as the same house. Photos can start the file. If the house is not safe to enter, say so. An exterior look is enough to begin. Do not walk a house that is not safe just to satisfy a buyer. Furniture and a lifetime of belongings can stay. Take papers, photos, and what the family wants to keep before the closing date you agree to. You do not have to hold an estate sale of the contents before KindKey looks. The guide that compares an estate sale of belongings with an as-is sale of the house is that choice. KindKey buys the house. KindKey does not run a tag sale.',
+          'If someone still lives there, say so. It may be a relative, a tenant, or a person who was never given a written lease. Do not change the locks so the house looks empty. A sale does not, by itself, end a tenancy under chapter 59.18 RCW. KindKey will not serve a notice and will not tell you that it does. The Des Moines tenants page is that question. If the house has been empty since the funeral, the Des Moines vacant-house page is the empty house. A city code letter, an open permit, or a yard the city has written about is a condition fact, not a reason KindKey refuses to look. The Des Moines code-violations page is that letter. KindKey does not clear a city case as your representative. A heavy clean-out can stay. The Des Moines hoarder page is that repair. If a fire is why the house is for sale, say what burned. You do not have to rebuild, pull a reconstruction permit, or wait for an insurance check before you ask. The insurance claim stays with the insurer. KindKey does not give insurance advice. The Des Moines fire-damage article is that condition. Des Moines does not have a separate fire route on this site. The statewide fire page is the overview.',
+          'You do not have to catch up a mortgage, replace a roof, or make the house show-ready before an offer. If you do not know whether a past owner pulled a permit, say that. Washington’s seller disclosure law is chapter 64.06 RCW. KindKey will not tell you how to mark the form, whether an exemption in RCW 64.06.010 applies, or what a prior owner should have disclosed. Ask a Washington real estate attorney if you are unsure. Answer with what you actually know. A house people still call Des Moines that is actually in Normandy Park, Burien, or unincorporated King County is a different permit counter. The probate county can still be King County. Read the tax bill.',
+        ],
+      },
+      {
+        heading: 'A loan, a tax bill, and a direct sale',
+        paragraphs: [
+          'If the estate is also behind on the mortgage, there are two clocks: the court file and the lender’s notice. Asking for an offer does not postpone a trustee. Talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and does not claim an estate sale is exempt. KindKey will not take a deed outside escrow. Des Moines does not have a separate foreclosure page on this site. The King County foreclosure guide and the statewide foreclosure guide are that file. A King County property-tax bill is a different account from a mortgage and from a city penalty. KindKey will not calculate the treasurer’s number and will not give tax advice about basis or a gain. Take those questions to a tax professional. The Washington tax-delinquent guide is that bill. Heirs who disagree, or who live out of state, are a separate question from the condition of the house. KindKey will not guess which relative can sign. The guide on heirs who disagree is that file.',
+          'The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey’s office is at 640 1st St SW in Auburn, east of Des Moines. The drive does not add a repair, and it does not create authority to sign. KindKey does not promise a specific number of days. Families who already live somewhere else often want a shorter window. Families who still need a relative with a key, or time for an attorney to issue letters, can ask for longer. Accept and sign only after your attorney says the signer has authority. ' +
+            closing +
+            ' Cash means KindKey is not waiting on a retail buyer’s mortgage. It does not mean a suitcase of money, and it does not erase a mortgage, a tax bill, a deposit, or a city fine. The offer reflects the house as it sits, so it can be less than a retail price for a house that has been emptied and repaired. You see the payoffs on the settlement statement before you close. You can say no.',
+          'A listing can fit a Des Moines house that is in good condition if the person with authority can cooperate on showings and a broker will take it. Hire a licensed broker in King County. Commission is negotiated with that broker and is not set by KindKey. KindKey will not run the listing and will not tell you a listed sale is a mistake. Do not sign two conflicting contracts. KindKey is the buyer on a direct sale. KindKey is not your agent.',
+          'A Federal Way house to the south, a SeaTac house to the north, and a Burien house are different cities, even when the clerk is still in Seattle or Kent. An Iowa house that shares the city name is not this file. A Tacoma, Spanaway, or Puyallup house is a Pierce County probate, filed in Tacoma, not at the Maleng Regional Justice Center. A Port Orchard, Bremerton, Silverdale, or Poulsbo house is a Kitsap County probate, filed in Port Orchard. Do not use this Des Moines page for those files. Reach out, and KindKey will help you through the whole process from start to finish, from the question of who can sign through the walkthrough, the written offer, and closing. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Where is a Des Moines, Washington probate filed?',
+        answer:
+          'If the decedent lived in Des Moines, Washington, King County is the residence county. Filings go to the Clerk of the Superior Court at 516 Third Avenue, Room E-609, in Seattle, or at 401 Fourth Avenue N, Room 2C, in Kent. Des Moines City Hall at 21630 11th Avenue S, Suite A, does not open the estate. Municipal court does not issue letters. This is not Des Moines, Iowa. Ask a Washington attorney before you file. KindKey will not file.',
+      },
+      {
+        question: 'Can the family sell a Des Moines house before probate is finished?',
+        answer:
+          'Sometimes, if the personal representative can sign and any court step your attorney identifies is done. With nonintervention powers, RCW 11.68.090 allows a sale of real property without a further court order, subject to the will and the representative’s duties. Without those powers, chapter 11.56 RCW may apply. This is not legal advice. Call (206) 519-5463 or use the cash-offer form if you want a number to review. Do not sign before the authority exists.',
+      },
+      {
+        question: 'Do heirs have to empty the house, move a tenant, or rebuild after a fire first?',
+        answer:
+          'No. Belongings can stay. A tenant does not have to leave so the house looks vacant. A sale does not, by itself, end a tenancy. You do not have to finish repairs, pull a reconstruction permit, or wait for an insurance check before KindKey looks. The claim stays with the insurer. You can say no after you see the offer.',
+      },
+      {
+        question: 'What if a foreclosure notice arrived while the estate is open?',
+        answer:
+          'Talk with a Washington attorney before you sign. Asking for an offer does not postpone a trustee. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not take a deed outside escrow. Des Moines does not have a separate foreclosure page on this site. You can still request a cash offer while you get that advice. You can say no.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/des-moines/sell-inherited-probate-house',
+        label: 'Inherited houses in Des Moines',
+        description: 'The Des Moines probate sale page. Your attorney confirms who can sign.',
+      },
+      {
+        href: '/areas/des-moines',
+        label: 'Sell a house in Des Moines',
+        description: 'Marina, Redondo, North Hill, and Zenith. Washington, not Iowa.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'The statewide page on authority to sign.',
+      },
+      {
+        href: '/blog/selling-an-estate-house-in-king-county',
+        label: 'Estate houses in King County',
+        description: 'The clerk is in Seattle or at the Maleng Regional Justice Center in Kent.',
+      },
+      {
+        href: '/blog/how-to-sell-an-estate-house-in-washington',
+        label: 'How to sell an estate house in Washington',
+        description: 'The step-by-step guide for the person who can sign.',
+      },
+      {
+        href: '/blog/selling-a-house-in-probate-washington',
+        label: 'Probate sales in Washington',
+        description: 'What to expect before anyone signs a deed.',
+      },
+      {
+        href: '/blog/selling-an-estate-house-when-heirs-disagree',
+        label: 'When heirs disagree',
+        description: 'An objection is not the same thing as authority to sign.',
+      },
+      {
+        href: '/blog/estate-sale-vs-selling-the-house-as-is',
+        label: 'Estate sale versus selling the house as-is',
+        description: 'Belongings can stay. KindKey does not run a tag sale.',
+      },
+      {
+        href: '/blog/estate-house-repairs-mortgage-taxes-liens',
+        label: 'Repairs, a mortgage, taxes, or liens',
+        description: 'Those amounts show on the settlement statement.',
+      },
+      {
+        href: '/areas/des-moines/sell-house-as-is',
+        label: 'Sell a house as-is in Des Moines',
+        description: 'The contents and the repairs do not have to be finished first.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'The service page for houses sold in their current condition.',
+      },
+      {
+        href: '/areas/des-moines/sell-my-house-fast',
+        label: 'Sell my house fast in Des Moines',
+        description: 'A direct sale once the signer is clear.',
+      },
+      {
+        href: '/areas/des-moines/sell-vacant-house',
+        label: 'Vacant houses in Des Moines',
+        description: 'When the house has been empty since the funeral.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'The overview for empty houses.',
+      },
+      {
+        href: '/areas/des-moines/sell-house-with-tenants',
+        label: 'Houses with tenants in Des Moines',
+        description: 'Do not make an occupant leave so the house looks vacant.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'A sale does not end a tenancy by itself.',
+      },
+      {
+        href: '/areas/des-moines/sell-house-with-code-violations',
+        label: 'Code violations in Des Moines',
+        description: 'A city letter is a different file from the probate.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'Open notices that can travel with the house.',
+      },
+      {
+        href: '/areas/des-moines/sell-hoarder-house',
+        label: 'Heavy-repair houses in Des Moines',
+        description: 'A long occupancy can stay in the house.',
+      },
+      {
+        href: '/sell-hoarder-house',
+        label: 'Sell a hoarder or heavy-repair house',
+        description: 'Contents and heavy repairs can stay.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-des-moines-wa',
+        label: 'Fire-damaged houses in Des Moines',
+        description:
+          'The claim stays with your insurer. The fire district does not open the estate.',
+      },
+      {
+        href: '/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house',
+        description: 'The statewide fire page. Des Moines has no separate fire route.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'The statewide guide. Des Moines has no separate foreclosure page.',
+      },
+      {
+        href: '/blog/foreclosure-in-king-county-washington',
+        label: 'Foreclosure in King County',
+        description: 'A trustee’s notice is a different clock from the court file.',
+      },
+      {
+        href: '/blog/sell-house-before-foreclosure-washington',
+        label: 'Selling before foreclosure in Washington',
+        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'A King County tax bill is a different account from the estate.',
+      },
+      {
+        href: '/areas/federal-way/sell-inherited-probate-house',
+        label: 'Inherited houses in Federal Way',
+        description: 'The next city south. Redondo is not Federal Way.',
+      },
+      {
+        href: '/areas/federal-way',
+        label: 'Sell a house in Federal Way',
+        description: 'South of Des Moines. A different city and the same county.',
+      },
+      {
+        href: '/areas/seatac',
+        label: 'Sell a house in SeaTac',
+        description: 'North of Des Moines. The airport is not City Hall.',
+      },
+      {
+        href: '/areas/burien',
+        label: 'Sell a house in Burien',
+        description: 'On the Sound to the north. Confirm the parcel.',
+      },
+      {
+        href: '/blog/selling-an-inherited-or-probate-house-renton-wa',
+        label: 'Inherited houses in Renton',
+        description: 'Another King County probate. The clerk is the same. The city is not.',
+      },
+      {
+        href: '/areas/auburn',
+        label: 'Sell a house in Auburn',
+        description: 'KindKey’s office city. Most of Auburn is in King County.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Ask while your attorney confirms who can sign. You can say no.',
+      },
+    ],
+    ctaTitle: 'Ask for a Des Moines number once you know who can sign',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. Your attorney confirms authority. You do not have to empty the house first. This is Des Moines, Washington. You can say no.',
+  }),
+  post('behind-on-payments-spanaway-wa', {
+    breadcrumbName: 'Behind on payments in Spanaway',
+    title: 'Behind on Payments in Spanaway, WA: Selling Before Foreclosure',
+    description:
+      'How Spanaway owners who are behind on the mortgage ask for a cash offer before a trustee sale. Unincorporated Pierce County. A tax sale is a different notice. Not legal advice.',
+    h1: 'Behind on Payments in Spanaway, WA: Selling Before Foreclosure',
+    publishedAt: '2026-12-11',
+    intro: [
+      'You can ask KindKey to buy a Spanaway house while you are behind on the mortgage, without catching the loan up and without repairing the house first. A written offer is a purchase offer. It does not stop a trustee, and it does not require you to sell. ' +
+        office +
+        ' KindKey is not a trustee, the Pierce County Assessor-Treasurer, a housing counselor, a foreclosure consultant, or a real estate agent or broker. This article is not legal advice. Talk with a Washington attorney before you sign.',
+      'Spanaway is an unincorporated community in Pierce County. There is no City of Spanaway and no city hall that can stop a sale. Spanaway Lake, the Pacific Avenue corridor along State Route 7, and the streets between Parkland and Joint Base Lewis-McChord are the local map. Parkland is the neighboring unincorporated community. Lakewood, to the west, is an incorporated city. A Spanaway mailing address is not a city limit, and it is not the recording office. Bring the notice and the address on the tax bill.',
+    ],
+    callout:
+      'KindKey Home Buyers are foreclosure professionals. We have bought hundreds of houses facing foreclosure, and we work to close before the foreclosure sale date when title and the calendar allow it. Asking does not postpone a trustee, and we do not guarantee the sale will stop. Talk with a Washington attorney before you sign. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'There is no city hall in Spanaway to hold the sale',
+        paragraphs: [
+          'Pierce County is the local government. No Spanaway city desk reinstates a deed of trust. A house in unincorporated Spanaway records with the Pierce County Auditor at 2401 S. 35th St., Room 200, Tacoma, WA 98409. The recorded-documents page publishes (253) 798-7440 and lists Monday through Friday, 8:30 a.m. to 4:30 p.m. The auditor’s office page publishes (253) 798-7427 and lists a midday closure from noon to 1:00. Confirm the hours. Do not record a Pierce County deed at the King County Recorder in Seattle because KindKey’s office is in Auburn, and do not record it at the Kitsap County Auditor in Port Orchard. Most of Auburn is King County. A southern slice of Auburn records in Pierce County. Spanaway is not that slice. If the notice names a different county, follow the notice.',
+          'The auction is held at the time and place the notice prints. KindKey will not tell you that place is a Spanaway city hall, because there is not one, and KindKey will not tell you it is Joint Base Lewis-McChord. The base is next door. It is not the recorder, and a base address is not a Spanaway parcel. A case to restrain a sale under RCW 61.24.130 is filed in superior court. For a Pierce County deed, that court is Pierce County Superior Court. The Clerk of the Superior Court is at the County-City Building, 930 Tacoma Ave. S., Room 110, Tacoma. That office publishes (253) 798-7455, office hours of Monday through Friday, 8:30 a.m. to 4:30 p.m., and phone-service hours of 8:30 a.m. to 3:30 p.m. The courthouse being in Tacoma does not make the City of Tacoma a party to a Spanaway deed of trust, and it does not make KindKey your lawyer. KindKey will not prepare that case, will not appear for you, and will not tell you whether to file. Confirm the hours.',
+          'Other desks in the same Tacoma campus are not the trustee. Pierce County code enforcement’s page says its service is for unincorporated Pierce County, and that foreclosure issues and landlord-tenant conflicts are outside what that office does. The published counter is 2401 S. 35th St., Room 2, Tacoma, WA 98409, phone (253) 798-4636, Monday through Friday, 7 a.m. to 2:30 p.m. The Development Center, for building permits in unincorporated Pierce County, publishes the Pierce County Annex, East Entrance, at 2401 S. 35th St., Tacoma, phone (253) 798-3739. You do not need a permit before KindKey looks. A yard letter is not a notice of trustee’s sale. Read the header. KindKey will not call the county, the servicer, or the trustee for you.',
+        ],
+      },
+      {
+        heading: 'A trustee’s notice and a county tax sale are different papers',
+        paragraphs: [
+          'Washington foreclosures on a deed of trust are mostly nonjudicial. Unless you were served with a summons, the file is chapter 61.24 RCW, the Deed of Trust Act, not a judicial foreclosure under chapter 61.12 RCW. KindKey will not tell you which caption you have. Read the paper. The Pierce County foreclosure guide on this site walks the same statute for Tacoma, Puyallup, Lakewood, Spanaway, and the rest of the county. Your notice still controls. KindKey will not count the days on it. This site does not publish a Spanaway foreclosure rate, and KindKey will not invent one.',
+          'For the loans RCW 61.24.030(8) covers, a written notice of default goes out at least 30 days before a notice of sale is recorded, transmitted, or served. The statement that subsection requires says that failure to cure within 30 days of mailing, or of personal service, may lead to a notice of sale, and that the property may be sold at a date no less than 120 days in the future, or no less than 150 days in the future if the borrower received a letter under RCW 61.24.031. RCW 61.24.040 says the trustee records the notice of sale at least 90 days before the sale, or at least 120 days before the sale if a letter under RCW 61.24.031 is required. The same section says the sale shall not take place less than 190 days from the date of default. A trustee can postpone. RCW 61.24.090 lets a borrower cure until the eleventh day before the sale date in the recorded notice, or the eleventh day before the actual sale if the trustee continues it, by paying the trustee the amount the trustee states. Do not count any of those periods from a missed payment, from a conversation, or from this article. The printed date on your notice is the fact. A housing counselor or a Washington attorney should read it with you.',
+          'Foreclosure Fairness Act mediation is RCW 61.24.163. The Washington State Department of Commerce says homeowners cannot refer themselves. A housing counselor or an attorney makes the referral. Commerce’s program page says the referral is submitted after a notice of default and no later than 90 days before the sale date in the notice of trustee’s sale. The same page says that if an amended notice of trustee’s sale is recorded, and the borrower has not yet been referred on the current notice of default, the request must be made no later than 25 days before the sale date in the amended notice. Some loans and some smaller institutions are outside the program. A referral is not a promise that you keep the house. KindKey does not attend mediation and does not call your servicer. Commerce publishes a free counseling line at 1-877-894-HOME (4663). The same page points low- and moderate-income homeowners to the statewide civil legal aid line at 1-800-606-4819. Use the number printed on your notice if it differs. Bring the sale date and the eleventh-day cure date. KindKey will not collect a reinstatement.',
+          'A Pierce County property-tax foreclosure is a different sale from a trustee’s sale on a deed of trust. Pierce County’s foreclosure page, for the Assessor-Treasurer, says properties in that foreclosure are those with tax that is more than $100, cumulative, and three or more years delinquent, and that the office begins the process by filing a Certificate of Delinquency with the Superior Court in Pierce County. The same page says the 2026 sale date has been set for Monday, November 9. Confirm that date on the county page before you rely on it. KindKey will not calendar it. The Foreclosure Department prints 2401 S. 35th St., Room 142, Tacoma, WA 98409, phone (253) 798-2728, Monday through Friday, 8:30 a.m. to 4:30 p.m. The Assessor-Treasurer footer at that room also prints (253) 798-6111. Room 142 is not Room 200, and it is not the trustee named on a mortgage notice. KindKey will not tell you which paper you are holding and will not calculate a redemption amount. The county publishes a separate page, “If Your Property is in Foreclosure,” for that tax file. Read it, or have an attorney read it. The Washington tax-delinquent guide on this site is the overview. A mortgage notice and a tax certificate can both be in one Spanaway file. They do not share one clock.',
+          'Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not tell you whether it applies to your sale. Do not deed the house to anyone outside escrow. Do not sign a contract in a parking lot on Pacific Avenue because a date is close. Take the offer to a Washington attorney. Asking for a cash offer does not pause the trustee, and it does not extend a cure date.',
+        ],
+      },
+      {
+        heading: 'Spanaway Lake, Pacific Avenue, and the base are different houses',
+        paragraphs: [
+          'Tell KindKey what the notice says and the condition, before anyone schedules a visit. A house on Spanaway Lake, a house on the Pacific Avenue corridor, a larger lot with a shop between Parkland and the base, and a manufactured home on land you own are not the same repair. Photos can start the file. If the house is not safe to enter, say so. An exterior look is enough to begin. Do not walk a house that is not safe just to satisfy a buyer. You do not have to catch up a payment, clear a yard, replace a roof, or replace a septic system before KindKey looks. A failed drainfield is a health-department file, not a trustee’s notice. The Spanaway septic article is that system. KindKey does not certify a septic system or a well.',
+          'If someone still lives there, say so. Do not force an occupant out so the house looks empty for a buyer. A sale does not, by itself, end a tenancy under chapter 59.18 RCW. KindKey will not serve a notice and will not tell you that it does. The Spanaway tenants page is that question. If nobody lives in the house, the Spanaway vacant-house page is that fact. A vacant house is not a house with a tenant who has not answered the phone. A code letter from Pierce County is a condition fact. The Spanaway code-violations page is that letter. KindKey does not clear a county case as your representative. A heavy clean-out or a shop full of belongings can stay. The Spanaway hoarder page is that repair. If a fire is why the payments stopped, say what burned. Spanaway does not have a separate fire page on this site. The insurance claim stays with the insurer. The statewide fire-damage page is that condition.',
+          'If the owner has died, who can sign is a separate question from the mortgage. A person who lived in Spanaway lived in Pierce County. The clerk is at 930 Tacoma Ave. S., Room 110, not at a King County counter in Seattle or Kent, and not in Port Orchard. KindKey will not file the probate and will not guess which relative can sign. You can ask for an offer while an attorney answers that. Do not sign a deed before the authority exists. The Spanaway inherited-house page is that file. A move connected to the base is a reason some owners are selling. It is not a separate legal process, and it does not move a private house onto the base. The closing agent confirms the parcel. A Lakewood, Parkland, or Frederickson address can sit close to the line and still be a different government. Lakewood is an incorporated city. Spanaway is not. Read the tax bill.',
+        ],
+      },
+      {
+        heading: 'A counselor, a listing, or a direct sale',
+        paragraphs: [
+          'If you want to keep the house, the counselor and your attorney are the first calls, not a buyer. Reinstatement, a repayment plan, and mediation are their conversation. KindKey will not tell you to skip them. If the house is updated and your attorney says the calendar still allows showings and a financed buyer, a listing can fit. Hire a licensed broker in Pierce County for that path. Commission is negotiated with that broker and is not set by KindKey. KindKey will not run the listing and will not tell you a listed sale is a mistake. Do not sign two conflicting contracts.',
+          'The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey’s office is at 640 1st St SW in Auburn. The drive does not add a repair requirement, and it does not move a Spanaway parcel into King County. KindKey does not promise a specific number of days. Owners who already have a sale date often need a shorter window. Owners who are still talking with a counselor, or with an attorney, can ask for longer. ' +
+            closing +
+            ' The offer reflects the house as it sits, so it can be less than a retail price for a house that is current and repaired. Cash means the purchase is not waiting on a retail buyer’s mortgage approval. It does not mean a suitcase of money, and it does not erase the loan, a tax bill, a utility balance, or a judgment. If the payoff and the other amounts title requires are higher than the price, the lender has to agree before a sale can close. You see those numbers on the settlement statement before you close. You can say no.',
+          'KindKey Home Buyers are foreclosure professionals. We have bought hundreds of houses facing foreclosure, and we work to close before the foreclosure sale date when title and the calendar allow it. That is a plan. It is not a promise that the trustee will stop. Do not skip a cure date, a tax deadline, or a court date because a buyer is looking at the house. Spanaway does not have a city page for foreclosure on this site, because Spanaway is not an incorporated city and this site’s foreclosure city pages are limited to other cities. The Spanaway hub is the local page. The statewide foreclosure page and the Pierce County foreclosure guide are the notice. Tacoma and Puyallup have foreclosure pages. Lakewood does not. None of those cities is a Spanaway neighborhood. South Hill addresses that say Puyallup can be unincorporated Pierce County and still are not Spanaway. Washington’s seller disclosure law is chapter 64.06 RCW. KindKey will not tell you how to mark the form. Answer with what you actually know. Reach out, and KindKey will help you through the whole process from start to finish, from the notice through the walkthrough, the written offer, and closing. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I sell my Spanaway house if I am behind on payments?',
+        answer:
+          'You can ask for a cash offer without catching the loan up or repairing the house. Whether a sale can still close depends on the notice, the payoff, and the date. Talk with a Washington attorney. Call (206) 519-5463 or use the cash-offer form. You can say no.',
+      },
+      {
+        question: 'Does asking KindKey for an offer stop the trustee sale in Spanaway?',
+        answer:
+          'No. A finished sale might pay what title requires if the price and the date work. The request itself does not postpone the trustee, and it does not extend a cure date. KindKey will not call your servicer. KindKey works to close before the sale date when title and the calendar allow it. That is not a guarantee the sale will stop. This article is not legal advice.',
+      },
+      {
+        question:
+          'Is a Spanaway foreclosure recorded in King County because the buyer’s office is in Auburn?',
+        answer:
+          'No. A house in unincorporated Spanaway is a Pierce County recording. The notice of sale is recorded where the deed of trust is of record. Pierce County Recording is at 2401 S. 35th St., Room 200, in Tacoma, phone (253) 798-7427. Do not take that deed to the King County Recorder in Seattle. If the notice names a different county, follow the notice.',
+      },
+      {
+        question: 'Is a Pierce County tax sale the same thing as my mortgage notice?',
+        answer:
+          'No. The Assessor-Treasurer’s foreclosure page describes a property-tax process, including a Certificate of Delinquency and a 2026 sale date of Monday, November 9. Confirm the date on the county page. That office is at 2401 S. 35th St., Room 142, phone (253) 798-2728. A notice of trustee’s sale on a deed of trust is a different paper. KindKey will not tell you which one you have. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute. You can still request a cash offer while you get advice.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/spanaway',
+        label: 'Sell a house in Spanaway',
+        description:
+          'Spanaway Lake, Pacific Avenue, and the streets toward Parkland. No city hall.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'The statewide guide. Spanaway has no separate foreclosure page.',
+      },
+      {
+        href: '/blog/foreclosure-in-pierce-county-washington',
+        label: 'Foreclosure in Pierce County',
+        description: 'Tacoma, Puyallup, Lakewood, and Spanaway. Your notice still controls.',
+      },
+      {
+        href: '/blog/sell-house-before-foreclosure-washington',
+        label: 'Selling before foreclosure in Washington',
+        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+      },
+      {
+        href: '/blog/behind-on-mortgage-payments-washington',
+        label: 'Behind on mortgage payments in Washington',
+        description: 'The statewide payments guide, without a Spanaway place name.',
+      },
+      {
+        href: '/blog/notice-of-default-washington',
+        label: 'Notice of default in Washington',
+        description: 'The earlier paper. Your notice still controls the dates.',
+      },
+      {
+        href: '/blog/notice-of-trustee-sale-washington',
+        label: 'Notice of trustee sale in Washington',
+        description: 'The recorded sale notice. KindKey will not count the days.',
+      },
+      {
+        href: '/blog/washington-foreclosure-mediation-vs-selling',
+        label: 'Foreclosure mediation or a sale',
+        description: 'A counselor or an attorney refers you. KindKey does not attend.',
+      },
+      {
+        href: '/areas/spanaway/sell-house-as-is',
+        label: 'Sell a house as-is in Spanaway',
+        description: 'You do not have to catch up the loan or finish repairs before you ask.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'The service page for houses sold in their current condition.',
+      },
+      {
+        href: '/areas/spanaway/sell-my-house-fast',
+        label: 'Sell my house fast in Spanaway',
+        description: 'A direct sale once you decide to ask. The trustee’s date is separate.',
+      },
+      {
+        href: '/areas/spanaway/sell-house-with-tenants',
+        label: 'Houses with tenants in Spanaway',
+        description: 'Do not make an occupant leave so the house looks empty.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'A sale does not, by itself, end a tenancy.',
+      },
+      {
+        href: '/areas/spanaway/sell-vacant-house',
+        label: 'Vacant houses in Spanaway',
+        description: 'An empty house can still have a sale date.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'The overview for empty houses.',
+      },
+      {
+        href: '/areas/spanaway/sell-inherited-probate-house',
+        label: 'Inherited houses in Spanaway',
+        description: 'Who can sign is separate from what the lender is owed.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'Authority to sign, confirmed with an attorney.',
+      },
+      {
+        href: '/blog/selling-an-estate-house-in-pierce-county',
+        label: 'Estate houses in Pierce County',
+        description: 'The clerk is in Tacoma, not at a Spanaway counter.',
+      },
+      {
+        href: '/areas/spanaway/sell-house-with-code-violations',
+        label: 'Code violations in Spanaway',
+        description: 'A Pierce County letter is not a notice of trustee’s sale.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'Open notices that can travel with the house.',
+      },
+      {
+        href: '/areas/spanaway/sell-hoarder-house',
+        label: 'Heavy-repair houses in Spanaway',
+        description: 'Contents and a shop can stay.',
+      },
+      {
+        href: '/sell-hoarder-house',
+        label: 'Sell a hoarder or heavy-repair house',
+        description: 'Contents and heavy repairs can stay.',
+      },
+      {
+        href: '/blog/sell-house-with-septic-or-well-issues-spanaway-wa',
+        label: 'Septic or well issues in Spanaway',
+        description: 'A health-department file. It does not pause a trustee.',
+      },
+      {
+        href: '/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house',
+        description: 'Spanaway has no separate fire page. The claim stays with your insurer.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'A county tax sale is a different account from the mortgage.',
+      },
+      {
+        href: '/areas/tacoma/sell-house-before-foreclosure',
+        label: 'Sell before foreclosure in Tacoma',
+        description:
+          'The incorporated city to the north. The recorder is in Tacoma. The city is not Spanaway.',
+      },
+      {
+        href: '/areas/tacoma',
+        label: 'Sell a house in Tacoma',
+        description:
+          'A Pierce County city. Do not use a Tacoma city process for a Spanaway parcel.',
+      },
+      {
+        href: '/blog/behind-on-payments-tacoma-wa',
+        label: 'Behind on payments in Tacoma',
+        description:
+          'A different city’s notice. The county recording office can still be the same.',
+      },
+      {
+        href: '/areas/puyallup/sell-house-before-foreclosure',
+        label: 'Sell before foreclosure in Puyallup',
+        description: 'The valley city. South Hill is not Spanaway.',
+      },
+      {
+        href: '/areas/lakewood',
+        label: 'Sell a house in Lakewood',
+        description:
+          'The incorporated city to the west. Lakewood has no separate foreclosure page.',
+      },
+      {
+        href: '/blog/foreclosure-in-king-county-washington',
+        label: 'Foreclosure in King County',
+        description: 'Use this if the notice is King County, not a Spanaway deed.',
+      },
+      {
+        href: '/areas/auburn',
+        label: 'Sell a house in Auburn',
+        description: 'KindKey’s office city. Most of Auburn is in King County.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'The form does not postpone a trustee. You can say no.',
+      },
+    ],
+    ctaTitle: 'Behind on Spanaway payments? Ask for a direct offer',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to catch up the loan before you ask. We work to close before the sale date, and we do not guarantee the trustee will stop. Talk with an attorney. You can say no.',
+  }),
 ];
