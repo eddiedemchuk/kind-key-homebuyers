@@ -16939,4 +16939,290 @@ export const expansionBlogPosts: BlogPost[] = [
     ctaSubtitle:
       'Call (206) 519-5463 or use the cash-offer form. You do not have to catch up the loan before you ask. We work to close before the sale date, and we do not guarantee the trustee will stop. Talk with an attorney. You can say no.',
   }),
+  post('sell-house-with-tenants-seattle-wa', {
+    breadcrumbName: 'Tenants in Seattle',
+    title: 'Selling a House with Tenants in Seattle, WA',
+    description:
+      'How Seattle landlords sell a house with tenants still living there, without listing it or emptying it first. KindKey buys as a principal. Not legal advice.',
+    h1: 'Selling a House with Tenants in Seattle, WA',
+    publishedAt: '2026-12-12',
+    intro: [
+      'You can sell a Seattle house with the tenants still living in it. You do not have to list it, stage it, host showings, or deliver it vacant first. ' +
+        office +
+        ' KindKey is not a property manager, a landlord-tenant attorney, or a real estate agent or broker. This article is not legal advice. Talk with a Washington attorney about notices and tenant rights before you act.',
+      'Seattle is an incorporated city in King County. Ballard, Fremont, Capitol Hill, the Central District, Beacon Hill, Rainier Valley, West Seattle, Northgate, and Lake City are neighborhoods. Shoreline, Burien, and Tukwila are separate cities. White Center and Skyway can carry a Seattle mailing address and sit in unincorporated King County. Bring the address.',
+    ],
+    callout:
+      'You do not have to evict anyone or deliver the house empty before you ask. KindKey is the buyer. KindKey helps with the whole process from start to finish and has done hundreds of these deals. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'Tell us who lives there and what the lease says',
+        paragraphs: [
+          'Start with the facts. Is there a written lease or a month-to-month tenancy? Is rent current? Is there a deposit? Does anyone live in a room, a basement unit, or a backyard cottage? KindKey prices the house you describe, and a plain description can start the conversation before any visit is scheduled.',
+          'A sale does not, by itself, end a tenancy. What a buyer must honor and what notices apply depend on the lease and on Washington and Seattle law. KindKey will not interpret those rules for you. Do not change locks, remove belongings, or pressure a tenant to leave so the house looks empty. Ask an attorney first.',
+        ],
+      },
+      {
+        heading: 'Seattle rental rules are a separate conversation',
+        paragraphs: [
+          'Seattle has its own rental rules, including a rental registration and inspection program and local protections for tenants. Whether they apply to your house, and what they require at a sale, is a question for your attorney or the city. KindKey does not advise on compliance and will not tell you the house is or is not in good standing.',
+          'An open city notice, a missed registration, or an unfinished repair does not have to be cleared before you ask for an offer. KindKey buys the house as-is. Say what you know, and say what you do not.',
+        ],
+      },
+      {
+        heading: 'Tired landlord, repairs, and back rent',
+        paragraphs: [
+          'Many owners call because the rental has become a second job: deferred repairs, a tenant who stopped paying, or a house inherited with someone already inside. KindKey buys as a principal and can talk through each situation with you. You do not need to fix the roof, the kitchen, or the deferred maintenance before an offer.',
+          'Unpaid rent, a deposit, a mortgage payoff, or a lien can change what you net at closing. The closing agent prepares a settlement statement that shows each item before you sign. KindKey does not charge an agent commission.',
+        ],
+      },
+      {
+        heading: 'How a KindKey purchase works',
+        paragraphs: [
+          'You call or send the cash-offer form with the address and what you know about the occupants. KindKey reviews the house, makes a written offer, and, if you accept, a closing agent handles the paperwork. You help choose the closing date. KindKey is a principal buyer, not an agent, so there is no listing and no commission.',
+        ],
+        bullets: [
+          'The tenant can stay through the sale where the lease allows.',
+          'Repairs and deferred maintenance can stay.',
+          'No listing, no open houses, and no showings.',
+          'Asking for an offer does not obligate you to sell.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I sell a Seattle house with tenants in it?',
+        answer:
+          'Yes. KindKey buys houses with tenants in place. You do not have to deliver the house vacant before you ask for an offer. Call (206) 519-5463 or use the cash-offer form.',
+      },
+      {
+        question: 'Do I have to evict the tenant first?',
+        answer:
+          'No. KindKey does not require you to remove a tenant before requesting an offer. Do not force anyone out to make the house look empty. Talk with a Washington attorney about notices and tenant rights.',
+      },
+      {
+        question: 'Will you tell me whether my rental meets Seattle’s rental rules?',
+        answer:
+          'No. KindKey is a buyer, not a code or compliance adviser, and does not give legal advice. Ask your attorney or the city. An unresolved issue does not stop you from asking for an offer.',
+      },
+      {
+        question: 'Are you a real estate agent?',
+        answer:
+          'No. KindKey Home Buyers LLC buys as a principal. There is no listing and no agent commission.',
+      },
+    ],
+    related: [
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'The statewide guide. A sale does not end a tenancy by itself.',
+      },
+      {
+        href: '/blog/selling-a-house-during-divorce-seattle-wa',
+        label: 'Divorce sales in Seattle',
+        description: 'When ownership, not the tenant, is the open question.',
+      },
+      {
+        href: '/blog/foreclosure-in-king-county-washington',
+        label: 'Foreclosure in King County',
+        description: 'A Seattle deed of trust is a King County file.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'If the rental loan is also behind.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'No repairs before a direct sale.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'Use this when nobody lives there.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'Authority to sign, confirmed with an attorney.',
+      },
+      {
+        href: '/areas/burien',
+        label: 'Sell a house in Burien',
+        description: 'The next city south of Seattle.',
+      },
+      {
+        href: '/areas/tukwila',
+        label: 'Sell a house in Tukwila',
+        description: 'South of Seattle along the river.',
+      },
+      {
+        href: '/areas/renton',
+        label: 'Sell a house in Renton',
+        description: 'A different city hall, still King County.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for a Seattle offer with the tenants still in place',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to empty the house first. You can say no.',
+  }),
+  post('behind-on-payments-gig-harbor-wa', {
+    breadcrumbName: 'Behind on payments in Gig Harbor',
+    title: 'Behind on Payments in Gig Harbor, WA: Selling Before Foreclosure',
+    description:
+      'How Gig Harbor owners who are behind on the mortgage ask for a cash offer before a trustee sale. Pierce County recording. Talk with an attorney. Not legal advice.',
+    h1: 'Behind on Payments in Gig Harbor, WA: Selling Before Foreclosure',
+    publishedAt: '2026-12-12',
+    intro: [
+      'You can ask KindKey to buy a Gig Harbor house while you are behind on the mortgage, without catching the loan up and without repairing the house first. A written offer is a purchase offer. It does not stop a trustee, and it does not require you to sell. ' +
+        office +
+        ' KindKey is not a trustee, a housing counselor, a foreclosure consultant, or a real estate agent or broker. This article is not legal advice. Talk with a Washington attorney before you sign.',
+      'Gig Harbor is an incorporated city in Pierce County, on the Kitsap Peninsula side of the Tacoma Narrows. Fox Island, Wollochet, Purdy, and the Key Peninsula are nearby and some are unincorporated. A Gig Harbor mailing address is not always inside the city limit. Bring the notice and the address on the tax bill.',
+    ],
+    callout:
+      'KindKey Home Buyers are foreclosure professionals who have bought hundreds of houses facing foreclosure. We work to close before the sale date. Asking does not postpone a trustee, and you can say no. Talk with a Washington attorney before you sign.',
+    sections: [
+      {
+        heading: 'Foreclosure professionals, start to finish',
+        paragraphs: [
+          'KindKey Home Buyers are foreclosure professionals. We have bought hundreds of houses that were facing foreclosure, and we work fast to close on the house before the foreclosure sale date so you can protect your credit and walk away with your equity. KindKey helps with the whole process from start to finish.',
+          'No one can promise a sale will close before a particular date. Timing depends on the title, the payoff, the sale date, and your signature. Tell us the date on your notice as early as you can.',
+        ],
+      },
+      {
+        heading: 'Read your notice before you count days',
+        paragraphs: [
+          'Washington foreclosures often move from a missed payment, to a notice of default, to a notice of trustee sale with a printed date. Your notice controls, and KindKey will not tell you how many days you have. Our guides on the notice of default and the notice of trustee sale explain what the papers are, not what your deadline is.',
+          'Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute. Read what you are asked to sign and ask a Washington attorney before you sign anything about the house.',
+        ],
+      },
+      {
+        heading: 'Pierce County recording, not King County',
+        paragraphs: [
+          'A Gig Harbor deed of trust is recorded with the Pierce County Auditor in Tacoma. If your notice names a different county, follow the notice. The closing agent confirms the parcel and the county before closing.',
+          'Other options may exist, such as a loan modification, a repayment plan, or foreclosure mediation. A HUD-approved housing counselor or an attorney can explain them. KindKey does not attend mediation and does not give legal advice.',
+        ],
+      },
+      {
+        heading: 'What a sale can and cannot do',
+        paragraphs: [
+          'If the sale closes, the payoff to the lender comes out of the proceeds at closing and the closing agent shows it on the settlement statement. Back payments, fees, taxes, and liens can reduce what you net. KindKey does not charge an agent commission.',
+          'Repairs, clutter, and condition do not have to be fixed first. KindKey buys the house as-is, with no listing, no showings, and no open houses.',
+        ],
+        bullets: [
+          'Bring the notice, the loan statement, and the address.',
+          'Tell us the sale date if one is printed.',
+          'Say if anyone else is on the title or lives in the house.',
+          'Ask an attorney about your rights before you sign.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I sell my Gig Harbor house if I am behind on payments?',
+        answer:
+          'Often, yes, if the sale can close and you can sign. KindKey buys houses behind on payments as-is. Asking for an offer does not stop a trustee. Talk with a Washington attorney before you sign. Call (206) 519-5463 or use the cash-offer form.',
+      },
+      {
+        question: 'Can you close before the foreclosure sale date?',
+        answer:
+          'KindKey Home Buyers are foreclosure professionals who have bought hundreds of houses facing foreclosure, and we work to close before the sale date. No one can guarantee a date, so share your notice early.',
+      },
+      {
+        question: 'Does asking for an offer stop the foreclosure?',
+        answer:
+          'No. An offer does not pause a trustee. Only the process in your notice, or a court order, can do that. Ask a Washington attorney.',
+      },
+      {
+        question: 'Do I need to repair the house first?',
+        answer: 'No. KindKey buys as-is. You do not need to fix or clean the house before you ask.',
+      },
+      {
+        question: 'Is KindKey a real estate agent?',
+        answer:
+          'No. KindKey Home Buyers LLC is a principal buyer. There is no listing and no agent commission. Washington has distressed-property rules under RCW 61.34. Ask an attorney about them.',
+      },
+    ],
+    related: [
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'The statewide guide.',
+      },
+      {
+        href: '/blog/foreclosure-in-pierce-county-washington',
+        label: 'Foreclosure in Pierce County',
+        description: 'Gig Harbor deeds record in Pierce County. Your notice still controls.',
+      },
+      {
+        href: '/blog/behind-on-mortgage-payments-washington',
+        label: 'Behind on mortgage payments in Washington',
+        description: 'When the cause is a job, a divorce, or medical bills.',
+      },
+      {
+        href: '/blog/notice-of-default-washington',
+        label: 'Notice of default in Washington',
+        description: 'The paper that often comes before a sale notice.',
+      },
+      {
+        href: '/blog/notice-of-trustee-sale-washington',
+        label: 'Notice of trustee sale in Washington',
+        description: 'The sale date and the cure window. Read your notice.',
+      },
+      {
+        href: '/blog/washington-foreclosure-mediation-vs-selling',
+        label: 'Mediation or a sale',
+        description: 'A counselor or an attorney refers you. KindKey does not attend.',
+      },
+      {
+        href: '/blog/sell-house-before-foreclosure-washington',
+        label: 'Sell before foreclosure in Washington',
+        description: 'What a direct sale can pay at closing, and what it cannot pause.',
+      },
+      {
+        href: '/blog/selling-an-inherited-or-probate-house-gig-harbor-wa',
+        label: 'Inherited houses in Gig Harbor',
+        description: 'When the owner has died and the loan is behind.',
+      },
+      {
+        href: '/areas/tacoma',
+        label: 'Sell a house in Tacoma',
+        description: 'The Pierce County seat, across the Narrows.',
+      },
+      {
+        href: '/areas/lakewood',
+        label: 'Sell a house in Lakewood',
+        description: 'A different Pierce County city.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'Repairs are not a precondition of an offer.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Behind on Gig Harbor payments? Ask for a direct offer',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to catch up the loan before you ask. We work to close before the sale date, and we do not guarantee the trustee will stop. Talk with an attorney. You can say no.',
+  }),
 ];
