@@ -17604,7 +17604,8 @@ export const expansionBlogPosts: BlogPost[] = [
       {
         href: '/blog/selling-an-inherited-or-probate-house-bellevue-wa',
         label: 'Inherited houses in Bellevue',
-        description: 'A different case-assignment area. City Hall there does not open the estate either.',
+        description:
+          'A different case-assignment area. City Hall there does not open the estate either.',
       },
       {
         href: '/blog/selling-a-house-in-probate-washington',
