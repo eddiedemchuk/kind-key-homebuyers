@@ -17225,4 +17225,440 @@ export const expansionBlogPosts: BlogPost[] = [
     ctaSubtitle:
       'Call (206) 519-5463 or use the cash-offer form. You do not have to catch up the loan before you ask. We work to close before the sale date, and we do not guarantee the trustee will stop. Talk with an attorney. You can say no.',
   }),
+  post('selling-an-inherited-or-probate-house-bellevue-wa', {
+    breadcrumbName: 'Probate houses in Bellevue',
+    title: 'Selling an Inherited or Probate House in Bellevue, WA',
+    description:
+      'How Bellevue families sell an inherited house in a King County probate. The clerk is in Seattle or Kent, not at City Hall. Confirm who can sign. Not legal advice.',
+    h1: 'Selling an Inherited or Probate House in Bellevue, WA',
+    publishedAt: '2026-12-13',
+    intro: [
+      'You sell an inherited Bellevue house by confirming who has authority to sign, then transferring the house as it sits. You do not have to empty it, repair it, clear a code case, or finish a permit before you ask for a number. ' +
+        office +
+        ' KindKey is not a probate attorney, a tax advisor, or a real estate agent or broker. This article is not legal or tax advice.',
+      'Bellevue is an incorporated city in King County, between Lake Washington and the Eastside hills. Downtown, Old Bellevue, West Bellevue, Wilburton, BelRed, Crossroads, Lake Hills, Eastgate, Factoria, Newport, Somerset, and Bridle Trails are local areas. Medina, Clyde Hill, Hunts Point, Yarrow Point, and Beaux Arts Village are separate cities. Newcastle, Mercer Island, Kirkland, Redmond, Issaquah, and Renton are neighbors, not Bellevue neighborhoods. City Hall does not open a probate. A Bellevue mailing address is not the city limit and it is not the courthouse. Bring the address on the tax bill.',
+    ],
+    callout:
+      'You can ask for a number while your attorney confirms who can sign. Do not sign a deed before that authority exists. KindKey buys the house as it sits. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'The court is in Seattle or Kent, not at City Hall',
+        paragraphs: [
+          'If the decedent lived in the City of Bellevue, the residence county is King County. King County probate is opened with the Clerk of the Superior Court. The clerk’s offices are at the King County Courthouse, 516 Third Avenue, Room E-609, Seattle, and at the Maleng Regional Justice Center, 401 Fourth Avenue North, Room 2C, Kent. The clerk’s filing page publishes customer service at (206) 296-9300, with phone hours of 9:00 a.m. to 4:30 p.m., Monday through Friday. Confirm the hours before you go. KindKey will not file the case, choose the forms, or stand in line for you. The drive down I-405 does not move the file to Pierce County.',
+          'A house is real property. Do not assume a small-estate affidavit can take the place of a deed. Confirm any filing fee with the clerk before anyone relies on a figure, because fees change. This article is not a set of instructions for opening a case. Talk with a Washington attorney before you file.',
+          'RCW 11.96A.050, in the Washington Trust and Estate Dispute Resolution Act, lets a petitioner begin in a Washington county they select and lets another party ask the court to move the case. If the decedent lived in Bellevue, the residence county under that transfer rule is King County. Snohomish County Superior Court in Everett is the wrong residence county for that decedent. Pierce County Superior Court in Tacoma is also the wrong courthouse, even though KindKey’s office is in Auburn and a southern slice of Auburn records in Pierce County. Bellevue is not that slice. The City of Bellevue does not appoint a personal representative.',
+          'King County LCR 82(e)(3) divides the county into a Seattle Case Assignment Area and a Kent Case Assignment Area. The Seattle area is all of King County north of Interstate 90, including the Interstate 90 right-of-way; all of the cities of Seattle, Mercer Island, Bellevue, Issaquah, and North Bend; and all of Vashon and Maury Islands. The Kent area is everything south of Interstate 90 that the rule does not put in the Seattle area. LCR 82(e)(4) says that for a probate, the designation follows the area where the decedent principally resided, or, if the decedent did not reside in King County, the area where any part of the estate may be. Bellevue is named in the Seattle area. KindKey will not mark the cover sheet, will not tell you which courtroom will hear a matter, and will not appear for you. Ask the clerk or a Washington attorney. A hearing at the Maleng Regional Justice Center does not make a Bellevue house a Kent house.',
+          'Bellevue does not have a municipal court. The city’s prosecution FAQ says the city contracts with King County District Court, and that district court handles misdemeanors. It publishes the Bellevue district court location at 1309 114th Ave. SE, Suite 100, Bellevue, WA 98004, phone (206) 205-9200. The county’s locations page says that courthouse provides municipal court services for Bellevue and Beaux Arts. A district-court case is not a probate, and a felony file is not a probate either. KindKey will not appear there. City Hall remains at 450 110th Avenue NE, Bellevue, WA 98004. Service First publishes (425) 452-6800. That building does not open an estate.',
+        ],
+      },
+      {
+        heading: 'Letters, a trust, and a deed are not the same signature',
+        paragraphs: [
+          'The closing agent will ask for letters testamentary or letters of administration, and for the order that says whether the personal representative has nonintervention powers. A will may say “executor.” Washington law uses “personal representative” for the appointed person. If the powers were granted, RCW 11.68.090 gives that person authority to sell the decedent’s real property without a further court order, and without following chapter 11.56 RCW, subject to the will and the representative’s duties. The duties include good faith, honest judgment, and the interests of the beneficiaries. The will can restrict the sale. RCW 11.68.011 is the grant statute. If the powers were not granted, or a later order restricts them, a sale may have to follow the court process in chapter 11.56 RCW. KindKey will not read the letters and tell you which path you are on. Your attorney does that. This is not legal advice.',
+          'An agreement among siblings, including siblings in Seattle, Kirkland, Redmond, Renton, or another state, is not a substitute for the signature title requires. One heir’s enthusiasm does not create letters. One heir’s objection does not, by itself, rewrite letters that are already in effect. If someone has filed a petition, ask your attorney whether the personal representative may still sign. Do not accept an offer and sign in the middle of that question because a buyer is ready. You can request a written number so the family can see it. Accepting it is a different step.',
+          'Some parents put the house in a living trust. Some recorded a transfer-on-death deed under chapter 64.80 RCW. Those paths are not a probate while the owner is alive, and a transfer-on-death deed is not letters. A Washington attorney, and then the title company, reads the document that is actually on title. KindKey will not interpret the trust. The deed, once the right person can sign, records with the King County Recorder at King Street Center, 201 S. Jackson St., Suite 204, Seattle, WA 98104. That office publishes customer service at (206) 477-6620. Its page lists in-person hours of Monday through Friday, 8:30 a.m. to 4:30 p.m., and says recording ends at 3:30 p.m. Confirm the hours. Do not record a King County deed at the Pierce County Auditor in Tacoma, or at the Snohomish County Auditor in Everett, because someone in the family lives there or because KindKey’s office is in Auburn.',
+        ],
+      },
+      {
+        heading: 'Downtown, the Points, and a Bellevue mailing address',
+        paragraphs: [
+          'A downtown tower, an Old Bellevue house, a Lake Hills rambler, a Somerset or Factoria house, a Crossroads house, and a Bridle Trails house are different properties. Medina, Clyde Hill, Hunts Point, Yarrow Point, and Beaux Arts Village are separate cities even when a Bellevue fire station’s service note names them. Newcastle is a separate city. A station address is not the city limit. KindKey will not draw the line from a ZIP code, a park, or a subdivision name. The closing agent orders the title report.',
+          'You do not have to empty the rooms, mow to a listing standard, or fly home for showings before KindKey looks. Take what the family wants. Leave the rest. If a relative still lives in the house, do not force that person out so the house looks vacant. Occupancy belongs with your attorney. You also do not need a building permit before the visit. KindKey does not pull a permit. The city’s code-compliance page publishes (425) 452-2047 and codecompliance@bellevuewa.gov, and it lists 450 110th Ave NE and PO Box 90012, Bellevue, WA 98009. The city’s contact page lists code-compliance hours of Monday through Friday, 8 a.m. to 4 p.m. The same contact page says development services, at (425) 452-6800, are virtual on Fridays. Confirm the hours before you go. The page says the team responds to unpermitted construction, housing-code inquiries, and nuisance properties, and that reports go through MyBellevue. KindKey will not make that report and will not match your letter to an ordinance. If the letterhead is King County rather than the City of Bellevue, the parcel may be outside the limits even when the mail says Bellevue. King County’s code-enforcement page says the county’s authority is unincorporated King County and publishes (206) 296-6680. Read the header. The statewide code-violations page is that letter. Bellevue does not have a separate code page on this site.',
+          'If someone still lives there under a rental agreement, say so. Chapter 59.18 RCW is Washington’s Residential Landlord-Tenant Act. Selling the house does not, by itself, end a tenancy. KindKey will not serve a notice and will not tell you that it does. The statewide tenants page is that file. Bellevue does not have its own tenants page on this site. If the house has been empty since the funeral, the statewide vacant-house page is the maintenance question. This page is about who can sign. Furniture and deferred repairs can stay. The statewide heavy-repair page is that condition. Washington’s seller disclosure law is chapter 64.06 RCW. KindKey will not tell you how to mark the form, whether an exemption applies, or what a prior owner should have disclosed. Ask a Washington real estate attorney if you are unsure. Answer with what you actually know.',
+          'If a fire is why the house is hard to show, say what burned. The Bellevue Fire Department’s stations page lists Station 1 at 766 Bellevue Way SE, Station 2 at 2802 148th Ave SE, Station 3 at 16100 NE 8th St, Station 4 at 4216 Factoria Blvd SE, Station 5 at 9621 NE 24th St, Station 6 at 1850 132nd Ave NE, Station 7 at 11900 SE 8th St, Station 8 at 5701 Lakemont Blvd SE, Station 9 at 12412 Newcastle Way, and Station 10 at 1225 112th Ave NE. The same page says the department has nine stations staffed 24 hours a day. A 2025 community risk assessment describes Station 10 as under construction and prints 1219 112th Ave NE. KindKey will not reconcile the count or the door. Station 5’s note includes Clyde Hill, Medina, Hunts Point, and Yarrow Point. Station 9’s address is in Newcastle and the page says it serves Newport Hills and the City of Newcastle. A station address is not a finding that your parcel is inside Bellevue. The city’s contact page lists fire general information at (425) 452-6892 and fire prevention at (425) 452-6872, Monday through Friday, 8 a.m. to 5 p.m. KindKey is not the fire department and does not interpret a run report. The insurance claim stays with your insurer. Bellevue does not have a separate fire page on this site. The King and Pierce County fire guide is that condition. The Kirkland fire guide is a different department. A Covington fire is Puget Sound Fire, not Bellevue Fire.',
+        ],
+      },
+      {
+        heading: 'A loan, a tax bill, and a direct sale',
+        paragraphs: [
+          'If the estate is also behind on the mortgage, there are two clocks: the court file and the lender’s notice. Asking for an offer does not postpone a trustee. Talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and does not claim an estate sale is exempt. KindKey will not take a deed outside escrow. Bellevue does not have a separate foreclosure page on this site. The King County foreclosure guide and the statewide foreclosure guide are that notice. A King County property-tax bill is a different account from a mortgage and from a city utility. KindKey will not calculate the treasurer’s number and will not give tax advice about basis or a gain. Take those questions to a tax professional. The Bellevue property-tax guide is that bill. City Hall does not collect the county property tax.',
+          'The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey’s office is at 640 1st St SW in Auburn. The drive on I-405 does not add a repair requirement, and it does not move a Bellevue parcel into Pierce County. KindKey does not promise a specific number of days. Heirs who already live somewhere else often want a shorter window. A family that still needs to take belongings can ask for longer. ' +
+            closing +
+            ' Cash means KindKey is not waiting on a retail buyer’s mortgage. It does not mean a suitcase of money, and it does not erase a mortgage, a tax bill, or a lien. The offer reflects the house as it sits, so it can be less than a retail price for a repaired, empty house. You see the payoffs on the settlement statement before you close. You can say no. Sign only after your attorney says the signer is clear. Bellevue does not have a city page or an inherited-house page on this site. The statewide inherited-house page is the general guide. The Renton inherited-house page is the nearest city page on this site. Renton is not a Bellevue neighborhood.',
+          'A listing can fit a house that is in good condition if the person with authority can cooperate on showings and a broker will take it. Hire a licensed broker in King County. Commission is negotiated with that broker and is not set by KindKey. KindKey will not run the listing and will not tell you a listed sale is a mistake. Do not sign two conflicting contracts. The comparison of an estate sale and an as-is house sale is the belongings question. KindKey buys the house. KindKey does not run a tag sale.',
+          'A Renton or Kent house uses the same King County clerk and is still not Bellevue. Issaquah is also named in the Seattle Case Assignment Area and is a different city. Kirkland, Redmond, and Sammamish are different cities. A Seattle house is King County and a different set of rental rules. A Covington house is south of Interstate 90 and is not in the Seattle Case Assignment Area the way Bellevue is. A Gig Harbor or Tacoma house is a Pierce County probate, filed in Tacoma. Do not use this Bellevue page for those files. Reach out, and KindKey will help you through the whole process from start to finish, from the first description of the house through the walkthrough, the written offer, and closing. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Where is a Bellevue probate filed?',
+        answer:
+          'If the decedent lived in Bellevue, King County is the residence county. Filings go to the Clerk of the Superior Court in Seattle, at 516 Third Avenue, Room E-609, or at the Maleng Regional Justice Center in Kent, phone (206) 296-9300. City Hall does not open the estate. Bellevue does not have a municipal court. King County District Court at 1309 114th Ave. SE is not the probate court. LCR 82(e)(3) names Bellevue in the Seattle Case Assignment Area. Ask a Washington attorney before you file. KindKey will not file.',
+      },
+      {
+        question: 'Can the family sell before probate is finished?',
+        answer:
+          'Sometimes, if the personal representative can sign and any court step your attorney identifies is done. With nonintervention powers, RCW 11.68.090 allows a sale of real property without a further court order, subject to the will and the representative’s duties. Without those powers, chapter 11.56 RCW may apply. This is not legal advice. Call (206) 519-5463 or use the cash-offer form if you want a number to review. Do not sign before the authority exists.',
+      },
+      {
+        question: 'Does a Bellevue mailing address mean the house is inside the city?',
+        answer:
+          'No. Medina, Clyde Hill, Hunts Point, Yarrow Point, Beaux Arts Village, and Newcastle are separate cities. A Bellevue fire station can list some of those places in a service note. The closing agent confirms the parcel. You can still ask for a cash offer either way.',
+      },
+      {
+        question: 'Do heirs have to empty the house, and what if a foreclosure notice arrived?',
+        answer:
+          'No. Belongings can stay. An open letter does not have to be finished before KindKey looks. If a foreclosure notice is also in the file, talk with a Washington attorney before you sign. Asking for an offer does not postpone a trustee. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not take a deed outside escrow. You can say no.',
+      },
+    ],
+    related: [
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'The statewide page. Bellevue has no separate inherited-house page.',
+      },
+      {
+        href: '/blog/selling-a-house-in-probate-washington',
+        label: 'Probate sales in Washington',
+        description: 'Letters, and why City Hall does not open the estate.',
+      },
+      {
+        href: '/blog/how-to-sell-an-estate-house-in-washington',
+        label: 'How to sell an estate house in Washington',
+        description: 'The order of the work, from the petition to the deed.',
+      },
+      {
+        href: '/blog/selling-an-estate-house-in-king-county',
+        label: 'Estate houses in King County',
+        description: 'The clerk is in Seattle or at the Maleng Regional Justice Center in Kent.',
+      },
+      {
+        href: '/blog/estate-sale-vs-selling-the-house-as-is',
+        label: 'Estate sale or sell the house as-is',
+        description: 'KindKey buys the house. KindKey does not run a tag sale.',
+      },
+      {
+        href: '/blog/selling-an-estate-house-when-heirs-disagree',
+        label: 'When heirs disagree',
+        description: 'One relative’s agreement is not letters.',
+      },
+      {
+        href: '/blog/estate-house-repairs-mortgage-taxes-liens',
+        label: 'Estate houses with repairs, taxes, or liens',
+        description: 'The house can transfer with the work still in it.',
+      },
+      {
+        href: '/blog/behind-on-property-taxes-bellevue-wa',
+        label: 'Behind on property taxes in Bellevue',
+        description: 'A King County tax bill is not a City Hall utility bill.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'The treasurer’s account, separate from who can sign.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'Bellevue has no separate foreclosure page. Talk with an attorney.',
+      },
+      {
+        href: '/blog/foreclosure-in-king-county-washington',
+        label: 'Foreclosure in King County',
+        description: 'A Bellevue deed of trust is a King County file. Read the notice.',
+      },
+      {
+        href: '/blog/sell-house-before-foreclosure-washington',
+        label: 'Selling before foreclosure in Washington',
+        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+      },
+      {
+        href: '/areas/renton',
+        label: 'Sell a house in Renton',
+        description: 'The nearest city page on this site. Renton is not Bellevue.',
+      },
+      {
+        href: '/areas/renton/sell-inherited-probate-house',
+        label: 'Sell an inherited house in Renton',
+        description: 'The nearest inherited-house city page. Do not use it for a Bellevue parcel.',
+      },
+      {
+        href: '/areas/kent',
+        label: 'Sell a house in Kent',
+        description: 'Farther south in King County. The Kent courthouse is not City Hall.',
+      },
+      {
+        href: '/areas/kent/sell-inherited-probate-house',
+        label: 'Sell an inherited house in Kent',
+        description: 'Same county clerk, different city.',
+      },
+      {
+        href: '/blog/selling-an-inherited-or-probate-house-issaquah-wa',
+        label: 'Inherited houses in Issaquah',
+        description: 'Also in the Seattle case-assignment area. A different city hall.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'Repairs are not a precondition of an offer. Bellevue has no as-is city page.',
+      },
+      {
+        href: '/areas/renton/sell-house-as-is',
+        label: 'Sell a house as-is in Renton',
+        description: 'A nearby as-is city page. Do not use it for a Bellevue parcel.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'When the house has been empty since the funeral.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'A sale does not end a tenancy by itself.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'A city or county letter is not a probate filing.',
+      },
+      {
+        href: '/sell-hoarder-house',
+        label: 'Sell a hoarder or heavy-repair house',
+        description: 'Contents and deferred repairs can stay.',
+      },
+      {
+        href: '/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house',
+        description: 'Bellevue has no separate fire page. The claim stays with the insurer.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-kirkland-wa',
+        label: 'Fire-damaged houses in Kirkland',
+        description: 'The next city north. A different fire department.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-covington-wa',
+        label: 'Fire-damaged houses in Covington',
+        description: 'Puget Sound Fire, south of Interstate 90. Not Bellevue Fire.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for a Bellevue number once you know who can sign',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. Your attorney confirms authority. You can say no.',
+  }),
+  post('sell-fire-damaged-house-covington-wa', {
+    breadcrumbName: 'Fire damage in Covington',
+    title: 'Selling a Fire-Damaged House in Covington, WA',
+    description:
+      'How Covington owners sell a fire-damaged or smoke-damaged house as-is. Puget Sound Fire responds. The permit is the city’s. KindKey buys as a principal. Not insurance advice.',
+    h1: 'Selling a Fire-Damaged House in Covington, WA',
+    publishedAt: '2026-12-13',
+    intro: [
+      'You can sell a fire-damaged house in Covington without rebuilding the kitchen, replacing smoke-stained drywall, boarding the windows, pulling a reconstruction permit, or waiting for an insurance check. ' +
+        office +
+        ' KindKey is not Puget Sound Regional Fire Authority, the Covington fire marshal, the building official, an insurance adjuster, or a real estate agent or broker. This article is not insurance advice and not legal advice.',
+      'Covington is an incorporated city in King County, on the Soos Creek plateau between Kent and Maple Valley. Voters approved incorporation in November 1996, and cityhood took effect on August 31, 1997. SE 272nd Street, which is State Route 516, is the main east-west road. Auburn, where KindKey’s office is, sits to the southwest. Black Diamond is southeast. A Covington mailing address is not the city limit. Bring the address.',
+    ],
+    callout:
+      'You do not have to rebuild, pull a permit, or wait for the insurance check before you ask. KindKey is the buyer. Reach out, and KindKey will help you through the whole process from start to finish. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'Who responded, and which counter the letter belongs to',
+        paragraphs: [
+          'Tell KindKey what burned before anyone schedules a visit. It may be a kitchen, a garage, smoke pulled through the ducts, a roof with a tarp, a boarded window, or water the hoses left in the floors. Some of these houses are still lived in. Some are not. A fire the family already put out, with no city letter, is still a house KindKey will look at. You do not need a notice, a contractor bid, or a certificate of occupancy before you ask. Photos of the room, the roof, and any posting are enough to start. If you do not believe the floor or the roof is safe to walk, say so. An exterior look can begin the conversation. Do not go inside a structure that is not safe just to satisfy a buyer. Furniture and belongings you do not want can stay. Take papers, photos, and what you want to keep before the closing date you agree to.',
+          'Puget Sound Regional Fire Authority’s station page lists Station 78 at 17820 SE 256th St., Covington, WA 98042, and says the station is in northeast Covington and opened in 2009. The authority’s locations page also lists stations in Kent, SeaTac, Tukwila, and Maple Valley. A station address is not a finding that your parcel is in Covington. The authority’s contact page lists fire administration at 20811 84th Avenue S, Kent, WA 98032, phone (253) 856-4300. KindKey is not the fire authority and does not interpret a run report. Emergency calls are 911.',
+          'The city’s fire-prevention page says the Fire Prevention Bureau is under the Community Development Director, and that plan review, new construction, annual fire inspection, fire investigation, and engineering are contract services with Puget Sound Regional Fire Authority, which that page still notes was formerly named Kent Fire. A Kent engine and a Covington permit are not the same office. Use the number printed on the paper you have.',
+          'Covington City Hall is at 16720 SE 271st Street, Suite 100, Covington, WA 98042. The city’s contact page publishes (253) 480-2400 and hours of Monday through Friday, 8 a.m. to 5 p.m., except holidays. Confirm the hours before you go. The permit-services page publishes Monday through Thursday, 8:00 a.m. to 5:00 p.m., says appointments are required, and lists permitservices@covingtonwa.gov and a voicemail line at (253) 480-2449. KindKey will not reconcile a Friday at the main counter with a permit appointment, and KindKey will not pull a permit, meet a reviewer, or appear for an inspection. You do not need a reconstruction permit before KindKey looks. Code compliance publishes codecompliance@covingtonwa.gov and the same main line, (253) 480-2400. That page says the division looks at substandard, dangerous, or illegal buildings, among other complaints, and that reports can go through Covington Connects. KindKey will not file the report. A house outside the city limits is not a City of Covington permit, even when the mail says Covington. Kent, Maple Valley, Auburn, and Black Diamond are different cities. Unincorporated King County is a county case. Do not take a Covington letter to Kent’s permit center at 400 W Gowe St., and do not take a Kent letter to Covington City Hall.',
+        ],
+      },
+      {
+        heading: 'What the Covington code does with a house after a fire',
+        paragraphs: [
+          'The publisher’s page for CMC 15.20.010 adopts the International Fire Code with Appendix B, 2021 Edition, as amended in Chapters 51-54A WAC, together with Covington modifications, as the City of Covington Fire Code. The section history on that page is Ordinance 03-24. CMC 15.05.150 adopts the International Fire Code as it is specifically adopted in chapter 15.20. The publisher’s banner on a section can show a later ordinance than Ordinance 03-24. KindKey will not treat the banner date as the date of your letter, and KindKey will not tell you which edition a notice is using if the paper and the code do not match.',
+          'The chapter index titles CMC 15.05.050 “Fire Chief and Fire Marshal designated.” Ordinance 03-2024’s exhibit says the fire code official, as defined in the International Fire Code, is appointed by the Community Development Director and is also referred to as Fire Chief or Fire Marshal. KindKey will not decide whether a later ordinance changed that sentence, and KindKey will not tell you the person on the engine is that official.',
+          'CMC 15.05.160 adopts the International Property Maintenance Code, 2021 Edition, as adopted by the State Building Code Council. The city’s amendment to section 113.3 of that code says that, upon certification, the county treasurer enters an assessment for repair or demolition costs on the tax rolls, that the assessment is a lien of equal rank with state, county, and municipal taxes, and that the owner may appeal the billing to the hearing examiner within 30 days under chapter 14.35 CMC. KindKey will not decide that a smoke-stained kitchen is a demolition, will not calculate the bill, and will not file the appeal. The same section deletes a list of International Property Maintenance Code provisions, including the sections on rubbish and garbage, pest elimination, and motor vehicles. KindKey will not tell you a deleted section still governs the yard. Read the header on the letter.',
+          'CMC 15.05.230 says a violation of that chapter is enforced under chapter 1.30 CMC. KindKey will not quote a penalty and will not count the days. If the notice has a hearing, a fine, or an order to vacate, talk with a Washington attorney before you rely on a sale to solve it. Do not skip a hearing because a buyer is looking at the house. Leave a posting where it is. KindKey will not take it down.',
+        ],
+      },
+      {
+        heading: 'Insurance, a tenant, a death, or a trustee’s date',
+        paragraphs: [
+          'Your insurer is your relationship. You can ask KindKey for an offer while a claim is open, paused, denied, or already settled. KindKey will not tell you whether to wait for the check, whether to cash it, how to assign the proceeds, or what the policy requires while the house sits empty or without power. KindKey does not give insurance advice. Talk with your insurer. If the paperwork is unclear, talk with a Washington attorney.',
+          'Washington’s seller disclosure law is chapter 64.06 RCW. The form asks about the property, including damage. KindKey will not tell you how to mark it, whether smoke in the ducts is something you must disclose, or whether an exemption applies. Ask a Washington real estate attorney if you are unsure. The closing agent handles the form that applies to your file. Answer with what you actually know. Selling to KindKey is not a reason to leave a known fire off the form.',
+          'If someone still lives in the house, say so. Do not make an occupant leave so the house looks empty or so a contractor can start a tear-out. A sale does not, by itself, end a tenancy under chapter 59.18 RCW. KindKey will not serve a notice and will not tell you that it does. The statewide tenants page is that file. Covington does not have its own tenants page on this site. If nobody lives there, the statewide vacant-house page is that fact. A fire and a vacancy can be the same building.',
+          'If the owner died, the person who can sign is a probate question, whether the fire came before the death or after it. KindKey will not file the probate and will not guess which relative can sign. A decedent who lived in Covington lived in King County. The superior court clerk is in Seattle, at 516 Third Avenue, Room E-609, and at the Maleng Regional Justice Center in Kent, at 401 Fourth Avenue North, Room 2C. The courthouse being in Kent does not make the City of Kent the probate court, and it does not make a Covington house a Kent house. LCR 82(e)(4) follows where the decedent principally resided. Covington is south of Interstate 90 and is not one of the cities LCR 82(e)(3) names in the Seattle Case Assignment Area. Bellevue is one of those cities. The Bellevue probate guide is that signature, for a Bellevue decedent. Do not open a Covington estate at the Pierce County courthouse in Tacoma because Auburn is on the way south. Ask a Washington attorney before anyone signs a deed. Covington does not have a separate probate page on this site. The King County estate guide is that file. Accept an offer only when your attorney says the signer is clear.',
+          'If a trustee’s notice arrived with the fire, you have a clock the insurance claim does not pause. Asking for an offer does not postpone the trustee. Talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not take a deed outside escrow. The Covington guide for owners who are behind on payments, the King County foreclosure guide, and the statewide guide on selling before foreclosure are that notice. Covington does not have its own foreclosure city page. The Kent foreclosure page is the nearest one on this site. Kent is not a Covington neighborhood. A Covington deed records with the King County Recorder at King Street Center, 201 S. Jackson St., Suite 204, Seattle, WA 98104. That office publishes customer service at (206) 477-6620. Its page lists in-person hours of Monday through Friday, 8:30 a.m. to 4:30 p.m., and says recording ends at 3:30 p.m. Confirm the hours. The recorder does not close an insurance claim. Do not record a King County deed at the Pierce County Auditor in Tacoma. A King County property-tax bill is a different account from a city cost. The Washington tax-delinquent guide is that bill. The Bellevue tax guide is the same county’s treasurer and a different city. The closing agent confirms the parcel.',
+        ],
+      },
+      {
+        heading: 'Rebuild and list, or sell the fire damage as it sits',
+        paragraphs: [
+          'Rebuilding can fit if you want to keep the house and you can fund the work. A listing can fit after the house is safe to show and someone local can host the access. A financed buyer may still stall on the same fire, the same roof, or an open permit. Commission is negotiated in the listing agreement with that broker and is not set by KindKey. Hire a licensed broker in King County if you want the listing. KindKey will not run it, will not choose your contractor, and will not tell you a listed sale is a mistake. Do not sign two conflicting contracts. You do not have to finish an inspector’s list before KindKey looks.',
+          'The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey’s office is at 640 1st St SW in Auburn, southwest of Covington. The drive does not add a repair requirement, and it does not move the house to Pierce County. Most of Auburn is King County. A southern slice of Auburn can be Pierce County. Covington is not that slice. KindKey does not promise a specific number of days. Owners who already live somewhere else often want a shorter window. Owners who still need a relative with a key, or who are waiting on an attorney for authority to sign, can ask for longer. ' +
+            closing +
+            ' The offer reflects the house as it sits, including the fire, the smoke, and the water you know about, so it can be less than a retail price for a house where that work has already been done. You see the payoffs on the settlement statement before you close. You can say no. Amounts the city or a lienholder must be paid can reduce proceeds the same way a mortgage payoff can. KindKey does not promise that a posted order disappears when you sign. Covington does not have a city page or a fire page on this site. The statewide fire page and the statewide as-is page are those guides.',
+          'A house near Station 78 in northeast Covington and a house along SE 272nd Street are different properties. Tell us which one burned, and whether the damage is the house, a garage, or both. A fire in Kent is the same fire authority and a different city’s permit. The Kent fire guide, and the Kent fire city page, are that permit counter. A fire in Auburn is the Auburn fire guide and a different department. A fire in Maple Valley can be another Puget Sound Fire station and is still not this city’s permit. The Maple Valley guide on this site is about septic and wells, not about fire. A fire in Bellevue is Bellevue Fire. A fire in Tacoma, Puyallup, or Lakewood is a Pierce County file. The King and Pierce County fire guide is the wider page when the house is not only a Covington letter. Reach out, and KindKey will help you through the whole process from start to finish, from the first description of what burned through the walkthrough, the written offer, and closing. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I sell my Covington house before the insurance claim is paid?',
+        answer:
+          'Yes. You can ask KindKey for a cash offer while a claim is open, paused, denied, or already settled. KindKey does not advise you on the claim. Talk with your insurer, and with a Washington attorney if the paperwork is unclear. Call (206) 519-5463 or use the cash-offer form. You can say no.',
+      },
+      {
+        question: 'Do I need a City of Covington rebuild permit before KindKey will look?',
+        answer:
+          'No. You do not have to pull a reconstruction permit, finish repairs, or clear a certificate of occupancy first. If the parcel is inside the city and you choose to rebuild, permit services are at City Hall, 16720 SE 271st Street, Suite 100, and the permit page publishes permitservices@covingtonwa.gov and (253) 480-2449. KindKey will not pull the permit. A house outside the city limits is not this city’s counter.',
+      },
+      {
+        question: 'Puget Sound Fire also covers Kent. Is the permit still a Covington permit?',
+        answer:
+          'The permit follows the parcel, not the fire station. Station 78 is at 17820 SE 256th St. in Covington. The same authority lists stations in Kent and other cities. A house inside the City of Covington uses Covington’s permit counter. Read the header on the letter. You can still request a cash offer either way. Call (206) 519-5463 or use the cash-offer form.',
+      },
+      {
+        question: 'A notice is posted, or a foreclosure letter arrived. Can I still ask?',
+        answer:
+          'Yes. Leave a city posting where it is. KindKey will not calculate a penalty under chapter 1.30 CMC or tell you that a repair bill is the assessment in CMC 15.05.160. If a foreclosure notice is also in the file, talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute. You can say no.',
+      },
+    ],
+    related: [
+      {
+        href: '/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house',
+        description: 'The statewide page. Covington has no separate fire page.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-king-pierce-county',
+        label: 'Fire-damaged houses in King and Pierce County',
+        description: 'When the house is not only a Covington letter.',
+      },
+      {
+        href: '/areas/kent/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house in Kent',
+        description: 'Same fire authority. A different city’s permit counter.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-kent-wa',
+        label: 'Fire damage in Kent',
+        description: 'Kent City Code is not the Covington Municipal Code.',
+      },
+      {
+        href: '/areas/kent',
+        label: 'Sell a house in Kent',
+        description: 'The city to the west. Covington has no city page on this site.',
+      },
+      {
+        href: '/areas/auburn/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house in Auburn',
+        description: 'KindKey’s office city. A different fire department.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-auburn-wa',
+        label: 'Fire damage in Auburn',
+        description: 'Most of Auburn is King County. A southern slice can be Pierce County.',
+      },
+      {
+        href: '/areas/auburn',
+        label: 'Sell a house in Auburn',
+        description: 'The office is at 640 1st St SW. Auburn is not Covington.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'The fire damage can stay as it is. Covington has no as-is city page.',
+      },
+      {
+        href: '/areas/kent/sell-house-as-is',
+        label: 'Sell a house as-is in Kent',
+        description: 'A nearby as-is city page. Do not use it for a Covington parcel.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'Many fire-damaged houses are empty.',
+      },
+      {
+        href: '/areas/kent/sell-vacant-house',
+        label: 'Sell a vacant house in Kent',
+        description: 'The nearest vacant-house city page. Kent is not Covington.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'A sale does not, by itself, end a tenancy.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'An open city case after the fire, or a different letter.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'Authority to sign, confirmed with an attorney.',
+      },
+      {
+        href: '/blog/selling-an-inherited-or-probate-house-bellevue-wa',
+        label: 'Inherited houses in Bellevue',
+        description: 'A different case-assignment area. City Hall there does not open the estate either.',
+      },
+      {
+        href: '/blog/selling-a-house-in-probate-washington',
+        label: 'Probate sales in Washington',
+        description: 'When a death and a fire are in the same house.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'Covington has no separate foreclosure city page.',
+      },
+      {
+        href: '/blog/behind-on-payments-covington-wa',
+        label: 'Behind on payments in Covington',
+        description: 'If a trustee’s notice arrived with the fire. Read the notice.',
+      },
+      {
+        href: '/areas/kent/sell-house-before-foreclosure',
+        label: 'Sell before foreclosure in Kent',
+        description: 'The nearest foreclosure city page. Kent is not Covington.',
+      },
+      {
+        href: '/blog/foreclosure-in-king-county-washington',
+        label: 'Foreclosure in King County',
+        description: 'A Covington deed of trust is a King County file.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'A city repair assessment is not the same bill as the property tax.',
+      },
+      {
+        href: '/blog/sell-house-with-septic-or-well-issues-maple-valley-wa',
+        label: 'Septic or well issues in Maple Valley',
+        description: 'The city to the east. A different problem from a fire.',
+      },
+      {
+        href: '/sell-hoarder-house',
+        label: 'Sell a hoarder or heavy-repair house',
+        description: 'Contents can stay. Covington has no separate heavy-repair page.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Say what burned. Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for a Covington offer on the fire-damaged house',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to finish the insurance repair first. You can say no.',
+  }),
 ];
