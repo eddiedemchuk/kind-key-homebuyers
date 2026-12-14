@@ -17662,4 +17662,261 @@ export const expansionBlogPosts: BlogPost[] = [
     ctaSubtitle:
       'Call (206) 519-5463 or use the cash-offer form. You do not have to finish the insurance repair first. You can say no.',
   }),
+  post('sell-house-with-tenants-tukwila-wa', {
+    breadcrumbName: 'Tenants in Tukwila',
+    title: 'Selling a House with Tenants in Tukwila, WA',
+    description:
+      'How Tukwila landlords sell a rental house with tenants still living there, without listing it or emptying it first. KindKey buys as a principal. Not legal advice.',
+    h1: 'Selling a House with Tenants in Tukwila, WA',
+    publishedAt: '2026-12-14',
+    intro: [
+      'You can sell a Tukwila rental house with the tenants still living in it. You do not have to list it, stage it, host showings, or deliver it vacant first. ' +
+        office +
+        ' KindKey is not a property manager, a landlord-tenant attorney, or a real estate agent or broker. This article is not legal advice. Talk with a Washington attorney about notices and tenant rights before you act.',
+      'Tukwila is an incorporated King County city where I-5, I-405, the Duwamish River, and the Green River meet. Foster, Allentown, Riverton, Thorndyke, and Cascade View are residential pockets. Southcenter is the commercial district, not a neighborhood of houses. A nearby address with a Tukwila mailing city can still be unincorporated King County or SeaTac, so bring the street address and the closing agent will confirm the parcel.',
+    ],
+    callout:
+      'You do not have to evict anyone or deliver the house empty before you ask. KindKey is the buyer and helps with the whole process from start to finish. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'Tell us who lives there and what the lease says',
+        paragraphs: [
+          'Start with the facts. Is there a written lease or a month-to-month tenancy? Is rent current? Is there a deposit? Does anyone rent a room, a basement unit, or a backyard cottage? KindKey prices the house you describe, and a plain description can start the conversation before any visit is scheduled.',
+          'A sale does not, by itself, end a tenancy. What a buyer must honor and what notices apply depend on the lease and on Washington law. KindKey will not interpret those rules for you. Do not change locks, remove belongings, or pressure a tenant to leave so the house looks empty. Ask a Washington attorney first.',
+        ],
+      },
+      {
+        heading: 'The tired-landlord version of the sale',
+        paragraphs: [
+          'Many Tukwila owners call because the rental has become a second job: deferred repairs, a tenant who stopped paying, a lease that is hard to renew, or a house inherited with someone already inside. You do not need to fix the roof, the kitchen, or the deferred maintenance before an offer. KindKey buys the house as it sits.',
+          'Unpaid rent, a deposit, a mortgage payoff, or a lien can change what you net at closing. The closing agent prepares a settlement statement that shows each item before you sign. ' +
+            closing,
+        ],
+      },
+      {
+        heading: 'If the rental loan is behind too',
+        paragraphs: [
+          'If the rental mortgage is behind, the foreclosure clock matters more than the tenant question. Read the notice, and talk with a Washington attorney. Washington’s foreclosure-rescue law is chapter 61.34 RCW. KindKey does not interpret it, and you should ask your attorney about it before you sign anything with any buyer. KindKey is not a trustee or a foreclosure consultant.',
+          'If an open city notice about the property is also in the file, that is a separate desk. The Tukwila code-violation guide explains how KindKey looks at a house with an open case. An open notice does not have to be cleared before you ask for an offer.',
+        ],
+      },
+      {
+        heading: 'How a KindKey purchase works',
+        paragraphs: [
+          'You call or send the cash-offer form with the address and what you know about the occupants. KindKey reviews the house, makes a written offer, and, if you accept, a closing agent handles the paperwork. You help choose the closing date. KindKey is a principal buyer, not an agent, so there is no listing and no agent commission.',
+        ],
+        bullets: [
+          'Tenants can stay through the sale where the lease allows.',
+          'Repairs and deferred maintenance can stay.',
+          'No listing, no open houses, and no showings.',
+          'Asking for an offer does not obligate you to sell.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I sell a Tukwila house with tenants in it?',
+        answer:
+          'Yes. KindKey buys houses with tenants in place. You do not have to deliver the house vacant before you ask for an offer. Call (206) 519-5463 or use the cash-offer form.',
+      },
+      {
+        question: 'Do I have to evict the tenant first?',
+        answer:
+          'No. KindKey does not require you to remove a tenant before requesting an offer. Do not force anyone out to make the house look empty. Talk with a Washington attorney about notices and tenant rights.',
+      },
+      {
+        question: 'What if my Tukwila address is really unincorporated King County or SeaTac?',
+        answer:
+          'It does not stop you from asking. Send the street address and the closing agent confirms the parcel. KindKey buys in King County, including Tukwila and SeaTac.',
+      },
+      {
+        question: 'Are you a real estate agent?',
+        answer:
+          'No. KindKey Home Buyers LLC buys as a principal. There is no listing and no agent commission.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/tukwila',
+        label: 'Sell a house in Tukwila',
+        description: 'The Tukwila city page.',
+      },
+      {
+        href: '/areas/tukwila/sell-house-with-tenants',
+        label: 'Tukwila: sell a house with tenants',
+        description: 'The Tukwila service page for occupied rentals.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'The statewide guide. A sale does not end a tenancy by itself.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-tukwila-wa',
+        label: 'Code violations in Tukwila',
+        description: 'If a city notice is open on the rental.',
+      },
+      {
+        href: '/blog/sell-house-with-tenants-seattle-wa',
+        label: 'Tenants in Seattle',
+        description: 'The neighboring city to the north, with its own rental rules.',
+      },
+      {
+        href: '/blog/foreclosure-in-king-county-washington',
+        label: 'Foreclosure in King County',
+        description: 'A Tukwila deed of trust is a King County file.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'If the rental loan is also behind.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'No repairs before a direct sale.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for a Tukwila offer with the tenants still in place',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to empty the house first. You can say no.',
+  }),
+  post('selling-an-inherited-or-probate-house-seatac-wa', {
+    breadcrumbName: 'Inherited or probate houses in SeaTac',
+    title: 'Selling an Inherited or Probate House in SeaTac, WA',
+    description:
+      'How SeaTac families sell an inherited or probate house as-is, before or during probate, without cleaning it out or repairing it first. KindKey is the buyer. Not legal advice.',
+    h1: 'Selling an Inherited or Probate House in SeaTac, WA',
+    publishedAt: '2026-12-14',
+    intro: [
+      'You can ask KindKey for an offer on an inherited SeaTac house without cleaning it out, repairing it, or listing it first. ' +
+        office +
+        ' KindKey is not a probate attorney, a personal representative, or a real estate agent or broker. Who can sign for the house is a question for a Washington probate attorney, not for KindKey.',
+      'SeaTac is an incorporated King County city. The city name is one word, and the airport is a neighbor, not a neighborhood. Angle Lake, McMicken Heights, Riverton, and Bow Lake are residential areas. Tukwila, Burien, and Des Moines are separate cities on the edges. A SeaTac mailing address is not the city limit, so bring the street address and the closing agent will confirm the parcel.',
+    ],
+    callout:
+      'You do not have to clear out the belongings or finish repairs before you ask. Talk with a Washington probate attorney about who has authority to sign. KindKey buys the house as-is and walks you through the sale from start to finish. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'Start with who can sign',
+        paragraphs: [
+          'After an owner dies, the house does not simply belong to whoever lives there or whoever is closest. Whether a probate case is needed, who the personal representative is, and whether a court has to approve anything depend on the will, the title, and the family. KindKey will not decide that for you. Ask a Washington probate attorney, and bring the attorney’s answer when you ask for an offer.',
+          'You can still ask for a number early. A written offer helps heirs compare a direct sale against keeping the house, renting it, or listing it. Asking does not obligate anyone to sell, and KindKey will not sign or close until the person with authority is confirmed by the closing agent.',
+        ],
+      },
+      {
+        heading: 'Contents, repairs, and a house nobody lives in',
+        paragraphs: [
+          'Inherited houses often come with a lifetime of belongings, deferred repairs, and utilities nobody is paying. You do not have to empty the house, haul away the garage, or finish repairs first. KindKey prices the house as it sits. Walk it, or send photos, and say what you know about the roof, the plumbing, and the heating.',
+          'If nobody is living there, keep the doors locked and the mail picked up, and tell the insurance company the owner has died. Ask the attorney what the estate needs to do about the policy. KindKey does not give insurance advice.',
+        ],
+      },
+      {
+        heading: 'Heirs who disagree, or live out of state',
+        paragraphs: [
+          'Many SeaTac inherited houses have several heirs, and some live in another state. A direct sale can be handled with documents and a closing agent, and you help choose the closing date. KindKey does not take sides between heirs and cannot tell any of them what they are entitled to. That is for the attorney handling the estate.',
+          'Payoffs, back property taxes, liens, and estate costs can reduce what the estate nets. ' +
+            closing,
+        ],
+      },
+      {
+        heading: 'If the inherited mortgage is behind',
+        paragraphs: [
+          'If the house has a mortgage and payments have stopped since the death, read any notice you received and talk with a Washington attorney promptly. Washington’s foreclosure-rescue law is chapter 61.34 RCW. KindKey does not interpret it, and you should ask your attorney about it before you sign anything with any buyer. KindKey is not a trustee or a foreclosure consultant.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I sell an inherited house in SeaTac without finishing probate?',
+        answer:
+          'That depends on the will, the title, and the estate, so ask a Washington probate attorney. You can ask KindKey for an offer in the meantime. Call (206) 519-5463 or use the cash-offer form.',
+      },
+      {
+        question: 'Do I have to clean out the house before asking for an offer?',
+        answer:
+          'No. KindKey buys the house as-is, belongings and repairs included. Tell us what you know about the condition.',
+      },
+      {
+        question: 'Will KindKey tell me who is allowed to sign?',
+        answer:
+          'No. KindKey is the buyer, not an attorney. A probate attorney and the closing agent confirm who has authority to sell.',
+      },
+      {
+        question: 'Are you a real estate agent?',
+        answer:
+          'No. KindKey Home Buyers LLC buys as a principal. There is no listing and no agent commission.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/seatac',
+        label: 'Sell a house in SeaTac',
+        description: 'The SeaTac city page.',
+      },
+      {
+        href: '/areas/seatac/sell-inherited-probate-house',
+        label: 'SeaTac: sell an inherited or probate house',
+        description: 'The SeaTac service page for estates and heirs.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'The statewide guide. Authority to sign is confirmed with an attorney.',
+      },
+      {
+        href: '/blog/selling-a-house-in-probate-washington',
+        label: 'Selling a house in probate in Washington',
+        description: 'The statewide probate walkthrough.',
+      },
+      {
+        href: '/blog/selling-a-vacant-house-seatac-wa',
+        label: 'Vacant houses in SeaTac',
+        description: 'When nobody is living in the inherited house.',
+      },
+      {
+        href: '/blog/selling-an-inherited-or-probate-house-des-moines-wa',
+        label: 'Inherited houses in Des Moines',
+        description: 'The next city to the west.',
+      },
+      {
+        href: '/blog/selling-an-inherited-or-probate-house-burien-wa',
+        label: 'Inherited houses in Burien',
+        description: 'The next city to the northwest.',
+      },
+      {
+        href: '/blog/foreclosure-in-king-county-washington',
+        label: 'Foreclosure in King County',
+        description: 'If the inherited loan is behind.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'No repairs before a direct sale.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for a SeaTac offer on the inherited house',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. Your attorney confirms authority to sign. You can say no.',
+  }),
 ];
