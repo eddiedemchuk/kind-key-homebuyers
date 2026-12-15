@@ -17919,4 +17919,387 @@ export const expansionBlogPosts: BlogPost[] = [
     ctaSubtitle:
       'Call (206) 519-5463 or use the cash-offer form. Your attorney confirms authority to sign. You can say no.',
   }),
+  post('behind-on-property-taxes-enumclaw-wa', {
+    breadcrumbName: 'Property taxes in Enumclaw',
+    title: 'Behind on Property Taxes in Enumclaw, WA',
+    description:
+      'How Enumclaw owners sell a house that is behind on King County property taxes without paying the treasurer first. KindKey buys as a principal. Not tax advice.',
+    h1: 'Behind on Property Taxes in Enumclaw, WA',
+    publishedAt: '2026-12-15',
+    intro: [
+      'You can sell a house in Enumclaw that is behind on property taxes without paying the treasurer in full before you ask for an offer. Taxes the title company requires can be paid from the proceeds at closing. ' +
+        office +
+        ' KindKey is not the King County Treasurer, the King County Assessor, the City of Enumclaw, a tax advisor, a real estate agent, or a broker. This article is not tax advice and not legal advice.',
+      'Enumclaw is an incorporated city in King County, on the plateau at the end of State Route 164 and State Route 410. Buckley, across the White River, is a Pierce County city. Black Diamond, Auburn, and Covington are other cities, not Enumclaw neighborhoods. City Hall does not run a tax foreclosure. A 98022 mailing address is not the city limit, and it is not the treasurer. Bring the bill and the address on it.',
+    ],
+    callout:
+      'Behind on Enumclaw property taxes? KindKey can buy the house directly. We work to close before a tax foreclosure, and we do not guarantee the county will stop. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'Griffin Avenue collects utilities. King County collects the property tax',
+        paragraphs: [
+          'Enumclaw City Hall is at 1339 Griffin Avenue, Enumclaw, WA 98022. The finance page publishes hours of Monday through Friday, 9 a.m. to 5 p.m., and (360) 825-3591, extension 1, for general questions. The utility billing page also publishes (360) 615-5605 and utilities@ci.enumclaw.wa.us. Use the number printed on the bill in your hand. Confirm the hours before you go. That counter can take a city utility payment. It does not collect the King County property tax, and it does not run a tax foreclosure. KindKey is not that desk and will not stand in the lobby for you.',
+          'The finance page says that, effective January 31, 2024, the Seattle lockbox for utility payments was disconnected, and it directs utility correspondence to 1339 Griffin Avenue. A drop box in the City Hall parking lot off Myrtle Street takes utility payments. Neither of those is a King County property-tax payment. The utility billing page says the city provides natural gas, water, sewer, and garbage where those services are available, that bills are due by the 28th of the month, and that a payment not received within five days of that date is charged a 1 percent penalty with a $5 minimum. It says a shut-off letter goes out 10 days after the due date with an additional $20 penalty, that a payment not received by the date on that letter will be disconnected without further notice and assessed a $25 penalty, and that the page says no special payment arrangements will be made. Those sentences are about a city utility account. KindKey will not tell you that paying them pays the property tax, and KindKey will not negotiate a shut-off.',
+          'King County’s property-tax page says a payment can be mailed to King County Treasury, 201 S. Jackson St., Suite 710, Seattle, WA 98104. Put the account number on the check or money order. Do not send cash. In-person payments go to the King County Customer Service Center at 201 S. Jackson St., second floor, weekdays from 8:30 a.m. to 4:30 p.m., closed on King County holidays. Confirm the hours. Property-tax customer service is (206) 263-2890. Do not take an Enumclaw property-tax bill to City Hall, and do not take it to the Pierce County treasurer in Tacoma because Buckley is the next city across the bridge.',
+          'The city’s budget materials say assessed value is set by the King County Assessor, and they describe an Enumclaw bill as a stack of levies from more than one district. The districts named there include the state school levy, King County, the Enumclaw School District, the King County Library System, King County Fire District 28, and the city. KindKey will not quote a rate, will not tell you which line on your statement is which, and will not tell you that a city utility payment covers any of those lines. Read the bill. The parcel number on it is the one to use when you call. Senior, disability, and fixed-income relief, if a program applies, is a county question. KindKey does not decide eligibility.',
+        ],
+      },
+      {
+        heading: 'One late installment is not the September auction',
+        paragraphs: [
+          'King County describes the tax as two installments. The first half is due on April 30 and the second half is due on October 31. If one of those dates falls on a weekend or a King County holiday, the tax is due the next business day. The county’s payment page says first-half taxes must be paid or postmarked by April 30 or the full year becomes delinquent on May 1, and that second-half taxes must be paid or postmarked by October 31 or they become delinquent on November 1. Late charges are calculated under RCW 84.56.020. KindKey will not compute them and does not interpret that statute.',
+          'King County’s tax-foreclosure page says the process on real property begins when any one tax, assessment, fee, or lien becomes a full three years delinquent, and that properties in that process are subject to sale at auction. It says this is not the same as a mortgage or loan foreclosure, which a lender conducts. The page says the county holds its tax foreclosure auction in September of each year and prints that year’s dates. A date on the webpage can already have passed. The notice in your hand, and a call to the foreclosure unit at (206) 263-2649 or TaxForeclosures@kingcounty.gov, control. The page says removal takes payment of all taxes, fees, interest, penalties, and foreclosure costs. It also says that once a parcel is in foreclosure, payment is by certified funds and online payment is not available. KindKey will not carry that payment to the treasurer, and an offer does not make the payment by itself.',
+          'Many owners are one installment behind and are still years away from that sale. Paying the county, asking about a program you might qualify for, and selling the house are different choices. KindKey will not count the years on your account and cannot move the date. If the header on the bill is Pierce County, this page is the wrong file. Buckley, on the other side of the White River bridge, records in Pierce County. Unincorporated King County outside the Enumclaw limits is still a King County tax bill, and it is not a City of Enumclaw utility bill. The closing agent orders the title report. KindKey will not draw the city limit from a 98022 ZIP code, from State Route 410, or from a subdivision name.',
+        ],
+      },
+      {
+        heading: 'A tax lien, a mortgage notice, and a signature are different papers',
+        paragraphs: [
+          'Delinquent property tax is a lien on the parcel. A mortgage, a judgment, a utility balance, and a city code penalty are different accounts. KindKey will not tell you that one of them pays another, and KindKey will not tell you which of them has to be paid for a deed to record. If you accept an offer, the closing agent orders title. Amounts that have to be paid to deliver the title the contract requires are commonly paid from the purchase price at closing, the same way a mortgage payoff is paid. Interest and costs the treasurer requires through closing are part of that figure. You see them on the settlement statement before you sign the deed. If the price does not cover the taxes and the other liens, the sale may not close unless those lienholders agree to different numbers. KindKey will not negotiate with the treasurer, or with a lender, as your representative.',
+          'A signed purchase agreement does not, by itself, remove a parcel from a certificate of delinquency. The account changes when King County receives the payment it requires, including a payment made through closing. King County files that certificate in King County Superior Court. The clerk’s filing locations are room E-609 at 516 Third Avenue in Seattle and room 2C at the Maleng Regional Justice Center, 401 Fourth Avenue North, in Kent. The clerk’s filing page publishes customer service at (206) 296-9300. KindKey will not tell you which courtroom will hear it, and KindKey will not tell you that Enumclaw City Hall is that court. Do not file a King County tax paper in Tacoma because Buckley is closer, and do not file it in Everett.',
+          'If a trustee’s notice arrived with the tax bill, you have a second clock. Talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not take a deed outside escrow. A mortgage foreclosure follows chapter 61.24 RCW. A tax sale follows chapter 84.64 RCW. Read the caption. Enumclaw does not have a separate foreclosure page on this site. The King County foreclosure guide is the mortgage notice. The Covington payments guide is the plateau city to the northwest, not this bill. Asking for an offer does not postpone a trustee and does not postpone a treasurer.',
+          'Who can sign is a separate question when the delinquent account came with a parent’s house. A person who lived in Enumclaw lived in King County. Probate is commonly filed with the King County Superior Court clerk in Seattle or at the Maleng Regional Justice Center in Kent, not at Enumclaw City Hall and not with the Pierce County clerk in Tacoma. KindKey will not file a probate, will not mark a case-assignment sheet, and will not guess which relative can sign. Do not sign a deed before the authority exists. You can ask for an offer while an attorney answers that. The King County estate guide is that file. The guide on estate houses with repairs, a mortgage, back taxes, or liens is the overlap. Enumclaw does not have a probate page on this site.',
+        ],
+      },
+      {
+        heading: 'Catch up the bill, list the house, or sell it with the taxes open',
+        paragraphs: [
+          'Catching up a small balance can be the right choice if you want to keep the house and you can fund it. A listing can fit a house that is current, or that will be current, and that is easy to show. A buyer using a retail mortgage may still stall while a tax foreclosure is open. Hire a licensed broker in King County if you want that path. Commission is negotiated with that broker and is not set by KindKey. KindKey will not run the listing and will not tell you a listed sale is a mistake. Do not sign two conflicting contracts.',
+          'You do not have to bring the taxes current, repair a roof, permit a shop, or clean the house out before you ask for an offer. Tell KindKey the date on any notice and whether the header says King County. The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey’s office is at 640 1st St SW in Auburn, west of Enumclaw on State Route 164. The drive does not add a payment to the treasurer, and it does not move an Enumclaw parcel into Pierce County. Most of Auburn is King County. A southern slice of Auburn records in Pierce County. Enumclaw is not that slice. KindKey does not promise a specific number of days. Owners who already have a sale date often need a shorter window. Owners who are still talking with the treasurer, or with an attorney, can ask for longer. ' +
+            closing +
+            ' The offer reflects the house as it sits, so it can be less than a retail price for a house with the taxes already current. Cash means the purchase is not waiting on a retail buyer’s mortgage approval. It does not mean the treasurer has stopped, and it does not mean a suitcase of money. KindKey works to close before a treasurer’s sale when title and the calendar allow it. That is a plan. It is not a promise that the foreclosure will stop. Do not skip a redemption deadline because a buyer is looking at the house.',
+          'An unpermitted shop, an addition, or a conversion is a different file from this bill. The Enumclaw unpermitted-work guide is that permit. You do not have to close it before you ask about the taxes. If someone still lives in the house, say so. Do not force an occupant out so the house looks empty. A sale does not, by itself, end a tenancy under chapter 59.18 RCW. KindKey will not serve a notice. Enumclaw does not have its own tenants page. The statewide tenants page is that question. If nobody lives there, the statewide vacant-house page is the maintenance question. Washington’s seller disclosure law is chapter 64.06 RCW. KindKey will not tell you how to mark the form. Answer with what you actually know.',
+          'This site does not have an Enumclaw city page. It does have an Auburn city page. Auburn is KindKey’s office city, down State Route 164. That counter is not 1339 Griffin Avenue. Bonney Lake and Sumner have city pages too, and both are Pierce County, the side of the plateau a Buckley deed uses. Do not use them for an Enumclaw parcel. The statewide as-is page is the sale in current condition. The statewide code-violations page is a city letter, which is not the treasurer’s sale. Reach out, and KindKey will help you through the whole process from start to finish, from the bill through the walkthrough, the written offer, and closing. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I pay Enumclaw property tax at City Hall?',
+        answer:
+          'No. City Hall at 1339 Griffin Avenue takes city utility payments. King County property tax is paid to the treasurer. Mail it to King County Treasury, 201 S. Jackson St., Suite 710, Seattle, WA 98104, or pay in person at the second-floor customer service center at that address. Customer service is (206) 263-2890. KindKey does not collect the bill.',
+      },
+      {
+        question: 'Does one late installment mean the house is in tax foreclosure?',
+        answer:
+          'Not by itself. King County says tax foreclosure on real property begins when any one tax, assessment, fee, or lien becomes a full three years delinquent. The county holds the auction in September and prints that year’s dates. KindKey will not count the years. Call the foreclosure unit at (206) 263-2649 or TaxForeclosures@kingcounty.gov. The notice in your hand controls.',
+      },
+      {
+        question: 'Do I have to pay the back taxes before KindKey will look?',
+        answer:
+          'No. Delinquent taxes that must be paid to close are commonly paid from the sale proceeds and listed on the settlement statement. If the price does not cover them and the other liens, the sale may not close. Call (206) 519-5463 or use the cash-offer form. You can say no.',
+      },
+      {
+        question: 'Will KindKey stop a tax foreclosure on an Enumclaw house?',
+        answer:
+          'KindKey does not guarantee that. We work to close before the treasurer’s sale when title and the calendar allow it. An offer does not stop the county. If a mortgage foreclosure is also open, talk with a Washington attorney. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute.',
+      },
+    ],
+    related: [
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'The statewide guide. Your bill still names the county.',
+      },
+      {
+        href: '/blog/sell-house-with-unpermitted-work-enumclaw-wa',
+        label: 'Unpermitted work in Enumclaw',
+        description: 'A shop or an addition is a different file from this tax bill.',
+      },
+      {
+        href: '/blog/behind-on-property-taxes-bellevue-wa',
+        label: 'Property taxes in Bellevue',
+        description: 'Another King County bill. Bellevue City Hall is not this treasurer.',
+      },
+      {
+        href: '/blog/behind-on-property-taxes-bothell-wa',
+        label: 'Property taxes in Bothell',
+        description: 'Bothell can be King County or Snohomish County. Enumclaw is King County.',
+      },
+      {
+        href: '/blog/behind-on-property-taxes-edgewood-wa',
+        label: 'Property taxes in Edgewood',
+        description: 'A Pierce County bill. Do not use it for an Enumclaw parcel.',
+      },
+      {
+        href: '/blog/estate-house-repairs-mortgage-taxes-liens',
+        label: 'Estate houses with taxes or liens',
+        description: 'When the delinquent account came with a parent’s house.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'Who can sign is separate from what the treasurer is owed.',
+      },
+      {
+        href: '/blog/selling-an-estate-house-in-king-county',
+        label: 'Estate houses in King County',
+        description: 'The clerk is in Seattle or at the Maleng Regional Justice Center in Kent.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'A mortgage foreclosure is a different notice from a tax sale.',
+      },
+      {
+        href: '/blog/foreclosure-in-king-county-washington',
+        label: 'Foreclosure in King County',
+        description: 'An Enumclaw deed of trust. Not the treasurer’s sale.',
+      },
+      {
+        href: '/blog/sell-house-before-foreclosure-washington',
+        label: 'Selling before foreclosure in Washington',
+        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+      },
+      {
+        href: '/blog/behind-on-payments-covington-wa',
+        label: 'Behind on payments in Covington',
+        description: 'The plateau city to the northwest. A trustee’s notice is not a tax bill.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'You do not have to catch up the taxes before you ask.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'An empty house can still carry a tax bill.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'A city fine is not the treasurer’s sale.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'A sale does not, by itself, end a tenancy.',
+      },
+      {
+        href: '/areas/auburn',
+        label: 'Sell a house in Auburn',
+        description: 'KindKey’s office city, west on State Route 164. Auburn is not Enumclaw.',
+      },
+      {
+        href: '/areas/auburn/sell-house-as-is',
+        label: 'Sell a house as-is in Auburn',
+        description: 'The nearest as-is city page. Do not use it for an Enumclaw parcel.',
+      },
+      {
+        href: '/areas/bonney-lake',
+        label: 'Sell a house in Bonney Lake',
+        description: 'Pierce County, on the other side of the plateau.',
+      },
+      {
+        href: '/areas/sumner',
+        label: 'Sell a house in Sumner',
+        description: 'The valley city west of Buckley. A Pierce County deed, not this bill.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'The form does not pay the treasurer by itself.',
+      },
+    ],
+    ctaTitle: 'Behind on Enumclaw property taxes? Ask for a direct offer',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to pay the treasurer before you ask. We work to close before a tax sale, and we do not guarantee the county will stop. You can say no.',
+  }),
+  post('sell-hoarder-house-university-place-wa', {
+    breadcrumbName: 'Heavy-repair houses in University Place',
+    title: 'Selling a Hoarder or Heavy-Repair House in University Place, WA',
+    description:
+      'How University Place owners sell a house full of belongings, a failed roof, or a yard of junk without cleaning it out first. KindKey buys as a principal. Not legal advice.',
+    h1: 'Selling a Hoarder or Heavy-Repair House in University Place, WA',
+    publishedAt: '2026-12-15',
+    intro: [
+      'You can sell a University Place house that is full of belongings, has a failed roof, or has a yard of furniture, appliances, and vehicles, without emptying it, hauling the yard, or pulling a permit first. ' +
+        office +
+        ' KindKey is not code enforcement, a hauler, West Pierce Fire & Rescue, or a real estate agent or broker. This article is not legal advice.',
+      'University Place is an incorporated city in Pierce County, between Puget Sound and Tacoma. Tacoma is to the north and east, Fircrest is at the northeast city limits, and Lakewood is to the south. Chambers Creek is the south line. A street name in Day Island or Sunset Beach is not, by itself, a city. City Hall does not require a clean-out before a buyer looks. A University Place mailing address is not the city limit. Bring the address on the tax bill.',
+    ],
+    callout:
+      'You do not have to clean the house out, tow the vehicles, or finish the city’s list before you ask. KindKey buys the house as it sits. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'What is in the rooms is not the same paper as what is in the yard',
+        paragraphs: [
+          'Tell KindKey what is actually there before anyone schedules a visit. It may be a parent’s furniture in every room, a garage that has not been walked in years, appliances in the side yard, a roof that has been open since a storm, a soft floor, or a stack of vehicles that have not moved. Some of these houses are still lived in. Some are not. Photos of the rooms, the yard, the roof, and any posting are enough to start. If you do not believe a floor or a roof is safe, say so. An exterior look can begin the conversation. Do not go inside a structure that is not safe just to satisfy a buyer, and do not haul anything to the curb so the house looks listed.',
+          'The city’s code-enforcement page points junk vehicles, abandoned cars, and other nuisances to chapter 9.35 of the University Place Municipal Code. UPMC 9.35.015 defines junk as discarded, broken, or disabled items, including furniture, appliances, toys, vehicle parts, building materials, tools, and machinery parts that are not in functioning condition. UPMC 9.35.020 says a person who owns, leases, rents, occupies, or is in charge of real property in the city, including a vacant lot, has a duty to keep it free of junk, trash, yard waste, and any other nuisance defined in that chapter. KindKey will not decide that your house meets that sentence. A lifetime of belongings inside a house you can still walk through is not a conclusion KindKey will draw. The city decides whether the chapter applies. Read the paper you were served.',
+          'UPMC 9.35.030(E) lists the accumulation of junk, including broken or nonfunctional furniture, mattresses, bedding, appliances, toys, vehicle parts, and building materials. UPMC 9.35.030(B) lists attractive nuisances dangerous to children, including abandoned or neglected vehicles, equipment, and machinery, refrigerators or freezers a child could suffocate in, and abandoned or structurally unsound buildings. UPMC 9.35.030(O) lists junk, wrecked, dismantled, or apparently inoperable vehicles, and vehicle parts, unless an exception in that subsection applies. The exceptions printed there include a vehicle completely enclosed in a lawful building, a vehicle screened from neighbors and the right-of-way, and storage connected with a licensed dismantler, wrecker, or dealer that meets the screening rules it cites, including RCW 46.80.130. KindKey will not tell you that a tarp, a fence, or a garage meets an exception. You do not have to tow anything before KindKey looks.',
+          'A Day Island house, a house above Chambers Bay, and a house nearer 27th Street or Bridgeport Way are different properties. Lakewood, across Chambers Creek, and Tacoma, to the north, write their own letters. Fircrest is its own city. KindKey will not draw the line from a subdivision name. The University Place mold guide covers a wet ceiling, Day Island, and the health department. This page is the belongings, the yard, and the repairs. A University Place deed records with the Pierce County Auditor at 2401 S. 35th St., Room 200, Tacoma, WA 98409. The recorded-documents line that office publishes is (253) 798-7440. Confirm the hours. Do not record a Pierce County deed at the King County Recorder in Seattle because KindKey’s office is in Auburn.',
+        ],
+      },
+      {
+        heading: 'An order, a hearing, and a bill from the city are different papers',
+        paragraphs: [
+          'City Hall is at 3609 Market Place West, Suite 200, University Place, WA 98466. The contact block publishes (253) 566-5656 and main-office hours of Monday through Friday, 9 a.m. to 4 p.m. Confirm the hours. The code-enforcement page says to report junk vehicles, abandoned cars, and other chapter 9.35 issues on the city’s map or through SeeClickFix, and it says the city does not accept anonymous complaints. It says emails and attachments sent to the city are public records and may be disclosed under the Public Records Act, chapter 42.56 RCW. For help, that page publishes (253) 798-2273, written there as 253.798.CARE, and codeenforcement@cityofup.com. The city’s who-to-call page publishes (253) 460-2548 for junk, inoperable vehicles, and nuisance complaints. Use the number printed on your notice. KindKey will not file a complaint and will not call either line for you. The code page says barking dogs are not a code issue. KindKey is not animal control.',
+          'UPMC 9.35.035 says the responsible person shall abate a nuisance by removal, trimming, demolition, rehabilitation, or repair. It authorizes the city manager or a designee to order the owner, occupant, or user to correct the condition within the time the order sets, and, if that is not done, to abate it and recover the cost. Subsection (D) cites RCW 35A.21.405 for a special assessment against the property, after notice to the owner and any identifiable mortgage holder. Subsection (E) states interest at 12 percent per year from the time the city spends the money, or such other maximum rate established by law. KindKey does not interpret RCW 35A.21.405, will not calculate the interest, and does not promise that a University Place fine or an abatement cost disappears when you sign. Amounts that must be paid can reduce proceeds the same way a mortgage payoff can. The settlement statement, prepared by the closing agent, is where you see them.',
+          'UPMC 9.35.037 says the order names the owner or other interested person, the premises, a general description, a list of the items in violation, and a reasonable time to correct. For a junk vehicle or an abandoned vehicle, that section says the time shall be no less than 15 days. It also says a copy of the order may be filed with the county auditor, with the same effect as other lis pendens notices. KindKey will not count those days and will not tell you what a filed copy does to your title. The closing agent reads the title report. UPMC 9.35.040 says a person who fails to comply is subject to a civil infraction under chapter 7.80 RCW, and that an order is not a prerequisite for an infraction. The section does not print a dollar amount. KindKey will not tell you the amount and will not appear for you.',
+          'UPMC 9.35.060 designates the hearing examiner to hear appeals by property owners, or by people with an interest in the property, from an abatement order under UPMC 9.35.035(B). It says the examiner does not adjudicate civil infractions under chapter 7.80 RCW. Subsection (B) says an applicant or a licensee may file a written notice of appeal with the city clerk within 14 days after receipt of an abatement order, and that no fee is required. KindKey will not tell you which of those sentences covers you, will not count the 14 days, will not file the appeal, and will not appear. If the notice has a hearing or a fine, talk with a Washington attorney. Do not skip a hearing because a buyer is looking at the house. Until the deed records, deadlines on the notice are still yours.',
+        ],
+      },
+      {
+        heading: 'A heavy repair, a tenant, and a house nobody has walked',
+        paragraphs: [
+          'UPMC 9.35.030(K) lists a fence or structure that is sagging, leaning, fallen, decayed, dangerous, or a fire hazard, and a building determined to be a dangerous building under other city code. UPMC 9.35.030(P) lists a building where construction started and then stopped, and a building constructed or modified without required permits. A failed roof, a soft floor, an open wall, and a deck that was never finished are different facts. Tell KindKey which one you have. You do not need a contractor bid or a permit in hand before KindKey looks. KindKey will not match your house to a subsection and will not decide that it is a dangerous building.',
+          'If someone still lives there, say so. Do not force that person out so the house looks empty. A tenant’s rights come from the rental agreement and from Washington law, including chapter 59.18 RCW. Selling the house does not, by itself, end a tenancy. KindKey will not serve a notice and will not tell you that it does. University Place does not have its own tenants page on this site. The statewide tenants page is that file. A walkthrough is one visit, not a string of showings. Arrange it with whatever notice your attorney says the lease and that chapter require.',
+          'If the owner has died, who can sign is a probate question. A person who lived in University Place lived in Pierce County. Pierce County probate is opened with the Clerk of the Superior Court at the County-City Building, 930 Tacoma Ave S, Room 110, Tacoma, WA 98402. The clerk’s phone number is (253) 798-7455, and the public counter is open Monday through Friday, 8:30 a.m. to 4:30 p.m. Confirm the hours. Do not file that case at University Place City Hall, and do not file it with the King County clerk in Seattle or Kent. KindKey will not file the probate and will not guess which relative can sign. Do not sign a deed before that authority exists. You can ask for an offer while the attorney finishes that question. The Pierce County estate guide is that file. Furniture you do not want can stay. Take what the family wants before the date you agree to.',
+          'If a trustee’s notice is in the same stack as the city letter, you have two clocks. Asking for an offer does not postpone the trustee. Talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not take a deed outside escrow. University Place does not have a separate foreclosure page on this site. The Pierce County foreclosure guide and the statewide foreclosure guide are that notice. A Pierce County property-tax bill is a different account from a city penalty. KindKey will not calculate the treasurer’s number. The Washington tax-delinquent guide is that bill. If water is why the ceiling failed or why a room smells, say what you see. KindKey will not name a mold species. The University Place mold guide is that condition.',
+        ],
+      },
+      {
+        heading: 'Empty it and list it, or sell the house as it sits',
+        paragraphs: [
+          'Cleaning a house out, towing the vehicles, and repairing the roof can fit if you want to keep it and the work is actually small. It is a poor fit when the contents fill the rooms, the yard is part of the problem, or you already live somewhere else. A listing still means showings and a buyer who may ask for the house to be emptied before a lender will close. Washington’s seller disclosure law is chapter 64.06 RCW. KindKey will not tell you how to mark the form or whether an exemption applies. Answer with what you actually know. Hire a licensed broker in Pierce County if you want the listing. Commission is negotiated with that broker and is not set by KindKey. KindKey will not run the listing and will not tell you a listed sale is a mistake. Do not sign two conflicting contracts.',
+          'The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey’s office is at 640 1st St SW in Auburn. The drive does not add a clean-out, and it does not move a University Place parcel into King County. KindKey does not promise a specific number of days. Owners who already live somewhere else often want a shorter window. Owners who still need to take photographs, papers, or particular belongings can ask for longer. ' +
+            closing +
+            ' Cash means KindKey is not waiting on a retail buyer’s mortgage. It does not mean a suitcase of money, and it does not erase a mortgage, a Pierce County tax bill, a code penalty, or a lien. The offer reflects the house as it sits, including what you leave, so it can be less than a retail price for a cleaned and repaired house. You see the payoffs on the settlement statement before you close. You can say no.',
+          'If a fire is why the house is full of debris, or why a room is open, say what burned. The insurance claim stays with your insurer. KindKey does not give insurance advice and is not West Pierce Fire & Rescue. University Place does not have a fire page on this site. The statewide fire page is that condition. The Tacoma fire page is a different city and a different department. After the deed records, the house is KindKey’s to deal with, including a clean-out and repairs KindKey chooses to make. KindKey does not clear a citation as your representative and does not guarantee what a hearing examiner, an inspector, or a code officer will do.',
+          'This site does not have a University Place city page. Tacoma and Lakewood do, and each has a heavy-repair page. Those pages are the neighboring cities. A Tacoma letter and a Lakewood letter are not a University Place letter. The statewide hoarder page is the same kind of house without a city name. The statewide as-is page is the sale in current condition. Reach out, and KindKey will help you through the whole process from start to finish, from the first description of the house through the walkthrough, the written offer, and closing. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I have to clean out a University Place house before KindKey will look?',
+        answer:
+          'No. Belongings, yard contents, and vehicles you do not want can stay. You do not need a dumpster, a permit, or a finished repair first. If the house is not safe to enter, say so. Call (206) 519-5463 or use the cash-offer form. You can say no.',
+      },
+      {
+        question: 'Who writes a junk or heavy-repair letter in University Place?',
+        answer:
+          'The City of University Place, for a house inside the city limits. Code enforcement publishes (253) 798-2273 and codeenforcement@cityofup.com. The who-to-call page lists (253) 460-2548 for junk and nuisance complaints. City Hall is at 3609 Market Place West, Suite 200. Tacoma and Lakewood are different cities. KindKey will not call the city for you.',
+      },
+      {
+        question: 'Does a city fine or an abatement cost disappear when I sell?',
+        answer:
+          'KindKey does not promise that. UPMC 9.35.035 lets the city recover abatement costs, and it describes a special assessment and interest. Amounts that must be paid can show on the settlement statement. Keep any hearing date. Talk with a Washington attorney if the notice has a fine or a deadline you do not understand.',
+      },
+      {
+        question: 'Are you a real estate agent?',
+        answer:
+          'No. KindKey Home Buyers LLC buys as a principal. There is no listing and no agent commission. KindKey will not empty the house for you before the sale.',
+      },
+    ],
+    related: [
+      {
+        href: '/sell-hoarder-house',
+        label: 'Sell a hoarder or heavy-repair house',
+        description: 'The statewide guide. You do not have to empty the house first.',
+      },
+      {
+        href: '/blog/sell-house-with-mold-or-water-damage-university-place-wa',
+        label: 'Mold or water damage in University Place',
+        description: 'A wet ceiling or a musty room. This page is the belongings and the repairs.',
+      },
+      {
+        href: '/areas/tacoma',
+        label: 'Sell a house in Tacoma',
+        description: 'The next city to the north and east. A different city hall.',
+      },
+      {
+        href: '/areas/tacoma/sell-hoarder-house',
+        label: 'Tacoma: sell a hoarder house',
+        description:
+          'The nearest heavy-repair city page. Do not use it for a University Place letter.',
+      },
+      {
+        href: '/areas/lakewood',
+        label: 'Sell a house in Lakewood',
+        description: 'South of Chambers Creek. Lakewood is not a University Place neighborhood.',
+      },
+      {
+        href: '/areas/lakewood/sell-hoarder-house',
+        label: 'Lakewood: sell a hoarder house',
+        description: 'The south-side city page. A Lakewood notice is a different file.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-tacoma',
+        label: 'Code violations in Tacoma',
+        description: 'Tacoma’s letter. Do not answer a University Place notice with it.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'An open notice does not have to be cleared before you ask.',
+      },
+      {
+        href: '/blog/sell-hoarder-house-silverdale-wa',
+        label: 'Heavy-repair houses in Silverdale',
+        description:
+          'A Kitsap County file. Silverdale is unincorporated. University Place is a city.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'When nobody is living there. Contents can still stay.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'Who can sign is a question for a Washington attorney.',
+      },
+      {
+        href: '/blog/selling-an-estate-house-in-pierce-county',
+        label: 'Estate houses in Pierce County',
+        description: 'The clerk is at 930 Tacoma Ave S in Tacoma, not at City Hall.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'If a trustee’s notice is in the same stack as the city letter.',
+      },
+      {
+        href: '/blog/foreclosure-in-pierce-county-washington',
+        label: 'Foreclosure in Pierce County',
+        description: 'A University Place deed of trust records in Pierce County.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'A Pierce County tax bill is a different account from a city penalty.',
+      },
+      {
+        href: '/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house',
+        description:
+          'University Place has no separate fire page. The insurance claim stays with your insurer.',
+      },
+      {
+        href: '/areas/tacoma/sell-fire-damaged-house',
+        label: 'Fire-damaged houses in Tacoma',
+        description: 'A different city and a different department.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'No clean-out and no repair bid before a direct sale.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'A sale does not, by itself, end a tenancy.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Say what is in the house. Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for a University Place offer without cleaning the house out',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to empty the rooms or finish the city’s list before you ask. You can say no.',
+  }),
 ];
