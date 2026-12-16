@@ -18302,4 +18302,468 @@ export const expansionBlogPosts: BlogPost[] = [
     ctaSubtitle:
       'Call (206) 519-5463 or use the cash-offer form. You do not have to empty the rooms or finish the city’s list before you ask. You can say no.',
   }),
+  post('sell-house-with-unpermitted-work-maple-valley-wa', {
+    breadcrumbName: 'Unpermitted work in Maple Valley',
+    title: 'Selling a House with Unpermitted Work in Maple Valley, WA',
+    description:
+      'How Maple Valley owners sell a house with an open permit, a missing permit, or a garage conversion without finishing the inspection first. KindKey buys as a principal. Not code advice.',
+    h1: 'Selling a House with Unpermitted Work in Maple Valley, WA',
+    publishedAt: '2026-12-16',
+    intro: [
+      'You can sell a Maple Valley house with unpermitted work without pulling the missing permit, passing the final inspection, or tearing the addition out first. ' +
+        office +
+        ' KindKey is not the building official, code enforcement, a permit expediter, the Department of Labor & Industries, or a real estate agent or broker. This article is not legal advice and not code advice.',
+      'Maple Valley is an incorporated city in King County. Kent, Covington, Renton, and Black Diamond are other cities, not Maple Valley neighborhoods. Hobart is unincorporated King County. A Maple Valley mailing address is not the city limit. The city permitting page says not every Maple Valley address is inside the city and tells owners to check the King County Parcel Viewer. If that viewer says King County, the parcel is unincorporated and the permit is a county file. Bring the address on the tax bill. This site does not have a Maple Valley city page.',
+    ],
+    callout:
+      'You do not have to finish the permit or remove the work before you ask. KindKey buys the house as it sits. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'Read the header before you treat the letter as a Maple Valley permit',
+        paragraphs: [
+          'The contact page lists City Hall at 22017 SE Wax Rd, Ste 200, Maple Valley, WA 98038, phone (425) 413-8800. The city clerk page lists the same street address, Suite 200, and P.O. Box 320, Maple Valley, WA 98038. The website footer lists Suite 101 at that street. KindKey will not tell you which door to use. Call the published number. The government page lists city business hours of Monday through Friday, 8:00 a.m. to 5:00 p.m., and says the city is closed Saturday and Sunday. Confirm the hours before you go. KindKey is not that counter and will not stand in the lobby for you.',
+          'The code-enforcement page says the office enforces building, zoning, and public-nuisance ordinances in the Maple Valley Municipal Code. The complaint list on that page includes unpermitted buildings and structures, violations related to approved permits, substandard or dangerous buildings, and unpermitted work in the right-of-way. Complaints go through SeeClickFix. KindKey will not file one. The same page says a non-emergency, time-sensitive request can go to City Hall at (425) 413-8800 during those weekday hours, or to (206) 391-4212 after hours and on weekends. An abandoned vehicle or a parking violation in the public right-of-way is a different call. That page sends those to the Maple Valley Police Department non-emergency line at (206) 296-3311. The contact page lists Maple Valley Police at Suite 100, (425) 413-5158. KindKey is not the police department.',
+          'Electrical permits are not a city building permit. The city permitting page says to call the Department of Labor & Industries at (360) 902-5269 for an electrical permit. The inspection page lists electrical inspections at (206) 835-1000 and says city inspectors can be reached at (425) 413-8800 between 8:00 a.m. and 8:30 a.m., Monday through Friday, when you already have a city inspection to discuss. KindKey will not pull either permit and will not schedule the inspection.',
+          'If the King County Parcel Viewer shows King County, the city permitting page says to call King County at (206) 296-6600. A county permit, a county stop-work order, and a Maple Valley notice are not interchangeable. Do not take a Maple Valley letter to the Kent permit counter, or a county letter to Wax Road, and expect the other office to adopt the file. A Maple Valley deed records with the King County recorder. Do not record it at the Pierce County Auditor in Tacoma. The closing agent orders title. This site has city pages for Kent, Renton, and Auburn. None of those counters is 22017 SE Wax Road.',
+        ],
+      },
+      {
+        heading: 'What the city says needs a permit, and what KindKey will not decide',
+        paragraphs: [
+          'The city permitting-questions page lists work that needs a building permit. The list includes a new structure, an addition, a mobile or modular home, new or replacement windows, a remodel that involves structural members, adding or removing doors or windows, building or demolishing interior walls, replacing sheetrock, or relocating plumbing or mechanical fixtures. It also lists a change of use or occupancy, a fuel-burning appliance such as a wood stove, a gas furnace, a water heater, or a fireplace insert, commercial re-roofing, and residential re-roofing that needs new sheathing or a heavier roofing material. Demolition, grading or fill of more than 50 cubic yards, a retaining wall taller than 4 feet from the bottom of the footing to the top of the wall or a wall that supports a surcharge, and a fence taller than 6 feet are on that list too. KindKey will not measure the wall or the cubic yards. Read the page, or call (425) 413-8800, if you are deciding whether to permit the work. You do not have to finish that call before you ask KindKey to look.',
+          'The same page lists work it says does not need a permit, and it says the work still has to meet setbacks. The examples include a storage building under 200 square feet of roof area, a deck that stays under every limit the page prints, siding, paint, wallpaper, carpet, cabinets, and other finish work that does not build or demolish interior walls, doors, or windows, and a fence under 6 feet. The deck exception on that page cites 2021 IRC Section R311.4 and says the deck cannot exceed 200 square feet, cannot be more than 30 inches above grade at any point, cannot be attached to the dwelling, and cannot serve the required exit door. KindKey will not decide that a shop, a deck, or a garage conversion meets an exception. Call the city if you want that answer. You can ask for an offer either way.',
+          'MVMC 15.05.040 adopts the 2021 International Building Code, as adopted by the State Building Code Council and amended by chapter 51-50 WAC, with the sign and grading appendices that section names. MVMC 15.05.050 adopts the 2021 International Residential Code, as adopted in chapter 51-51 WAC. The residential amendment to the permit exemption covers a one-story detached accessory structure used as a tool and storage shed, a playhouse, or a similar use, if the floor area does not exceed 200 square feet. KindKey will not tell you that a room someone is sleeping in is that shed. MVMC 15.05.040 adds a local rule, in the building-code amendments, that occupying a building without a required certificate of occupancy is a violation of the municipal code and is subject to MVMC 4.70.010. KindKey will not calculate a penalty and will not quote a number from the fee schedule. The city permitting page says work without a permit may be subject to removal or other remedies. KindKey will not tell you to tear the work out, and KindKey will not tell you the city must accept it.',
+        ],
+      },
+      {
+        heading: 'A notice, a stop-work order, and a recorded paper are different',
+        paragraphs: [
+          'MVMC 4.50.010 authorizes a director to issue a notice and order when the director has reason to believe a civil code violation exists or has occurred. MVMC 4.50.020 says that notice is a determination that a violation was committed and that the named person is responsible, subject to the appeal in chapter 4.80 MVMC. Subsection C says a person identified in the notice may appeal within 14 days. MVMC 4.50.030 says the notice includes the corrective action and states that required permits have to come from the proper agency. It also says the notice will be recorded against the property. MVMC 4.50.040 says the director records a copy with the King County Records and Licensing Services Division, and records a certificate of compliance when the violations in that notice have been corrected or abated. KindKey will not count the 14 days, will not file the appeal, and will not record either paper for you. If the notice has a hearing or a fine, talk with a Washington attorney. Do not skip a hearing because a buyer is looking at the house.',
+          'MVMC 4.50.070 says payment of penalties does not relieve the person responsible of the obligation to cure, abate, or stop the violation. MVMC 4.50.020 says the same thing about a penalty assessed under the notice: paying it does not end the duty to correct. KindKey does not promise that a Maple Valley fine or an abatement cost disappears when you sign. Amounts that must be paid can reduce proceeds the same way a mortgage payoff can. The settlement statement, prepared by the closing agent, is where you see them. Until the deed records, a deadline on the notice is still yours.',
+          'A stop-work order is a separate paper. MVMC 4.60.010 says a director may issue one, and that a citation or a notice and order is not required first. MVMC 4.60.020 says the named work has to stop immediately and may not resume unless that director authorizes it. The order can be appealed under chapter 4.80 MVMC. KindKey will not tell you to keep building, and KindKey will not tell you the order has expired. MVMC 4.60.030 treats a violation of the stop-work order as its own violation and says civil penalties for that violation begin on the first day the order is violated. KindKey will not compute those days. Leave the posting where it is.',
+        ],
+      },
+      {
+        heading: 'Finish the permit, list the house, or sell it with the work still open',
+        paragraphs: [
+          'Closing the permit can be the right choice if you want to keep the house and the remaining inspection is actually small. A listing can fit a house that is easy to show and whose permit file a retail buyer can live with. The city permitting page says that, when a house is sold through a multiple listing association, the owner is required to disclose improvements and repairs and whether permits and inspections were obtained. Washington seller-disclosure law is chapter 64.06 RCW. KindKey will not tell you how to mark the form or whether an exemption applies. Answer with what you actually know. Hire a licensed broker in King County if you want the listing. Commission is negotiated with that broker and is not set by KindKey. KindKey will not run the listing and will not tell you a listed sale is a mistake. A buyer using a retail mortgage may still stall while a permit is open or a final inspection is missing. Do not sign two conflicting contracts.',
+          'You do not have to legalize the addition, open the walls, or empty the garage before you ask for an offer. Tell KindKey what was built, whether anyone slept in it, and whether the header on the letter says City of Maple Valley or King County. Photos of the work and of any posting are enough to start. If a floor, a deck, or a roof is not safe, say so. An exterior look can begin the conversation. Do not go inside a structure that is not safe just to satisfy a buyer. The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey is based at 640 1st St SW in Auburn. The drive does not add a permit, and it does not move a Maple Valley parcel into Pierce County. KindKey does not promise a specific number of days. ' +
+            closing +
+            ' Cash means the purchase is not waiting on a retail buyer’s mortgage approval. It does not mean a suitcase of money, and it does not erase a mortgage, a King County tax bill, a permit penalty, or a lien. The offer reflects the house as it sits, including the open work, so it can be less than a retail price for a house where the final inspection is already signed. You see the payoffs on the settlement statement before you close. You can say no.',
+          'A failed septic system, a private well, or a sewer connection is a different file from this permit. The Maple Valley septic guide is that letter. Public Health still controls an on-site sewage file. KindKey does not inspect a tank. If someone still lives in the house, say so. Do not force that person out so the rooms look empty. A sale does not, by itself, end a tenancy under chapter 59.18 RCW. KindKey will not serve a notice. This site does not have a Maple Valley tenants page. The statewide tenants page is that question. If nobody lives there, the statewide vacant-house page is the maintenance question. You do not have to put the utilities back on so the house looks lived in.',
+          'If the owner has died, who can sign is a probate question. A person who lived in Maple Valley lived in King County. Probate is not opened at City Hall on Wax Road, and it is not opened at the Pierce County clerk in Tacoma. Ask a Washington attorney before anyone signs a deed. KindKey will not file the probate and will not guess which relative can sign. You can ask for an offer while the attorney answers that. The King County estate guide and the Washington probate guide are that signature. If a trustee notice arrived with the city letter, you have a second clock. Talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not take a deed outside escrow. Asking for an offer does not postpone a trustee. The King County foreclosure guide is that notice. The Covington payments guide is the city to the west, not this permit. A King County property-tax bill is a different account from a permit penalty. The Washington tax-delinquent guide is that bill. A fire is a different condition from an open permit. The Kent fire guide is the neighboring city. KindKey is not the fire department.',
+          'After the deed records, repairs and permits KindKey chooses to pull are KindKey work as the new owner. KindKey does not clear the citation as your representative and does not guarantee what a hearing examiner, an inspector, or a code officer will do. Reach out, and KindKey will help you through the whole process from start to finish, from the first description of the work through the walkthrough, the written offer, and closing. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I have to close the Maple Valley permit before KindKey will look?',
+        answer:
+          'No. KindKey buys the house as it sits. You do not need a final inspection, a tear-out, or a new permit in hand before you ask. The city or the county still controls its file. Call (206) 519-5463 or use the cash-offer form. You can say no.',
+      },
+      {
+        question: 'Is every Maple Valley address inside the city?',
+        answer:
+          'No. The city permitting page says to check the King County Parcel Viewer. If the viewer says King County, the parcel is unincorporated and the permit phone that page publishes is (206) 296-6600. A city notice and a county notice are different files. You can still request a cash offer. The closing agent confirms the parcel.',
+      },
+      {
+        question: 'Does paying the fine close the case?',
+        answer:
+          'KindKey does not promise that. MVMC 4.50.070 says payment of penalties does not relieve the duty to cure, abate, or stop the violation. A notice and order can be recorded with King County Records and Licensing. Keep any hearing date. Talk with a Washington attorney if the notice has a fine or a deadline you do not understand.',
+      },
+      {
+        question: 'Are you a real estate agent?',
+        answer:
+          'No. KindKey Home Buyers LLC buys as a principal. There is no listing and no agent commission. KindKey will not pull the permit or appear at a hearing for you.',
+      },
+    ],
+    related: [
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'An open notice does not have to be cleared before you ask.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'The addition, the conversion, or the open permit can stay as it is.',
+      },
+      {
+        href: '/blog/sell-house-with-septic-or-well-issues-maple-valley-wa',
+        label: 'Septic or well issues in Maple Valley',
+        description: 'A health-department file. This page is the building permit.',
+      },
+      {
+        href: '/areas/kent',
+        label: 'Sell a house in Kent',
+        description: 'The city to the west. Kent is not a Maple Valley neighborhood.',
+      },
+      {
+        href: '/areas/kent/sell-house-with-code-violations',
+        label: 'Code violations in Kent',
+        description: 'Kent has its own code page. Do not take a Maple Valley letter there.',
+      },
+      {
+        href: '/areas/kent/sell-house-as-is',
+        label: 'Sell a house as-is in Kent',
+        description: 'The nearest as-is city page. Maple Valley does not have one.',
+      },
+      {
+        href: '/areas/renton',
+        label: 'Sell a house in Renton',
+        description: 'The next city to the northwest. A different permit counter.',
+      },
+      {
+        href: '/areas/renton/sell-house-with-code-violations',
+        label: 'Code violations in Renton',
+        description: 'A Renton notice is not a Maple Valley notice.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-renton-wa',
+        label: 'Code violations in Renton',
+        description: 'Another King County city letter. Read the header on yours.',
+      },
+      {
+        href: '/areas/auburn',
+        label: 'Sell a house in Auburn',
+        description: 'KindKey office city, at 640 1st St SW. Auburn is not Maple Valley.',
+      },
+      {
+        href: '/areas/auburn/sell-house-as-is',
+        label: 'Sell a house as-is in Auburn',
+        description: 'The office-city as-is page. Do not use it for a Maple Valley parcel.',
+      },
+      {
+        href: '/blog/sell-house-with-unpermitted-work-enumclaw-wa',
+        label: 'Unpermitted work in Enumclaw',
+        description: 'A different city code, farther southeast on the plateau.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-washington',
+        label: 'Code violations in Washington',
+        description: 'When the notice is not only a Maple Valley letter.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'A trustee notice is a different deadline from a permit.',
+      },
+      {
+        href: '/blog/foreclosure-in-king-county-washington',
+        label: 'Foreclosure in King County',
+        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+      },
+      {
+        href: '/blog/sell-house-before-foreclosure-washington',
+        label: 'Selling before foreclosure in Washington',
+        description: 'Asking for an offer does not postpone a trustee.',
+      },
+      {
+        href: '/blog/behind-on-payments-covington-wa',
+        label: 'Behind on payments in Covington',
+        description: 'The city to the west. A mortgage notice, not this permit.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'Who can sign is a question for a Washington attorney.',
+      },
+      {
+        href: '/blog/selling-an-estate-house-in-king-county',
+        label: 'Estate houses in King County',
+        description: 'City Hall on Wax Road does not open the estate.',
+      },
+      {
+        href: '/blog/selling-a-house-in-probate-washington',
+        label: 'Probate sales in Washington',
+        description: 'KindKey will not file the case or guess who can sign.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'An empty house does not have to be put back in service first.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'A sale does not, by itself, end a tenancy.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'A King County tax bill is a different account from a permit penalty.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-kent-wa',
+        label: 'Fire damage in Kent',
+        description: 'A different condition, and a different city permit counter.',
+      },
+      {
+        href: '/areas/kent/sell-fire-damaged-house',
+        label: 'Fire-damaged houses in Kent',
+        description: 'The nearest fire city page. Maple Valley does not have one.',
+      },
+      {
+        href: '/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house',
+        description: 'The statewide page. The insurance claim stays with your insurer.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-south-hill-wa',
+        label: 'Fire damage on South Hill',
+        description:
+          'Unincorporated Pierce County. A different department and a different permit counter.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Say what was built. Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for a Maple Valley offer with the permit still open',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to finish the inspection or remove the work before you ask. You can say no.',
+  }),
+  post('sell-fire-damaged-house-south-hill-wa', {
+    breadcrumbName: 'Fire damage on South Hill',
+    title: 'Selling a Fire-Damaged House on South Hill, WA',
+    description:
+      'How owners on unincorporated South Hill sell a fire-damaged house as-is. Central Pierce responds. Pierce County permits the rebuild. KindKey is the buyer. Not insurance advice.',
+    h1: 'Selling a Fire-Damaged House on South Hill, WA',
+    publishedAt: '2026-12-16',
+    intro: [
+      'You can sell a fire-damaged house on South Hill without rebuilding the kitchen, the roof, or a burned shop first. ' +
+        office +
+        ' KindKey is not Central Pierce Fire & Rescue, the Pierce County Fire Marshal, a public adjuster, or a real estate agent or broker. This article is not insurance advice and not legal advice.',
+      'South Hill is not an incorporated city. There is no South Hill city hall and no South Hill building department. The name is the plateau south of the Puyallup valley. Meridian Avenue E is State Route 161. Many South Hill addresses use a Puyallup mailing city even when the parcel is unincorporated Pierce County. A mailing city does not decide who permits the rebuild. This page is the unincorporated house. If the letterhead says City of Puyallup, use the Puyallup fire page. Bring the address on the tax bill.',
+    ],
+    callout:
+      'You do not have to finish the insurance repair or pull a rebuild permit before you ask. KindKey buys the house as it sits. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'Who comes when a South Hill house burns',
+        paragraphs: [
+          'Central Pierce Fire & Rescue, also called Pierce County Fire District 6, is the fire department. The district about page says it was formed in 1996 after a merger of Fire District 6, which that page identifies as Parkland and Midland, Fire District 7, which that page identifies as Spanaway, and Fire District 9, which that page identifies as Summit and South Hill. The same page says that in 2009 the City of Puyallup joined through annexation and North Puyallup joined through a merger, and that in April 2025 Graham Fire & Rescue and Orting Valley Fire & Rescue voted to merge into the district. The communities named on that page include South Hill, Puyallup, Spanaway, Summit, Frederickson, Graham, Elk Plain, Midland, Orting, and Parkland. A community name is not a city limit. KindKey will not draw the line from Meridian, from Shaw Road, or from a Puyallup ZIP code.',
+          'The district contact page places the administrative and operations center at the South Hill Business and Technology Center, 1015 39th Ave SE, Suite 120, Puyallup, WA 98374. The published phone is (253) 538-6400. The published email is info@centralpiercefire.org. The mailing address is PO Box 940, Spanaway, WA 98387. That office is not a city permit counter, and it is not KindKey. KindKey does not interpret a run report and will not call the battalion for you.',
+          'The fire marshal page says Central Pierce investigates origin and cause inside the district jurisdiction. It says that, when appropriate, investigators coordinate with the Puyallup Police Department, the Pierce County Sheriff Department, and the Pierce County Fire Marshal Office. KindKey will not tell you which of those agencies is on your file. A shop fire and a house fire are different facts. Tell us which one burned, and whether anyone can safely go inside. If you do not believe the floor or the roof is safe, say so. Photos from outside are enough to start. Do not walk a structure that is not safe just to satisfy a buyer.',
+        ],
+      },
+      {
+        heading: 'A Puyallup permit and a Pierce County permit are different counters',
+        paragraphs: [
+          'The operational-permits page says Central Pierce administers fire and life safety regulations for properties inside Puyallup city limits, and that it does not issue operational permits for businesses in the City of Orting or in unincorporated Pierce County. That page sends an unincorporated business to piercecountywa.gov. That sentence is about an operational permit for an activity. It is not a statement that the district will refuse a house fire on South Hill. The about page lists South Hill as a community the district serves. Do not mail a house rebuild to the fire district because the administration building has a Puyallup street address.',
+          'Pierce County published a permitting page for unincorporated property damaged by a natural disaster, and the page names fire, flood, and storm damage. It says to call (253) 798-3739, Monday through Friday, 8 a.m. to 4:30 p.m., or to email PCPermits@PierceCountyWa.gov. It lists in-person help at the Development Center, Pierce County Annex east entrance, 2401 S 35th St, Tacoma, WA 98409, Monday through Friday, 9 a.m. to 2 p.m. The Development Center page describes that lobby as the counter for building permits, land use, site development, environmental review, sewer utility permits, and fire-prevention permits. That page lists full in-person service on Monday, Wednesday, and Friday, 9 a.m. to 2 p.m., and basic services only on Tuesday and Thursday, 9 a.m. to 2 p.m. It lists phone hours of Monday through Friday, 8 a.m. to 4 p.m. The two county pages do not print the same end time for the phone. Confirm the hours before you go. KindKey will not reconcile them, and KindKey will not submit the rebuild application.',
+          'A parcel inside the City of Puyallup uses the city permit center, not the county annex. City building services lists the counter at 333 S. Meridian, 2nd floor, Puyallup, WA 98371. The building-services page publishes (253) 864-4165, option 6, and lists City Hall at (253) 841-4321, Monday through Friday, 8 a.m. to 5 p.m. The permit-services page lists the permit center at the same Meridian address, with counter hours of 9 a.m. to 3 p.m., Monday through Friday, and it says electrical permits are issued by the Department of Labor & Industries. Use the number printed on the page you are reading, and confirm the hours. KindKey will not decide the city limit. If the tax bill places the house in unincorporated Pierce County, the Puyallup counter is the wrong door. The Puyallup fire page on this site is the city page. This page is the unincorporated plateau.',
+        ],
+      },
+      {
+        heading: 'A posting, an insurance claim, and an empty house are different papers',
+        paragraphs: [
+          'Pierce County code enforcement is the unincorporated nuisance desk, at 2401 S 35th St, Room 2, Tacoma, WA 98409. The published phone is (253) 798-4636, and the published email is PCResponds@piercecountywa.gov. The code-enforcement page lists hours of Monday through Friday, 7 a.m. to 2:30 p.m., closed on major holidays. Confirm the hours. The property-maintenance page lists structures unfit for human occupancy, structures that are vacant and unsecured, and structures that are unsafe. The code-violations page lists unsecured or uninhabitable structures among common complaints. KindKey will not decide that your house meets those words. The county does. Leave a posting where it is.',
+          'The code-violations page says the owner is responsible for a violation on the property even if the owner did not create it. It says an initial notice directs the owner to contact the assigned officer within five days, and that the owner has 14 days to appeal the determination that a violation occurred. It says the county can issue fines, record a certificate of non-compliance, pursue an abatement, and in rare cases issue a criminal misdemeanor charge. It says an abatement can result in a special-assessment lien. KindKey does not interpret those sentences, will not count the days, will not file the appeal, and will not appear for you. If the notice has a hearing or a fine, talk with a Washington attorney. Do not skip a hearing because a buyer is looking. KindKey does not promise that a county penalty or an abatement cost disappears when you sign. Amounts that must be paid can reduce proceeds the same way a mortgage payoff can. The settlement statement is where you see them.',
+          'The insurance claim stays with your insurer. You can ask KindKey for an offer while a claim is open, paused, denied, or already paid. KindKey will not tell you whether to wait for the check, how to assign the proceeds, or what a policy covers. Talk with your insurer and, if the paperwork is unclear, a Washington attorney. A boarded window does not have to be replaced before the walkthrough. Utilities that are off can stay off. Say so.',
+          'If someone still lives there, say so. Do not force that person out so the house looks empty. A sale does not, by itself, end a tenancy under chapter 59.18 RCW. KindKey will not serve a notice. The South Hill tenants guide is the occupied rental. There is no South Hill rental license because there is no South Hill city. If nobody lives there, the Puyallup vacant guide covers empty houses on this plateau, including the difference between a city notice and a county notice. The statewide vacant-house page is the same question without a city name. Some unincorporated lots use septic or a well. The Development Center page says a pre-application screening is required for certain projects, including property served by an on-site septic system or a private well. KindKey will not decide that your parcel needs that screening, and KindKey does not inspect a tank. The Puyallup septic guide is that letter.',
+        ],
+      },
+      {
+        heading: 'Rebuild and list it, or sell the house as it sits',
+        paragraphs: [
+          'Rebuilding can fit if you want to keep the house and you can fund it. A listing can fit after that, or for a house a retail buyer can still walk. Hire a licensed broker in Pierce County if you want the listing. Commission is negotiated with that broker and is not set by KindKey. KindKey will not run the listing and will not tell you a listed sale is a mistake. Washington seller-disclosure law is chapter 64.06 RCW. KindKey will not tell you how to mark the form. Answer with what you actually know about the fire, the roof, and the utilities. A buyer using a retail mortgage may stall while the house is posted, boarded, or short of a certificate of occupancy. Do not sign two conflicting contracts.',
+          'The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey is based at 640 1st St SW in Auburn. The drive does not add a repair, and it does not move a Pierce County parcel into King County. Most of Auburn is King County. A southern slice of Auburn records in Pierce County. South Hill is not that slice. A South Hill deed in unincorporated Pierce County records with the Pierce County Auditor at 2401 S 35th St, Room 200, Tacoma, WA 98409. Do not record it at the King County recorder because the KindKey office is in Auburn. KindKey does not promise a specific number of days. ' +
+            closing +
+            ' Cash means the purchase is not waiting on a retail buyer’s mortgage approval. It does not mean a suitcase of money, and it does not mean the insurer has paid. The offer reflects the house as it sits, including the fire, the smoke, and the water you know about, so it can be less than a retail price for a house where that work has already been done. You see the payoffs on the settlement statement before you close. You can say no.',
+          'If the owner has died, who can sign is a probate question. A person who lived on that unincorporated parcel lived in Pierce County. Pierce County probate is not opened at Puyallup City Hall and not at the King County courthouse in Seattle or Kent. Ask a Washington attorney before anyone signs a deed. KindKey will not file the probate and will not guess which relative can sign. The Pierce County estate guide is that file. You can ask for an offer while the attorney finishes the question. If a trustee notice is in the same stack as the fire report, you have a second clock. Asking for an offer does not postpone the trustee. Talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not take a deed outside escrow. South Hill does not have a foreclosure page on this site. The Pierce County foreclosure guide is that notice. The Puyallup foreclosure page is the city page, for a parcel the closing agent places inside Puyallup. A Pierce County property-tax bill is a different account from an insurance deductible and from a county penalty. The Washington tax-delinquent guide is that bill.',
+          'This site does not have a South Hill city page. It does have a Puyallup city page and a Puyallup fire page. Spanaway, Frederickson, Graham, Summit, and Parkland are other communities the fire district names. They are not South Hill city neighborhoods, because there is no South Hill city. Tacoma is a different city and a different fire department. A fire in Maple Valley is a King County file and a different permit counter. The statewide fire page and the King and Pierce County fire guide are the wider pages when the house is not only this plateau. After the deed records, repairs KindKey chooses to make are KindKey work as the new owner. KindKey does not clear a county case as your representative and does not guarantee what an inspector or a hearing examiner will do. Reach out, and KindKey will help you through the whole process from start to finish, from the first description of what burned through the walkthrough, the written offer, and closing. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I have to rebuild a South Hill house before KindKey will look?',
+        answer:
+          'No. KindKey buys fire-damaged and smoke-damaged houses as they sit. You do not need a rebuild permit, a finished insurance repair, or a certificate of occupancy first. If the house is not safe to enter, say so. Call (206) 519-5463 or use the cash-offer form. You can say no.',
+      },
+      {
+        question: 'Does a Puyallup mailing address make this a City of Puyallup permit?',
+        answer:
+          'No. Many unincorporated South Hill addresses use a Puyallup mailing city. Central Pierce serves South Hill and also serves the city. A rebuild on an unincorporated parcel goes to the Pierce County Development Center at 2401 S 35th St in Tacoma, (253) 798-3739. City permits are at 333 S. Meridian in Puyallup. The closing agent confirms the parcel.',
+      },
+      {
+        question: 'Can I ask for an offer before the insurance claim is paid?',
+        answer:
+          'Yes. You can ask while a claim is open, paused, denied, or already paid. KindKey does not advise you on the claim. Talk with your insurer, and with a Washington attorney if the paperwork is unclear. You can say no after you see the offer.',
+      },
+      {
+        question: 'A county notice is posted, or a foreclosure letter arrived. Can I still ask?',
+        answer:
+          'Yes. Leave the posting where it is. Code enforcement for unincorporated Pierce County publishes (253) 798-4636. KindKey will not appear at a hearing. If a foreclosure notice is also in the file, talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute. You can say no.',
+      },
+    ],
+    related: [
+      {
+        href: '/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house',
+        description: 'The statewide page. South Hill has no separate fire page.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-king-pierce-county',
+        label: 'Fire-damaged houses in King and Pierce County',
+        description: 'When the house is not only a South Hill address.',
+      },
+      {
+        href: '/areas/puyallup/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house in Puyallup',
+        description: 'The city fire page. Use it when the parcel is inside Puyallup.',
+      },
+      {
+        href: '/areas/puyallup',
+        label: 'Sell a house in Puyallup',
+        description: 'The nearest city page. Downtown is not the unincorporated plateau.',
+      },
+      {
+        href: '/areas/puyallup/sell-house-as-is',
+        label: 'Sell a house as-is in Puyallup',
+        description: 'The nearest as-is city page. The fire damage can stay as it is.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'No repair bid before a direct sale.',
+      },
+      {
+        href: '/blog/sell-house-with-tenants-south-hill-wa',
+        label: 'Tenants on South Hill',
+        description: 'If someone still lives there. A sale does not end the tenancy.',
+      },
+      {
+        href: '/areas/puyallup/sell-house-with-tenants',
+        label: 'Tenants in Puyallup',
+        description: 'The city rental page. There is no South Hill rental license.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'A sale does not, by itself, end a tenancy.',
+      },
+      {
+        href: '/blog/selling-a-vacant-house-puyallup-wa',
+        label: 'Vacant houses in Puyallup and on South Hill',
+        description: 'When nobody is living in the damaged house.',
+      },
+      {
+        href: '/areas/puyallup/sell-vacant-house',
+        label: 'Vacant houses in Puyallup',
+        description: 'The nearest vacant-house city page.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'An empty house does not have to be put back in service first.',
+      },
+      {
+        href: '/areas/puyallup/sell-house-with-code-violations',
+        label: 'Code violations in Puyallup',
+        description: 'A city notice. An unincorporated posting is a Pierce County file.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'A county posting does not have to be cleared before you ask.',
+      },
+      {
+        href: '/blog/sell-house-with-septic-or-drainfield-puyallup-wa',
+        label: 'Septic and drainfields in Puyallup and on South Hill',
+        description: 'A tank or a well is a different file from the fire.',
+      },
+      {
+        href: '/areas/spanaway',
+        label: 'Sell a house in Spanaway',
+        description: 'Another community Central Pierce names. Not a South Hill city hall.',
+      },
+      {
+        href: '/areas/spanaway/sell-house-as-is',
+        label: 'Sell a house as-is in Spanaway',
+        description: 'Unincorporated Pierce County, southwest of this plateau.',
+      },
+      {
+        href: '/areas/bonney-lake',
+        label: 'Sell a house in Bonney Lake',
+        description: 'An incorporated city to the east. A different permit counter.',
+      },
+      {
+        href: '/areas/tacoma/sell-fire-damaged-house',
+        label: 'Fire-damaged houses in Tacoma',
+        description: 'A different city and a different fire department.',
+      },
+      {
+        href: '/areas/tacoma',
+        label: 'Sell a house in Tacoma',
+        description: 'The county seat. Tacoma is not a South Hill neighborhood.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'A trustee notice is a different deadline from the insurance claim.',
+      },
+      {
+        href: '/areas/puyallup/sell-house-before-foreclosure',
+        label: 'Sell before foreclosure in Puyallup',
+        description: 'The city page. South Hill has no separate foreclosure page.',
+      },
+      {
+        href: '/blog/foreclosure-in-pierce-county-washington',
+        label: 'Foreclosure in Pierce County',
+        description: 'An unincorporated South Hill deed of trust is a Pierce County file.',
+      },
+      {
+        href: '/blog/sell-house-before-foreclosure-washington',
+        label: 'Selling before foreclosure in Washington',
+        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'Who can sign is a question for a Washington attorney.',
+      },
+      {
+        href: '/blog/selling-an-estate-house-in-pierce-county',
+        label: 'Estate houses in Pierce County',
+        description: 'Puyallup City Hall does not open the estate.',
+      },
+      {
+        href: '/areas/puyallup/sell-inherited-probate-house',
+        label: 'Inherited houses in Puyallup',
+        description: 'The nearest inherited-house city page.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'A Pierce County tax bill is a different account from a county penalty.',
+      },
+      {
+        href: '/blog/sell-house-with-unpermitted-work-maple-valley-wa',
+        label: 'Unpermitted work in Maple Valley',
+        description: 'A King County building file. Not this fire and not this county.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Say what burned. Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for a South Hill offer on the fire-damaged house',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to finish the insurance repair first. You can say no.',
+  }),
 ];
