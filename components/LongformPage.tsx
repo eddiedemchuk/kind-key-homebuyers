@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import CTASection from '@/components/CTASection';
 import FAQAccordion from '@/components/FAQAccordion';
+import InlineText from '@/components/InlineText';
 import JsonLd from '@/components/JsonLd';
 import { APPROVED_TRANSACTION_DISCLOSURE } from '@/data/disclosures';
 import type { BlogPost, LongformContent } from '@/lib/content';
@@ -18,7 +19,9 @@ function formatPublishedDate(isoDate: string) {
 function GuideCallout({ text }: { text: string }) {
   return (
     <aside className="rounded-lg border border-divider bg-primary px-5 py-4 text-text-primary">
-      <p className="text-lg leading-relaxed">{text}</p>
+      <p className="text-lg leading-relaxed">
+        <InlineText text={text} />
+      </p>
       <p className="mt-3 text-base text-text-secondary">
         Call{' '}
         <a href="tel:+12065195463" className="font-semibold text-divider hover:underline">
@@ -78,7 +81,9 @@ export default function LongformPage({
             <h1 className="mb-6 text-4xl font-bold text-text-primary md:text-5xl">{content.h1}</h1>
             <div className="space-y-4 text-lg text-text-secondary">
               {content.intro.map((paragraph) => (
-                <p key={paragraph}>{paragraph}</p>
+                <p key={paragraph}>
+                  <InlineText text={paragraph} />
+                </p>
               ))}
             </div>
             {content.callout ? (
@@ -102,13 +107,17 @@ export default function LongformPage({
                 <h2 className="mb-4 text-2xl font-semibold text-text-primary">{section.heading}</h2>
                 <div className="space-y-4 text-lg text-text-secondary">
                   {section.paragraphs.map((paragraph) => (
-                    <p key={paragraph}>{paragraph}</p>
+                    <p key={paragraph}>
+                      <InlineText text={paragraph} />
+                    </p>
                   ))}
                 </div>
                 {section.bullets ? (
                   <ul className="mt-4 list-disc space-y-2 pl-6 text-lg text-text-secondary">
                     {section.bullets.map((bullet) => (
-                      <li key={bullet}>{bullet}</li>
+                      <li key={bullet}>
+                        <InlineText text={bullet} />
+                      </li>
                     ))}
                   </ul>
                 ) : null}

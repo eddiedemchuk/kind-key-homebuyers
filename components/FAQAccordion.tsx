@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
+import InlineText from '@/components/InlineText';
 import { faqData, type FAQItem } from '@/data/faq';
 
 interface FAQAccordionProps {
@@ -46,7 +47,9 @@ export default function FAQAccordion({ items = faqData }: FAQAccordionProps) {
                 transition={{ duration: 0.2 }}
                 className="overflow-hidden"
               >
-                <div className="px-6 py-4 text-text-secondary">{item.answer}</div>
+                <div className="px-6 py-4 text-text-secondary">
+                  <InlineText text={item.answer} />
+                </div>
               </motion.div>
             )}
           </AnimatePresence>
