@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import type { BlogPost, FaqItem, LongformContent } from '@/lib/content';
+import { visibleInlineText } from '@/lib/inline-text';
 import { BUSINESS, SITE_URL } from '@/lib/site';
 
 const SHARE_IMAGE = {
@@ -63,7 +64,7 @@ export function faqJsonLd(faqs: FaqItem[]) {
       name: faq.question,
       acceptedAnswer: {
         '@type': 'Answer',
-        text: faq.answer,
+        text: visibleInlineText(faq.answer),
       },
     })),
   };

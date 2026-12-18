@@ -38,7 +38,7 @@ describe('blog article schema and index order', () => {
     const last = sorted[sorted.length - 1];
     assert.ok(first && second && last);
     assert.equal(first.publishedAt >= second.publishedAt, true);
-    assert.equal(first.slug, 'behind-on-payments-kenmore-wa');
+    assert.equal(first.slug, 'selling-an-inherited-or-probate-house-kent-wa');
     assert.equal(last.publishedAt <= first.publishedAt, true);
     const dates = sorted.map((post) => post.publishedAt);
     const copy = [...dates].sort((a, b) => (a < b ? 1 : a > b ? -1 : 0));
