@@ -17,13 +17,14 @@ function post(
   }
 ): BlogPost {
   const path = `/blog/${slug}`;
-  const { breadcrumbName, publishedAt: date = publishedAt, ...rest } = data;
+  const { breadcrumbName, publishedAt: date = publishedAt, lastUpdated, ...rest } = data;
   return {
     ...rest,
+    ...(lastUpdated ? { lastUpdated } : {}),
     slug,
     path,
     publishedAt: date,
-    updatedAt: date,
+    updatedAt: lastUpdated ?? date,
     breadcrumbs: [home, blog, { name: breadcrumbName, path }],
   };
 }
@@ -4586,4 +4587,12 @@ export const blogPosts: BlogPost[] = [
 
 export function getBlogPost(slug: string) {
   return blogPosts.find((entry) => entry.slug === slug);
+}
+
+/** Newest publishedAt first. Posts from the same day keep their existing order. */
+export function blogPostsNewestFirst(posts: readonly BlogPost[] = blogPosts): BlogPost[] {
+  return [...posts].sort((a, b) => {
+    if (a.publishedAt === b.publishedAt) return 0;
+    return a.publishedAt < b.publishedAt ? 1 : -1;
+  });
 }

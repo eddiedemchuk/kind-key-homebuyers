@@ -35,6 +35,10 @@ export function pageMetadata(
   };
 }
 
+export function articleDateModified(post: Pick<BlogPost, 'updatedAt' | 'lastUpdated'>): string {
+  return post.lastUpdated ?? post.updatedAt;
+}
+
 export function articleMetadata(post: BlogPost): Metadata {
   const metadata = pageMetadata(post);
   const canonical = `${SITE_URL}${post.path}`;
@@ -46,7 +50,7 @@ export function articleMetadata(post: BlogPost): Metadata {
       type: 'article',
       url: canonical,
       publishedTime: post.publishedAt,
-      modifiedTime: post.updatedAt,
+      modifiedTime: articleDateModified(post),
     },
   };
 }
@@ -88,14 +92,19 @@ export function articleJsonLd(post: BlogPost) {
     headline: post.h1,
     description: post.description,
     datePublished: post.publishedAt,
-    dateModified: post.updatedAt,
+    dateModified: articleDateModified(post),
     mainEntityOfPage: url,
     image: [BUSINESS.logo],
-    author: {
-      '@type': 'Organization',
-      name: BUSINESS.legalName,
-      url: BUSINESS.url,
-    },
+    author: post.authorName
+      ? {
+          '@type': 'Person',
+          name: post.authorName,
+        }
+      : {
+          '@type': 'Organization',
+          name: BUSINESS.legalName,
+          url: BUSINESS.url,
+        },
     publisher: {
       '@type': 'Organization',
       name: BUSINESS.legalName,

@@ -8,7 +8,7 @@ export const MORTGAGE_AND_LIEN_DISCLOSURE =
 
 export const BUSINESS_MODEL_DISCLOSURE = {
   introduction:
-    'KindKey Home Buyers, LLC is a real estate investment company. KindKey enters into purchase and sale agreements as a principal buyer, not as a real estate agent representing the seller.',
+    'KindKey Home Buyers LLC is a real estate investment company. KindKey enters into purchase and sale agreements as a principal buyer, not as a real estate agent representing the seller.',
   purchase: 'KindKey may purchase the property and renovate, hold, rent, or resell it.',
   assignment:
     'KindKey may assign its contractual purchase rights to another qualified purchaser when permitted by the agreement and applicable law.',

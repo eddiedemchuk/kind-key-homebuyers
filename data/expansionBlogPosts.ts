@@ -12,13 +12,14 @@ function post(
   }
 ): BlogPost {
   const path = `/blog/${slug}`;
-  const { breadcrumbName, publishedAt: date = publishedAt, ...rest } = data;
+  const { breadcrumbName, publishedAt: date = publishedAt, lastUpdated, ...rest } = data;
   return {
     ...rest,
+    ...(lastUpdated ? { lastUpdated } : {}),
     slug,
     path,
     publishedAt: date,
-    updatedAt: date,
+    updatedAt: lastUpdated ?? date,
     breadcrumbs: [home, blog, { name: breadcrumbName, path }],
   };
 }
@@ -18309,50 +18310,40 @@ export const expansionBlogPosts: BlogPost[] = [
       'How Maple Valley owners sell a house with an open permit, a missing permit, or a garage conversion without finishing the inspection first. KindKey buys as a principal. Not code advice.',
     h1: 'Selling a House with Unpermitted Work in Maple Valley, WA',
     publishedAt: '2026-12-16',
+    lastUpdated: '2026-12-18',
     intro: [
-      'You can sell a Maple Valley house with unpermitted work without pulling the missing permit, passing the final inspection, or tearing the addition out first. ' +
-        office +
-        ' KindKey is not the building official, code enforcement, a permit expediter, the Department of Labor & Industries, or a real estate agent or broker. This article is not legal advice and not code advice.',
-      'Maple Valley is an incorporated city in King County. Kent, Covington, Renton, and Black Diamond are other cities, not Maple Valley neighborhoods. Hobart is unincorporated King County. A Maple Valley mailing address is not the city limit. The city permitting page says not every Maple Valley address is inside the city and tells owners to check the King County Parcel Viewer. If that viewer says King County, the parcel is unincorporated and the permit is a county file. Bring the address on the tax bill. This site does not have a Maple Valley city page.',
+      `You can sell a Maple Valley house with unpermitted work without pulling the missing permit, passing the final inspection, or tearing the addition out first. ${office}`,
+      'Maple Valley is an incorporated city in King County. Kent, Covington, Renton, and Black Diamond are other cities, not Maple Valley neighborhoods. Hobart is unincorporated King County. A Maple Valley mailing address is not the city limit.',
     ],
     callout:
       'You do not have to finish the permit or remove the work before you ask. KindKey buys the house as it sits. You can say no after you see the offer.',
     sections: [
       {
-        heading: 'Read the header before you treat the letter as a Maple Valley permit',
+        heading: 'Is the letter a City of Maple Valley permit?',
         paragraphs: [
-          'The contact page lists City Hall at 22017 SE Wax Rd, Ste 200, Maple Valley, WA 98038, phone (425) 413-8800. The city clerk page lists the same street address, Suite 200, and P.O. Box 320, Maple Valley, WA 98038. The website footer lists Suite 101 at that street. KindKey will not tell you which door to use. Call the published number. The government page lists city business hours of Monday through Friday, 8:00 a.m. to 5:00 p.m., and says the city is closed Saturday and Sunday. Confirm the hours before you go. KindKey is not that counter and will not stand in the lobby for you.',
-          'The code-enforcement page says the office enforces building, zoning, and public-nuisance ordinances in the Maple Valley Municipal Code. The complaint list on that page includes unpermitted buildings and structures, violations related to approved permits, substandard or dangerous buildings, and unpermitted work in the right-of-way. Complaints go through SeeClickFix. KindKey will not file one. The same page says a non-emergency, time-sensitive request can go to City Hall at (425) 413-8800 during those weekday hours, or to (206) 391-4212 after hours and on weekends. An abandoned vehicle or a parking violation in the public right-of-way is a different call. That page sends those to the Maple Valley Police Department non-emergency line at (206) 296-3311. The contact page lists Maple Valley Police at Suite 100, (425) 413-5158. KindKey is not the police department.',
-          'Electrical permits are not a city building permit. The city permitting page says to call the Department of Labor & Industries at (360) 902-5269 for an electrical permit. The inspection page lists electrical inspections at (206) 835-1000 and says city inspectors can be reached at (425) 413-8800 between 8:00 a.m. and 8:30 a.m., Monday through Friday, when you already have a city inspection to discuss. KindKey will not pull either permit and will not schedule the inspection.',
-          'If the King County Parcel Viewer shows King County, the city permitting page says to call King County at (206) 296-6600. A county permit, a county stop-work order, and a Maple Valley notice are not interchangeable. Do not take a Maple Valley letter to the Kent permit counter, or a county letter to Wax Road, and expect the other office to adopt the file. A Maple Valley deed records with the King County recorder. Do not record it at the Pierce County Auditor in Tacoma. The closing agent orders title. This site has city pages for Kent, Renton, and Auburn. None of those counters is 22017 SE Wax Road.',
+          'Read the header before you treat the letter as a Maple Valley permit. A city notice, a King County permit, and an electrical permit are different files. KindKey buys the house as it sits and does not pull any of them. The city publishes City Hall at 22017 SE Wax Road and the phone (425) 413-8800. City pages print both Suite 200 and Suite 101, so call the number on the page you are reading and confirm the hours. The [municipal code page](https://www.maplevalleywa.gov/government/codes_and_plans/maple_valley_municipal_code.php) and the [permitting and inspections page](https://www.maplevalleywa.gov/business/permits_and_inspections.php) are the city’s own descriptions.',
+          'The [permitting page](https://www.maplevalleywa.gov/business/permits_and_inspections.php) says not every Maple Valley address is inside the city. It tells owners to check the [King County Parcel Viewer](https://gismaps.kingcounty.gov/parcelviewer2/). If the viewer says King County, the parcel is unincorporated and that page publishes (206) 296-6600 for county permitting. The same page says electrical permits go to the Washington State Department of Labor & Industries, and it prints (360) 902-5269. The permit itself is an [L&I electrical permit](https://www.lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/), not a city building permit. A Maple Valley deed records with the [King County Recorder](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office) at 201 S. Jackson St., Suite 204, Seattle. Do not record it at the Pierce County Auditor in Tacoma.',
         ],
       },
       {
-        heading: 'What the city says needs a permit, and what KindKey will not decide',
+        heading: 'What work does Maple Valley say needs a permit?',
         paragraphs: [
-          'The city permitting-questions page lists work that needs a building permit. The list includes a new structure, an addition, a mobile or modular home, new or replacement windows, a remodel that involves structural members, adding or removing doors or windows, building or demolishing interior walls, replacing sheetrock, or relocating plumbing or mechanical fixtures. It also lists a change of use or occupancy, a fuel-burning appliance such as a wood stove, a gas furnace, a water heater, or a fireplace insert, commercial re-roofing, and residential re-roofing that needs new sheathing or a heavier roofing material. Demolition, grading or fill of more than 50 cubic yards, a retaining wall taller than 4 feet from the bottom of the footing to the top of the wall or a wall that supports a surcharge, and a fence taller than 6 feet are on that list too. KindKey will not measure the wall or the cubic yards. Read the page, or call (425) 413-8800, if you are deciding whether to permit the work. You do not have to finish that call before you ask KindKey to look.',
-          'The same page lists work it says does not need a permit, and it says the work still has to meet setbacks. The examples include a storage building under 200 square feet of roof area, a deck that stays under every limit the page prints, siding, paint, wallpaper, carpet, cabinets, and other finish work that does not build or demolish interior walls, doors, or windows, and a fence under 6 feet. The deck exception on that page cites 2021 IRC Section R311.4 and says the deck cannot exceed 200 square feet, cannot be more than 30 inches above grade at any point, cannot be attached to the dwelling, and cannot serve the required exit door. KindKey will not decide that a shop, a deck, or a garage conversion meets an exception. Call the city if you want that answer. You can ask for an offer either way.',
-          'MVMC 15.05.040 adopts the 2021 International Building Code, as adopted by the State Building Code Council and amended by chapter 51-50 WAC, with the sign and grading appendices that section names. MVMC 15.05.050 adopts the 2021 International Residential Code, as adopted in chapter 51-51 WAC. The residential amendment to the permit exemption covers a one-story detached accessory structure used as a tool and storage shed, a playhouse, or a similar use, if the floor area does not exceed 200 square feet. KindKey will not tell you that a room someone is sleeping in is that shed. MVMC 15.05.040 adds a local rule, in the building-code amendments, that occupying a building without a required certificate of occupancy is a violation of the municipal code and is subject to MVMC 4.70.010. KindKey will not calculate a penalty and will not quote a number from the fee schedule. The city permitting page says work without a permit may be subject to removal or other remedies. KindKey will not tell you to tear the work out, and KindKey will not tell you the city must accept it.',
+          'The city’s [permitting-questions page](https://www.maplevalleywa.gov/government/departments/community_development/permitting_questions.php) is the list to read if you are deciding whether to permit the work. It includes a new structure, an addition, many remodels, a change of use, demolition, grading or fill of more than 50 cubic yards, a retaining wall taller than 4 feet, and a fence taller than 6 feet. The same page lists work it says does not need a permit, including a storage building under 200 square feet and a deck that stays under every limit the page prints. KindKey will not decide that a shop, a deck, or a garage conversion meets an exception. You can ask for an offer either way.',
+          '[MVMC 15.05](https://ecode360.com/47485432) adopts the 2021 International Building Code, as amended by [chapter 51-50 WAC](https://app.leg.wa.gov/WAC/default.aspx?cite=51-50), and the 2021 International Residential Code, as amended by [chapter 51-51 WAC](https://app.leg.wa.gov/WAC/default.aspx?cite=51-51). The residential amendment covers a one-story detached accessory structure used as a tool and storage shed, playhouse, or similar use, if the floor area does not exceed 200 square feet. A room someone sleeps in is not that shed. Section 15.05.040 says occupying a building without a required certificate of occupancy violates the municipal code and is subject to MVMC 4.70.010. The permitting-questions page says work without a permit may be subject to removal or other remedies. KindKey will not tell you to tear the work out, and KindKey will not tell you the city must accept it.',
         ],
       },
       {
-        heading: 'A notice, a stop-work order, and a recorded paper are different',
+        heading: 'Does paying the fine close a Maple Valley case?',
         paragraphs: [
-          'MVMC 4.50.010 authorizes a director to issue a notice and order when the director has reason to believe a civil code violation exists or has occurred. MVMC 4.50.020 says that notice is a determination that a violation was committed and that the named person is responsible, subject to the appeal in chapter 4.80 MVMC. Subsection C says a person identified in the notice may appeal within 14 days. MVMC 4.50.030 says the notice includes the corrective action and states that required permits have to come from the proper agency. It also says the notice will be recorded against the property. MVMC 4.50.040 says the director records a copy with the King County Records and Licensing Services Division, and records a certificate of compliance when the violations in that notice have been corrected or abated. KindKey will not count the 14 days, will not file the appeal, and will not record either paper for you. If the notice has a hearing or a fine, talk with a Washington attorney. Do not skip a hearing because a buyer is looking at the house.',
-          'MVMC 4.50.070 says payment of penalties does not relieve the person responsible of the obligation to cure, abate, or stop the violation. MVMC 4.50.020 says the same thing about a penalty assessed under the notice: paying it does not end the duty to correct. KindKey does not promise that a Maple Valley fine or an abatement cost disappears when you sign. Amounts that must be paid can reduce proceeds the same way a mortgage payoff can. The settlement statement, prepared by the closing agent, is where you see them. Until the deed records, a deadline on the notice is still yours.',
-          'A stop-work order is a separate paper. MVMC 4.60.010 says a director may issue one, and that a citation or a notice and order is not required first. MVMC 4.60.020 says the named work has to stop immediately and may not resume unless that director authorizes it. The order can be appealed under chapter 4.80 MVMC. KindKey will not tell you to keep building, and KindKey will not tell you the order has expired. MVMC 4.60.030 treats a violation of the stop-work order as its own violation and says civil penalties for that violation begin on the first day the order is violated. KindKey will not compute those days. Leave the posting where it is.',
+          'No. Paying a penalty does not, by itself, close the case or end the duty to correct the work. [MVMC 4.50.010](https://ecode360.com/47480457) lets a director issue a notice and order when the director has reason to believe a civil code violation exists. A citation is not required first. [MVMC 4.50.020](https://ecode360.com/47480457) says that notice is a determination, subject to the appeal in chapter 4.80, and that a person identified in the notice may appeal within 14 days. The same section says payment of the civil penalties does not relieve the duty to correct the violation. [MVMC 4.50.030](https://ecode360.com/47480457) says the notice states the corrective action, states that required permits have to come from the proper agency, and states that the notice will be recorded against the property. [MVMC 4.50.040](https://ecode360.com/47480457) says the director records a copy with the King County Records and Licensing Services Division, and records a certificate of compliance when the violations in that notice have been corrected or abated.',
+          'A stop-work order is a separate paper. [MVMC 4.60.010](https://ecode360.com/47480526) says a director may issue one, and that a citation or a notice and order is not required first. [MVMC 4.60.020](https://ecode360.com/47480526) says the named work has to stop immediately and may not resume unless that director authorizes it. [MVMC 4.60.030](https://ecode360.com/47480526) treats a violation of the order as its own violation and says civil penalties for that violation begin on the first day the order is violated. Leave the posting where it is. KindKey does not promise that a fine or an abatement cost disappears when you sign. Amounts that must be paid can reduce proceeds the same way a mortgage payoff can. The settlement statement, prepared by the closing agent, is where you see them. Until the deed records, a deadline on the notice is still yours. If the notice has a hearing or a fine, talk with a Washington attorney. The [code-enforcement page](https://www.maplevalleywa.gov/government/departments/community_development/code_enforcement.php) lists unpermitted buildings, permit violations, and dangerous buildings among the complaints it handles.',
         ],
       },
       {
-        heading: 'Finish the permit, list the house, or sell it with the work still open',
+        heading: 'Can I sell the house with the permit still open?',
         paragraphs: [
-          'Closing the permit can be the right choice if you want to keep the house and the remaining inspection is actually small. A listing can fit a house that is easy to show and whose permit file a retail buyer can live with. The city permitting page says that, when a house is sold through a multiple listing association, the owner is required to disclose improvements and repairs and whether permits and inspections were obtained. Washington seller-disclosure law is chapter 64.06 RCW. KindKey will not tell you how to mark the form or whether an exemption applies. Answer with what you actually know. Hire a licensed broker in King County if you want the listing. Commission is negotiated with that broker and is not set by KindKey. KindKey will not run the listing and will not tell you a listed sale is a mistake. A buyer using a retail mortgage may still stall while a permit is open or a final inspection is missing. Do not sign two conflicting contracts.',
-          'You do not have to legalize the addition, open the walls, or empty the garage before you ask for an offer. Tell KindKey what was built, whether anyone slept in it, and whether the header on the letter says City of Maple Valley or King County. Photos of the work and of any posting are enough to start. If a floor, a deck, or a roof is not safe, say so. An exterior look can begin the conversation. Do not go inside a structure that is not safe just to satisfy a buyer. The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey is based at 640 1st St SW in Auburn. The drive does not add a permit, and it does not move a Maple Valley parcel into Pierce County. KindKey does not promise a specific number of days. ' +
-            closing +
-            ' Cash means the purchase is not waiting on a retail buyer’s mortgage approval. It does not mean a suitcase of money, and it does not erase a mortgage, a King County tax bill, a permit penalty, or a lien. The offer reflects the house as it sits, including the open work, so it can be less than a retail price for a house where the final inspection is already signed. You see the payoffs on the settlement statement before you close. You can say no.',
-          'A failed septic system, a private well, or a sewer connection is a different file from this permit. The Maple Valley septic guide is that letter. Public Health still controls an on-site sewage file. KindKey does not inspect a tank. If someone still lives in the house, say so. Do not force that person out so the rooms look empty. A sale does not, by itself, end a tenancy under chapter 59.18 RCW. KindKey will not serve a notice. This site does not have a Maple Valley tenants page. The statewide tenants page is that question. If nobody lives there, the statewide vacant-house page is the maintenance question. You do not have to put the utilities back on so the house looks lived in.',
-          'If the owner has died, who can sign is a probate question. A person who lived in Maple Valley lived in King County. Probate is not opened at City Hall on Wax Road, and it is not opened at the Pierce County clerk in Tacoma. Ask a Washington attorney before anyone signs a deed. KindKey will not file the probate and will not guess which relative can sign. You can ask for an offer while the attorney answers that. The King County estate guide and the Washington probate guide are that signature. If a trustee notice arrived with the city letter, you have a second clock. Talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not take a deed outside escrow. Asking for an offer does not postpone a trustee. The King County foreclosure guide is that notice. The Covington payments guide is the city to the west, not this permit. A King County property-tax bill is a different account from a permit penalty. The Washington tax-delinquent guide is that bill. A fire is a different condition from an open permit. The Kent fire guide is the neighboring city. KindKey is not the fire department.',
-          'After the deed records, repairs and permits KindKey chooses to pull are KindKey work as the new owner. KindKey does not clear the citation as your representative and does not guarantee what a hearing examiner, an inspector, or a code officer will do. Reach out, and KindKey will help you through the whole process from start to finish, from the first description of the work through the walkthrough, the written offer, and closing. You can say no.',
+          'Yes. You can ask KindKey to buy the house while the permit is open, missing, or stopped. You do not have to legalize the addition, open the walls, or empty the garage first. Tell us what was built, whether anyone slept in it, and whether the header says City of Maple Valley or King County. If a floor, a deck, or a roof is not safe, say so and keep the first look outside. Closing the permit can still be the right choice if you want to keep the house and the remaining inspection is small. A listing can fit a house that is easy to show. Washington seller-disclosure law is [chapter 64.06 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06). Answer with what you actually know. Hire a licensed broker in King County if you want a listing. KindKey will not run one.',
+          `The direct sale is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey does not charge an agent commission or a separate assignment fee. Closing-cost responsibility is stated in the purchase agreement and can vary. The offer reflects the open work, so it can be less than a retail price for a house whose final inspection is already signed. You can say no. If someone still lives there, say so. A sale does not, by itself, end a tenancy under [chapter 59.18 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18). If the owner has died, who can sign is a probate question for a Washington attorney. Probate is not opened at City Hall on Wax Road. If a trustee notice arrived with the city letter, Washington has distressed-property rules under [RCW 61.34](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34). KindKey does not interpret that statute. Asking for an offer does not postpone a trustee.`,
         ],
       },
     ],
@@ -18365,17 +18356,17 @@ export const expansionBlogPosts: BlogPost[] = [
       {
         question: 'Is every Maple Valley address inside the city?',
         answer:
-          'No. The city permitting page says to check the King County Parcel Viewer. If the viewer says King County, the parcel is unincorporated and the permit phone that page publishes is (206) 296-6600. A city notice and a county notice are different files. You can still request a cash offer. The closing agent confirms the parcel.',
+          'No. The city’s permitting page says to check the King County Parcel Viewer. If the viewer says King County, the parcel is unincorporated and the permit phone that page publishes is (206) 296-6600. A city notice and a county notice are different files. The closing agent confirms the parcel.',
       },
       {
         question: 'Does paying the fine close the case?',
         answer:
-          'KindKey does not promise that. MVMC 4.50.070 says payment of penalties does not relieve the duty to cure, abate, or stop the violation. A notice and order can be recorded with King County Records and Licensing. Keep any hearing date. Talk with a Washington attorney if the notice has a fine or a deadline you do not understand.',
+          'KindKey does not promise that. MVMC 4.50.020 says payment of the civil penalties does not relieve the duty to correct the violation. A notice and order is recorded with King County Records and Licensing under MVMC 4.50.040. Keep any hearing date. Talk with a Washington attorney if the notice has a fine or a deadline you do not understand.',
       },
       {
-        question: 'Are you a real estate agent?',
+        question: 'Is KindKey a real estate agent?',
         answer:
-          'No. KindKey Home Buyers LLC buys as a principal. There is no listing and no agent commission. KindKey will not pull the permit or appear at a hearing for you.',
+          'No. KindKey Home Buyers LLC buys as a principal. There is no listing and no agent commission. KindKey does not pull the permit or appear at a hearing for you.',
       },
     ],
     related: [
@@ -18385,64 +18376,19 @@ export const expansionBlogPosts: BlogPost[] = [
         description: 'An open notice does not have to be cleared before you ask.',
       },
       {
-        href: '/sell-house-as-is',
-        label: 'Sell a house as-is',
-        description: 'The addition, the conversion, or the open permit can stay as it is.',
-      },
-      {
-        href: '/blog/sell-house-with-septic-or-well-issues-maple-valley-wa',
-        label: 'Septic or well issues in Maple Valley',
-        description: 'A health-department file. This page is the building permit.',
-      },
-      {
         href: '/areas/kent',
         label: 'Sell a house in Kent',
-        description: 'The city to the west. Kent is not a Maple Valley neighborhood.',
+        description: 'The nearest city page. Kent is not a Maple Valley neighborhood.',
       },
       {
         href: '/areas/kent/sell-house-with-code-violations',
         label: 'Code violations in Kent',
-        description: 'Kent has its own code page. Do not take a Maple Valley letter there.',
-      },
-      {
-        href: '/areas/kent/sell-house-as-is',
-        label: 'Sell a house as-is in Kent',
-        description: 'The nearest as-is city page. Maple Valley does not have one.',
-      },
-      {
-        href: '/areas/renton',
-        label: 'Sell a house in Renton',
-        description: 'The next city to the northwest. A different permit counter.',
-      },
-      {
-        href: '/areas/renton/sell-house-with-code-violations',
-        label: 'Code violations in Renton',
-        description: 'A Renton notice is not a Maple Valley notice.',
-      },
-      {
-        href: '/blog/sell-house-with-code-violations-renton-wa',
-        label: 'Code violations in Renton',
-        description: 'Another King County city letter. Read the header on yours.',
+        description: 'A Kent notice is a different city’s file.',
       },
       {
         href: '/areas/auburn',
         label: 'Sell a house in Auburn',
-        description: 'KindKey office city, at 640 1st St SW. Auburn is not Maple Valley.',
-      },
-      {
-        href: '/areas/auburn/sell-house-as-is',
-        label: 'Sell a house as-is in Auburn',
-        description: 'The office-city as-is page. Do not use it for a Maple Valley parcel.',
-      },
-      {
-        href: '/blog/sell-house-with-unpermitted-work-enumclaw-wa',
-        label: 'Unpermitted work in Enumclaw',
-        description: 'A different city code, farther southeast on the plateau.',
-      },
-      {
-        href: '/blog/sell-house-with-code-violations-washington',
-        label: 'Code violations in Washington',
-        description: 'When the notice is not only a Maple Valley letter.',
+        description: 'KindKey’s office city, at 640 1st St SW.',
       },
       {
         href: '/sell-house-before-foreclosure',
@@ -18450,75 +18396,14 @@ export const expansionBlogPosts: BlogPost[] = [
         description: 'A trustee notice is a different deadline from a permit.',
       },
       {
-        href: '/blog/foreclosure-in-king-county-washington',
-        label: 'Foreclosure in King County',
-        description: 'Talk with an attorney about RCW 61.34 before you sign.',
-      },
-      {
-        href: '/blog/sell-house-before-foreclosure-washington',
-        label: 'Selling before foreclosure in Washington',
-        description: 'Asking for an offer does not postpone a trustee.',
-      },
-      {
-        href: '/blog/behind-on-payments-covington-wa',
-        label: 'Behind on payments in Covington',
-        description: 'The city to the west. A mortgage notice, not this permit.',
-      },
-      {
         href: '/sell-inherited-probate-house',
         label: 'Sell an inherited or probate house',
         description: 'Who can sign is a question for a Washington attorney.',
       },
       {
-        href: '/blog/selling-an-estate-house-in-king-county',
-        label: 'Estate houses in King County',
-        description: 'City Hall on Wax Road does not open the estate.',
-      },
-      {
-        href: '/blog/selling-a-house-in-probate-washington',
-        label: 'Probate sales in Washington',
-        description: 'KindKey will not file the case or guess who can sign.',
-      },
-      {
-        href: '/sell-vacant-house',
-        label: 'Sell a vacant house',
-        description: 'An empty house does not have to be put back in service first.',
-      },
-      {
-        href: '/sell-house-with-tenants',
-        label: 'Sell a house with tenants',
-        description: 'A sale does not, by itself, end a tenancy.',
-      },
-      {
-        href: '/blog/sell-tax-delinquent-house-washington',
-        label: 'Tax-delinquent houses in Washington',
-        description: 'A King County tax bill is a different account from a permit penalty.',
-      },
-      {
-        href: '/blog/sell-fire-damaged-house-kent-wa',
-        label: 'Fire damage in Kent',
-        description: 'A different condition, and a different city permit counter.',
-      },
-      {
-        href: '/areas/kent/sell-fire-damaged-house',
-        label: 'Fire-damaged houses in Kent',
-        description: 'The nearest fire city page. Maple Valley does not have one.',
-      },
-      {
-        href: '/sell-fire-damaged-house',
-        label: 'Sell a fire-damaged house',
-        description: 'The statewide page. The insurance claim stays with your insurer.',
-      },
-      {
-        href: '/blog/sell-fire-damaged-house-south-hill-wa',
-        label: 'Fire damage on South Hill',
-        description:
-          'Unincorporated Pierce County. A different department and a different permit counter.',
-      },
-      {
-        href: '/how-it-works',
-        label: 'How a KindKey sale works',
-        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+        href: '/success',
+        label: 'Completed purchases',
+        description: 'Houses KindKey has bought, including houses that needed work.',
       },
       {
         href: '/cash-offer',
@@ -18537,49 +18422,40 @@ export const expansionBlogPosts: BlogPost[] = [
       'How owners on unincorporated South Hill sell a fire-damaged house as-is. Central Pierce responds. Pierce County permits the rebuild. KindKey is the buyer. Not insurance advice.',
     h1: 'Selling a Fire-Damaged House on South Hill, WA',
     publishedAt: '2026-12-16',
+    lastUpdated: '2026-12-18',
     intro: [
-      'You can sell a fire-damaged house on South Hill without rebuilding the kitchen, the roof, or a burned shop first. ' +
-        office +
-        ' KindKey is not Central Pierce Fire & Rescue, the Pierce County Fire Marshal, a public adjuster, or a real estate agent or broker. This article is not insurance advice and not legal advice.',
-      'South Hill is not an incorporated city. There is no South Hill city hall and no South Hill building department. The name is the plateau south of the Puyallup valley. Meridian Avenue E is State Route 161. Many South Hill addresses use a Puyallup mailing city even when the parcel is unincorporated Pierce County. A mailing city does not decide who permits the rebuild. This page is the unincorporated house. If the letterhead says City of Puyallup, use the Puyallup fire page. Bring the address on the tax bill.',
+      `You can sell a fire-damaged house on South Hill without rebuilding the kitchen, the roof, or a burned shop first. ${office}`,
+      'South Hill is not an incorporated city. There is no South Hill city hall and no South Hill building department. The name is the plateau south of the Puyallup valley. Meridian Avenue E is State Route 161. Many South Hill addresses use a Puyallup mailing city even when the parcel is unincorporated Pierce County.',
     ],
     callout:
       'You do not have to finish the insurance repair or pull a rebuild permit before you ask. KindKey buys the house as it sits. You can say no after you see the offer.',
     sections: [
       {
-        heading: 'Who comes when a South Hill house burns',
+        heading: 'Who responds when a South Hill house burns?',
         paragraphs: [
-          'Central Pierce Fire & Rescue, also called Pierce County Fire District 6, is the fire department. The district about page says it was formed in 1996 after a merger of Fire District 6, which that page identifies as Parkland and Midland, Fire District 7, which that page identifies as Spanaway, and Fire District 9, which that page identifies as Summit and South Hill. The same page says that in 2009 the City of Puyallup joined through annexation and North Puyallup joined through a merger, and that in April 2025 Graham Fire & Rescue and Orting Valley Fire & Rescue voted to merge into the district. The communities named on that page include South Hill, Puyallup, Spanaway, Summit, Frederickson, Graham, Elk Plain, Midland, Orting, and Parkland. A community name is not a city limit. KindKey will not draw the line from Meridian, from Shaw Road, or from a Puyallup ZIP code.',
-          'The district contact page places the administrative and operations center at the South Hill Business and Technology Center, 1015 39th Ave SE, Suite 120, Puyallup, WA 98374. The published phone is (253) 538-6400. The published email is info@centralpiercefire.org. The mailing address is PO Box 940, Spanaway, WA 98387. That office is not a city permit counter, and it is not KindKey. KindKey does not interpret a run report and will not call the battalion for you.',
-          'The fire marshal page says Central Pierce investigates origin and cause inside the district jurisdiction. It says that, when appropriate, investigators coordinate with the Puyallup Police Department, the Pierce County Sheriff Department, and the Pierce County Fire Marshal Office. KindKey will not tell you which of those agencies is on your file. A shop fire and a house fire are different facts. Tell us which one burned, and whether anyone can safely go inside. If you do not believe the floor or the roof is safe, say so. Photos from outside are enough to start. Do not walk a structure that is not safe just to satisfy a buyer.',
+          'Central Pierce Fire & Rescue, also called Pierce County Fire District 6, is the fire department for this plateau. KindKey is not the fire department and does not interpret a run report. The district’s [about page](https://www.centralpiercefire.org/about-us/) says it was formed in 1996 from Fire District 6 (Parkland and Midland), Fire District 7 (Spanaway), and Fire District 9 (Summit and South Hill). That page also says the City of Puyallup joined in 2009, and that in April 2025 Graham Fire & Rescue and Orting Valley Fire & Rescue voted to merge into the district. The communities it names include South Hill, Puyallup, Spanaway, Summit, Frederickson, Graham, Elk Plain, Midland, Orting, and Parkland. A community name is not a city limit.',
+          'The [contact page](https://www.centralpiercefire.org/contact/) places the administrative office at the South Hill Business and Technology Center, 1015 39th Ave SE, Suite 120, Puyallup, WA 98374, phone (253) 538-6400. The mailing address is PO Box 940, Spanaway, WA 98387. That office is not a building-permit counter. The [fire marshal page](https://www.centralpiercefire.org/crr/fire-marshal/) says the district investigates origin and cause inside its jurisdiction and, when appropriate, coordinates with the Puyallup Police Department, the Pierce County Sheriff’s Department, and the Pierce County Fire Marshal. Tell KindKey which building burned and whether anyone can safely go inside. Photos from outside are enough to start.',
         ],
       },
       {
-        heading: 'A Puyallup permit and a Pierce County permit are different counters',
+        heading: 'Where do I permit a South Hill rebuild?',
         paragraphs: [
-          'The operational-permits page says Central Pierce administers fire and life safety regulations for properties inside Puyallup city limits, and that it does not issue operational permits for businesses in the City of Orting or in unincorporated Pierce County. That page sends an unincorporated business to piercecountywa.gov. That sentence is about an operational permit for an activity. It is not a statement that the district will refuse a house fire on South Hill. The about page lists South Hill as a community the district serves. Do not mail a house rebuild to the fire district because the administration building has a Puyallup street address.',
-          'Pierce County published a permitting page for unincorporated property damaged by a natural disaster, and the page names fire, flood, and storm damage. It says to call (253) 798-3739, Monday through Friday, 8 a.m. to 4:30 p.m., or to email PCPermits@PierceCountyWa.gov. It lists in-person help at the Development Center, Pierce County Annex east entrance, 2401 S 35th St, Tacoma, WA 98409, Monday through Friday, 9 a.m. to 2 p.m. The Development Center page describes that lobby as the counter for building permits, land use, site development, environmental review, sewer utility permits, and fire-prevention permits. That page lists full in-person service on Monday, Wednesday, and Friday, 9 a.m. to 2 p.m., and basic services only on Tuesday and Thursday, 9 a.m. to 2 p.m. It lists phone hours of Monday through Friday, 8 a.m. to 4 p.m. The two county pages do not print the same end time for the phone. Confirm the hours before you go. KindKey will not reconcile them, and KindKey will not submit the rebuild application.',
-          'A parcel inside the City of Puyallup uses the city permit center, not the county annex. City building services lists the counter at 333 S. Meridian, 2nd floor, Puyallup, WA 98371. The building-services page publishes (253) 864-4165, option 6, and lists City Hall at (253) 841-4321, Monday through Friday, 8 a.m. to 5 p.m. The permit-services page lists the permit center at the same Meridian address, with counter hours of 9 a.m. to 3 p.m., Monday through Friday, and it says electrical permits are issued by the Department of Labor & Industries. Use the number printed on the page you are reading, and confirm the hours. KindKey will not decide the city limit. If the tax bill places the house in unincorporated Pierce County, the Puyallup counter is the wrong door. The Puyallup fire page on this site is the city page. This page is the unincorporated plateau.',
+          'A rebuild of an unincorporated South Hill house goes to Pierce County, not to Puyallup City Hall and not to the fire district because the administration building has a Puyallup street address. Pierce County’s [disaster-permitting page](https://www.piercecountywa.gov/stormdamagepermits) covers unincorporated property damaged by fire, flood, or storm. It says to call (253) 798-3739, Monday through Friday, 8 a.m. to 4:30 p.m., or to email PCPermits@PierceCountyWa.gov. In-person help is at the Development Center, Pierce County Annex east entrance, 2401 S 35th St, Tacoma. The [Development Center page](https://www.piercecountywa.gov/903/Development-Center) lists full in-person service on Monday, Wednesday, and Friday, 9 a.m. to 2 p.m., and basic services only on Tuesday and Thursday. Its phone hours end at 4 p.m., which is earlier than the disaster page. Confirm the hours before you go. KindKey does not submit the rebuild application.',
+          'A parcel inside the City of Puyallup uses the city permit center. [Puyallup Building Services](https://www.puyallupwa.gov/170/Building-Services-Fire-Prevention) lists the counter at 333 S. Meridian, 2nd floor, Puyallup, WA 98371, phone (253) 864-4165, option 6. City Hall’s published line is (253) 841-4321. If the tax bill places the house in unincorporated Pierce County, the Meridian counter is the wrong door. Central Pierce’s [operational-permits page](https://www.centralpiercefire.org/crr/fire-marshal/operational-permits/) says the district administers fire and life-safety rules inside Puyallup city limits and does not issue operational permits for businesses in unincorporated Pierce County. That sentence is about an operational permit. It does not mean the district refuses a house fire on South Hill. The about page lists South Hill as a community the district serves.',
         ],
       },
       {
-        heading: 'A posting, an insurance claim, and an empty house are different papers',
+        heading: 'Can I sell if a county notice is posted on the house?',
         paragraphs: [
-          'Pierce County code enforcement is the unincorporated nuisance desk, at 2401 S 35th St, Room 2, Tacoma, WA 98409. The published phone is (253) 798-4636, and the published email is PCResponds@piercecountywa.gov. The code-enforcement page lists hours of Monday through Friday, 7 a.m. to 2:30 p.m., closed on major holidays. Confirm the hours. The property-maintenance page lists structures unfit for human occupancy, structures that are vacant and unsecured, and structures that are unsafe. The code-violations page lists unsecured or uninhabitable structures among common complaints. KindKey will not decide that your house meets those words. The county does. Leave a posting where it is.',
-          'The code-violations page says the owner is responsible for a violation on the property even if the owner did not create it. It says an initial notice directs the owner to contact the assigned officer within five days, and that the owner has 14 days to appeal the determination that a violation occurred. It says the county can issue fines, record a certificate of non-compliance, pursue an abatement, and in rare cases issue a criminal misdemeanor charge. It says an abatement can result in a special-assessment lien. KindKey does not interpret those sentences, will not count the days, will not file the appeal, and will not appear for you. If the notice has a hearing or a fine, talk with a Washington attorney. Do not skip a hearing because a buyer is looking. KindKey does not promise that a county penalty or an abatement cost disappears when you sign. Amounts that must be paid can reduce proceeds the same way a mortgage payoff can. The settlement statement is where you see them.',
-          'The insurance claim stays with your insurer. You can ask KindKey for an offer while a claim is open, paused, denied, or already paid. KindKey will not tell you whether to wait for the check, how to assign the proceeds, or what a policy covers. Talk with your insurer and, if the paperwork is unclear, a Washington attorney. A boarded window does not have to be replaced before the walkthrough. Utilities that are off can stay off. Say so.',
-          'If someone still lives there, say so. Do not force that person out so the house looks empty. A sale does not, by itself, end a tenancy under chapter 59.18 RCW. KindKey will not serve a notice. The South Hill tenants guide is the occupied rental. There is no South Hill rental license because there is no South Hill city. If nobody lives there, the Puyallup vacant guide covers empty houses on this plateau, including the difference between a city notice and a county notice. The statewide vacant-house page is the same question without a city name. Some unincorporated lots use septic or a well. The Development Center page says a pre-application screening is required for certain projects, including property served by an on-site septic system or a private well. KindKey will not decide that your parcel needs that screening, and KindKey does not inspect a tank. The Puyallup septic guide is that letter.',
+          'Yes. Leave the posting where it is and still ask for an offer. Pierce County [code enforcement](https://www.piercecountywa.gov/1571/Code-Enforcement) for unincorporated property is at 2401 S 35th St, Room 2, Tacoma, WA 98409, phone (253) 798-4636. The page lists hours of Monday through Friday, 7 a.m. to 2:30 p.m. The county’s [code-violations page](https://www.piercecountywa.gov/7934/Code-Violations) says the owner is responsible for a violation on the property even if the owner did not create it. It says an initial notice directs the owner to contact the assigned officer within five days, and that the owner has 14 days to appeal the determination that a violation occurred. It also says the county can issue fines, record a certificate of non-compliance, pursue an abatement, and in rare cases issue a criminal misdemeanor charge. KindKey does not count those days, file the appeal, or promise that a penalty disappears at signing. Amounts that must be paid can reduce proceeds. The settlement statement shows them.',
+          'The insurance claim stays with your insurer. You can ask KindKey for an offer while a claim is open, paused, denied, or already paid. KindKey will not tell you whether to wait for the check or what a policy covers. Talk with your insurer and, if the paperwork is unclear, a Washington attorney. A boarded window does not have to be replaced before the walkthrough. If someone still lives there, say so. A sale does not, by itself, end a tenancy under [chapter 59.18 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18). There is no South Hill rental license because there is no South Hill city. Some unincorporated lots use septic or a well. KindKey does not inspect a tank.',
         ],
       },
       {
-        heading: 'Rebuild and list it, or sell the house as it sits',
+        heading: 'Should I rebuild and list, or sell the house as it sits?',
         paragraphs: [
-          'Rebuilding can fit if you want to keep the house and you can fund it. A listing can fit after that, or for a house a retail buyer can still walk. Hire a licensed broker in Pierce County if you want the listing. Commission is negotiated with that broker and is not set by KindKey. KindKey will not run the listing and will not tell you a listed sale is a mistake. Washington seller-disclosure law is chapter 64.06 RCW. KindKey will not tell you how to mark the form. Answer with what you actually know about the fire, the roof, and the utilities. A buyer using a retail mortgage may stall while the house is posted, boarded, or short of a certificate of occupancy. Do not sign two conflicting contracts.',
-          'The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey is based at 640 1st St SW in Auburn. The drive does not add a repair, and it does not move a Pierce County parcel into King County. Most of Auburn is King County. A southern slice of Auburn records in Pierce County. South Hill is not that slice. A South Hill deed in unincorporated Pierce County records with the Pierce County Auditor at 2401 S 35th St, Room 200, Tacoma, WA 98409. Do not record it at the King County recorder because the KindKey office is in Auburn. KindKey does not promise a specific number of days. ' +
-            closing +
-            ' Cash means the purchase is not waiting on a retail buyer’s mortgage approval. It does not mean a suitcase of money, and it does not mean the insurer has paid. The offer reflects the house as it sits, including the fire, the smoke, and the water you know about, so it can be less than a retail price for a house where that work has already been done. You see the payoffs on the settlement statement before you close. You can say no.',
-          'If the owner has died, who can sign is a probate question. A person who lived on that unincorporated parcel lived in Pierce County. Pierce County probate is not opened at Puyallup City Hall and not at the King County courthouse in Seattle or Kent. Ask a Washington attorney before anyone signs a deed. KindKey will not file the probate and will not guess which relative can sign. The Pierce County estate guide is that file. You can ask for an offer while the attorney finishes the question. If a trustee notice is in the same stack as the fire report, you have a second clock. Asking for an offer does not postpone the trustee. Talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not take a deed outside escrow. South Hill does not have a foreclosure page on this site. The Pierce County foreclosure guide is that notice. The Puyallup foreclosure page is the city page, for a parcel the closing agent places inside Puyallup. A Pierce County property-tax bill is a different account from an insurance deductible and from a county penalty. The Washington tax-delinquent guide is that bill.',
-          'This site does not have a South Hill city page. It does have a Puyallup city page and a Puyallup fire page. Spanaway, Frederickson, Graham, Summit, and Parkland are other communities the fire district names. They are not South Hill city neighborhoods, because there is no South Hill city. Tacoma is a different city and a different fire department. A fire in Maple Valley is a King County file and a different permit counter. The statewide fire page and the King and Pierce County fire guide are the wider pages when the house is not only this plateau. After the deed records, repairs KindKey chooses to make are KindKey work as the new owner. KindKey does not clear a county case as your representative and does not guarantee what an inspector or a hearing examiner will do. Reach out, and KindKey will help you through the whole process from start to finish, from the first description of what burned through the walkthrough, the written offer, and closing. You can say no.',
+          'Rebuilding can fit if you want to keep the house and you can fund it. A listing can fit a house a retail buyer can still walk. Hire a licensed broker in Pierce County for that path. KindKey will not run the listing. Washington seller-disclosure law is [chapter 64.06 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06). Answer with what you actually know about the fire, the roof, and the utilities. A buyer using a retail mortgage may stall while the house is posted or boarded. Do not sign two conflicting contracts.',
+          'You can sell the house to KindKey as it sits. The sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose. KindKey does not charge an agent commission or a separate assignment fee. Closing-cost responsibility is stated in the purchase agreement and can vary. Cash means KindKey is not waiting on a retail buyer’s mortgage. It does not mean the insurer has paid. The offer reflects the fire, the smoke, and the water, so it can be less than a retail price for a repaired house. You can say no. An unincorporated South Hill deed records with the [Pierce County Auditor](https://www.piercecountywa.gov/93/Auditor) at 2401 S 35th St, Room 200, Tacoma. Do not record it in King County because KindKey’s office is in Auburn. If the owner has died, who can sign is a Pierce County probate question for a Washington attorney. Puyallup City Hall does not open the estate. If a trustee notice is in the same stack, asking for an offer does not postpone the trustee. Washington has distressed-property rules under [RCW 61.34](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34). KindKey does not interpret that statute.',
         ],
       },
     ],
@@ -18592,7 +18468,7 @@ export const expansionBlogPosts: BlogPost[] = [
       {
         question: 'Does a Puyallup mailing address make this a City of Puyallup permit?',
         answer:
-          'No. Many unincorporated South Hill addresses use a Puyallup mailing city. Central Pierce serves South Hill and also serves the city. A rebuild on an unincorporated parcel goes to the Pierce County Development Center at 2401 S 35th St in Tacoma, (253) 798-3739. City permits are at 333 S. Meridian in Puyallup. The closing agent confirms the parcel.',
+          'No. Many unincorporated South Hill addresses use a Puyallup mailing city. A rebuild on an unincorporated parcel goes to the Pierce County Development Center at 2401 S 35th St in Tacoma, (253) 798-3739. City permits are at 333 S. Meridian in Puyallup. The closing agent confirms the parcel.',
       },
       {
         question: 'Can I ask for an offer before the insurance claim is paid?',
@@ -18602,24 +18478,14 @@ export const expansionBlogPosts: BlogPost[] = [
       {
         question: 'A county notice is posted, or a foreclosure letter arrived. Can I still ask?',
         answer:
-          'Yes. Leave the posting where it is. Code enforcement for unincorporated Pierce County publishes (253) 798-4636. KindKey will not appear at a hearing. If a foreclosure notice is also in the file, talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute. You can say no.',
+          'Yes. Leave the posting where it is. Code enforcement for unincorporated Pierce County publishes (253) 798-4636. If a foreclosure notice is also in the file, talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute. You can say no.',
       },
     ],
     related: [
       {
         href: '/sell-fire-damaged-house',
         label: 'Sell a fire-damaged house',
-        description: 'The statewide page. South Hill has no separate fire page.',
-      },
-      {
-        href: '/blog/sell-fire-damaged-house-king-pierce-county',
-        label: 'Fire-damaged houses in King and Pierce County',
-        description: 'When the house is not only a South Hill address.',
-      },
-      {
-        href: '/areas/puyallup/sell-fire-damaged-house',
-        label: 'Sell a fire-damaged house in Puyallup',
-        description: 'The city fire page. Use it when the parcel is inside Puyallup.',
+        description: 'The statewide page. South Hill has no separate city page.',
       },
       {
         href: '/areas/puyallup',
@@ -18627,79 +18493,9 @@ export const expansionBlogPosts: BlogPost[] = [
         description: 'The nearest city page. Downtown is not the unincorporated plateau.',
       },
       {
-        href: '/areas/puyallup/sell-house-as-is',
-        label: 'Sell a house as-is in Puyallup',
-        description: 'The nearest as-is city page. The fire damage can stay as it is.',
-      },
-      {
-        href: '/sell-house-as-is',
-        label: 'Sell a house as-is',
-        description: 'No repair bid before a direct sale.',
-      },
-      {
-        href: '/blog/sell-house-with-tenants-south-hill-wa',
-        label: 'Tenants on South Hill',
-        description: 'If someone still lives there. A sale does not end the tenancy.',
-      },
-      {
-        href: '/areas/puyallup/sell-house-with-tenants',
-        label: 'Tenants in Puyallup',
-        description: 'The city rental page. There is no South Hill rental license.',
-      },
-      {
-        href: '/sell-house-with-tenants',
-        label: 'Sell a house with tenants',
-        description: 'A sale does not, by itself, end a tenancy.',
-      },
-      {
-        href: '/blog/selling-a-vacant-house-puyallup-wa',
-        label: 'Vacant houses in Puyallup and on South Hill',
-        description: 'When nobody is living in the damaged house.',
-      },
-      {
-        href: '/areas/puyallup/sell-vacant-house',
-        label: 'Vacant houses in Puyallup',
-        description: 'The nearest vacant-house city page.',
-      },
-      {
-        href: '/sell-vacant-house',
-        label: 'Sell a vacant house',
-        description: 'An empty house does not have to be put back in service first.',
-      },
-      {
-        href: '/areas/puyallup/sell-house-with-code-violations',
-        label: 'Code violations in Puyallup',
-        description: 'A city notice. An unincorporated posting is a Pierce County file.',
-      },
-      {
-        href: '/sell-house-with-code-violations',
-        label: 'Sell a house with code violations',
-        description: 'A county posting does not have to be cleared before you ask.',
-      },
-      {
-        href: '/blog/sell-house-with-septic-or-drainfield-puyallup-wa',
-        label: 'Septic and drainfields in Puyallup and on South Hill',
-        description: 'A tank or a well is a different file from the fire.',
-      },
-      {
-        href: '/areas/spanaway',
-        label: 'Sell a house in Spanaway',
-        description: 'Another community Central Pierce names. Not a South Hill city hall.',
-      },
-      {
-        href: '/areas/spanaway/sell-house-as-is',
-        label: 'Sell a house as-is in Spanaway',
-        description: 'Unincorporated Pierce County, southwest of this plateau.',
-      },
-      {
-        href: '/areas/bonney-lake',
-        label: 'Sell a house in Bonney Lake',
-        description: 'An incorporated city to the east. A different permit counter.',
-      },
-      {
-        href: '/areas/tacoma/sell-fire-damaged-house',
-        label: 'Fire-damaged houses in Tacoma',
-        description: 'A different city and a different fire department.',
+        href: '/areas/puyallup/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house in Puyallup',
+        description: 'Use the city page when the parcel is inside Puyallup.',
       },
       {
         href: '/areas/tacoma',
@@ -18707,54 +18503,19 @@ export const expansionBlogPosts: BlogPost[] = [
         description: 'The county seat. Tacoma is not a South Hill neighborhood.',
       },
       {
+        href: '/areas/tacoma/sell-fire-damaged-house',
+        label: 'Fire-damaged houses in Tacoma',
+        description: 'A different city and a different fire department.',
+      },
+      {
         href: '/sell-house-before-foreclosure',
         label: 'Sell a house before foreclosure',
         description: 'A trustee notice is a different deadline from the insurance claim.',
       },
       {
-        href: '/areas/puyallup/sell-house-before-foreclosure',
-        label: 'Sell before foreclosure in Puyallup',
-        description: 'The city page. South Hill has no separate foreclosure page.',
-      },
-      {
-        href: '/blog/foreclosure-in-pierce-county-washington',
-        label: 'Foreclosure in Pierce County',
-        description: 'An unincorporated South Hill deed of trust is a Pierce County file.',
-      },
-      {
-        href: '/blog/sell-house-before-foreclosure-washington',
-        label: 'Selling before foreclosure in Washington',
-        description: 'Talk with an attorney about RCW 61.34 before you sign.',
-      },
-      {
-        href: '/sell-inherited-probate-house',
-        label: 'Sell an inherited or probate house',
-        description: 'Who can sign is a question for a Washington attorney.',
-      },
-      {
-        href: '/blog/selling-an-estate-house-in-pierce-county',
-        label: 'Estate houses in Pierce County',
-        description: 'Puyallup City Hall does not open the estate.',
-      },
-      {
-        href: '/areas/puyallup/sell-inherited-probate-house',
-        label: 'Inherited houses in Puyallup',
-        description: 'The nearest inherited-house city page.',
-      },
-      {
-        href: '/blog/sell-tax-delinquent-house-washington',
-        label: 'Tax-delinquent houses in Washington',
-        description: 'A Pierce County tax bill is a different account from a county penalty.',
-      },
-      {
-        href: '/blog/sell-house-with-unpermitted-work-maple-valley-wa',
-        label: 'Unpermitted work in Maple Valley',
-        description: 'A King County building file. Not this fire and not this county.',
-      },
-      {
-        href: '/how-it-works',
-        label: 'How a KindKey sale works',
-        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+        href: '/success',
+        label: 'Completed purchases',
+        description: 'Houses KindKey has bought, including houses that needed work.',
       },
       {
         href: '/cash-offer',
@@ -18773,46 +18534,40 @@ export const expansionBlogPosts: BlogPost[] = [
       'How Kenmore owners who are behind on the mortgage ask for a cash offer before a trustee sale. King County recording. Talk with an attorney. Not legal advice.',
     h1: 'Behind on Payments in Kenmore, WA: Selling Before Foreclosure',
     publishedAt: '2026-12-17',
+    lastUpdated: '2026-12-18',
     intro: [
-      `You can ask KindKey to buy a Kenmore house while you are behind on the mortgage, without catching the loan up and without repairing the house first. A written offer is a purchase offer. It does not stop a trustee, and it does not require you to sell. ${office} KindKey is not a trustee, a housing counselor, a foreclosure consultant, or a real estate agent or broker. This article is not legal advice. Talk with a Washington attorney before you sign.`,
-      'Kenmore is an incorporated city in King County, on the north shore of Lake Washington. The city’s history page says Kenmore was incorporated on August 31, 1998. That page names Bothell and Woodinville as the neighboring cities that were already built up while Kenmore was still mostly forest. Lake Forest Park is the city to the west. Shoreline is farther west. Kirkland is a different city on the lake. Brier and Mountlake Terrace are in Snohomish County. A mailing city of Kenmore is not the city limit, and it is not the recording office. City Hall does not hold a trustee sale. Bring the notice and the address on the tax bill.',
+      `You can ask KindKey to buy a Kenmore house while you are behind on the mortgage, without catching the loan up and without repairing the house first. A written offer is a purchase offer. It does not stop a trustee, and it does not require you to sell. ${office}`,
+      'Kenmore is an incorporated city in King County, on the north shore of Lake Washington. The city’s [history page](https://www.kenmorewa.gov/our-city/about-kenmore/history-of-kenmore) says Kenmore was incorporated on August 31, 1998. Bothell, Lake Forest Park, Shoreline, Kirkland, and Woodinville are neighboring cities. Bothell sits in both King County and Snohomish County. A Kenmore mailing address is not the city limit.',
     ],
     callout:
-      'KindKey Home Buyers are foreclosure professionals. We have bought hundreds of houses facing foreclosure, and we work to close before the foreclosure sale date. Asking does not postpone a trustee, and we do not guarantee the sale will stop. Talk with a Washington attorney before you sign. You can say no after you see the offer.',
+      'Asking for an offer does not postpone a trustee, and KindKey does not guarantee a sale will stop. Talk with a Washington attorney before you sign. You can say no after you see the offer.',
     sections: [
       {
-        heading: 'City Hall on 68th does not hold the sale',
+        heading: 'Does Kenmore City Hall hold the foreclosure sale?',
         paragraphs: [
-          'The City of Kenmore does not reinstate a deed of trust and does not hold a trustee sale. Kenmore City Hall is at 18120 68th Ave NE, Kenmore, WA 98028. The city publishes (425) 398-8900. The city hall page lists reception hours of Monday through Friday, 9 a.m. to 5 p.m., and permit-counter hours of Monday through Thursday, 9 a.m. to 4 p.m. It says a self-service kiosk is in the lobby during open hours. Confirm the hours before you go. A conversation at that counter does not stop a sale. KindKey is not that desk and will not call the city, the servicer, or the trustee for you.',
-          'A permit question is a different counter in the same building. You do not need a remodel permit before KindKey looks. A permit counter is not the trustee. A city utility bill is not a notice of trustee’s sale. The city’s public-works page says SR 522, NE Bothell Way, is a state highway, and that potholes on that road are a Washington State Department of Transportation request, not a city crew. KindKey will not file that request. The city’s code-compliance page is a third file. It says the program does not include criminal violations, which it says are handled by the Kenmore Police Department. The same page says the city is in a temporary staffing vacancy, that life-safety concerns such as construction without a required permit or an unsafe building are prioritized, and that a general nuisance complaint may take about two to three weeks before staff begin the review. It publishes codecompliance@kenmorewa.gov. The page says failure to reach voluntary compliance may result in a notice of violation and fines. It also says the council adopted the Kenmore Property Maintenance Code on October 16, 2023, as Kenmore Municipal Code chapter 15.40, by Ordinance No. 23-0577, effective October 25, 2023. KindKey will not decide whether your letter is one of those categories, will not clear a citation as your representative, and will not appear at a hearing for you. Read the header.',
-          'The police page says the city contracts with the King County Sheriff’s Office and publishes a non-emergency line of (206) 296-3311. That dispatch line is not the trustee and not KindKey. A house inside the City of Kenmore is a King County recording. The deed records with the King County Recorder at King Street Center, 201 S. Jackson St., Suite 204, Seattle, WA 98104. That office publishes customer service at (206) 477-6620. Its page lists in-person hours of 8:30 a.m. to 4:30 p.m. on weekdays, says recording ends at 3:30 p.m., and lists phone hours of 9 a.m. to 2 p.m. Confirm the hours. Do not record a King County deed at the Snohomish County Auditor in Everett because Bothell, next door, sits in both King County and Snohomish County. Do not record it at the Pierce County Auditor in Tacoma because KindKey’s office is in Auburn. Most of Auburn is King County. A southern slice of Auburn records in Pierce County. Kenmore is not that slice. If the notice names a different county, follow the notice.',
-          'A case to restrain a sale is filed in superior court, not at City Hall on 68th Avenue Northeast. For a King County deed, that court is King County Superior Court. The clerk’s locations page lists the King County Courthouse at 516 Third Avenue, Room E-609, Seattle, WA 98104, and the Maleng Regional Justice Center at 401 Fourth Avenue N, Room 2C, Kent, WA 98032. It lists both offices at 8:30 a.m. to 4:30 p.m., Monday through Friday, with limited services from 8:30 a.m. to 9:00 a.m. and from 12:15 p.m. to 1:15 p.m. The same page publishes (206) 296-9300, with phone hours of 9:00 a.m. to 4:30 p.m. Confirm the hours. KindKey will not file that case and will not appear for you. Ask the clerk or a Washington attorney which courthouse applies. A hearing in Kent does not make a Kenmore house a Kent house.',
+          'No. The City of Kenmore does not reinstate a deed of trust and does not hold a trustee sale. [Kenmore City Hall](https://www.kenmorewa.gov/our-city/about-kenmore/city-hall) is at 18120 68th Ave NE, Kenmore, WA 98028, phone (425) 398-8900. That page lists reception hours of Monday through Friday, 9 a.m. to 5 p.m., and permit-counter hours of Monday through Thursday, 9 a.m. to 4 p.m. A conversation at that counter does not stop a sale. You do not need a remodel permit before KindKey looks.',
+          'A house inside the City of Kenmore is a King County recording. The deed records with the [King County Recorder](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office) at King Street Center, 201 S. Jackson St., Suite 204, Seattle, WA 98104, phone (206) 477-6620. In-person hours are 8:30 a.m. to 4:30 p.m. on weekdays, and recording ends at 3:30 p.m. Do not record a Kenmore deed at the Snohomish County Auditor in Everett because Bothell sits in both counties, and do not record it in Tacoma because KindKey’s office is in Auburn. A case to restrain a sale is filed in superior court, not at City Hall. For a King County deed, the [clerk’s locations](https://kingcounty.gov/en/dept/dja/courts-jails-legal-system/court-calendars-locations-operations/locations-hours) are the King County Courthouse at 516 Third Avenue, Room E-609, Seattle, and the Maleng Regional Justice Center at 401 Fourth Avenue N, Room 2C, Kent. The published phone is (206) 296-9300.',
         ],
       },
       {
-        heading: 'Read the notice before you borrow a number of days',
+        heading: 'Which notice controls the Kenmore sale date?',
         paragraphs: [
-          'Washington foreclosures on a deed of trust are mostly nonjudicial. Unless you were served with a summons, the file is usually chapter 61.24 RCW, the Deed of Trust Act, not a judicial foreclosure under chapter 61.12 RCW. KindKey will not tell you which caption you have. Read the paper. This site’s Washington foreclosure guide walks the same statute without a Kenmore city name. Your notice still controls. KindKey will not count the days on it. This site does not publish a Kenmore foreclosure rate, and KindKey will not invent one.',
-          'When RCW 61.24.030(8) applies, written notice of default is transmitted at least 30 days before a notice of sale is recorded, transmitted, or served. The statement that subsection requires says that failure to cure within 30 days of the date of mailing, or within 30 days of personal service, may lead to a notice of sale, and that the property may be sold at a date no less than 120 days in the future, or no less than 150 days in the future if the borrower received a letter under RCW 61.24.031. RCW 61.24.040 says that at least 90 days before the sale, or at least 120 days before the sale if a letter under RCW 61.24.031 is required, the trustee takes the notice-of-sale steps that section lists. The same section says the sale shall not take place less than 190 days from the date of default. A trustee can postpone. RCW 61.24.090 lets a borrower, grantor, or another person the section names cure at any time prior to the eleventh day before the date set in the recorded notice of sale, or, if the trustee continues the sale, prior to the eleventh day before the actual sale, by paying the trustee the amounts the section describes. Do not count any of those periods from a missed payment, from a conversation at City Hall, or from this article. The printed date on your notice is the fact. A housing counselor or a Washington attorney should read it with you. KindKey will not tell you that subsection (8) applies to your loan.',
-          'Foreclosure Fairness Act mediation is RCW 61.24.163. The statute says the program applies to borrowers who have been referred by a housing counselor or an attorney. Homeowners cannot refer themselves. The Washington State Department of Commerce’s foreclosure-fairness page says to contact a housing counselor at 1-877-894-HOME (4663), and it says counseling is free. The same page says a referral is submitted after a notice of default and no later than 90 days before the sale date in the notice of trustee’s sale. It also says that if an amended notice of trustee’s sale is recorded, and the borrower has not yet requested mediation on the current notice of default, the request must be made no later than 25 days before the sale date in the amended notice. RCW 61.24.163(2) states the 25-day amended-notice window after a trustee’s sale has been stayed under RCW 61.24.130. KindKey will not reconcile the page and the statute, and will not tell you which sentence fits your notice. Some loans and some smaller institutions are outside the program. A referral is not a promise that you keep the house. KindKey does not attend mediation and does not call your servicer. The Commerce page also points low- and moderate-income homeowners to the statewide civil legal aid line at 1-800-606-4819. Use the number printed on your notice if it differs. KindKey will not collect a reinstatement.',
-          'Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not tell you whether it applies to your sale. Do not deed the house to anyone outside escrow. Do not sign a contract in a parking lot off Bothell Way, or at the old Kenmore crossroads, because a date is close. Take the offer to a Washington attorney. Asking for a cash offer does not pause the trustee, and it does not extend a cure date.',
+          'The notice in your hand controls the dates. Do not count days from a missed payment, from a visit to City Hall, or from this article. Unless you were served with a summons, the file is usually [chapter 61.24 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=61.24), the Deed of Trust Act, rather than a judicial foreclosure under [chapter 61.12 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=61.12). When [RCW 61.24.030](https://app.leg.wa.gov/RCW/default.aspx?cite=61.24.030) applies, notice of default goes out at least 30 days before a notice of sale. [RCW 61.24.040](https://app.leg.wa.gov/RCW/default.aspx?cite=61.24.040) says the sale shall not take place less than 190 days from the date of default. [RCW 61.24.090](https://app.leg.wa.gov/RCW/default.aspx?cite=61.24.090) describes a cure before the eleventh day before the sale date in that section. A trustee can postpone. Read the notice with a housing counselor or a Washington attorney. KindKey will not tell you that a subsection applies to your loan.',
+          'Foreclosure Fairness Act mediation is [RCW 61.24.163](https://app.leg.wa.gov/RCW/default.aspx?cite=61.24.163). Homeowners cannot refer themselves. The Washington State Department of Commerce [Foreclosure Fairness Program](https://www.commerce.wa.gov/homeownership/foreclosure-fairness/) says to contact a housing counselor at 1-877-894-HOME (4663), and it says counseling is free. That page says a referral is submitted after a notice of default and no later than 90 days before the sale date, with a shorter window if an amended notice of trustee’s sale is recorded. Some loans are outside the program. KindKey does not attend mediation and does not call your servicer. The same page points low- and moderate-income homeowners to the statewide civil legal aid line at 1-800-606-4819. Washington has distressed-property rules under [RCW 61.34](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34). KindKey does not interpret that statute. Do not deed the house to anyone outside escrow.',
         ],
       },
       {
-        heading: 'A Kenmore mailing address is not the city limit',
+        heading: 'Is a Kenmore mailing address inside the city?',
         paragraphs: [
-          'The city’s history page describes the old mill at the edge of Lake Washington, on the flat land beside the river, the Moorlands after a bridge was built, homes north of the highway between the main intersection and Swamp Creek, and the Red Brick Highway, which that page says was first called Squire Boulevard in Kenmore and then became Bothell Brick Road. Those are place names in a history, not a title report. KindKey will not decide your city limit from the Moorlands, from Swamp Creek, from a park, or from a 98028 ZIP code. The closing agent orders the title report. Bothell, immediately east, is in both King County and Snohomish County. A Bothell tax bill is not this page. Woodinville is a different city. Lake Forest Park is a different city, even though the same fire department serves it. Shoreline, across from Lake Forest Park, has its own code article on this site and is not a Kenmore neighborhood.',
-          'Tell KindKey what the notice says and the condition, before anyone schedules a visit. Photos can start the file. If the house is not safe to enter, say so. An exterior look is enough to begin. Do not walk a house that is not safe just to satisfy a buyer. You do not have to catch up a payment, clear a yard, or replace a roof before KindKey looks. A house that has already been left empty is hard to watch. Break-ins and a city or county letter can continue while the payment default continues. Selling the house as it sits can move the property. It does not, by itself, stop the foreclosure.',
-          'If someone still lives there, say so. Do not force an occupant out so the house looks empty for a buyer. A sale does not, by itself, end a tenancy under chapter 59.18 RCW. KindKey will not serve a notice and will not tell you that it does. The statewide tenants page is that question. Kenmore does not have its own tenants page on this site. If nobody lives in the house, the statewide vacant-house page is that fact. A vacant house is not a house with a tenant who has not answered the phone. If a fire is why the payments stopped or why the house is hard to show, say what burned. The insurance claim stays with your insurer. Shoreline Fire Department’s station page lists Station 51, Kenmore, at 7220 NE 181st Street, Kenmore, WA 98028, and Station 57, Lake Forest Park, at 17020 Brookside Blvd NE, Lake Forest Park, WA 98155. The department publishes a main line of (206) 533-6500. The Kenmore station block publishes (425) 354-1780 and a fire-prevention line of (425) 354-1740. The department’s history page says that in February 2025 voters in Kenmore, Lake Forest Park, and Shoreline voted to create a regional fire authority by combining Shoreline Fire and the Northshore Fire Department, and that Northshore had served Kenmore and Lake Forest Park. A station address is not a finding that your parcel is inside Kenmore. KindKey is not the fire department and does not interpret a run report. Kenmore does not have a separate fire page on this site. The statewide fire page is that condition. The Kirkland fire guide is a different department, farther south on the lake.',
-          'If the owner has died, who can sign is a separate question from the mortgage. A person who lived in Kenmore lived in King County. KindKey will not file a probate and will not guess which relative can sign. You can ask for an offer while an attorney answers that. Do not sign a deed before the authority exists. The statewide inherited-house page is that file. A King County probate is not opened at Kenmore City Hall, and it is not the Snohomish County clerk in Everett or the Pierce County clerk in Tacoma. A King County property-tax bill is a different account from the mortgage and from a city utility bill. KindKey will not calculate the treasurer’s number. The Washington tax-delinquent guide is that sale. The Bothell tax guide is the neighboring city, not this parcel. A tax foreclosure and a mortgage foreclosure are different notices. If the letterhead is King County rather than the City of Kenmore, the parcel may be outside the limits even when the mail says Kenmore. King County’s code-enforcement page says the county’s authority is unincorporated King County and publishes (206) 296-6680. Read the header.',
+          'Not always. KindKey will not decide the city limit from a park, from Swamp Creek, or from a 98028 ZIP code. The closing agent orders the title report. Bothell, immediately east, is in both King County and Snohomish County. A Bothell tax bill is not this page. Lake Forest Park is a different city even though the same fire department serves it. If the letterhead is King County rather than the City of Kenmore, the parcel may be outside the limits even when the mail says Kenmore.',
+          'Tell KindKey what the notice says and the condition of the house. Photos can start the file. If the house is not safe to enter, say so. You do not have to catch up a payment, clear a yard, or replace a roof before KindKey looks. If someone still lives there, say so. A sale does not, by itself, end a tenancy under [chapter 59.18 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18). If a fire is why the payments stopped, the insurance claim stays with your insurer. [Shoreline Fire Department](https://shorelinefire.com/about/fire-stations/) lists Station 51 at 7220 NE 181st Street, Kenmore, WA 98028, phone (425) 354-1780, and a department line of (206) 533-6500. Its home page says voters in Kenmore, Lake Forest Park, and Shoreline created a regional fire authority in February 2025. A station address is not a finding that your parcel is inside Kenmore. If the owner has died, who can sign is a separate question. A King County probate is not opened at Kenmore City Hall. The city’s [code compliance page](https://www.kenmorewa.gov/government/departments/development-services/code-compliance) describes [chapter 15.40 of the Kenmore Municipal Code](https://www.codepublishing.com/WA/Kenmore/html/Kenmore15/Kenmore1540.html), the property-maintenance code the council adopted on October 16, 2023, by Ordinance No. 23-0577. A code letter is not a trustee notice.',
         ],
       },
       {
-        heading: 'A counselor, a listing, or a direct sale',
+        heading: 'Can I sell the Kenmore house before the trustee sale?',
         paragraphs: [
-          'If you want to keep the house, the counselor and your attorney are the first calls, not a buyer. Reinstatement, a repayment plan, and mediation are their conversation. KindKey will not tell you to skip them. If the house is updated and your attorney says the calendar still allows showings and a financed buyer, a listing can fit. Hire a licensed broker in King County for that path. Commission is negotiated with that broker and is not set by KindKey. KindKey will not run the listing and will not tell you a listed sale is a mistake. Do not sign two conflicting contracts.',
-          `The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey’s office is at 640 1st St SW in Auburn. The drive down I-405 does not add a repair requirement, and it does not move a Kenmore parcel into Snohomish County or Pierce County. KindKey does not promise a specific number of days. Owners who already have a sale date often need a shorter window. Owners who are still talking with a counselor, or with an attorney, can ask for longer. ${closing} The offer reflects the house as it sits, so it can be less than a retail price for a house that is current and repaired. Cash means the purchase is not waiting on a retail buyer’s mortgage approval. It does not mean a suitcase of money, and it does not erase the loan, a tax bill, a utility balance, or a judgment. If the payoff and the other amounts title requires are higher than the price, the lender has to agree before a sale can close. You see those numbers on the settlement statement before you close. You can say no.`,
-          'KindKey Home Buyers are foreclosure professionals. We have bought hundreds of houses facing foreclosure, and we work to close before the foreclosure sale date when title and the calendar allow it. That is a plan. It is not a promise that the trustee will stop. Do not skip a cure date or a court date because a buyer is looking at the house. Kenmore does not have a city page or a foreclosure page on this site. The statewide foreclosure page and the statewide as-is page are those guides. The Kent foreclosure page is a King County page farther south, in the Green River valley. The Federal Way foreclosure page is another King County page, toward the Sound. Neither city is a Kenmore neighborhood. Washington’s seller disclosure law is chapter 64.06 RCW. KindKey will not tell you how to mark the form. Answer with what you actually know. Reach out, and KindKey will help you through the whole process from start to finish, from the notice through the walkthrough, the written offer, and closing. We have done hundreds of these deals. You can say no.',
+          'Sometimes, if title can still transfer in time and the price covers what has to be paid at closing. Only your attorney, the lender, and the trustee can say whether the foreclosure is still stoppable. If you want to keep the house, call a housing counselor or a Washington attorney first. If the house is updated and your attorney says the calendar still allows a financed buyer, a listing can fit. Hire a licensed broker in King County. KindKey will not run the listing.',
+          'The direct sale is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose. KindKey does not promise a specific number of days and does not guarantee the trustee will stop. KindKey does not charge an agent commission or a separate assignment fee. Closing-cost responsibility is stated in the purchase agreement and can vary. Cash means the purchase is not waiting on a retail buyer’s mortgage. It does not erase the loan. If the payoff and the other amounts title requires are higher than the price, the lender has to agree before a sale can close. You see those numbers on the settlement statement. You can say no. Washington seller-disclosure law is [chapter 64.06 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06). Answer with what you actually know.',
         ],
       },
     ],
@@ -18825,18 +18580,18 @@ export const expansionBlogPosts: BlogPost[] = [
       {
         question: 'Does asking KindKey for an offer stop the trustee sale in Kenmore?',
         answer:
-          'No. A finished sale might pay what title requires if the price and the date work. The request itself does not postpone the trustee, and it does not extend a cure date. KindKey will not call your servicer. KindKey Home Buyers are foreclosure professionals and work to close before the sale date when title and the calendar allow it. That is not a guarantee the sale will stop. This article is not legal advice.',
+          'No. The request itself does not postpone the trustee and does not extend a cure date. A finished sale might pay what title requires if the price and the date work. KindKey does not call your servicer and does not guarantee the sale will stop.',
       },
       {
         question:
           'Is a Kenmore foreclosure recorded in Snohomish County because Bothell is next door?',
         answer:
-          'No. A house inside the City of Kenmore is a King County recording. The notice of sale is recorded where the deed of trust is of record. King County Recording is at 201 S. Jackson St., Suite 204, Seattle, phone (206) 477-6620. Bothell sits in both King County and Snohomish County. Do not take a Kenmore deed to the Snohomish County Auditor in Everett, or to the Pierce County Auditor in Tacoma. If the notice names a different county, follow the notice.',
+          'No. A house inside the City of Kenmore is a King County recording. King County Recording is at 201 S. Jackson St., Suite 204, Seattle, phone (206) 477-6620. Bothell sits in both King County and Snohomish County. Do not take a Kenmore deed to the Snohomish County Auditor. If the notice names a different county, follow the notice.',
       },
       {
         question: 'What if I also have a code letter, tenants, or a relative who died?',
         answer:
-          'Say so. KindKey buys the house as it sits and will not make an occupant leave. A city or county letter is not a trustee notice. Code compliance publishes codecompliance@kenmorewa.gov. Who can sign after a death is a question for a Washington attorney. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute. You can still request a cash offer while you get that advice.',
+          'Say so. KindKey buys the house as it sits and will not make an occupant leave. A city or county letter is not a trustee notice. Who can sign after a death is a question for a Washington attorney. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute. You can still request a cash offer while you get that advice.',
       },
     ],
     related: [
@@ -18846,29 +18601,19 @@ export const expansionBlogPosts: BlogPost[] = [
         description: 'The statewide guide. Kenmore has no separate foreclosure page.',
       },
       {
-        href: '/blog/sell-house-before-foreclosure-washington',
-        label: 'Selling before foreclosure in Washington',
-        description: 'Talk with an attorney about RCW 61.34 before you sign.',
+        href: '/areas/kent',
+        label: 'Sell a house in Kent',
+        description: 'A King County city page. Kent is not a Kenmore neighborhood.',
       },
       {
-        href: '/blog/notice-of-default-washington',
-        label: 'Notice of default in Washington',
-        description: 'The earlier paper. Your notice still controls the dates.',
+        href: '/areas/kent/sell-house-before-foreclosure',
+        label: 'Sell before foreclosure in Kent',
+        description: 'Another King County foreclosure page, farther south.',
       },
       {
-        href: '/blog/notice-of-trustee-sale-washington',
-        label: 'Notice of trustee sale in Washington',
-        description: 'The recorded sale notice. KindKey will not count the days.',
-      },
-      {
-        href: '/blog/washington-foreclosure-mediation-vs-selling',
-        label: 'Foreclosure mediation or a sale',
-        description: 'A counselor or an attorney refers you. KindKey does not attend.',
-      },
-      {
-        href: '/blog/behind-on-mortgage-payments-washington',
-        label: 'Behind on mortgage payments in Washington',
-        description: 'The statewide payments guide, without a Kenmore city name.',
+        href: '/areas/federal-way/sell-house-before-foreclosure',
+        label: 'Sell before foreclosure in Federal Way',
+        description: 'A King County foreclosure page toward the Sound.',
       },
       {
         href: '/blog/foreclosure-in-king-county-washington',
@@ -18876,104 +18621,14 @@ export const expansionBlogPosts: BlogPost[] = [
         description: 'A Kenmore deed of trust is a King County file.',
       },
       {
-        href: '/blog/foreclosure-in-pierce-county-washington',
-        label: 'Foreclosure in Pierce County',
-        description: 'A different county. Do not use it for a Kenmore deed.',
-      },
-      {
-        href: '/areas/kent/sell-house-before-foreclosure',
-        label: 'Sell before foreclosure in Kent',
-        description: 'A King County foreclosure page. Kent is not a Kenmore neighborhood.',
-      },
-      {
-        href: '/areas/kent',
-        label: 'Sell a house in Kent',
-        description: 'A King County city hub. The valley is not the north shore.',
-      },
-      {
-        href: '/areas/kent/sell-house-as-is',
-        label: 'Sell a house as-is in Kent',
-        description: 'A King County as-is page. Repairs do not have to be finished first.',
-      },
-      {
-        href: '/areas/federal-way/sell-house-before-foreclosure',
-        label: 'Sell before foreclosure in Federal Way',
-        description: 'Another King County foreclosure page, toward the Sound.',
-      },
-      {
-        href: '/areas/federal-way',
-        label: 'Sell a house in Federal Way',
-        description: 'A different King County city. Not the north shore.',
-      },
-      {
-        href: '/sell-house-as-is',
-        label: 'Sell a house as-is',
-        description: 'You do not have to catch up the loan or finish repairs before you ask.',
-      },
-      {
-        href: '/sell-house-with-code-violations',
-        label: 'Sell a house with code violations',
-        description: 'A city letter is not a notice of trustee’s sale.',
-      },
-      {
-        href: '/blog/sell-house-with-code-violations-washington',
-        label: 'Code violations in Washington',
-        description: 'The statewide code guide. Kenmore code compliance is a different desk.',
-      },
-      {
-        href: '/blog/sell-house-with-code-violations-shoreline-wa',
-        label: 'Code violations in Shoreline',
-        description: 'The next city west. A different municipal code.',
-      },
-      {
-        href: '/sell-vacant-house',
-        label: 'Sell a vacant house',
-        description: 'An empty house can still have a sale date.',
-      },
-      {
-        href: '/sell-house-with-tenants',
-        label: 'Sell a house with tenants',
-        description: 'A sale does not, by itself, end a tenancy.',
-      },
-      {
         href: '/sell-inherited-probate-house',
         label: 'Sell an inherited or probate house',
         description: 'Who can sign is separate from what the lender is owed.',
       },
       {
-        href: '/blog/selling-a-house-in-probate-washington',
-        label: 'Probate sales in Washington',
-        description: 'City Hall on 68th Avenue Northeast does not open the estate.',
-      },
-      {
-        href: '/sell-fire-damaged-house',
-        label: 'Sell a fire-damaged house',
-        description: 'The insurance claim stays with your insurer.',
-      },
-      {
-        href: '/blog/sell-fire-damaged-house-kirkland-wa',
-        label: 'Fire damage in Kirkland',
-        description: 'A different city and a different fire department, on the lake.',
-      },
-      {
-        href: '/blog/sell-tax-delinquent-house-washington',
-        label: 'Tax-delinquent houses in Washington',
-        description: 'A King County tax bill is a different account from the mortgage.',
-      },
-      {
-        href: '/blog/behind-on-property-taxes-bothell-wa',
-        label: 'Behind on property taxes in Bothell',
-        description: 'The neighboring city. Part of Bothell is in Snohomish County.',
-      },
-      {
-        href: '/blog/behind-on-payments-redmond-wa',
-        label: 'Behind on payments in Redmond',
-        description: 'Another King County trustee notice. Redmond is not Kenmore.',
-      },
-      {
-        href: '/how-it-works',
-        label: 'How a KindKey sale works',
-        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+        href: '/success',
+        label: 'Completed purchases',
+        description: 'Houses KindKey has bought. A request does not stop a trustee.',
       },
       {
         href: '/cash-offer',
@@ -18983,60 +18638,49 @@ export const expansionBlogPosts: BlogPost[] = [
     ],
     ctaTitle: 'Behind on Kenmore payments? Ask for a direct offer',
     ctaSubtitle:
-      'Call (206) 519-5463 or use the cash-offer form. You do not have to catch up the loan before you ask. We work to close before the sale date, and we do not guarantee the trustee will stop. Talk with an attorney. You can say no.',
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to catch up the loan before you ask. Asking does not postpone the trustee. Talk with an attorney. You can say no.',
   }),
   post('selling-an-inherited-or-probate-house-orting-wa', {
-    breadcrumbName: 'Probate houses in Orting',
+    breadcrumbName: 'Inherited houses in Orting',
     title: 'Selling an Inherited or Probate House in Orting, WA',
     description:
       'How Orting families sell an inherited house in a Pierce County probate. The clerk is in Tacoma, not at City Hall. Confirm who can sign. Not legal advice.',
     h1: 'Selling an Inherited or Probate House in Orting, WA',
     publishedAt: '2026-12-17',
+    lastUpdated: '2026-12-18',
     intro: [
-      'You sell an inherited Orting house by confirming who has authority to sign, then transferring the house as it sits. You do not have to empty it, repair it, clear a code case, or finish a permit before you ask for a number. ' +
-        office +
-        ' KindKey is not a probate attorney, a tax advisor, or a real estate agent or broker. This article is not legal or tax advice.',
-      'Orting is an incorporated city in Pierce County, in the valley south of Puyallup, with Mount Rainier in view the way the police department’s own page describes downtown. Puyallup, Sumner, and Bonney Lake are separate cities, not Orting neighborhoods. Graham, Kapowsin, and South Hill are other communities the fire district names. City Hall does not open a probate. A mailing city of Orting is not the city limit and it is not the courthouse. Bring the address on the tax bill.',
+      `You sell an inherited Orting house by confirming who has authority to sign, then transferring the house as it sits. You do not have to empty it, repair it, or finish a permit before you ask for a number. Do not sign a deed before that authority exists. ${office}`,
+      'Orting is an incorporated city in Pierce County, in the valley south of Puyallup. Puyallup, Sumner, and Bonney Lake are separate cities. City Hall does not open a probate. A mailing city of Orting is not the city limit and it is not the courthouse.',
     ],
     callout:
-      'You can ask for a number while your attorney confirms who can sign. Do not sign a deed before that authority exists. KindKey buys the house as it sits. You can say no after you see the offer.',
+      'You can ask for a number while your attorney confirms who can sign. KindKey buys the house as it sits. You can say no after you see the offer.',
     sections: [
       {
-        heading: 'The clerk is in Tacoma, not on Bridge Street',
+        heading: 'Where is an Orting probate filed?',
         paragraphs: [
-          'If the decedent lived in the City of Orting, the residence county is Pierce County. Pierce County probate is opened with the Clerk of the Superior Court. The clerk’s office is in Room 110 of the County-City Building, 930 Tacoma Ave. S., Tacoma, WA 98402. The clerk’s page lists counter hours of Monday through Friday, 8:30 a.m. to 4:30 p.m., and phone-service hours of Monday through Friday, 8:30 a.m. to 3:30 p.m. The published phone is (253) 798-7455. Confirm the hours before you go. KindKey will not file the case, choose the forms, or stand in line for you. The drive down the valley does not move the file to King County.',
-          'The clerk’s probate page, written for a self-represented party, lists a petition, an order, the original will if there is one, a notarized oath, one set of copies, and a $290 payment by cash, debit, money order, or cashier’s check. It says a probate case is needed when the decedent’s assets exceed $100,000 and/or include any real property. It lists the best hours to file those cases as 8:30 a.m. to 11 a.m. and 1:30 p.m. to 3 p.m. A house is real property. KindKey will not tell you whether that sentence fits your file, and KindKey will not assemble the packet. Confirm the current fee with the clerk before anyone relies on the figure, because fees change. This article is not a set of instructions for opening a case. Talk with a Washington attorney before you file.',
-          'RCW 11.96A.050, in the Washington Trust and Estate Dispute Resolution Act, lets a petitioner begin in a Washington county they select and lets another party ask the court to move the case. If the decedent lived in Orting, the residence county under that transfer rule is Pierce County. King County Superior Court, at the courthouse in Seattle or at the Maleng Regional Justice Center in Kent, is the wrong residence county for that decedent, even when a relative lives in Auburn or the family drives north. Snohomish County Superior Court in Everett is also the wrong courthouse. The City of Orting does not appoint a personal representative. Orting City Hall is at 104 Bridge Street South, Orting, WA 98360, with a mailing address of PO Box 489, Orting, WA 98360. The city’s contact page publishes (360) 893-2219 and lists office hours of Monday through Friday, 9:00 a.m. to 5:00 p.m., closed for lunch from 12:00 p.m. to 1:00 p.m. Confirm the hours. That building does not open an estate.',
-          'The police department is inside City Hall, at the Washington Avenue SE entrance. Its contact page publishes a business line of (360) 893-3111 and says a police report or a non-emergency response uses (800) 562-9800. The city’s code-enforcement page, on a different topic, prints 800-560-9800 for noise. Those are not the same digits. KindKey will not reconcile them. Use the page you are actually reading, and confirm the number before you call. Neither number opens a probate. KindKey will not call the police for you.',
+          'If the decedent lived in the City of Orting, the residence county is Pierce County, and the probate is opened with the Clerk of the Superior Court in Tacoma. It is not opened at Orting City Hall. The [clerk’s office](https://www.piercecountywa.gov/95/Clerk-of-the-Superior-Court) is in Room 110 of the County-City Building, 930 Tacoma Ave. S., Tacoma, WA 98402. The page lists counter hours of Monday through Friday, 8:30 a.m. to 4:30 p.m., phone-service hours until 3:30 p.m., and the phone (253) 798-7455. Confirm the hours. [RCW 11.96A.050](https://app.leg.wa.gov/RCW/default.aspx?cite=11.96A.050) lets a petitioner begin in a Washington county the petitioner selects and lets another party ask the court to move the case. For a decedent who lived in Orting, the residence county under that transfer rule is Pierce County. King County Superior Court in Seattle or Kent, and Snohomish County Superior Court in Everett, are the wrong residence county for that decedent.',
+          '[Orting City Hall](https://www.cityoforting.org/government/contact-us) is at 104 Bridge Street South, Orting, WA 98360, with a mailing address of PO Box 489, Orting, WA 98360. The contact page publishes (360) 893-2219 and lists office hours of Monday through Friday, 9:00 a.m. to 5:00 p.m., closed for lunch from 12:00 p.m. to 1:00 p.m. That building does not appoint a personal representative. The clerk’s [probate page](https://www.piercecountywa.gov/7785/Probate), written for a self-represented party, lists a petition, an order, the original will if there is one, a notarized oath, one set of copies, and a $290 payment by cash, debit, money order, or cashier’s check. It says a probate case is needed when the decedent’s assets exceed $100,000 and/or include any real property. A house is real property. Confirm the current fee on the [clerk’s fee page](https://www.piercecountywa.gov/375/Rules-Fees), because fees change. This article is not a set of instructions for opening a case. Talk with a Washington attorney before you file.',
         ],
       },
       {
-        heading: 'Letters, a trust, and a deed are not the same signature',
+        heading: 'Who can sign the deed for an Orting house?',
         paragraphs: [
-          'The closing agent will ask for letters testamentary or letters of administration, and for the order that says whether the personal representative has nonintervention powers. A will may say “executor.” Washington law uses “personal representative” for the appointed person. If the powers were granted, RCW 11.68.090 gives that person authority to sell the decedent’s real property without a further court order, and without following chapter 11.56 RCW, subject to the will and the representative’s duties. The duties include good faith, honest judgment, and the interests of the beneficiaries. The will can restrict the sale. RCW 11.68.011 is the grant statute. If the powers were not granted, or a later order restricts them, a sale may have to follow the court process in chapter 11.56 RCW. KindKey will not read the letters and tell you which path you are on. Your attorney does that. This is not legal advice.',
-          'An agreement among siblings, including siblings in Puyallup, Sumner, Tacoma, or another state, is not a substitute for the signature title requires. One heir’s enthusiasm does not create letters. One heir’s objection does not, by itself, rewrite letters that are already in effect. If someone has filed a petition, ask your attorney whether the personal representative may still sign. Do not accept an offer and sign in the middle of that question because a buyer is ready. You can request a written number so the family can see it. Accepting it is a different step.',
-          'Some parents put the house in a living trust. Some recorded a transfer-on-death deed under chapter 64.80 RCW. Those paths are not a probate while the owner is alive, and a transfer-on-death deed is not letters. A Washington attorney, and then the title company, reads the document that is actually on title. KindKey will not interpret the trust. The deed, once the right person can sign, records with the Pierce County Auditor at 2401 S. 35th St., Room 200, Tacoma, WA 98409. The auditor’s page lists hours of Monday through Friday, 8:30 a.m. to 12:00 p.m. and 1:00 p.m. to 4:30 p.m., and publishes (253) 798-7427. The recorded-documents page publishes (253) 798-7440 for recording questions, says appointments are recommended, and also prints Monday through Friday, 8:30 a.m. to 4:30 p.m. Confirm the hours and the lunch closure before you go. Do not record a Pierce County deed at the King County Recorder in Seattle, or at the Snohomish County Auditor in Everett, because someone in the family lives there or because KindKey’s office is in Auburn. Most of Auburn is King County. A southern slice of Auburn records in Pierce County. Orting is not that slice, and it is not Auburn.',
+          'The closing agent asks for letters testamentary or letters of administration, and for whether the personal representative has nonintervention powers. A will may say “executor.” Washington law uses “personal representative” for the appointed person. An agreement among siblings is not a substitute for the signature title requires. If the powers were granted, [RCW 11.68.090](https://app.leg.wa.gov/RCW/default.aspx?cite=11.68.090) gives that person authority to sell the decedent’s real property without a further court order and without following [chapter 11.56 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=11.56), subject to the will and the representative’s duties. [RCW 11.68.011](https://app.leg.wa.gov/RCW/default.aspx?cite=11.68.011) is the grant statute. If the powers were not granted, a sale may have to follow chapter 11.56 RCW. Your attorney reads the letters. KindKey does not.',
+          'A living trust and a transfer-on-death deed under [chapter 64.80 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=64.80) are not letters. The title company reads the document that is actually on title. Once the right person can sign, an Orting deed records with the [Pierce County Auditor](https://www.piercecountywa.gov/93/Auditor) at 2401 S. 35th St., Room 200, Tacoma, WA 98409, phone (253) 798-7427. The [recorded-documents page](https://www.piercecountywa.gov/359/Recorded-Documents) publishes (253) 798-7440 for recording questions. Do not record a Pierce County deed at the King County Recorder because a relative lives in Auburn or Kent. Orting is not the southern slice of Auburn that records in Pierce County.',
         ],
       },
       {
-        heading: 'Downtown, the valley, and an Orting mailing address',
+        heading: 'Does an Orting mailing address mean the house is in the city?',
         paragraphs: [
-          'The police department describes its office as downtown Orting, in the shadow of Mount Rainier. That sentence is not a map of the city limit. A house on Bridge Street, a house farther out toward the edge of town, and a house with an Orting mailing address that the tax bill places in unincorporated Pierce County are different files. KindKey will not draw the line from a ZIP code of 98360, from a school name, or from how close the mountain looks. The closing agent orders the title report. Puyallup is the city down the valley to the north. Sumner and Bonney Lake are separate cities. Graham, Kapowsin, and South Hill are communities Central Pierce Fire & Rescue names. They are not rooms inside Orting City Hall. This site does not have an Orting city page or an Orting inherited-house page. It does have a Puyallup city page, a Sumner city page, and a Bonney Lake city page. Those counters are not 104 Bridge Street South.',
-          'You do not have to empty the rooms, mow to a listing standard, or fly home for showings before KindKey looks. Take what the family wants. Leave the rest. If a relative still lives in the house, do not force that person out so the house looks vacant. Occupancy belongs with your attorney. You also do not need a building permit before the visit. KindKey does not pull a permit. The city’s building page says permit applications go through Cloudpermit, that electrical permits are issued by the Washington State Department of Labor & Industries, and that the building official can be reached at (360) 893-9007, Tuesday through Friday, 7:00 a.m. to 4:00 p.m. That counter is not a step KindKey requires.',
-          'The city’s code-enforcement page says the officer contacts owners who are in violation, explains the violation, and seeks voluntary compliance before an enforcement action. It publishes (253) 385-9525 and codeenforcement@cityoforting.org. The page lists typical complaints that include illegal occupancy of a recreational vehicle, a business in a house, uncontrolled vegetation, a dilapidated building, trash and junk, an abandoned appliance or vehicle, an unpermitted land use, and a nuisance affecting public health. It says the city does not enforce animal calls, which it sends to Pierce County at 253-798-PETS, does not enforce a homeowners’ association’s covenants, and does not decide a neighbor’s boundary dispute. KindKey will not match your letter to that list and will not appear at a hearing. If the letterhead is Pierce County rather than the City of Orting, the parcel may be outside the limits even when the mail says Orting. Pierce County code enforcement for unincorporated property publishes (253) 798-4636 at 2401 S 35th St, Room 2, Tacoma, WA 98409. Read the header. The statewide code-violations page is that letter. Orting does not have a separate code page on this site. The Puyallup code page is the city to the north.',
-          'If someone still lives there under a rental agreement, say so. Chapter 59.18 RCW is Washington’s Residential Landlord-Tenant Act. Selling the house does not, by itself, end a tenancy. KindKey will not serve a notice and will not tell you that it does. The statewide tenants page is that file. Orting does not have its own tenants page on this site. The Puyallup tenants page is the nearest city page. If the house has been empty since the funeral, the statewide vacant-house page is the maintenance question. This page is about who can sign. Furniture and deferred repairs can stay. The statewide heavy-repair page is that condition. Washington’s seller disclosure law is chapter 64.06 RCW. KindKey will not tell you how to mark the form, whether an exemption applies, or what a prior owner should have disclosed. Ask a Washington real estate attorney if you are unsure. Answer with what you actually know. A septic tank or a well, if the parcel has one, is a disclosure fact, not a system KindKey certifies. The Puyallup septic guide is that city’s page, including South Hill. It is not an Orting inspection. KindKey will not decide which system your lot uses.',
-          'If a fire is why the house is hard to show, say what burned. Central Pierce Fire & Rescue, also called Pierce County Fire District 6, says on its about page that in April 2025 community members in Graham Fire & Rescue and Orting Valley Fire & Rescue voted to merge with the district, and that as of January 1, 2026 the combined district serves communities that include Orting, Graham, Kapowsin, Puyallup, South Hill, Spanaway, Parkland, and Frederickson. The same page places the administrative office at 1015 39th Ave SE, Suite 120, Puyallup, WA 98374, with a mailing address of PO Box 940, Spanaway, WA 98387, and publishes (253) 538-6400. The district’s history page says Pierce County Fire Protection District No. 18 was created in 1954, that the City of Orting Fire Department contracted with that district in 2006, that voters annexed the city department into District 18 in 2010 and the name became Orting Valley Fire & Rescue, and that Orting Valley contracted with Central Pierce in 2023 before the merger vote. KindKey will not pick which station covers a parcel and will not interpret a run report. The insurance claim stays with your insurer. Orting does not have a separate fire page on this site. The Puyallup fire page is the city page. The South Hill fire guide is the unincorporated plateau, and a different parcel. The statewide fire page is the wider guide.',
+          'No. A house on Bridge Street, a house farther out, and a house whose tax bill places it in unincorporated Pierce County can share an Orting mailing city. KindKey will not draw the line from ZIP code 98360. The closing agent orders the title report. Puyallup, Sumner, and Bonney Lake are separate cities.',
+          'You do not have to empty the rooms or fly home for showings before KindKey looks. If a relative still lives in the house, do not force that person out so the house looks vacant. You also do not need a building permit before the visit. The city’s [building page](https://www.cityoforting.org/government/building-department) says applications go through Cloudpermit, that electrical permits are issued by the Washington State Department of Labor & Industries, and that the building official can be reached at (360) 893-9007, Tuesday through Friday, 7:00 a.m. to 4:00 p.m. The [code-enforcement page](https://www.cityoforting.org/government/code-enforcement) publishes (253) 385-9525 and codeenforcement@cityoforting.org, and it lists typical complaints such as an unpermitted land use, a dilapidated building, and junk. If the letterhead is Pierce County, the parcel may be outside the city. [Pierce County code enforcement](https://www.piercecountywa.gov/1571/Code-Enforcement) publishes (253) 798-4636. If someone lives there under a rental agreement, a sale does not, by itself, end a tenancy under [chapter 59.18 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18). Washington seller-disclosure law is [chapter 64.06 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06). Answer with what you actually know.',
         ],
       },
       {
-        heading: 'A loan, a tax bill, and a direct sale',
+        heading: 'Can the family sell if the loan or the taxes are behind?',
         paragraphs: [
-          'If the estate is also behind on the mortgage, there are two clocks: the court file and the lender’s notice. Asking for an offer does not postpone a trustee. Talk with a Washington attorney before you sign. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and does not claim an estate sale is exempt. KindKey will not take a deed outside escrow. Orting does not have a separate foreclosure page on this site. The Pierce County foreclosure guide and the statewide foreclosure guide are that notice. The Puyallup foreclosure page is the city page, for a parcel the closing agent places inside Puyallup. A Pierce County property-tax bill is a different account from a mortgage and from a city utility. KindKey will not calculate the treasurer’s number and will not give tax advice about basis or a gain. Take those questions to a tax professional. The Washington tax-delinquent guide is that bill.',
-          'The direct-sale sequence is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose with the closing agent. KindKey’s office is at 640 1st St SW in Auburn. The drive does not add a repair requirement, and it does not move an Orting parcel into King County. KindKey does not promise a specific number of days. Heirs who already live somewhere else often want a shorter window. A family that still needs to take belongings can ask for longer. ' +
-            closing +
-            ' Cash means KindKey is not waiting on a retail buyer’s mortgage. It does not mean a suitcase of money, and it does not erase a mortgage, a tax bill, or a lien. The offer reflects the house as it sits, so it can be less than a retail price for a repaired, empty house. You see the payoffs on the settlement statement before you close. You can say no. Sign only after your attorney says the signer is clear. The statewide inherited-house page is the general guide. The Puyallup inherited-house page is the nearest city page on this site. Puyallup is not an Orting neighborhood.',
-          'A listing can fit a house that is in good condition if the person with authority can cooperate on showings and a broker will take it. Hire a licensed broker in Pierce County. Commission is negotiated with that broker and is not set by KindKey. KindKey will not run the listing and will not tell you a listed sale is a mistake. Do not sign two conflicting contracts. The comparison of an estate sale and an as-is house sale is the belongings question. KindKey buys the house. KindKey does not run a tag sale.',
-          'A Sumner or Bonney Lake house uses the same Pierce County clerk and is still not Orting. A Puyallup house is Pierce County and a different city permit counter. A South Hill address that says Puyallup can be unincorporated Pierce County. A Tacoma house is the county seat and a different city. A Gig Harbor house is Pierce County and a different peninsula. An Auburn or Kent house can be a King County probate. Do not use this Orting page for those files. Reach out, and KindKey will help you through the whole process from start to finish, from the first description of the house through the walkthrough, the written offer, and closing. You can say no.',
+          'Sometimes, if the person with authority can sign and the amounts that have to be paid can be handled at closing. Asking for an offer does not postpone a trustee. If the estate is also behind on the mortgage, talk with a Washington attorney before you sign. Washington has distressed-property rules under [RCW 61.34](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34). KindKey does not interpret that statute and does not claim an estate sale is exempt. KindKey will not take a deed outside escrow. A Pierce County property-tax bill is a different account from a mortgage. KindKey does not give tax advice about basis or a gain.',
+          'The direct sale is a call or the cash-offer form, one walkthrough when the house is safe to enter, a written offer, and a closing date you help choose. Sign only after your attorney says the signer is clear. KindKey does not charge an agent commission or a separate assignment fee. Closing-cost responsibility is stated in the purchase agreement and can vary. The offer reflects the house as it sits, so it can be less than a retail price for a repaired, empty house. You can say no. A listing can fit a house in good condition if the person with authority can cooperate on showings. Hire a licensed broker in Pierce County. KindKey buys the house. KindKey does not run a tag sale. If a fire is why the house is hard to show, say what burned. [Central Pierce Fire & Rescue](https://www.centralpiercefire.org/about-us/) serves Orting after the 2025 merger and publishes (253) 538-6400. The insurance claim stays with your insurer.',
         ],
       },
     ],
@@ -19044,22 +18688,22 @@ export const expansionBlogPosts: BlogPost[] = [
       {
         question: 'Where is an Orting probate filed?',
         answer:
-          'If the decedent lived in Orting, Pierce County is the residence county. Filings go to the Clerk of the Superior Court in Room 110 of the County-City Building, 930 Tacoma Ave. S., Tacoma, phone (253) 798-7455. City Hall at 104 Bridge Street South does not open the estate. Ask a Washington attorney before you file. KindKey will not file.',
+          'If the decedent lived in Orting, Pierce County is the residence county. Filings go to the Clerk of the Superior Court in Room 110 of the County-City Building, 930 Tacoma Ave. S., Tacoma, phone (253) 798-7455. City Hall at 104 Bridge Street South does not open the estate. Ask a Washington attorney before you file.',
       },
       {
         question: 'Can the family sell before probate is finished?',
         answer:
-          'Sometimes, if the personal representative can sign and any court step your attorney identifies is done. With nonintervention powers, RCW 11.68.090 allows a sale of real property without a further court order, subject to the will and the representative’s duties. Without those powers, chapter 11.56 RCW may apply. This is not legal advice. Call (206) 519-5463 or use the cash-offer form if you want a number to review. Do not sign before the authority exists.',
+          'Sometimes, if the personal representative can sign and any court step your attorney identifies is done. With nonintervention powers, RCW 11.68.090 allows a sale of real property without a further court order, subject to the will and the representative’s duties. Without those powers, chapter 11.56 RCW may apply. Call (206) 519-5463 or use the cash-offer form if you want a number to review. Do not sign before the authority exists.',
       },
       {
         question: 'Does an Orting mailing address mean the house is inside the city?',
         answer:
-          'No. Kapowsin and some other valley addresses can use an Orting mailing city and still sit outside the city limits. Puyallup, Sumner, and Bonney Lake are separate cities. Graham is a different community. The closing agent confirms the parcel. You can still ask for a cash offer either way.',
+          'No. Some valley addresses use an Orting mailing city and still sit outside the city limits. Puyallup, Sumner, and Bonney Lake are separate cities. The closing agent confirms the parcel. You can still ask for a cash offer either way.',
       },
       {
         question: 'Do heirs have to empty the house, and what if a foreclosure notice arrived?',
         answer:
-          'No. Belongings can stay. An open letter does not have to be finished before KindKey looks. If a foreclosure notice is also in the file, talk with a Washington attorney before you sign. Asking for an offer does not postpone a trustee. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not take a deed outside escrow. You can say no.',
+          'No. Belongings can stay. If a foreclosure notice is also in the file, talk with a Washington attorney before you sign. Asking for an offer does not postpone a trustee. Washington has distressed-property rules under RCW 61.34. KindKey does not interpret that statute and will not take a deed outside escrow. You can say no.',
       },
     ],
     related: [
@@ -19069,14 +18713,14 @@ export const expansionBlogPosts: BlogPost[] = [
         description: 'The statewide page. Orting has no separate inherited-house page.',
       },
       {
-        href: '/blog/selling-a-house-in-probate-washington',
-        label: 'Probate sales in Washington',
-        description: 'Letters, and why City Hall does not open the estate.',
+        href: '/areas/puyallup',
+        label: 'Sell a house in Puyallup',
+        description: 'The nearest city page. Puyallup is not an Orting neighborhood.',
       },
       {
-        href: '/blog/how-to-sell-an-estate-house-in-washington',
-        label: 'How to sell an estate house in Washington',
-        description: 'The order of the work, from the petition to the deed.',
+        href: '/areas/puyallup/sell-inherited-probate-house',
+        label: 'Inherited houses in Puyallup',
+        description: 'The matching city page. Do not use it for an Orting parcel.',
       },
       {
         href: '/blog/selling-an-estate-house-in-pierce-county',
@@ -19084,44 +18728,9 @@ export const expansionBlogPosts: BlogPost[] = [
         description: 'The clerk is in Tacoma, not on Bridge Street.',
       },
       {
-        href: '/blog/selling-an-estate-house-in-king-county',
-        label: 'Estate houses in King County',
-        description: 'A different clerk. Do not use it for an Orting decedent.',
-      },
-      {
-        href: '/blog/estate-sale-vs-selling-the-house-as-is',
-        label: 'Estate sale or sell the house as-is',
-        description: 'Keepsakes first. KindKey buys the house, not the tag sale.',
-      },
-      {
-        href: '/blog/selling-an-estate-house-when-heirs-disagree',
-        label: 'When heirs disagree',
-        description: 'A family vote is not the signature title requires.',
-      },
-      {
-        href: '/blog/estate-house-repairs-mortgage-taxes-liens',
-        label: 'Repairs, a mortgage, taxes, and liens',
-        description: 'A bad roof does not create letters. A new roof does not either.',
-      },
-      {
-        href: '/areas/puyallup',
-        label: 'Sell a house in Puyallup',
-        description: 'The nearest city page on this site. Puyallup is not an Orting neighborhood.',
-      },
-      {
-        href: '/areas/puyallup/sell-inherited-probate-house',
-        label: 'Inherited houses in Puyallup',
-        description: 'The matching Puyallup page. Do not use it for an Orting parcel.',
-      },
-      {
-        href: '/areas/puyallup/sell-house-as-is',
-        label: 'Sell a house as-is in Puyallup',
-        description: 'The nearest as-is city page. Orting does not have one.',
-      },
-      {
-        href: '/sell-house-as-is',
-        label: 'Sell a house as-is',
-        description: 'Repairs are not a precondition of an offer.',
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'A trustee notice is a different deadline from the court file.',
       },
       {
         href: '/areas/sumner',
@@ -19129,114 +18738,9 @@ export const expansionBlogPosts: BlogPost[] = [
         description: 'A valley city to the north. A different permit counter.',
       },
       {
-        href: '/areas/sumner/sell-inherited-probate-house',
-        label: 'Inherited houses in Sumner',
-        description: 'The same Pierce County clerk, and a different city.',
-      },
-      {
-        href: '/blog/selling-an-inherited-or-probate-house-sumner-wa',
-        label: 'Inherited houses in Sumner, the article',
-        description: 'Sumner City Hall does not open an Orting estate.',
-      },
-      {
-        href: '/areas/bonney-lake',
-        label: 'Sell a house in Bonney Lake',
-        description: 'The plateau city. Not downtown Orting.',
-      },
-      {
-        href: '/areas/bonney-lake/sell-inherited-probate-house',
-        label: 'Inherited houses in Bonney Lake',
-        description: 'Another Pierce County inherited-house page.',
-      },
-      {
-        href: '/blog/selling-an-inherited-or-probate-house-bonney-lake-wa',
-        label: 'Inherited houses in Bonney Lake, the article',
-        description: 'A different city on the same county clerk’s docket.',
-      },
-      {
-        href: '/sell-vacant-house',
-        label: 'Sell a vacant house',
-        description: 'An empty Orting house does not have to be cleaned out first.',
-      },
-      {
-        href: '/areas/puyallup/sell-vacant-house',
-        label: 'Vacant houses in Puyallup',
-        description: 'The nearest vacant-house city page on this site.',
-      },
-      {
-        href: '/sell-house-with-tenants',
-        label: 'Sell a house with tenants',
-        description: 'A sale does not, by itself, end a tenancy.',
-      },
-      {
-        href: '/areas/puyallup/sell-house-with-tenants',
-        label: 'Tenants in Puyallup',
-        description: 'The nearest tenants city page. Orting does not have one.',
-      },
-      {
-        href: '/sell-hoarder-house',
-        label: 'Sell a hoarder or heavy-repair house',
-        description: 'Contents and deferred repairs can stay.',
-      },
-      {
-        href: '/sell-house-with-code-violations',
-        label: 'Sell a house with code violations',
-        description: 'Orting code enforcement is not the probate court.',
-      },
-      {
-        href: '/areas/puyallup/sell-house-with-code-violations',
-        label: 'Code violations in Puyallup',
-        description: 'A city notice to the north. An unincorporated posting is a county file.',
-      },
-      {
-        href: '/sell-fire-damaged-house',
-        label: 'Sell a fire-damaged house',
-        description: 'The insurance claim stays with your insurer.',
-      },
-      {
-        href: '/areas/puyallup/sell-fire-damaged-house',
-        label: 'Fire-damaged houses in Puyallup',
-        description: 'The city fire page. Central Pierce also serves Orting.',
-      },
-      {
-        href: '/blog/sell-fire-damaged-house-south-hill-wa',
-        label: 'Fire damage on South Hill',
-        description: 'The same fire district. An unincorporated plateau, not this city.',
-      },
-      {
-        href: '/blog/sell-house-with-septic-or-drainfield-puyallup-wa',
-        label: 'Septic and drainfields in Puyallup and on South Hill',
-        description: 'That city’s page. It is not an Orting inspection.',
-      },
-      {
-        href: '/sell-house-before-foreclosure',
-        label: 'Sell a house before foreclosure',
-        description: 'A trustee notice is a different deadline from the court file.',
-      },
-      {
-        href: '/areas/puyallup/sell-house-before-foreclosure',
-        label: 'Sell before foreclosure in Puyallup',
-        description: 'The nearest foreclosure city page. Orting does not have one.',
-      },
-      {
-        href: '/blog/foreclosure-in-pierce-county-washington',
-        label: 'Foreclosure in Pierce County',
-        description: 'An Orting deed of trust is a Pierce County file.',
-      },
-      {
-        href: '/blog/sell-house-before-foreclosure-washington',
-        label: 'Selling before foreclosure in Washington',
-        description: 'Talk with an attorney about RCW 61.34 before you sign.',
-      },
-      {
-        href: '/blog/sell-tax-delinquent-house-washington',
-        label: 'Tax-delinquent houses in Washington',
-        description: 'A Pierce County tax bill is a different account from a mortgage.',
-      },
-      {
-        href: '/how-it-works',
-        label: 'How a KindKey sale works',
-        description: 'One walkthrough, a written offer, and a closing date you help choose.',
+        href: '/success',
+        label: 'Completed purchases',
+        description: 'Houses KindKey has bought. Asking does not create authority to sign.',
       },
       {
         href: '/cash-offer',
