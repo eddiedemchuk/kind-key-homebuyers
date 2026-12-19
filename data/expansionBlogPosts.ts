@@ -19491,4 +19491,263 @@ export const expansionBlogPosts: BlogPost[] = [
     ctaSubtitle:
       'Call (206) 519-5463 or use the cash-offer form. You do not have to remove the tenant or finish repairs first. Talk with a landlord-tenant attorney before you serve a notice. You can say no.',
   }),
+  post('sell-house-with-tenants-auburn-wa', {
+    breadcrumbName: 'Tenants in Auburn',
+    title: 'Selling a House with Tenants in Auburn, WA',
+    description:
+      'How Auburn landlords sell a house with tenants in place. The parcel decides King County or Pierce County court. KindKey buys as a principal. Not legal advice.',
+    h1: 'Selling a House with Tenants in Auburn, WA',
+    publishedAt: '2026-12-19',
+    intro: [
+      'You can sell a house with tenants in Auburn without evicting the tenant first. KindKey Home Buyers LLC buys the house as a principal, as it sits, with the rental still in place.',
+      'KindKey buys in King County, Pierce County, Kitsap County, and Snohomish County from 640 1st St SW, Auburn, WA 98001. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). KindKey is not a real estate agent or broker. This article is not legal advice. Before you serve a notice or change a lock, talk with a Washington landlord-tenant attorney.',
+    ],
+    callout:
+      'You can ask for a cash offer with the tenants still in the Auburn house. You can say no after you see the offer.',
+    sections: [
+      {
+        heading:
+          'Can you sell a tenant-occupied house in Auburn without evicting the tenant first?',
+        paragraphs: [
+          'Yes. A sale and an eviction are different steps. A landlord who is tired of the rental can sell without delivering a vacant house. KindKey buys with the tenant in place. Share the rent, the term, and whether you hold a deposit.',
+          'The tenant’s right to stay comes from the rental agreement and from [chapter 59.18 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18), Washington’s Residential Landlord-Tenant Act. Selling the house does not, by itself, end the tenancy. Downtown Auburn, Lea Hill, Lakeland Hills, and West Valley can share an Auburn mailing address and still be different parcels. Algona and Pacific are separate cities. The [Auburn city page](/areas/auburn) is the local guide. The closing agent confirms the parcel.',
+        ],
+      },
+      {
+        heading:
+          'Does the county line decide whether an Auburn landlord-tenant case goes to Kent or Tacoma?',
+        paragraphs: [
+          'Yes. The parcel, not the words “Auburn, WA,” decides the county. Most of Auburn is in King County. A southern portion is in Pierce County. [RCW 4.12.010](https://app.leg.wa.gov/RCW/default.aspx?cite=4.12.010) says an action for possession of real property is commenced in the county where the property sits.',
+          'A King County Auburn parcel is a King County Superior Court matter. [LCR 82](https://kingcounty.gov/en/dept/dja/courts-jails-legal-system/superior-court-local-rules/local-civil-rules/lcr-82) places unlawful-detainer cases in the case assignment area where the property is located, and it defines the Kent Case Assignment Area as King County south of Interstate 90, with listed exceptions that do not include Auburn. The [Maleng Regional Justice Center](https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-calendars-locations-operations/superior-court-locations/maleng-regional-justice-center) is the full-service court for south King County, at 401 Fourth Avenue N, Kent, WA 98032. The [clerk’s locations page](https://kingcounty.gov/en/dept/dja/courts-jails-legal-system/court-calendars-locations-operations/locations-hours) lists that counter at Room 2C. The [King County unlawful-detainer page](https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/ex-parte-probate-unlawful-detainer/unlawful-detainers) names both the Seattle courthouse and the Maleng center.',
+          'A Pierce County Auburn parcel is a Pierce County Superior Court matter. The [Pierce County eviction page](https://www.piercecountywa.gov/7823/EvictionUnlawful-Detainer) says unlawful-detainer actions are filed in the Pierce County Superior Court Clerk’s Office at the County-City Building, 930 Tacoma Ave. S., Room 110, Tacoma, WA 98402, phone (253) 798-7455, according to the [clerk’s page](https://www.piercecountywa.gov/95/Clerk-of-the-Superior-Court). A King County Auburn deed records with the [King County Recorder](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office). A Pierce County Auburn deed records with the [Pierce County Auditor](https://www.piercecountywa.gov/93/Auditor). City of Auburn rental rules can still apply inside the city limits either way.',
+        ],
+      },
+      {
+        heading: 'What do Auburn’s rental license and housing rules require?',
+        paragraphs: [
+          'Most non-owner-occupied rentals in Auburn need a city rental housing license. The license is a city paper. It is not the deed, and it is not a notice to the tenant.',
+          'The city’s [rental housing page](https://www.auburnwa.gov/city_hall/community_development/landlord_tenant_info/landlords/rental_housing) says most forms of renting residential property in Auburn require a Rental Housing License, and that a non-owner-occupied house on a single lease needs that license. Questions go to (253) 931-3090, option 2. [Chapter 5.22 of the Auburn City Code](https://auburn.municipal.codes/ACC/5.22) is the rental-housing business-license chapter. [ACC 5.22.030](https://auburn.municipal.codes/ACC/5.22.030) says each rental housing business operating in the city shall obtain and maintain a city business license. [ACC 5.22.080](https://auburn.municipal.codes/ACC/5.22.080) says a license issued under that chapter is not transferable or assignable.',
+          'The city’s [landlord and tenant page](https://www.auburnwa.gov/city_hall/community_development/landlord_tenant_info) says its rental information applies inside Auburn city limits. It summarizes [chapter 5.23](https://auburn.municipal.codes/ACC/5.23), including a city Notice of Tenant Resources when a landlord serves certain notices. [ACC 5.23.060](https://auburn.municipal.codes/ACC/5.23.060) requires owners of some multifamily buildings with five or more units to notify the city before listing, with exceptions the section lists, including a property that is not listed for sale. Read that section with your attorney if the house has more than one unit.',
+        ],
+      },
+      {
+        heading: 'What notice, deposit, and showing rules apply when an Auburn rental is sold?',
+        paragraphs: [
+          'If you sell with the tenant in place, you are not serving a notice to end the tenancy. If you want the house empty first, [RCW 59.18.650](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.650) is the just-cause statute. If the tenancy continues and the landlord changes, the deposit moves to the next landlord. Showings follow the entry rules in the same chapter.',
+          'Subsection (2)(e) of RCW 59.18.650, in the text marked effective until January 1, 2028, lists one cause as the tenant remaining after the owner elects to sell a single-family residence and the landlord has given at least 90 days’ advance written notice of the date possession ends. That subsection defines “elects to sell” as reasonable attempts to sell within 30 days after the tenant vacates, at a minimum by listing at a reasonable price with a realty agency or on a multiple listing service. Subsection (5) does not end a fixed term early unless both sides agree in writing and the tenant has at least 60 days to vacate. An off-market sale is not a brokerage listing. The [Auburn tenants page](/areas/auburn/sell-house-with-tenants) and the [statewide tenants page](/sell-house-with-tenants) are the local and general guides.',
+          '[RCW 59.18.270](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.270) says that when landlord status transfers during the tenancy, sums in the deposit trust account transfer at the same time to an equivalent trust account of the successor, and the successor promptly tells the tenant the name, address, and location of the new depository. [RCW 59.18.150](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.150) says the tenant shall not unreasonably withhold consent to entry to exhibit the dwelling to prospective or actual purchasers. Except in an emergency or when notice is impracticable, the landlord gives at least two days’ written notice of intent to enter. The tenant shall not unreasonably withhold consent to entry at a specified time where the landlord has given at least one day’s notice of intent to enter to exhibit the dwelling to prospective or actual purchasers. KindKey can start from photos and your description when a showing is not practical.',
+        ],
+      },
+      {
+        heading:
+          'Should a tired Auburn landlord sell with the tenants in place or wait until the house is vacant?',
+        paragraphs: [
+          'Selling with the tenants in place does not require an eviction. Waiting for a vacancy means your attorney maps the notice, the lease term, and any city notice that applies before anyone treats the house as empty. KindKey is based in Auburn and buys tenant-occupied houses as-is, without requiring showings or repairs.',
+          'The in-place sale is a written offer and a closing date you help choose. A walkthrough happens when it is appropriate and after the notice the statute describes. Repairs can wait, and the tenant does not have to leave. A direct sale to KindKey is not a brokerage listing. The [Auburn as-is page](/areas/auburn/sell-house-as-is) is the local as-is guide. If the rental loan is also behind, talk with a Washington attorney about [RCW 61.34](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34) before you sign.',
+          'KindKey does not charge an agent commission or a separate assignment fee. Closing-cost responsibility is in the purchase agreement and can vary. The offer reflects the house and the tenancy, so it can be less than a retail price for a vacant, updated house. Payoffs and credits are on the settlement statement before you close. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I sell my Auburn rental without removing the tenant?',
+        answer:
+          'Yes. KindKey buys Auburn houses with the tenant in place. You do not have to finish repairs or deliver a vacant house first. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). You can say no.',
+      },
+      {
+        question: 'Does an Auburn mailing address decide the courthouse?',
+        answer:
+          'No. Most of Auburn is in King County, and a southern portion is in Pierce County. [RCW 4.12.010](https://app.leg.wa.gov/RCW/default.aspx?cite=4.12.010) places a possession action in the county where the property sits. A King County Auburn unlawful detainer is a King County Superior Court case, with south King County proceedings at the [Maleng Regional Justice Center](https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-calendars-locations-operations/superior-court-locations/maleng-regional-justice-center) in Kent. A Pierce County Auburn case is filed with the [Pierce County Superior Court Clerk](https://www.piercecountywa.gov/95/Clerk-of-the-Superior-Court) in Tacoma. The closing agent confirms the parcel.',
+      },
+      {
+        question: 'Does a cash sale replace the 90-day owner-sale notice?',
+        answer:
+          'A sale with the tenant staying does not use that notice. [RCW 59.18.650](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.650)(2)(e) calls for at least 90 days’ written notice, plus the listing steps in that subsection, when an owner ends a single-family tenancy in order to sell. A landlord-tenant attorney reads the notice against the path you want. KindKey buys directly.',
+      },
+      {
+        question: 'Who holds the security deposit after the Auburn house sells?',
+        answer:
+          'If the tenancy continues, [RCW 59.18.270](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.270) says the deposit transfers to the successor landlord’s trust account, and the tenant is told where it is. Your attorney and the closing agent handle the accounting. Showing the house follows [RCW 59.18.150](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.150).',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/auburn',
+        label: 'Sell a house in Auburn',
+        description: 'Downtown, Lea Hill, Lakeland Hills, and West Valley.',
+      },
+      {
+        href: '/areas/auburn/sell-house-with-tenants',
+        label: 'Sell an Auburn house with tenants',
+        description: 'The city page for a rental still in place.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'The statewide guide. A sale does not, by itself, end a tenancy.',
+      },
+      {
+        href: '/areas/auburn/sell-house-as-is',
+        label: 'Sell an Auburn house as-is',
+        description: 'Repairs can wait. The tenant does not have to leave first.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'The statewide as-is page.',
+      },
+      {
+        href: '/blog/sell-house-with-tenants-tacoma-wa',
+        label: 'Tenants in Tacoma',
+        description: 'Pierce County, and Tacoma’s own rental code.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-auburn-wa',
+        label: 'Code violations in Auburn',
+        description: 'A city letter is a different paper from a tenancy.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'A written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for an Auburn offer with the tenants in place',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to remove the tenant or finish repairs first. Talk with a landlord-tenant attorney before you serve a notice. You can say no.',
+  }),
+  post('selling-an-inherited-or-probate-house-tacoma-wa', {
+    breadcrumbName: 'Probate houses in Tacoma',
+    title: 'Selling an Inherited or Probate House in Tacoma, WA',
+    description:
+      'How Tacoma families sell an inherited house in a Pierce County probate. The clerk is at the County-City Building. Not legal or tax advice.',
+    h1: 'Selling an Inherited or Probate House in Tacoma, WA',
+    publishedAt: '2026-12-19',
+    intro: [
+      'You sell an inherited or probate house in Tacoma by confirming who has authority to sign, then transferring the house as it sits. You can ask for a cash offer before the rooms are empty, the repairs are done, or the estate is closed.',
+      'KindKey Home Buyers LLC buys as a principal in King County, Pierce County, Kitsap County, and Snohomish County from 640 1st St SW, Auburn, WA 98001. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). KindKey is not a real estate agent or broker. This article is not legal or tax advice. Talk with a Washington probate attorney before anyone signs a deed.',
+    ],
+    callout:
+      'You can ask for a written number while your attorney confirms who can sign. KindKey buys the Tacoma house as it sits. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'Where is a Tacoma probate filed, and who can sign the deed?',
+        paragraphs: [
+          'A Tacoma probate is filed with the Pierce County Superior Court Clerk, not at City Hall. The signer is the personal representative the court has appointed, or another person your attorney and the title company accept. A family agreement is not that signature.',
+          'The clerk’s office is in the County-City Building, 930 Tacoma Ave. S., Room 110, Tacoma, WA 98402. The [clerk’s page](https://www.piercecountywa.gov/95/Clerk-of-the-Superior-Court) lists counter hours of Monday through Friday, 8:30 a.m. to 4:30 p.m., and the phone (253) 798-7455. The [probate page](https://www.piercecountywa.gov/7785/Probate) says a probate case is needed when the decedent’s assets exceed $100,000 and/or include any real property. A house is real property. That page lists a $290 filing payment for a self-represented case. Confirm the current fee with the clerk, because fees change. Talk with a Washington probate attorney before anyone files.',
+          'The closing agent asks for letters testamentary or letters of administration, and for whether those letters grant nonintervention powers. When the letters grant those powers, [RCW 11.68.090](https://app.leg.wa.gov/RCW/default.aspx?cite=11.68.090) gives the personal representative power to sell the decedent’s real property without a further court order and without following chapter 11.56 RCW. The same section requires good faith, honest judgment, and attention to the will and the beneficiaries. The will can narrow the power. [Chapter 11.68 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=11.68) is the nonintervention chapter. If the letters do not grant those powers, the sale may have to follow the court process in chapter 11.56 RCW. Your attorney reads the letters. University Place, Fircrest, and Ruston are separate cities. The [Tacoma city page](/areas/tacoma) is the local guide.',
+        ],
+      },
+      {
+        heading:
+          'Can a small-estate affidavit or a transfer-on-death deed transfer a Tacoma house?',
+        paragraphs: [
+          'A small-estate affidavit does not deed the house. A transfer-on-death deed does that only if one was recorded before the death. Washington’s small-estate affidavit covers personal property.',
+          '[RCW 11.62.010](https://app.leg.wa.gov/RCW/default.aspx?cite=11.62.010) lets a successor collect personal property after 40 days when the affidavit states, among other things, that the value of the decedent’s entire estate subject to probate, excluding a surviving spouse’s or surviving domestic partner’s community-property interest and less liens and encumbrances, does not exceed $100,000. [RCW 11.62.005](https://app.leg.wa.gov/RCW/default.aspx?cite=11.62.005) defines personal property for that chapter. A Tacoma house is real property.',
+          '[RCW 64.80.060](https://app.leg.wa.gov/RCW/default.aspx?cite=64.80.060) requires a transfer-on-death deed to meet the formalities of a recordable deed, to state that the transfer occurs at the transferor’s death, and to be recorded before that death in the county where the land sits. For this house that office is the [Pierce County Auditor](https://www.piercecountywa.gov/93/Auditor). [Chapter 64.80 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=64.80) does not supply a signature if no such deed was recorded. Do not confuse the small-estate affidavit with the lack-of-probate affidavit in [WAC 458-61A-202](https://app.leg.wa.gov/WAC/default.aspx?cite=458-61A-202). That WAC affidavit is excise-tax paperwork for some inheritance transfers. It is not letters. The [Tacoma inherited-house page](/areas/tacoma/sell-inherited-probate-house) and the [statewide probate page](/sell-inherited-probate-house) cover the same signature question.',
+        ],
+      },
+      {
+        heading: 'What creditor notice applies in a Tacoma probate?',
+        paragraphs: [
+          'Creditor notice sits with the personal representative and the estate’s attorney. A purchase agreement does not decide a creditor’s claim. [Chapter 11.40 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=11.40) is Washington’s chapter on claims against the estate.',
+          '[RCW 11.40.010](https://app.leg.wa.gov/RCW/default.aspx?cite=11.40.010) says a person having a claim against the decedent may not maintain an action on the claim unless a personal representative has been appointed and the claimant has presented the claim as that chapter sets forth. [RCW 11.40.020](https://app.leg.wa.gov/RCW/default.aspx?cite=11.40.020) describes how a personal representative may give notice to creditors, including publication in a legal newspaper in the county where the estate is being administered. Your attorney handles that notice. The closing agent still reads the title report for liens that already attach to the house.',
+        ],
+      },
+      {
+        heading:
+          'How do Pierce County taxes, recording, and Tacoma liens affect an inherited sale?',
+        paragraphs: [
+          'The inheritance transfer can fall outside real estate excise tax. A later sale by the heir generally does not. Delinquent property taxes, a City of Tacoma utility balance, or a code-abatement lien can still show up on the title report and reduce what is left at closing.',
+          '[RCW 82.45.010](https://app.leg.wa.gov/RCW/default.aspx?cite=82.45.010)(3)(a) says the word “sale,” for real estate excise tax, does not include a transfer by gift, devise, or inheritance. Subsection (3)(b) says the same for a transfer-on-death deed, except when that transfer satisfies a contractual obligation the decedent owed the recipient. [WAC 458-61A-202](https://app.leg.wa.gov/WAC/default.aspx?cite=458-61A-202) states that a transfer by devise or inheritance is not subject to the tax, and that a later transfer from an heir to a third party is. The closing agent prepares the affidavit. A question about income-tax basis or a taxable gain belongs with a tax professional.',
+          'The [Pierce County Auditor](https://www.piercecountywa.gov/93/Auditor) records the deed at 2401 S. 35th St., Room 200, Tacoma, WA 98409, phone (253) 798-7427. The [recording page](https://www.piercecountywa.gov/359/Recorded-Documents) says appointments are recommended. The [Pierce County Assessor-Treasurer](https://www.piercecountywa.gov/91/Assessor---Treasurer) keeps the property-tax account at 2401 S. 35th St., Room 142, Tacoma, WA 98409, phone (253) 798-6111. The [foreclosure page](https://www.piercecountywa.gov/716/Foreclosure) says properties with tax more than $100 cumulative and three or more years delinquent are in the treasurer’s foreclosure process. That clock is separate from a mortgage notice.',
+          '[TMC 12.08B.240](https://ecode360.com/48393211) says a delinquent Tacoma wastewater rate or fee, together with interest, immediately becomes a lien against the premises served under RCW 35.67.200. [TMC 8.30.120](https://ecode360.com/48389383) says the city may file a lien against the real property for the cost of abatement under the public-nuisance chapter if the person responsible does not pay in time. The city clerk’s office publishes the [Tacoma Municipal Code](https://tacoma.gov/government/departments/city-clerks-office/tacoma-municipal-code/) online. A utility bill and a property-tax bill are different accounts. The settlement statement is where those amounts appear.',
+        ],
+      },
+      {
+        heading: 'Can you sell the Tacoma house as-is before probate is finished?',
+        paragraphs: [
+          'Yes, once the person with authority can sign. KindKey buys the house as it sits. You do not have to empty the rooms, finish a roof, or close a code case before the visit. If the house is not safe to enter, say so. If a relative or a tenant is still there, say that too, and leave the occupancy question with your attorney.',
+          'KindKey does not charge an agent commission or a separate assignment fee. Closing-cost responsibility is stated in the purchase agreement and can vary. A mortgage, a Pierce County property-tax bill, a Tacoma utility lien, or another lien can reduce what is left, and those amounts appear on the settlement statement before you close. The offer reflects the house as it sits, so it can be less than a retail price for a repaired, empty house. You can say no. If a foreclosure notice is also in the file, talk with a Washington attorney about [RCW 61.34](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34) before you sign. A house in good condition can still be listed with a licensed broker. KindKey buys directly.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Where is a Tacoma probate filed?',
+        answer:
+          'If the decedent lived in Tacoma, the case is a Pierce County Superior Court probate. Filings go to the [Clerk of the Superior Court](https://www.piercecountywa.gov/95/Clerk-of-the-Superior-Court) at the County-City Building, 930 Tacoma Ave. S., Room 110, Tacoma, WA 98402, phone (253) 798-7455. Ask the clerk or a Washington attorney which papers the case needs. Call (206) 519-5463 or use the [cash-offer form](/cash-offer) when you want a number to review.',
+      },
+      {
+        question: 'Can a small-estate affidavit transfer the Tacoma house?',
+        answer:
+          'No. [RCW 11.62.010](https://app.leg.wa.gov/RCW/default.aspx?cite=11.62.010) is an affidavit for personal property, and the $100,000 figure is a condition of that affidavit. The house is real property. A Washington attorney confirms what the file needs. You can still ask KindKey for a written offer.',
+      },
+      {
+        question: 'Is an inherited Tacoma house exempt from real estate excise tax?',
+        answer:
+          'The transfer by devise or inheritance is outside the definition of a taxable sale in [RCW 82.45.010](https://app.leg.wa.gov/RCW/default.aspx?cite=82.45.010)(3)(a). [WAC 458-61A-202](https://app.leg.wa.gov/WAC/default.aspx?cite=458-61A-202) says that inheritance transfer is not subject to the tax, and that a later sale from an heir to a buyer is. The closing agent and the Pierce County Auditor handle the affidavit. A tax professional answers questions about gain.',
+      },
+      {
+        question: 'Do heirs have to empty the Tacoma house first?',
+        answer:
+          'No. Belongings can stay. If a tenant is in the house, or a foreclosure notice arrived, say so. Talk with a Washington attorney about [RCW 61.34](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34) before you sign a purchase agreement. You can say no after you see the offer.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/tacoma',
+        label: 'Sell a house in Tacoma',
+        description: 'North End, Hilltop, Eastside, and South Tacoma.',
+      },
+      {
+        href: '/areas/tacoma/sell-inherited-probate-house',
+        label: 'Inherited houses in Tacoma',
+        description: 'The city page for who can sign.',
+      },
+      {
+        href: '/sell-inherited-probate-house',
+        label: 'Sell an inherited or probate house',
+        description: 'The statewide guide.',
+      },
+      {
+        href: '/blog/selling-a-house-in-probate-washington',
+        label: 'Probate sales in Washington',
+        description: 'Letters, and why City Hall does not open the estate.',
+      },
+      {
+        href: '/blog/selling-an-estate-house-in-pierce-county',
+        label: 'Estate houses in Pierce County',
+        description: 'The Tacoma clerk, letters, and nonintervention powers.',
+      },
+      {
+        href: '/blog/selling-an-inherited-or-probate-house-kent-wa',
+        label: 'Probate houses in Kent',
+        description: 'A King County probate, filed in Kent or Seattle.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'Repairs are not a precondition of an offer.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'A written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for a Tacoma number once you know who can sign',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. Your attorney confirms authority. You do not have to empty the house first. You can say no.',
+  }),
 ];
