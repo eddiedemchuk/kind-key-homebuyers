@@ -269,6 +269,145 @@ describe('December 19 Auburn and Tacoma posts', () => {
   });
 });
 
+const kentCode = getBlogPost('sell-house-with-code-violations-kent-wa');
+const federalWayTenants = getBlogPost('sell-house-with-tenants-federal-way-wa');
+
+describe('December 20 Kent and Federal Way posts', () => {
+  it('adds each city and topic once', () => {
+    assert.equal(
+      blogPosts.filter((post) => post.slug === 'sell-house-with-code-violations-kent-wa').length,
+      1
+    );
+    assert.equal(
+      blogPosts.filter((post) => post.slug === 'sell-house-with-tenants-federal-way-wa').length,
+      1
+    );
+    assert.ok(kentCode);
+    assert.ok(federalWayTenants);
+  });
+
+  it('keeps titles, dates, length, and the principal-buyer wording', () => {
+    for (const post of [kentCode, federalWayTenants]) {
+      assert.ok(post);
+      assert.equal(post.publishedAt, '2026-12-20');
+      assert.equal(post.updatedAt, '2026-12-20');
+      assert.equal(post.h1, post.title);
+      const words = articleWords(post);
+      assert.ok(words >= 1000 && words <= 1500, `${post.slug} has ${words} words`);
+      const visible = visibleInlineText(
+        [...post.intro, ...post.sections.flatMap((section) => section.paragraphs)].join(' ')
+      );
+      assert.match(visible, /KindKey Home Buyers LLC|KindKey buys/);
+      assert.match(visible, /640 1st St SW, Auburn, WA 98001/);
+      assert.match(visible, /\(206\) 519-5463/);
+      assert.match(visible, /not a real estate agent or broker/);
+      assert.equal(visible.toLowerCase().includes('we pay closing'), false);
+      assert.equal(visible.toLowerCase().includes('kindkey will not'), false);
+      assert.ok(post.sections.every((section) => section.heading.endsWith('?')));
+    }
+    assert.equal(kentCode?.title, 'Selling a House with Code Violations in Kent, WA');
+    assert.equal(federalWayTenants?.title, 'Selling a House with Tenants in Federal Way, WA');
+  });
+
+  it('links the required pages and official sources', () => {
+    assert.ok(kentCode);
+    assert.ok(federalWayTenants);
+    const kentHrefs = new Set([
+      ...(kentCode.related ?? []).map((link) => link.href),
+      ...visibleHrefs(kentCode),
+    ]);
+    for (const href of [
+      '/areas/kent',
+      '/areas/kent/sell-house-with-code-violations',
+      '/sell-house-with-code-violations',
+      '/cash-offer',
+      '/success',
+      'https://www.kentwa.gov/departments/police-department/code-enforcement',
+      'https://www.codepublishing.com/WA/Kent/html/Kent01/Kent0104.html',
+      'https://www.codepublishing.com/WA/Kent/html/Kent08/Kent0801.html',
+      'https://www.codepublishing.com/WA/Kent/html/Kent14/Kent1401.html',
+      'https://kingcounty.gov/en/dept/local-services/buildings-property/codes-complaints/code-enforcement',
+      'https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office',
+      'https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/maps-apps/parcel-viewer',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=64.06',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.020',
+    ]) {
+      assert.ok(kentHrefs.has(href), href);
+    }
+
+    const federalWayHrefs = new Set([
+      ...(federalWayTenants.related ?? []).map((link) => link.href),
+      ...visibleHrefs(federalWayTenants),
+    ]);
+    for (const href of [
+      '/areas/federal-way',
+      '/areas/federal-way/sell-house-with-tenants',
+      '/sell-house-with-tenants',
+      '/cash-offer',
+      '/success',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=59.18',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.650',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.270',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.150',
+      'https://www.codepublishing.com/WA/FederalWay/html/FederalWay20/FederalWay2005.html',
+      'https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-calendars-locations-operations/superior-court-locations/maleng-regional-justice-center',
+    ]) {
+      assert.ok(federalWayHrefs.has(href), href);
+    }
+  });
+
+  it('matches FAQ schema text to the visible answer and renders the official links', () => {
+    assert.ok(kentCode);
+    assert.ok(federalWayTenants);
+    const kentSchema = faqJsonLd(kentCode.faqs) as {
+      mainEntity: { acceptedAnswer: { text: string } }[];
+    };
+    assert.equal(kentSchema.mainEntity[0]?.acceptedAnswer.text.includes(']('), false);
+    assert.match(kentSchema.mainEntity[1]?.acceptedAnswer.text ?? '', /Chapter 1\.04/);
+    const kentArticle = articleJsonLd(kentCode) as { headline: string; dateModified: string };
+    assert.equal(kentArticle.headline, kentCode.h1);
+    assert.equal(kentArticle.dateModified, '2026-12-20');
+
+    const kentHtml = renderToStaticMarkup(
+      createElement(LongformPage, { content: kentCode, article: kentCode })
+    );
+    assert.match(kentHtml, /Chapter 1\.04/);
+    assert.match(
+      kentHtml,
+      /href="https:\/\/www\.codepublishing\.com\/WA\/Kent\/html\/Kent01\/Kent0104\.html"/
+    );
+    assert.match(kentHtml, /href="\/success"/);
+    assert.match(kentHtml, /December 20, 2026/);
+    assert.match(kentHtml, /KindKey Home Buyers LLC/);
+
+    const federalWaySchema = faqJsonLd(federalWayTenants.faqs) as {
+      mainEntity: { acceptedAnswer: { text: string } }[];
+    };
+    assert.equal(federalWaySchema.mainEntity[0]?.acceptedAnswer.text.includes(']('), false);
+    assert.match(
+      federalWaySchema.mainEntity[3]?.acceptedAnswer.text ?? '',
+      /Maleng Regional Justice Center/
+    );
+    const federalWayArticle = articleJsonLd(federalWayTenants) as {
+      headline: string;
+      dateModified: string;
+    };
+    assert.equal(federalWayArticle.headline, federalWayTenants.h1);
+    assert.equal(federalWayArticle.dateModified, '2026-12-20');
+
+    const federalWayHtml = renderToStaticMarkup(
+      createElement(LongformPage, { content: federalWayTenants, article: federalWayTenants })
+    );
+    assert.match(federalWayHtml, /Maleng Regional Justice Center/);
+    assert.match(
+      federalWayHtml,
+      /href="https:\/\/app\.leg\.wa\.gov\/RCW\/default\.aspx\?cite=59\.18\.150"/
+    );
+    assert.match(federalWayHtml, /December 20, 2026/);
+    assert.match(federalWayHtml, /KindKey Home Buyers LLC/);
+  });
+});
+
 function visibleHrefs(post: BlogPost) {
   const chunks = [
     ...post.intro,

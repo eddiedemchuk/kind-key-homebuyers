@@ -19750,4 +19750,285 @@ export const expansionBlogPosts: BlogPost[] = [
     ctaSubtitle:
       'Call (206) 519-5463 or use the cash-offer form. Your attorney confirms authority. You do not have to empty the house first. You can say no.',
   }),
+  post('sell-house-with-code-violations-kent-wa', {
+    breadcrumbName: 'Code violations in Kent',
+    title: 'Selling a House with Code Violations in Kent, WA',
+    description:
+      'How Kent owners sell a house with an open code case without finishing the city’s list first. City of Kent or King County. KindKey buys as a principal. Not legal advice.',
+    h1: 'Selling a House with Code Violations in Kent, WA',
+    publishedAt: '2026-12-20',
+    intro: [
+      'You can sell a house with code violations in Kent without finishing the city’s repair list first. KindKey Home Buyers LLC buys the house as a principal, as it sits, and the open case can stay open through the offer.',
+      'KindKey buys in King County, Pierce County, Kitsap County, and Snohomish County from 640 1st St SW, Auburn, WA 98001. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). KindKey is not a real estate agent or broker. This article is not legal or tax advice. If the notice has a hearing, a fine, or an order you do not understand, talk with a Washington attorney before you rely on a sale to solve it.',
+    ],
+    callout:
+      'You can ask for a cash offer while the Kent or King County notice is still open. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'Is my code violation notice from the City of Kent or King County?',
+        paragraphs: [
+          'Read the letterhead. A notice from the City of Kent is a city case. A notice from King County is a county case for unincorporated land. A Kent mailing address is not the city limit.',
+          'The [City of Kent Code Enforcement](https://www.kentwa.gov/departments/police-department/code-enforcement) page says the city enforces the Kent City Code and building and property-maintenance violations. Common issues on that page include junk vehicles on private property, tall weeds, garbage, graffiti, and a building that has been abandoned or is falling down. Questions go to (253) 856-5909. City Hall is at 220 Fourth Ave. S., Kent, WA 98032. The [city clerk](https://www.kentwa.gov/government/city-clerk) is the custodian of the Kent City Code and lists hours of Monday through Friday, 8:00 a.m. to 5:00 p.m.',
+          'If the parcel is outside the city, [King County Code Enforcement](https://kingcounty.gov/en/dept/local-services/buildings-property/codes-complaints/code-enforcement) in the Permitting Division investigates unincorporated King County under [King County Code Title 23](https://aqua.kingcounty.gov/council/clerk/code/32_Title_23.pdf). The published line is (206) 296-6680. Mail goes to 919 SW Grady Way, Suite 300, Renton, WA 98057. East Hill, West Hill, downtown, Panther Lake, and Lake Meridian can share a Kent address. The [King County Parcel Viewer](https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/maps-apps/parcel-viewer) shows the parcel. The [Kent city page](/areas/kent) is the local guide.',
+        ],
+      },
+      {
+        heading: 'What does Kent City Code Chapter 1.04 require after a correction notice?',
+        paragraphs: [
+          'Chapter 1.04 is the city’s code-enforcement chapter. A written correction notice generally comes first. A notice of violation can follow if the condition is not corrected. The paper you were served still controls the dates.',
+          '[Chapter 1.04](https://www.codepublishing.com/WA/Kent/html/Kent01/Kent0104.html) sits in [Title 1](https://www.codepublishing.com/WA/Kent/html/Kent01/Kent01.html). The published code is current through Ordinance 4547, passed August 18, 2026. [KCC 1.04.070](https://www.codepublishing.com/WA/Kent/html/Kent01/Kent0104.html) says a written correction notice shall be served before a notice of violation, and that the person served is given at least ten days to correct, unless the officer finds imminent harm or a repeat violation.',
+          '[KCC 1.04.080](https://www.codepublishing.com/WA/Kent/html/Kent01/Kent0104.html) says a notice of violation tells the person to respond within fourteen days by paying the fine and correcting the violation, requesting a mitigation hearing, or requesting a hearing to contest it. Unless a hearing is requested, the notice states a $500 penalty for each listed violation, due within thirty days. [KCC 1.04.120](https://www.codepublishing.com/WA/Kent/html/Kent01/Kent0104.html) sends the response to building services. A mailed response must be postmarked by the fourteenth day. Telephone, fax, or email does not satisfy the section. [KCC 1.04.200](https://www.codepublishing.com/WA/Kent/html/Kent01/Kent0104.html) sets $500 for each violation found committed, unless a more specific section sets another amount. After mitigation, the hearing examiner may reduce the penalty, but not below $100. Payment does not end the duty to abate. [KCC 1.04.090](https://www.codepublishing.com/WA/Kent/html/Kent01/Kent0104.html) is the stop-work order. An appeal goes to King County Superior Court within twenty-one days under [KCC 1.04.210](https://www.codepublishing.com/WA/Kent/html/Kent01/Kent0104.html). Asking for an offer does not extend a date on the notice.',
+        ],
+      },
+      {
+        heading:
+          'Which Kent nuisance, property-maintenance, and building chapters usually show up on a letter?',
+        paragraphs: [
+          'Yard and junk letters usually cite Title 8. Building and unfit-structure letters usually cite Title 14. The section printed on your notice is the one that matters.',
+          '[Title 8](https://www.codepublishing.com/WA/Kent/html/Kent08/Kent08.html) is Health and Sanitation. [Chapter 8.01](https://www.codepublishing.com/WA/Kent/html/Kent08/Kent0801.html) is public nuisances. [KCC 8.01.030](https://www.codepublishing.com/WA/Kent/html/Kent08/Kent0801.html) lists trash, wrecked vehicles, a sagging fence, and graffiti visible from public property. [KCC 8.01.050](https://www.codepublishing.com/WA/Kent/html/Kent08/Kent0801.html) says a violation of that chapter is a civil violation under Chapter 1.04. Title 8 also includes Chapter 8.07 on weeds and Chapter 8.08 on junk vehicles.',
+          '[Title 14](https://www.codepublishing.com/WA/Kent/html/Kent14/Kent14.html) is Buildings and Construction. [KCC 14.01.010](https://www.codepublishing.com/WA/Kent/html/Kent14/Kent1401.html) adopts the 2021 International Property Maintenance Code. [Chapter 14.02](https://www.codepublishing.com/WA/Kent/html/Kent14/Kent1402.html) covers unfit dwellings and unoccupied property that is not secure. [Chapter 14.08](https://www.codepublishing.com/WA/Kent/html/Kent14/Kent1408.html) supplements Chapter 1.04 for Title 14. An unpermitted room or a posted structure is a condition fact. Photos of the posting are enough to start.',
+        ],
+      },
+      {
+        heading: 'Where do recorded Kent liens and notices show up?',
+        paragraphs: [
+          'Recorded papers sit with the King County Recorder, not at Kent City Hall. The Parcel Viewer finds the parcel. The recorder’s search finds documents recorded against it.',
+          'A Kent deed records with the [King County Recorder](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office) at 201 S. Jackson St., Suite 204, Seattle, WA 98104. In-person hours are 8:30 a.m. to 4:30 p.m. on weekdays. Recording ends at 3:30 p.m. The phone is (206) 477-6620. The [online records search](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office/records-search) can be searched by parcel ID.',
+          'The county code-enforcement page says a Notice and Order is recorded on title, and that unpaid penalties can remain a lien after the case is otherwise closed. [KCC 23.40.010](https://aqua.kingcounty.gov/council/clerk/code/32_Title_23.pdf) lets a director record a lien within ninety days after a civil penalty or abatement cost is due. The county FAQ says King County does not interfere in a sale while code violations remain. A recorded lien can still reduce proceeds. Title reads the report.',
+        ],
+      },
+      {
+        heading: 'Does Washington seller disclosure still apply if I sell the Kent house as-is?',
+        paragraphs: [
+          'Washington’s seller-disclosure chapter still applies unless an exception in the statute fits the transfer. Selling as-is does not erase a known notice. Answer with what you actually know.',
+          '[Chapter 64.06 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06) is the seller-disclosure chapter. [RCW 64.06.020](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.020) is the form for improved residential property. It asks whether building permits were obtained, whether permits were obtained for alterations, and whether there are zoning violations or nonconforming uses. [RCW 64.06.010](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.010) lists transfers the chapter does not cover, including a sale by a personal representative, and a transfer in which the buyer has expressly waived the statement, with a limit on waiving the environmental section. A Washington real estate attorney reads whether an exception applies. If you do not know whether a past owner pulled a permit, say that.',
+        ],
+      },
+      {
+        heading: 'Can I sell the Kent house as-is without finishing the city repairs first?',
+        paragraphs: [
+          'Yes. KindKey buys Kent houses with open violations, unpermitted work, and yards the letter describes. You do not have to finish the city’s list, pull the missing permit, or clear the yard before the visit.',
+          'The [Kent code-violations page](/areas/kent/sell-house-with-code-violations) and the [statewide code-violations page](/sell-house-with-code-violations) are the local and general guides. The [Kent as-is page](/areas/kent/sell-house-as-is) covers condition. If someone still lives in the house, say so. A sale does not, by itself, end a tenancy under [chapter 59.18 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18). The [success page](/success) includes a Kent inherited house that needed major repairs. KindKey bought it as-is and closed in 12 days. That is one closed file.',
+          'KindKey does not charge an agent commission or a separate assignment fee. Closing-cost responsibility is stated in the purchase agreement and can vary. A mortgage, a King County tax bill, or a recorded penalty can reduce what is left, and those amounts appear on the settlement statement before you close. The offer reflects the house as it sits, so it can be less than a retail price for a house with the case already closed. You can say no. If a foreclosure notice is also in the file, talk with a Washington attorney about [RCW 61.34](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34) before you sign. KindKey buys directly.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I sell a Kent house before the code case is closed?',
+        answer:
+          'Yes. KindKey buys Kent houses with open violations and does not require you to finish the city’s list first. The city or the county still controls its case. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). You can say no.',
+      },
+      {
+        question: 'Is a Kent mailing address always a City of Kent case?',
+        answer:
+          'No. Read the letterhead. City of Kent notices follow [Chapter 1.04](https://www.codepublishing.com/WA/Kent/html/Kent01/Kent0104.html). Unincorporated King County notices follow [Title 23](https://aqua.kingcounty.gov/council/clerk/code/32_Title_23.pdf) and [King County Code Enforcement](https://kingcounty.gov/en/dept/local-services/buildings-property/codes-complaints/code-enforcement). The [Parcel Viewer](https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/maps-apps/parcel-viewer) and the closing agent confirm the parcel.',
+      },
+      {
+        question: 'Where do I look for a recorded Kent lien?',
+        answer:
+          'Search the [King County Recorder](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office) records, including the [online records search](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office/records-search). A county Notice and Order can be recorded on title. Title reads the report. Amounts that must be paid appear on the settlement statement.',
+      },
+      {
+        question: 'Do I still fill out a seller disclosure if KindKey buys the house as-is?',
+        answer:
+          'Unless an exception in [RCW 64.06.010](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.010) applies, [chapter 64.06 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06) still applies. The [success page](/success) includes a Kent house that needed major repairs and closed in 12 days. Ask a Washington attorney if you are unsure how to complete the form.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/kent',
+        label: 'Sell a house in Kent',
+        description: 'East Hill, West Hill, the valley, and the lake neighborhoods.',
+      },
+      {
+        href: '/areas/kent/sell-house-with-code-violations',
+        label: 'Code violations in Kent',
+        description: 'The city page for an open notice.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'The statewide guide.',
+      },
+      {
+        href: '/areas/kent/sell-house-as-is',
+        label: 'Sell a Kent house as-is',
+        description: 'Repairs are not a precondition of an offer.',
+      },
+      {
+        href: '/success',
+        label: 'A Kent as-is closing',
+        description: 'Major repairs, bought as-is, closed in 12 days.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-auburn-wa',
+        label: 'Code violations in Auburn',
+        description: 'The neighboring city’s letter is a different file.',
+      },
+      {
+        href: '/blog/selling-an-inherited-or-probate-house-kent-wa',
+        label: 'Probate houses in Kent',
+        description: 'Who can sign is a separate question from the code letter.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'A written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for a Kent offer while the notice is open',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. Share what the letter says. You do not have to finish the repairs first. You can say no.',
+  }),
+  post('sell-house-with-tenants-federal-way-wa', {
+    breadcrumbName: 'Tenants in Federal Way',
+    title: 'Selling a House with Tenants in Federal Way, WA',
+    description:
+      'How Federal Way landlords sell a house with tenants in place. State just-cause rules and the city’s good-cause ordinance. KindKey buys as a principal. Not legal advice.',
+    h1: 'Selling a House with Tenants in Federal Way, WA',
+    publishedAt: '2026-12-20',
+    intro: [
+      'You can sell a house with tenants in Federal Way without evicting the tenant first. KindKey Home Buyers LLC buys the house as a principal, as it sits, with the rental still in place.',
+      'KindKey buys in King County, Pierce County, Kitsap County, and Snohomish County from 640 1st St SW, Auburn, WA 98001. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). KindKey is not a real estate agent or broker. This article is not legal advice. Before you serve a notice or change a lock, talk with a Washington landlord-tenant attorney.',
+    ],
+    callout:
+      'You can ask for a cash offer with the tenants still in the Federal Way house. You can say no after you see the offer.',
+    sections: [
+      {
+        heading:
+          'Can you sell a tenant-occupied house in Federal Way without evicting the tenant first?',
+        paragraphs: [
+          'Yes. A sale and an eviction are different steps. KindKey buys with the tenant in place. Share the rent, the term, and whether you hold a deposit.',
+          'The tenant’s right to stay comes from the rental agreement and from [chapter 59.18 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18). Selling the house does not, by itself, end the tenancy. Twin Lakes, Steel Lake, Dash Point, Marine Hills, Lakota, and Star Lake are Federal Way neighborhoods. The [Federal Way city page](/areas/federal-way) is the local guide.',
+        ],
+      },
+      {
+        heading: 'Is the rental inside Federal Way city limits or in unincorporated King County?',
+        paragraphs: [
+          'The parcel decides. Inside the city, Federal Way’s ordinance can apply on top of state law. Outside the city, the city ordinance does not. A Federal Way mailing address is not always the city limit.',
+          'The city’s parks plan describes Federal Way’s Potential Annexation Area as the unincorporated King County area east of Interstate 5. A January 2015 city map labels Lakeland in that area. The [planning division](https://www.federalwaywa.gov/page/planning-division) currently lists no pending annexations. Dash Point and Twin Lakes are inside the city. Lakeland sits east of I-5. The [King County Parcel Viewer](https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/maps-apps/parcel-viewer) shows the jurisdiction. City Hall is at 33325 8th Avenue South, Federal Way, WA 98003, phone (253) 835-7000.',
+          'A Federal Way deed records with the [King County Recorder](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office) at 201 S. Jackson St., Suite 204, Seattle, WA 98104. Milton, immediately south, can fall in King County or Pierce County. Do not use Milton’s split as a guess for a Federal Way parcel.',
+        ],
+      },
+      {
+        heading:
+          'What notice does Washington require if the owner wants the tenant to leave before a sale?',
+        paragraphs: [
+          'If you sell with the tenant in place, you are not serving a notice to end the tenancy. If you want the house empty first, [RCW 59.18.650](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.650) is the just-cause statute.',
+          'Subsection (2)(e), in the text marked effective until January 1, 2028, lists one cause as the tenant remaining after the owner elects to sell a single-family residence and the landlord has given at least 90 days’ advance written notice. That subsection defines “elects to sell” as reasonable attempts to sell within 30 days after the tenant vacates, at a minimum by listing at a reasonable price with a realty agency or on a multiple listing service. Subsection (5) does not end a fixed term early unless both sides agree in writing and the tenant has at least 60 days to vacate. An off-market sale is not a brokerage listing. The [Federal Way tenants page](/areas/federal-way/sell-house-with-tenants) and the [statewide tenants page](/sell-house-with-tenants) are the local and general guides.',
+        ],
+      },
+      {
+        heading: 'What does Federal Way’s Good Cause Eviction Ordinance add?',
+        paragraphs: [
+          'Inside the city, [Chapter 20.05](https://www.codepublishing.com/WA/FederalWay/html/FederalWay20/FederalWay2005.html) is the Good Cause Eviction Ordinance. Voters approved Initiative 19-001 in November 2019. The published code is current through Ordinance 26-1052, passed September 1, 2026. The chapter gives a tenant a defense to eviction if the landlord lacks good cause.',
+          '[FWRC 20.05.020](https://www.codepublishing.com/WA/FederalWay/html/FederalWay20/FederalWay2005.html) lists the causes. One is a landlord who, in good faith, seeks to remove the dwelling from the rental market for owner occupancy, a condominium conversion, demolition or substantial rehabilitation, a government prohibition, or removal from the rental market for at least 24 months, after 120 days’ advance written notice. That 120-day city notice is not the state’s 90-day owner-sale notice. [FWRC 20.05.050](https://www.codepublishing.com/WA/FederalWay/html/FederalWay20/FederalWay2005.html) says that, between 60 and 90 days before a term expires, the landlord must offer a new or extended agreement unless the lease already continues month to month. [FWRC 20.05.060](https://www.codepublishing.com/WA/FederalWay/html/FederalWay20/FederalWay2005.html) lets a tenant sue in King County Superior Court.',
+          'The published code does not contain a separate rental-inspection chapter. [Chapter 12.05](https://www.codepublishing.com/WA/FederalWay/html/FederalWay12/FederalWay1205.html) is the city’s general business registration. [FWRC 12.05.010](https://www.codepublishing.com/WA/FederalWay/html/FederalWay12/FederalWay1205.html) lists owning, renting, or leasing real property in the city as engaging in business. A city flyer described a proposed rental-housing inspection program. That flyer is not a code section. A sale with the tenant staying does not use an eviction notice.',
+        ],
+      },
+      {
+        heading:
+          'What happens to the security deposit, and how do showings work, when a Federal Way rental is sold?',
+        paragraphs: [
+          'If the tenancy continues and the landlord changes, the deposit moves to the next landlord. Showings follow the entry rules in the same chapter.',
+          '[RCW 59.18.270](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.270) says that when landlord status transfers during the tenancy, sums in the deposit trust account transfer to an equivalent trust account of the successor, and the successor promptly tells the tenant the name, address, and location of the new depository. [RCW 59.18.280](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.280) gives the landlord 30 days after the tenant vacates to send the statement and any refund.',
+          '[RCW 59.18.150](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.150) says the tenant shall not unreasonably withhold consent to entry to exhibit the dwelling to prospective or actual purchasers. Except in an emergency or when notice is impracticable, the landlord gives at least two days’ written notice of intent to enter. The tenant shall not unreasonably withhold consent where the landlord has given at least one day’s notice to exhibit the dwelling to prospective or actual purchasers. Your attorney and the closing agent handle the deposit accounting.',
+        ],
+      },
+      {
+        heading: 'If a Federal Way landlord-tenant case is filed, which courthouse hears it?',
+        paragraphs: [
+          'A possession case is filed in the county where the property sits. Federal Way is in King County. South King County proceedings are held at the Maleng Regional Justice Center in Kent.',
+          '[RCW 4.12.010](https://app.leg.wa.gov/RCW/default.aspx?cite=4.12.010) says an action for possession of real property is commenced in the county where the property sits. [LCR 82](https://kingcounty.gov/en/dept/dja/courts-jails-legal-system/superior-court-local-rules/local-civil-rules/lcr-82) places unlawful-detainer cases in the case assignment area where the property is located, and it defines the Kent Case Assignment Area as King County south of Interstate 90, with listed exceptions that do not include Federal Way. The [Maleng Regional Justice Center](https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-calendars-locations-operations/superior-court-locations/maleng-regional-justice-center) is at 401 Fourth Avenue North, Kent, WA 98032. The [clerk’s locations page](https://kingcounty.gov/en/dept/dja/courts-jails-legal-system/court-calendars-locations-operations/locations-hours) lists that counter at Room 2C. The [unlawful-detainer page](https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/ex-parte-probate-unlawful-detainer/unlawful-detainers) names both the Seattle courthouse and the Maleng center. City Hall does not hear the eviction.',
+        ],
+      },
+      {
+        heading:
+          'Should a tired Federal Way landlord sell with the tenants in place or wait until the house is vacant?',
+        paragraphs: [
+          'Selling with the tenants in place does not require an eviction. Waiting for a vacancy means your attorney maps the notice and the lease term first. KindKey buys tenant-occupied Federal Way houses as-is.',
+          'The in-place sale is a written offer and a closing date you help choose. Repairs can wait, and the tenant does not have to leave. The [Federal Way as-is page](/areas/federal-way/sell-house-as-is) is the local as-is guide. The [success page](/success) includes a Federal Way house sold as-is that closed in 8 days. That is one closed file. If the rental loan is also behind, talk with a Washington attorney about [RCW 61.34](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34) before you sign.',
+          'KindKey does not charge an agent commission or a separate assignment fee. Closing-cost responsibility is in the purchase agreement and can vary. The offer reflects the house and the tenancy, so it can be less than a retail price for a vacant, updated house. Payoffs and credits are on the settlement statement before you close. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I sell my Federal Way rental without removing the tenant?',
+        answer:
+          'Yes. KindKey buys Federal Way houses with the tenant in place. You do not have to finish repairs or deliver a vacant house first. Call (206) 519-5463 or use the [cash-offer form](/cash-offer).',
+      },
+      {
+        question: 'Does a Federal Way mailing address decide whether the city ordinance applies?',
+        answer:
+          'No. The parcel decides. Inside the city, [Chapter 20.05](https://www.codepublishing.com/WA/FederalWay/html/FederalWay20/FederalWay2005.html) can apply on top of [chapter 59.18 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18). Lakeland, east of I-5, is unincorporated King County. The [Parcel Viewer](https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/maps-apps/parcel-viewer) confirms the parcel.',
+      },
+      {
+        question: 'Does a cash sale replace the 90-day owner-sale notice?',
+        answer:
+          'A sale with the tenant staying does not use that notice. [RCW 59.18.650](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.650)(2)(e) calls for at least 90 days’ written notice when an owner ends a single-family tenancy in order to sell. Inside Federal Way, [FWRC 20.05.020](https://www.codepublishing.com/WA/FederalWay/html/FederalWay20/FederalWay2005.html) has its own 120-day notice for removing a unit from the rental market. A landlord-tenant attorney reads both.',
+      },
+      {
+        question: 'Who holds the security deposit after the Federal Way house sells?',
+        answer:
+          'If the tenancy continues, [RCW 59.18.270](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.270) says the deposit transfers to the successor landlord’s trust account. Showing the house follows [RCW 59.18.150](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.150). A possession case for a Federal Way parcel is heard in King County Superior Court, including at the [Maleng Regional Justice Center](https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-calendars-locations-operations/superior-court-locations/maleng-regional-justice-center) in Kent.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/federal-way',
+        label: 'Sell a house in Federal Way',
+        description: 'Twin Lakes, Dash Point, Steel Lake, and the west side.',
+      },
+      {
+        href: '/areas/federal-way/sell-house-with-tenants',
+        label: 'Sell a Federal Way house with tenants',
+        description: 'The city page for a rental still in place.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'The statewide guide. A sale does not, by itself, end a tenancy.',
+      },
+      {
+        href: '/areas/federal-way/sell-house-as-is',
+        label: 'Sell a Federal Way house as-is',
+        description: 'Repairs can wait. The tenant does not have to leave first.',
+      },
+      {
+        href: '/success',
+        label: 'A Federal Way as-is closing',
+        description: 'Sold as-is, closed in 8 days.',
+      },
+      {
+        href: '/blog/sell-house-with-tenants-auburn-wa',
+        label: 'Tenants in Auburn',
+        description: 'The neighboring city’s rental, and Auburn’s own license rules.',
+      },
+      {
+        href: '/blog/sell-house-with-tenants-tacoma-wa',
+        label: 'Tenants in Tacoma',
+        description: 'Pierce County, and Tacoma’s own rental code.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'A written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for a Federal Way offer with the tenants in place',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to remove the tenant or finish repairs first. Talk with a landlord-tenant attorney before you serve a notice. You can say no.',
+  }),
 ];
