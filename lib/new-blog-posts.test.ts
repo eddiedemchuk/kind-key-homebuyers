@@ -408,6 +408,139 @@ describe('December 20 Kent and Federal Way posts', () => {
   });
 });
 
+const kentTenants = getBlogPost('sell-house-with-tenants-kent-wa');
+const tacomaFire = getBlogPost('sell-fire-damaged-house-tacoma-wa');
+
+describe('December 21 Kent and Tacoma posts', () => {
+  it('adds each city and topic once', () => {
+    assert.equal(
+      blogPosts.filter((post) => post.slug === 'sell-house-with-tenants-kent-wa').length,
+      1
+    );
+    assert.equal(
+      blogPosts.filter((post) => post.slug === 'sell-fire-damaged-house-tacoma-wa').length,
+      1
+    );
+    assert.ok(kentTenants);
+    assert.ok(tacomaFire);
+  });
+
+  it('keeps titles, dates, length, and the principal-buyer wording', () => {
+    for (const post of [kentTenants, tacomaFire]) {
+      assert.ok(post);
+      assert.equal(post.publishedAt, '2026-12-21');
+      assert.equal(post.updatedAt, '2026-12-21');
+      assert.equal(post.h1, post.title);
+      const words = articleWords(post);
+      assert.ok(words >= 1000 && words <= 1500, `${post.slug} has ${words} words`);
+      const visible = visibleInlineText(
+        [...post.intro, ...post.sections.flatMap((section) => section.paragraphs)].join(' ')
+      );
+      assert.match(visible, /KindKey Home Buyers LLC|KindKey buys/);
+      assert.match(visible, /640 1st St SW, Auburn, WA 98001/);
+      assert.match(visible, /\(206\) 519-5463/);
+      assert.match(visible, /not a real estate agent or broker/);
+      assert.equal(visible.toLowerCase().includes('we pay closing'), false);
+      assert.equal(visible.toLowerCase().includes('kindkey will not'), false);
+      assert.ok(post.sections.every((section) => section.heading.endsWith('?')));
+    }
+    assert.equal(kentTenants?.title, 'Selling a House with Tenants in Kent, WA');
+    assert.equal(tacomaFire?.title, 'Selling a Fire-Damaged House in Tacoma, WA');
+  });
+
+  it('links the required pages and official sources', () => {
+    assert.ok(kentTenants);
+    assert.ok(tacomaFire);
+    const kentHrefs = new Set([
+      ...(kentTenants.related ?? []).map((link) => link.href),
+      ...visibleHrefs(kentTenants),
+    ]);
+    for (const href of [
+      '/areas/kent',
+      '/areas/kent/sell-house-with-tenants',
+      '/sell-house-with-tenants',
+      '/cash-offer',
+      '/success',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=59.18',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.650',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.270',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.150',
+      'https://www.codepublishing.com/WA/Kent/html/Kent10/Kent1002.html',
+      'https://www.kentwa.gov/departments/econ-community-dev/rental-housing-inspection-program',
+      'https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-calendars-locations-operations/superior-court-locations/maleng-regional-justice-center',
+    ]) {
+      assert.ok(kentHrefs.has(href), href);
+    }
+
+    const tacomaHrefs = new Set([
+      ...(tacomaFire.related ?? []).map((link) => link.href),
+      ...visibleHrefs(tacomaFire),
+    ]);
+    for (const href of [
+      '/areas/tacoma',
+      '/areas/tacoma/sell-fire-damaged-house',
+      '/sell-fire-damaged-house',
+      '/cash-offer',
+      '/success',
+      'https://tacoma.gov/government/departments/fire/request-a-report/',
+      'https://tacoma.gov/government/departments/planning-and-development-services/',
+      'https://ecode360.com/48381745',
+      'https://www.piercecountywa.gov/687/Destroyed-Property',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=84.70.010',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=64.06',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.020',
+    ]) {
+      assert.ok(tacomaHrefs.has(href), href);
+    }
+  });
+
+  it('matches FAQ schema text to the visible answer and renders the official links', () => {
+    assert.ok(kentTenants);
+    assert.ok(tacomaFire);
+    const kentSchema = faqJsonLd(kentTenants.faqs) as {
+      mainEntity: { acceptedAnswer: { text: string } }[];
+    };
+    assert.equal(kentSchema.mainEntity[0]?.acceptedAnswer.text.includes(']('), false);
+    assert.match(
+      kentSchema.mainEntity[3]?.acceptedAnswer.text ?? '',
+      /Maleng Regional Justice Center/
+    );
+    const kentArticle = articleJsonLd(kentTenants) as { headline: string; dateModified: string };
+    assert.equal(kentArticle.headline, kentTenants.h1);
+    assert.equal(kentArticle.dateModified, '2026-12-21');
+
+    const kentHtml = renderToStaticMarkup(
+      createElement(LongformPage, { content: kentTenants, article: kentTenants })
+    );
+    assert.match(kentHtml, /Maleng Regional Justice Center/);
+    assert.match(
+      kentHtml,
+      /href="https:\/\/app\.leg\.wa\.gov\/RCW\/default\.aspx\?cite=59\.18\.150"/
+    );
+    assert.match(kentHtml, /href="\/success"/);
+    assert.match(kentHtml, /December 21, 2026/);
+    assert.match(kentHtml, /KindKey Home Buyers LLC/);
+
+    const fireSchema = faqJsonLd(tacomaFire.faqs) as {
+      mainEntity: { acceptedAnswer: { text: string } }[];
+    };
+    assert.equal(fireSchema.mainEntity[0]?.acceptedAnswer.text.includes(']('), false);
+    assert.match(fireSchema.mainEntity[1]?.acceptedAnswer.text ?? '', /Public Records/);
+    const fireArticle = articleJsonLd(tacomaFire) as { headline: string; dateModified: string };
+    assert.equal(fireArticle.headline, tacomaFire.h1);
+    assert.equal(fireArticle.dateModified, '2026-12-21');
+
+    const fireHtml = renderToStaticMarkup(
+      createElement(LongformPage, { content: tacomaFire, article: tacomaFire })
+    );
+    assert.match(fireHtml, /Chapter 2\.01/);
+    assert.match(fireHtml, /href="https:\/\/ecode360.com\/48381745"/);
+    assert.match(fireHtml, /href="\/success"/);
+    assert.match(fireHtml, /December 21, 2026/);
+    assert.match(fireHtml, /KindKey Home Buyers LLC/);
+  });
+});
+
 function visibleHrefs(post: BlogPost) {
   const chunks = [
     ...post.intro,
