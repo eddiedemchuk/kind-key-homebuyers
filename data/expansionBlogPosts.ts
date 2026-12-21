@@ -20031,4 +20031,291 @@ export const expansionBlogPosts: BlogPost[] = [
     ctaSubtitle:
       'Call (206) 519-5463 or use the cash-offer form. You do not have to remove the tenant or finish repairs first. Talk with a landlord-tenant attorney before you serve a notice. You can say no.',
   }),
+  post('sell-house-with-tenants-kent-wa', {
+    breadcrumbName: 'Tenants in Kent',
+    title: 'Selling a House with Tenants in Kent, WA',
+    description:
+      'How Kent landlords sell a house with tenants in place. State just-cause rules, Kent’s rental registration chapter, and the Maleng center. KindKey buys as a principal. Not legal advice.',
+    h1: 'Selling a House with Tenants in Kent, WA',
+    publishedAt: '2026-12-21',
+    intro: [
+      'You can sell a house with tenants in Kent without evicting the tenant first. KindKey Home Buyers LLC buys the house as a principal, as it sits, with the rental still in place.',
+      'KindKey buys in King County, Pierce County, Kitsap County, and Snohomish County from 640 1st St SW, Auburn, WA 98001. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). KindKey is not a real estate agent or broker. This article is not legal or tax advice. Before you serve a notice or change a lock, talk with a Washington landlord-tenant attorney.',
+    ],
+    callout:
+      'You can ask for a cash offer with the tenants still in the Kent house. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'Can I sell my Kent house while tenants are still living in it?',
+        paragraphs: [
+          'Yes. A sale and an eviction are different steps. A landlord who is tired of the rental can sell without delivering a vacant house. KindKey buys with the tenant in place. Share the rent, the term, and whether you hold a deposit.',
+          'The tenant’s right to stay comes from the rental agreement and from [chapter 59.18 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18), Washington’s Residential Landlord-Tenant Act. Selling the house does not, by itself, end the tenancy. East Hill, West Hill, downtown, Kent Station, Panther Lake, and Lake Meridian can share a Kent mailing address. The [Kent city page](/areas/kent) is the local guide. The closing agent confirms the parcel.',
+        ],
+      },
+      {
+        heading: 'Is the rental inside Kent city limits or in unincorporated King County?',
+        paragraphs: [
+          'The parcel decides. Inside the city, Kent’s rental registration chapter can apply on top of state law. Outside the city, that city chapter does not. A Kent mailing address is not always the city limit.',
+          'East Hill, Panther Lake, and Lake Meridian are Kent neighborhood names. Some nearby parcels with a Kent address sit in unincorporated King County. The [King County Parcel Viewer](https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/maps-apps/parcel-viewer) shows the parcel. City Hall is at 220 Fourth Ave. S., Kent, WA 98032. The [city clerk](https://www.kentwa.gov/government/city-clerk) keeps the Kent City Code.',
+          'If the parcel is unincorporated, [King County tenant protections](https://kingcounty.gov/en/dept/dchs/human-social-services/housing-homeless-services/homeowners-renter-resources/unincorporated-tenant-protection) apply on top of state law. [KCC 12.25.030](https://aqua.kingcounty.gov/council/clerk/code/15_Title_12.htm) lists just causes for ending a tenancy there, including an owner sale of a single-family dwelling after at least 90 days’ written notice. That county section is not a City of Kent ordinance. A Kent deed records with the [King County Recorder](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office) at 201 S. Jackson St., Suite 204, Seattle, WA 98104, phone (206) 477-6620.',
+        ],
+      },
+      {
+        heading: 'What notice does Washington require if I want the tenant to leave before a sale?',
+        paragraphs: [
+          'If you sell with the tenant in place, you are not serving a notice to end the tenancy. If you want the house empty first, [RCW 59.18.650](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.650) is the just-cause statute.',
+          'Subsection (2)(e), in the text marked effective until January 1, 2028, lists one cause as the tenant remaining after the owner elects to sell a single-family residence and the landlord has given at least 90 days’ advance written notice. “Elects to sell” means reasonable attempts to sell within 30 days after the tenant vacates, at a minimum by listing at a reasonable price with a realty agency or on a multiple listing service. Subsection (5) does not end a fixed term early unless both sides agree in writing and the tenant has at least 60 days to vacate. Read the version that applies with your attorney. An off-market sale is not a brokerage listing. The [Kent tenants page](/areas/kent/sell-house-with-tenants) and the [statewide tenants page](/sell-house-with-tenants) are the local and general guides.',
+        ],
+      },
+      {
+        heading: 'Does Kent have its own rental registration, inspection, or just-cause rules?',
+        paragraphs: [
+          'Kent has a rental registration and inspection chapter. The published city code does not currently contain a separate just-cause eviction chapter. State law is the just-cause rule inside the city.',
+          '[Title 10](https://www.codepublishing.com/WA/Kent/html/Kent10/Kent10.html) of the Kent City Code is Housing and Community Affairs. [Chapter 10.02](https://www.codepublishing.com/WA/Kent/html/Kent10/Kent1002.html) is the Rental Housing Registration and Inspection Program. The published code is current through Ordinance 4547, passed August 18, 2026. [Chapter 10.03](https://www.codepublishing.com/WA/Kent/html/Kent10/Kent1003.html), the former residential landlord-tenant regulations, is marked repealed by Ordinance 4405.',
+          'The city’s [Rental Housing Inspection Program](https://www.kentwa.gov/departments/econ-community-dev/rental-housing-inspection-program) page says the 2018 ordinance requires periodic inspection of rental properties with two or more units, including duplexes through apartments, and that registration is due by November 1. [KCC 10.02.040](https://www.codepublishing.com/WA/Kent/html/Kent10/Kent1002.html) says a non-exempt rental must be registered, and that a registration transfers to a buyer for the unexpired term. The same section exempts single-family residences from the business-license requirement. [KCC 10.02.070](https://www.codepublishing.com/WA/Kent/html/Kent10/Kent1002.html) ties the three-year inspection to licensed properties and cites [RCW 59.18.125](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.125). The city page and the code are not worded the same way. Read both with a landlord-tenant attorney. A sale with the tenant staying does not use an eviction notice.',
+        ],
+      },
+      {
+        heading:
+          'What happens to the security deposit, and how do showings work, when a Kent rental is sold?',
+        paragraphs: [
+          'If the tenancy continues and the landlord changes, the deposit moves to the next landlord. Showings follow the entry rules in the same chapter.',
+          '[RCW 59.18.270](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.270) says that when landlord status transfers during the tenancy, sums in the deposit trust account transfer at the same time to an equivalent trust account of the successor, and the successor promptly tells the tenant the name, address, and location of the new depository. [RCW 59.18.280](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.280) gives the landlord 30 days after the tenant vacates to send the statement and any refund.',
+          '[RCW 59.18.150](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.150) says the tenant shall not unreasonably withhold consent to entry to exhibit the dwelling to prospective or actual purchasers. Except in an emergency or when notice is impracticable, the landlord gives at least two days’ written notice of intent to enter, and at least one day’s notice to exhibit the dwelling to a purchaser. Your attorney and the closing agent handle the deposit accounting.',
+        ],
+      },
+      {
+        heading: 'If a Kent landlord-tenant case is filed, which courthouse hears it?',
+        paragraphs: [
+          'A possession case is filed in the county where the property sits. Kent is in King County. South King County proceedings are held at the Maleng Regional Justice Center in Kent.',
+          '[RCW 4.12.010](https://app.leg.wa.gov/RCW/default.aspx?cite=4.12.010) says an action for possession of real property is commenced in the county where the property sits. [LCR 82](https://kingcounty.gov/en/dept/dja/courts-jails-legal-system/superior-court-local-rules/local-civil-rules/lcr-82) places unlawful-detainer cases in the case assignment area where the property is located, and it defines the Kent Case Assignment Area as King County south of Interstate 90. The [Maleng Regional Justice Center](https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-calendars-locations-operations/superior-court-locations/maleng-regional-justice-center) is at 401 Fourth Avenue North, Kent, WA 98032. City Hall does not hear the eviction.',
+        ],
+      },
+      {
+        heading:
+          'Should a tired Kent landlord sell with the tenants in place or wait until the house is vacant?',
+        paragraphs: [
+          'Selling with the tenants in place does not require an eviction. Waiting for a vacancy means your attorney maps the notice and the lease term first. KindKey buys tenant-occupied Kent houses as-is.',
+          'The in-place sale is a written offer and a closing date you help choose. Repairs can wait, and the tenant does not have to leave. The [Kent as-is page](/areas/kent/sell-house-as-is) is the local as-is guide. The [success page](/success) includes a Kent inherited house that needed major repairs. KindKey bought it as-is and closed in 12 days. That closed file is not a tenant sale. If the rental loan is also behind, talk with a Washington attorney about [RCW 61.34](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34) before you sign.',
+          'KindKey does not charge an agent commission or a separate assignment fee. Closing-cost responsibility is in the purchase agreement and can vary. The offer reflects the house and the tenancy, so it can be less than a retail price for a vacant, updated house. Payoffs and credits are on the settlement statement before you close. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I sell my Kent rental without removing the tenant?',
+        answer:
+          'Yes. KindKey buys Kent houses with the tenant in place. You do not have to finish repairs or deliver a vacant house first. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). You can say no.',
+      },
+      {
+        question: 'Does a Kent mailing address decide whether the city rental chapter applies?',
+        answer:
+          'No. The parcel decides. Inside the city, [Chapter 10.02](https://www.codepublishing.com/WA/Kent/html/Kent10/Kent1002.html) can apply on top of [chapter 59.18 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18). Unincorporated King County uses [KCC 12.25.030](https://aqua.kingcounty.gov/council/clerk/code/15_Title_12.htm) in addition to state law. The [Parcel Viewer](https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/maps-apps/parcel-viewer) and the closing agent confirm the parcel.',
+      },
+      {
+        question: 'Does a cash sale replace the 90-day owner-sale notice?',
+        answer:
+          'A sale with the tenant staying does not use that notice. [RCW 59.18.650](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.650)(2)(e) calls for at least 90 days’ written notice, plus the listing steps in that subsection, when an owner ends a single-family tenancy in order to sell. A landlord-tenant attorney reads the notice against the path you want. KindKey buys directly.',
+      },
+      {
+        question: 'Who holds the security deposit after the Kent house sells?',
+        answer:
+          'If the tenancy continues, [RCW 59.18.270](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.270) says the deposit transfers to the successor landlord’s trust account. Showing the house follows [RCW 59.18.150](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.150). A possession case for a Kent parcel is heard in King County Superior Court, including at the [Maleng Regional Justice Center](https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-calendars-locations-operations/superior-court-locations/maleng-regional-justice-center) in Kent.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/kent',
+        label: 'Sell a house in Kent',
+        description: 'East Hill, West Hill, the valley, and the lake neighborhoods.',
+      },
+      {
+        href: '/areas/kent/sell-house-with-tenants',
+        label: 'Sell a Kent house with tenants',
+        description: 'The city page for a rental still in place.',
+      },
+      {
+        href: '/sell-house-with-tenants',
+        label: 'Sell a house with tenants',
+        description: 'The statewide guide. A sale does not, by itself, end a tenancy.',
+      },
+      {
+        href: '/areas/kent/sell-house-as-is',
+        label: 'Sell a Kent house as-is',
+        description: 'Repairs can wait. The tenant does not have to leave first.',
+      },
+      {
+        href: '/success',
+        label: 'A Kent as-is closing',
+        description: 'Major repairs, bought as-is, closed in 12 days.',
+      },
+      {
+        href: '/blog/sell-house-with-tenants-federal-way-wa',
+        label: 'Tenants in Federal Way',
+        description: 'The neighboring city’s rental, and Federal Way’s own ordinance.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-kent-wa',
+        label: 'Code violations in Kent',
+        description: 'A city letter is a different paper from a tenancy.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'A written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for a Kent offer with the tenants in place',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to remove the tenant or finish repairs first. Talk with a landlord-tenant attorney before you serve a notice. You can say no.',
+  }),
+  post('sell-fire-damaged-house-tacoma-wa', {
+    breadcrumbName: 'Fire damage in Tacoma',
+    title: 'Selling a Fire-Damaged House in Tacoma, WA',
+    description:
+      'How Tacoma owners sell a fire-damaged house as-is. City permits, Chapter 2.01, and the Pierce County destroyed-property tax claim. KindKey buys as a principal. Not insurance advice.',
+    h1: 'Selling a Fire-Damaged House in Tacoma, WA',
+    publishedAt: '2026-12-21',
+    intro: [
+      'You can sell a fire-damaged house in Tacoma without rebuilding the kitchen, the roof, or a burned garage first. KindKey Home Buyers LLC buys the house as a principal, as it sits.',
+      'KindKey buys in King County, Pierce County, Kitsap County, and Snohomish County from 640 1st St SW, Auburn, WA 98001. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). KindKey is not a real estate agent or broker. This article is not legal, tax, or insurance advice. Talk with your insurer, and with a Washington attorney if a posting, a claim, or a lender payoff is unclear.',
+    ],
+    callout:
+      'You can ask for a cash offer while the Tacoma house is still fire-damaged. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'Can I sell a fire-damaged house in Tacoma without rebuilding first?',
+        paragraphs: [
+          'Yes. KindKey buys fire-damaged and smoke-damaged Tacoma houses as they sit. You do not have to finish an insurance repair, pull a rebuild permit, or wait for a certificate of occupancy before you ask.',
+          'Tell us what burned: a kitchen, a garage, smoke in the ducts, a roof with a tarp, or water the hoses left behind. Photos from outside are enough to start if the floor or the roof is not safe to walk. The [Tacoma city page](/areas/tacoma) is the local guide. University Place, Fircrest, and Ruston are separate cities. A Tacoma mailing address is not always the city limit.',
+        ],
+      },
+      {
+        heading: 'How do I get a Tacoma Fire Department incident or investigation report?',
+        paragraphs: [
+          'The Tacoma Fire Department’s official pages are on the City of Tacoma site. A fire investigation report is requested through the city’s public-records process, not from KindKey.',
+          'The [Tacoma Fire Department](https://tacoma.gov/government/departments/fire/) page lists headquarters at 901 Fawcett Avenue, Tacoma, WA 98402, phone (253) 591-5737. The [request a report](https://tacoma.gov/government/departments/fire/request-a-report/) page says fire investigation reports and fire-code inspection records go through the City of Tacoma Public Records Center portal or by email to pdr@tacoma.gov. The [Public Records Office](https://tacoma.gov/government/departments/public-records-office/) is at 3628 South 35th Street, Tacoma, WA 98409, phone (253) 231-0240. Tacoma Fire also contracts with Fircrest, Fife, and Pierce County Fire District 10. A response outside the city does not move a Tacoma parcel out of the city.',
+        ],
+      },
+      {
+        heading: 'Is the burned house inside Tacoma or in unincorporated Pierce County?',
+        paragraphs: [
+          'The parcel decides. Inside Tacoma, city permits and city code apply. Outside the city, Pierce County is the permit and code office. A Tacoma mailing address is not the city limit.',
+          'Parkland, Spanaway, Midland, and Summit are unincorporated Pierce County communities, not Tacoma neighborhoods. The county’s [Parkland-Spanaway-Midland](https://www.piercecountywa.gov/971/What-Is-Allowed-in-a-Zone) zoning tables are county tables. The [parcel and property information](https://www.piercecountywa.gov/969/Parcel-Property-Information) page points to About My Property for jurisdiction. Planning and Public Works covers unincorporated Pierce County.',
+          'A rebuild inside Tacoma goes to [Planning and Development Services](https://tacoma.gov/government/departments/planning-and-development-services/) at 747 Market Street, Third Floor, Tacoma, WA 98402, phone (253) 591-5030. An unincorporated rebuild goes to the [Pierce County Development Center](https://www.piercecountywa.gov/903/Development-Center) at 2401 S. 35th St., Tacoma, WA 98409, phone (253) 798-3739. [Pierce County Code Enforcement](https://www.piercecountywa.gov/codeenforcement) handles unincorporated complaints, phone (253) 798-4636. A Tacoma deed records with the [Pierce County Auditor](https://www.piercecountywa.gov/93/Auditor) at 2401 S. 35th St., Room 200.',
+        ],
+      },
+      {
+        heading: 'What do Tacoma building, demolition, and unfit-building rules do after a fire?',
+        paragraphs: [
+          'A fire can leave a posted building, a demolition question, or an open code case. You do not have to clear that file before KindKey looks. The city still controls its case.',
+          'The [City Clerk](https://tacoma.gov/government/departments/city-clerks-office/tacoma-municipal-code/) publishes the Tacoma Municipal Code on eCode. [Title 2](https://ecode360.com/48381744) is the Building and Development Code. [Chapter 2.01](https://ecode360.com/48381745) is the Minimum Building and Structures Code. TMC 2.01.050 says an unfit building is posted “MUST NOT BE OCCUPIED,” and that the owner has 21 calendar days to respond with a repair or demolition plan. Leave a posting where it is. [Regulatory Compliance](https://tacoma.gov/government/departments/planning-and-development-services/regulatory-compliance/) says Code Compliance enforces that chapter, phone (253) 591-5049. The same page says Ordinance 29125 adopts the International Property Maintenance Code effective January 1, 2027. Until then, Chapter 2.01 is the published minimum building code.',
+          'The [residential permits](https://tacoma.gov/government/departments/planning-and-development-services/permits-and-development-services/residential-permits/) page lists alteration and demolition permits. The [demolition permit tip sheet](https://www.tacomapermits.org/tip-sheet-index/demolition-permits) says a permit is required before demolishing most Tacoma buildings. You do not need that permit, or a rebuild permit, before an offer. If the notice has a hearing or an order to vacate, talk with a Washington attorney.',
+        ],
+      },
+      {
+        heading: 'Can a fire change the Pierce County property-tax bill?',
+        paragraphs: [
+          'A fire can support a destroyed-property claim. The Pierce County Assessor-Treasurer, not the City of Tacoma, handles that claim. Selling the house does not file it for you.',
+          'The [Destroyed Property](https://www.piercecountywa.gov/687/Destroyed-Property) page says a home partly or completely destroyed by fire may qualify for a reduction in assessed value as of the date of destruction. The owner or contract purchaser applies within three years. The office is at 2401 S. 35th St., Room 142, Tacoma, WA 98409, phone (253) 798-6111. A disagreement can go to the Pierce County Board of Equalization within 60 days of the notice, or by July 1 of the year of reduction, whichever is later.',
+          '[RCW 84.70.010](https://app.leg.wa.gov/RCW/default.aspx?cite=84.70.010) reduces true and fair value for property destroyed in whole or in part, abates tax for the remaining days of the year, and bars a reduction more than three years after the destruction. Relief does not apply to property damaged or destroyed voluntarily. Ask the assessor, and a Washington tax attorney if you need advice. A sale can still close while a claim is open.',
+        ],
+      },
+      {
+        heading:
+          'Does seller disclosure still apply, and what happens to the insurance claim and the mortgage?',
+        paragraphs: [
+          'Washington’s seller-disclosure chapter still applies unless an exception in the statute fits the transfer. The insurance claim stays with your insurer. The mortgage payoff is handled at closing.',
+          '[Chapter 64.06 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06) is the seller-disclosure chapter. [RCW 64.06.020](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.020) is the form for improved residential property. It asks whether there is any material damage from fire, wind, floods, or other listed causes. Answer with what you actually know. [RCW 64.06.010](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.010) lists transfers the chapter does not cover. A Washington real estate attorney reads whether an exception applies.',
+          'You can ask for an offer while a claim is open, paused, denied, or already paid. Talk with your insurer about the claim. If a mortgage is still on the house, the closing agent orders the payoff from the lender. Insurance proceeds and a loan balance are different numbers, and amounts that must be paid appear on the settlement statement. If someone still lives in the house, say so. A sale does not, by itself, end a tenancy under [chapter 59.18 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18).',
+        ],
+      },
+      {
+        heading: 'Should I rebuild and list, or sell the fire-damaged Tacoma house as it sits?',
+        paragraphs: [
+          'Rebuilding can fit if you want to keep the house and you can fund the work. A direct sale fits when the repair is larger than the cash or the time you have. KindKey buys the Tacoma house as it sits, without requiring a rebuild first.',
+          'The [Tacoma fire-damaged page](/areas/tacoma/sell-fire-damaged-house) and the [statewide fire-damaged page](/sell-fire-damaged-house) are the local and general guides. The sale is a walkthrough when the house is safe to enter, a written offer, and a closing date you help choose. The [success page](/success) lists closed KindKey files and does not list a Tacoma fire sale. If a foreclosure notice is also in the file, talk with a Washington attorney about [RCW 61.34](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34) before you sign.',
+          'KindKey does not charge an agent commission or a separate assignment fee. Closing-cost responsibility is stated in the purchase agreement and can vary. The offer reflects the house as it sits, including the fire, the smoke, and the water you know about, so it can be less than a retail price for a house where that work has already been done. Payoffs and credits are on the settlement statement before you close. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I have to rebuild a Tacoma house before KindKey will look?',
+        answer:
+          'No. KindKey buys fire-damaged Tacoma houses as they sit. You do not need a rebuild permit or a finished insurance repair first. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). You can say no.',
+      },
+      {
+        question: 'Where do I request a Tacoma Fire Department investigation report?',
+        answer:
+          'Use the [request a report](https://tacoma.gov/government/departments/fire/request-a-report/) page. It sends fire investigation reports to the City of Tacoma Public Records Center or to pdr@tacoma.gov. Questions go to (253) 591-5737. The [Public Records Office](https://tacoma.gov/government/departments/public-records-office/) publishes (253) 231-0240.',
+      },
+      {
+        question: 'Does a Tacoma mailing address mean the permit is a City of Tacoma permit?',
+        answer:
+          'No. Parkland, Spanaway, Midland, and Summit are unincorporated Pierce County. City permits go to [Planning and Development Services](https://tacoma.gov/government/departments/planning-and-development-services/). Unincorporated permits go to the [Pierce County Development Center](https://www.piercecountywa.gov/903/Development-Center). The [parcel information page](https://www.piercecountywa.gov/969/Parcel-Property-Information) and the closing agent confirm the parcel.',
+      },
+      {
+        question:
+          'Can I ask for an offer before the insurance claim or the tax adjustment is finished?',
+        answer:
+          'Yes. You can ask while a claim is open. A destroyed-property claim goes to the [Pierce County Assessor-Treasurer](https://www.piercecountywa.gov/687/Destroyed-Property) under [RCW 84.70.010](https://app.leg.wa.gov/RCW/default.aspx?cite=84.70.010). Answer the fire question on [RCW 64.06.020](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.020) with what you know. The [success page](/success) is the list of closed files.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/tacoma',
+        label: 'Sell a house in Tacoma',
+        description: 'North End, Hilltop, Eastside, and South Tacoma.',
+      },
+      {
+        href: '/areas/tacoma/sell-fire-damaged-house',
+        label: 'Fire-damaged houses in Tacoma',
+        description: 'The city page for a house that burned.',
+      },
+      {
+        href: '/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house',
+        description: 'The statewide page. The insurance claim stays with your insurer.',
+      },
+      {
+        href: '/areas/tacoma/sell-house-as-is',
+        label: 'Sell a Tacoma house as-is',
+        description: 'The fire damage can stay as it is.',
+      },
+      {
+        href: '/success',
+        label: 'Closed KindKey files',
+        description: 'Past closings. This page does not add a Tacoma fire story.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-south-hill-wa',
+        label: 'Fire damage on South Hill',
+        description: 'Unincorporated Pierce County, and a different permit counter.',
+      },
+      {
+        href: '/blog/sell-house-with-tenants-tacoma-wa',
+        label: 'Tenants in Tacoma',
+        description: 'If someone still lives in the damaged house.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'A written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for a Tacoma offer on the house as it sits',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to rebuild first. Talk with your insurer, and with a Washington attorney if a posting or a payoff is unclear. You can say no.',
+  }),
 ];
