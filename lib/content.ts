@@ -40,4 +40,8 @@ export interface BlogPost extends LongformContent {
   slug: string;
   publishedAt: string;
   updatedAt: string;
+  /** ISO date shown as "Last updated" and used as Article dateModified when set. */
+  lastUpdated?: string;
+  /** Person byline for Article schema. Leave unset until a name is confirmed. */
+  authorName?: string;
 }

@@ -1,14 +1,15 @@
 import type { Metadata } from 'next';
-import Script from 'next/script';
 import dynamic from 'next/dynamic';
 import Link from 'next/link';
 import HeroSection from '@/components/HeroSection';
+import JsonLd from '@/components/JsonLd';
 import TrustBadges from '@/components/TrustBadges';
 import StepTimeline from '@/components/StepTimeline';
 import { caseStudies } from '@/data/cases';
 import { faqData } from '@/data/faq';
 import { situations } from '@/data/situations';
-import { SITE_URL } from '@/lib/site';
+import { faqJsonLd } from '@/lib/seo';
+import { BUSINESS, SITE_URL } from '@/lib/site';
 
 // Lazy load below-the-fold components
 const CityGrid = dynamic(() => import('@/components/CityGrid'), {
@@ -100,58 +101,42 @@ export default function HomePage() {
     })
     .filter((video) => video !== null);
 
+  const organizationSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: BUSINESS.legalName,
+    url: BUSINESS.url,
+    telephone: BUSINESS.telephone,
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: BUSINESS.streetAddress,
+      addressLocality: BUSINESS.addressLocality,
+      addressRegion: BUSINESS.addressRegion,
+      postalCode: BUSINESS.postalCode,
+      addressCountry: BUSINESS.addressCountry,
+    },
+    logo: {
+      '@type': 'ImageObject',
+      url: `${process.env.NEXT_PUBLIC_SITE_URL ?? SITE_URL}${heroPosterSrc}`,
+      caption: `${companyName} logo — ${companyTagline}`,
+    },
+    slogan: companyTagline,
+  };
+
   return (
     <>
-      {videoObjects.length > 0 &&
-        videoObjects.map((video, index) => (
-          <Script
-            key={`video-schema-${index}`}
-            type="application/ld+json"
-            id={`video-schema-${index}`}
-            dangerouslySetInnerHTML={{
-              __html: JSON.stringify({
-                '@context': 'https://schema.org',
-                ...video,
-              }),
-            }}
-          />
-        ))}
-      <Script
-        type="application/ld+json"
-        id="faq-schema"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
+      {videoObjects.map((video, index) => (
+        <JsonLd
+          key={`video-schema-${index}`}
+          id={`video-schema-${index}`}
+          data={{
             '@context': 'https://schema.org',
-            '@type': 'FAQPage',
-            mainEntity: faqData.map((faq) => ({
-              '@type': 'Question',
-              name: faq.question,
-              acceptedAnswer: {
-                '@type': 'Answer',
-                text: faq.answer,
-              },
-            })),
-          }),
-        }}
-      />
-      <Script
-        type="application/ld+json"
-        id="organization-schema"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            '@context': 'https://schema.org',
-            '@type': 'Organization',
-            name: companyName,
-            url: 'https://kindkeyhomebuyers.com',
-            logo: {
-              '@type': 'ImageObject',
-              url: `${process.env.NEXT_PUBLIC_SITE_URL ?? 'https://kindkeyhomebuyers.com'}${heroPosterSrc}`,
-              caption: `${companyName} logo — ${companyTagline}`,
-            },
-            slogan: companyTagline,
-          }),
-        }}
-      />
+            ...video,
+          }}
+        />
+      ))}
+      <JsonLd id="faq-schema" data={faqJsonLd(faqData)} />
+      <JsonLd id="organization-schema" data={organizationSchema} />
       <HeroSection
         heroVideoSrc={heroVideoSrc}
         heroPosterSrc={heroPosterSrc}
