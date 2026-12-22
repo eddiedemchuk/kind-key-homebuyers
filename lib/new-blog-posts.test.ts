@@ -541,6 +541,159 @@ describe('December 21 Kent and Tacoma posts', () => {
   });
 });
 
+const federalWayFire = getBlogPost('sell-fire-damaged-house-federal-way-wa');
+const tacomaDivorce = getBlogPost('selling-a-house-during-divorce-tacoma-wa');
+
+describe('December 22 Federal Way and Tacoma posts', () => {
+  it('adds each city and topic once', () => {
+    assert.equal(
+      blogPosts.filter((post) => post.slug === 'sell-fire-damaged-house-federal-way-wa').length,
+      1
+    );
+    assert.equal(
+      blogPosts.filter((post) => post.slug === 'selling-a-house-during-divorce-tacoma-wa').length,
+      1
+    );
+    assert.ok(federalWayFire);
+    assert.ok(tacomaDivorce);
+  });
+
+  it('keeps titles, dates, length, and the principal-buyer wording', () => {
+    for (const post of [federalWayFire, tacomaDivorce]) {
+      assert.ok(post);
+      assert.equal(post.publishedAt, '2026-12-22');
+      assert.equal(post.updatedAt, '2026-12-22');
+      assert.equal(post.h1, post.title);
+      const words = articleWords(post);
+      assert.ok(words >= 1000 && words <= 1500, `${post.slug} has ${words} words`);
+      const visible = visibleInlineText(
+        [...post.intro, ...post.sections.flatMap((section) => section.paragraphs)].join(' ')
+      );
+      assert.match(visible, /KindKey Home Buyers LLC|KindKey buys/);
+      assert.match(visible, /640 1st St SW, Auburn, WA 98001/);
+      assert.match(visible, /\(206\) 519-5463/);
+      assert.match(visible, /not a real estate agent or broker/);
+      assert.match(visible, /Last updated December 22, 2026/);
+      assert.equal(visible.toLowerCase().includes('we pay closing'), false);
+      assert.equal(visible.toLowerCase().includes('kindkey will not'), false);
+      assert.ok(post.sections.every((section) => section.heading.endsWith('?')));
+    }
+    assert.equal(federalWayFire?.title, 'Selling a Fire-Damaged House in Federal Way, WA');
+    assert.equal(tacomaDivorce?.title, 'Selling a House During a Divorce in Tacoma, WA');
+  });
+
+  it('links the required pages and official sources', () => {
+    assert.ok(federalWayFire);
+    assert.ok(tacomaDivorce);
+    const federalWayHrefs = new Set([
+      ...(federalWayFire.related ?? []).map((link) => link.href),
+      ...visibleHrefs(federalWayFire),
+    ]);
+    assert.equal(federalWayHrefs.has('/success'), false);
+    for (const href of [
+      '/areas/federal-way',
+      '/areas/federal-way/sell-fire-damaged-house',
+      '/sell-fire-damaged-house',
+      '/cash-offer',
+      'https://www.southkingfire.org/',
+      'https://www.southkingfire.org/contact/directory/',
+      'https://www.southkingfire.org/community/fire-marshal-office/fire-investigations/',
+      'https://www.federalwaywa.gov/page/community-development',
+      'https://www.federalwaywa.gov/page/permit-center',
+      'https://www.federalwaywa.gov/page/code-compliance',
+      'https://www.codepublishing.com/WA/FederalWay/html/FederalWay01/FederalWay0115.html',
+      'https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office',
+      'https://kingcounty.gov/en/dept/assessor',
+      'https://kingcounty.gov/en/dept/assessor/buildings-and-property/property-taxes/tax-relief/destroyed-property-relief',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=64.06',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.020',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=84.70.010',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=35.80',
+    ]) {
+      assert.ok(federalWayHrefs.has(href), href);
+    }
+
+    const tacomaHrefs = new Set([
+      ...(tacomaDivorce.related ?? []).map((link) => link.href),
+      ...visibleHrefs(tacomaDivorce),
+    ]);
+    assert.equal(tacomaHrefs.has('/success'), false);
+    for (const href of [
+      '/areas/tacoma',
+      '/blog/sell-house-during-divorce-without-listing-washington',
+      '/cash-offer',
+      'https://www.piercecountywa.gov/95/Clerk-of-the-Superior-Court',
+      'https://www.piercecountywa.gov/7781/Divorce-Legal-Separation-or-Invalidity',
+      'https://www.piercecountywa.gov/9109/E-Filing-LINX-Access',
+      'https://linxonline.co.pierce.wa.us/linxweb/Search.cfm',
+      'https://www.piercecountywa.gov/93/Auditor',
+      'https://www.piercecountywa.gov/352/Excise-Tax',
+      'https://dor.wa.gov/taxes-rates/other-taxes/real-estate-excise-tax/real-estate-excise-tax-exemptions-commonly-used',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.010',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.060',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.080',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=26.16.030',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=26.16.050',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=82.45.010',
+      'https://app.leg.wa.gov/WAC/default.aspx?cite=458-61A-203',
+    ]) {
+      assert.ok(tacomaHrefs.has(href), href);
+    }
+  });
+
+  it('matches FAQ schema text to the visible answer and renders the official links', () => {
+    assert.ok(federalWayFire);
+    assert.ok(tacomaDivorce);
+    const fireSchema = faqJsonLd(federalWayFire.faqs) as {
+      mainEntity: { acceptedAnswer: { text: string } }[];
+    };
+    assert.equal(fireSchema.mainEntity[0]?.acceptedAnswer.text.includes(']('), false);
+    assert.match(fireSchema.mainEntity[1]?.acceptedAnswer.text ?? '', /South King Fire/);
+    const fireArticle = articleJsonLd(federalWayFire) as {
+      headline: string;
+      dateModified: string;
+    };
+    assert.equal(fireArticle.headline, federalWayFire.h1);
+    assert.equal(fireArticle.dateModified, '2026-12-22');
+
+    const fireHtml = renderToStaticMarkup(
+      createElement(LongformPage, { content: federalWayFire, article: federalWayFire })
+    );
+    assert.match(fireHtml, /South King Fire/);
+    assert.match(
+      fireHtml,
+      /href="https:\/\/www\.codepublishing\.com\/WA\/FederalWay\/html\/FederalWay01\/FederalWay0115\.html"/
+    );
+    assert.match(fireHtml, /December 22, 2026/);
+    assert.match(fireHtml, /KindKey Home Buyers LLC/);
+    assert.match(fireHtml, /Last updated December 22, 2026/);
+
+    const divorceSchema = faqJsonLd(tacomaDivorce.faqs) as {
+      mainEntity: { acceptedAnswer: { text: string } }[];
+    };
+    assert.equal(divorceSchema.mainEntity[0]?.acceptedAnswer.text.includes(']('), false);
+    assert.match(divorceSchema.mainEntity[1]?.acceptedAnswer.text ?? '', /County-City Building/);
+    const divorceArticle = articleJsonLd(tacomaDivorce) as {
+      headline: string;
+      dateModified: string;
+    };
+    assert.equal(divorceArticle.headline, tacomaDivorce.h1);
+    assert.equal(divorceArticle.dateModified, '2026-12-22');
+
+    const divorceHtml = renderToStaticMarkup(
+      createElement(LongformPage, { content: tacomaDivorce, article: tacomaDivorce })
+    );
+    assert.match(divorceHtml, /County-City Building/);
+    assert.match(
+      divorceHtml,
+      /href="https:\/\/app\.leg\.wa\.gov\/RCW\/default\.aspx\?cite=26\.16\.030"/
+    );
+    assert.match(divorceHtml, /December 22, 2026/);
+    assert.match(divorceHtml, /KindKey Home Buyers LLC/);
+    assert.match(divorceHtml, /Last updated December 22, 2026/);
+  });
+});
+
 function visibleHrefs(post: BlogPost) {
   const chunks = [
     ...post.intro,

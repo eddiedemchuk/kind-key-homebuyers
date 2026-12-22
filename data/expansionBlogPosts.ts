@@ -20318,4 +20318,278 @@ export const expansionBlogPosts: BlogPost[] = [
     ctaSubtitle:
       'Call (206) 519-5463 or use the cash-offer form. You do not have to rebuild first. Talk with your insurer, and with a Washington attorney if a posting or a payoff is unclear. You can say no.',
   }),
+  post('sell-fire-damaged-house-federal-way-wa', {
+    breadcrumbName: 'Fire damage in Federal Way',
+    title: 'Selling a Fire-Damaged House in Federal Way, WA',
+    description:
+      'How Federal Way owners sell a fire-damaged house as-is. South King Fire reports, city permits, and King County destroyed-property relief. KindKey buys as a principal. Not insurance advice.',
+    h1: 'Selling a Fire-Damaged House in Federal Way, WA',
+    publishedAt: '2026-12-22',
+    intro: [
+      'You can sell a fire-damaged house in Federal Way without rebuilding the kitchen, the roof, or a burned deck first. KindKey Home Buyers LLC buys the house as a principal, as it sits.',
+      'KindKey buys in King County, Pierce County, Kitsap County, and Snohomish County from 640 1st St SW, Auburn, WA 98001. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). KindKey is not a real estate agent or broker. This article is not legal, tax, or insurance advice. Last updated December 22, 2026. Talk with your insurer, and with a Washington attorney if a posting, a claim, or a lender payoff is unclear.',
+    ],
+    callout:
+      'You can ask for a cash offer while the Federal Way house is still fire-damaged. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'Can I sell a fire-damaged house in Federal Way without rebuilding first?',
+        paragraphs: [
+          'Yes. KindKey buys fire-damaged and smoke-damaged Federal Way houses as they sit. You do not have to finish an insurance repair, pull a rebuild permit, or wait for a final inspection before you ask.',
+          'Tell us what burned: a kitchen, a garage, smoke in the ducts, a roof with a tarp, or water the hoses left behind. Photos from outside are enough to start if the floor is not safe to walk. Twin Lakes, Steel Lake, Dash Point, Marine Hills, and Redondo are Federal Way neighborhoods. The [Federal Way city page](/areas/federal-way) is the local guide. A Federal Way mailing address is not always the city limit.',
+        ],
+      },
+      {
+        heading: 'How do I get a South King Fire incident or investigation report?',
+        paragraphs: [
+          'South King Fire is the fire agency for Federal Way. An incident report is a public-records request to that agency. A completed fire investigation report is a separate request to the King County Sheriff’s Office.',
+          'The [South King Fire](https://www.southkingfire.org/) site lists the Fire Administration Building at 720 S 333rd St, Federal Way. The [department directory](https://www.southkingfire.org/contact/directory/) lists public records at (253) 946-7253 and Records@southkingfire.org. The [FAQ](https://www.southkingfire.org/contact/frequently-asked-questions/) points records requests to the Public Records Request page. The [fire investigations](https://www.southkingfire.org/community/fire-marshal-office/fire-investigations/) page says South King Fire contracts with the King County Fire Investigation Unit, and that a completed fire report is requested from the King County Sheriff’s Office Public Disclosure Unit at 516 3rd Avenue, Room W-116, Seattle, WA 98104, phone (206) 263-2103. KindKey is not the fire department and does not interpret a run report.',
+        ],
+      },
+      {
+        heading: 'Is the burned house inside Federal Way or in unincorporated King County?',
+        paragraphs: [
+          'The parcel decides. Inside the city, Federal Way permits and Federal Way code apply. Outside the city, King County is the permit and code office. A Federal Way mailing address is not the city limit.',
+          'The [Parks PROS Plan](https://www.federalwaywa.gov/page/parks-pros-plan) says Federal Way includes city limits plus the Potential Annexation Area east of I-5. Lakeland sits in that area. The [planning division](https://www.federalwaywa.gov/page/planning-division) currently lists no pending annexations. The [King County Parcel Viewer](https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/maps-apps/parcel-viewer) shows the jurisdiction. City Hall is at 33325 8th Avenue South, Federal Way, WA 98003.',
+          'A rebuild inside the city goes to the [Permit Center](https://www.federalwaywa.gov/page/permit-center). Staff hours are 9:00 a.m. to 4:00 p.m., Monday, Tuesday, Thursday, and Friday, and the counter is closed Wednesdays. The published line is (253) 835-2607. An unincorporated rebuild is a King County permit. [King County Code Enforcement](https://kingcounty.gov/en/dept/local-services/buildings-property/codes-complaints/code-enforcement) covers unincorporated King County, phone (206) 296-6680. A Federal Way deed records with the [King County Recorder](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office) at 201 S. Jackson St., Suite 204, Seattle, WA 98104.',
+        ],
+      },
+      {
+        heading:
+          'What do Federal Way building, demolition, and unfit-building rules do after a fire?',
+        paragraphs: [
+          'A fire can leave a posted building, a demolition question, or an open code case. You do not have to clear that file before KindKey looks. The city still controls its case.',
+          'The [Community Development](https://www.federalwaywa.gov/page/community-development) page says the Building Division administers building codes, including plan review and inspection. Code Compliance enforces land use and building code provisions. The [Permit Center](https://www.federalwaywa.gov/page/permit-center) lists building, demolition, and fire-prevention permits. You do not need a rebuild permit, or a demolition permit, before an offer.',
+          '[Chapter 1.15](https://www.codepublishing.com/WA/FederalWay/html/FederalWay01/FederalWay0115.html) of the Federal Way Revised Code is the civil-enforcement chapter. The published code is current through Ordinance 26-1052, passed September 1, 2026. [FWRC 1.15.150](https://www.codepublishing.com/WA/FederalWay/html/FederalWay01/FederalWay0115.html) adopts [chapter 35.80 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=35.80). [FWRC 1.15.170](https://www.codepublishing.com/WA/FederalWay/html/FederalWay01/FederalWay0115.html)(4) includes buildings damaged by fire so as to have become dangerous to life, safety, or the general health and welfare. [FWRC 1.15.180](https://www.codepublishing.com/WA/FederalWay/html/FederalWay01/FederalWay0115.html)(2) says that if a dangerous or unfit building is 50 percent or more damaged or decayed or deteriorated in value, it shall be demolished, and that “value” is the valuation placed on the building for general taxation. [FWRC 1.15.200](https://www.codepublishing.com/WA/FederalWay/html/FederalWay01/FederalWay0115.html) says a complaint is served, posted, and filed with the King County auditor. Leave a posting where it is. If the notice has a hearing or an order to vacate, talk with a Washington attorney. The [Code Compliance](https://www.federalwaywa.gov/page/code-compliance) page lists the complaint line at (253) 835-2617.',
+        ],
+      },
+      {
+        heading: 'Can a fire change the King County property-tax bill?',
+        paragraphs: [
+          'A fire can support a destroyed-property claim. The King County Assessor, not the City of Federal Way, handles that claim. Selling the house does not file it for you.',
+          'The [destroyed property relief](https://kingcounty.gov/en/dept/assessor/buildings-and-property/property-taxes/tax-relief/destroyed-property-relief) page says fire-destroyed property is eligible for relief in the year of destruction, and it asks for fire department reports or insurance adjuster estimates. An appeal can go to the County Board of Equalization within 60 days. The [King County Assessor](https://kingcounty.gov/en/dept/assessor) is at 201 South Jackson Street, Seattle, WA 98104, phone (206) 296-7300.',
+          '[RCW 84.70.010](https://app.leg.wa.gov/RCW/default.aspx?cite=84.70.010) reduces true and fair value for property destroyed in whole or in part, abates tax for the remaining days of the year, and bars a reduction more than three years after the destruction. Relief for the tax year of the damage does not apply to property damaged or destroyed voluntarily. Ask the assessor, and a Washington tax attorney if you need advice. A sale can still close while a claim is open.',
+        ],
+      },
+      {
+        heading:
+          'Does seller disclosure still apply, and what happens to the insurance claim and the mortgage?',
+        paragraphs: [
+          'Washington’s seller-disclosure chapter still applies unless an exception in the statute fits the transfer. The insurance claim stays with your insurer. The mortgage payoff is handled at closing.',
+          '[Chapter 64.06 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06) is the seller-disclosure chapter. [RCW 64.06.020](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.020) is the form for improved residential property. It asks whether there is any material damage from fire, wind, floods, or other listed causes. Answer with what you actually know. [RCW 64.06.010](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.010) lists transfers the chapter does not cover. A Washington real estate attorney reads whether an exception applies.',
+          'You can ask for an offer while a claim is open, paused, denied, or already paid. Talk with your insurer about the claim. If a mortgage is still on the house, the closing agent orders the payoff from the lender. If someone still lives in the house, say so. A sale does not, by itself, end a tenancy under [chapter 59.18 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18).',
+        ],
+      },
+      {
+        heading:
+          'Should I rebuild and list, or sell the fire-damaged Federal Way house as it sits?',
+        paragraphs: [
+          'Rebuilding can fit if you want to keep the house and you can fund the work. A direct sale fits when the repair is larger than the cash or the time you have. KindKey buys the Federal Way house as it sits, without requiring a rebuild first.',
+          'The [Federal Way fire-damaged page](/areas/federal-way/sell-fire-damaged-house) and the [statewide fire-damaged page](/sell-fire-damaged-house) are the local and general guides. The sale is a walkthrough when the house is safe to enter, a written offer, and a closing date you help choose. KindKey does not promise a specific number of days. If a foreclosure notice is also in the file, talk with a Washington attorney about [RCW 61.34](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34) before you sign.',
+          'KindKey does not charge an agent commission or a separate assignment fee. Closing-cost responsibility is stated in the purchase agreement and can vary. The offer reflects the house as it sits, so it can be less than a retail price for a house where the fire work has already been done. Payoffs and credits are on the settlement statement before you close. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I have to rebuild a Federal Way house before KindKey will look?',
+        answer:
+          'No. KindKey buys fire-damaged Federal Way houses as they sit. You do not need a rebuild permit or a finished insurance repair first. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). You can say no.',
+      },
+      {
+        question: 'Where do I request a South King Fire incident report?',
+        answer:
+          'Use the [South King Fire directory](https://www.southkingfire.org/contact/directory/), phone (253) 946-7253. A completed fire investigation report is requested from the [King County Sheriff’s Office Public Disclosure Unit](https://www.southkingfire.org/community/fire-marshal-office/fire-investigations/), phone (206) 263-2103.',
+      },
+      {
+        question:
+          'Does a Federal Way mailing address mean the permit is a City of Federal Way permit?',
+        answer:
+          'No. Lakeland, east of I-5, is unincorporated King County. City permits go to the [Permit Center](https://www.federalwaywa.gov/page/permit-center). The [Parcel Viewer](https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/maps-apps/parcel-viewer) and the closing agent confirm the parcel.',
+      },
+      {
+        question:
+          'Can I ask for an offer before the insurance claim or the tax adjustment is finished?',
+        answer:
+          'Yes. You can ask while a claim is open. A destroyed-property claim goes to the [King County Assessor](https://kingcounty.gov/en/dept/assessor/buildings-and-property/property-taxes/tax-relief/destroyed-property-relief) under [RCW 84.70.010](https://app.leg.wa.gov/RCW/default.aspx?cite=84.70.010). Answer the fire question on [RCW 64.06.020](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.020) with what you know.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/federal-way',
+        label: 'Sell a house in Federal Way',
+        description: 'Twin Lakes, Dash Point, Steel Lake, and the west side.',
+      },
+      {
+        href: '/areas/federal-way/sell-fire-damaged-house',
+        label: 'Fire-damaged houses in Federal Way',
+        description: 'The city page for a house that burned.',
+      },
+      {
+        href: '/sell-fire-damaged-house',
+        label: 'Sell a fire-damaged house',
+        description: 'The statewide page. The insurance claim stays with your insurer.',
+      },
+      {
+        href: '/areas/federal-way/sell-house-as-is',
+        label: 'Sell a Federal Way house as-is',
+        description: 'The fire damage can stay as it is.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-federal-way',
+        label: 'Code violations in Federal Way',
+        description: 'An unfit-building letter often follows a fire.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-tacoma-wa',
+        label: 'Fire damage in Tacoma',
+        description: 'Pierce County, and a different fire department.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'A written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for a Federal Way offer on the house as it sits',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to rebuild first. Talk with your insurer, and with a Washington attorney if a posting or a payoff is unclear. You can say no.',
+  }),
+  post('selling-a-house-during-divorce-tacoma-wa', {
+    breadcrumbName: 'Divorce sales in Tacoma',
+    title: 'Selling a House During a Divorce in Tacoma, WA',
+    description:
+      'How Tacoma spouses sell a house during a divorce once an attorney confirms who can sign. Pierce County Superior Court, LINX, and the Auditor. KindKey buys as a principal. Not legal advice.',
+    h1: 'Selling a House During a Divorce in Tacoma, WA',
+    publishedAt: '2026-12-22',
+    intro: [
+      'You can sell a house in Tacoma during a divorce without listing it, repairing it, or hosting showings, once the people with authority to sign are ready to sign. KindKey Home Buyers LLC buys the house as a principal, as it sits.',
+      'KindKey buys in King County, Pierce County, Kitsap County, and Snohomish County from 640 1st St SW, Auburn, WA 98001. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). KindKey is not a real estate agent or broker, and KindKey is not a divorce attorney or a mediator. This article is not legal or tax advice. Last updated December 22, 2026. Talk with a Washington family-law attorney before you sign a deed.',
+    ],
+    callout:
+      'You do not have to list the Tacoma house. KindKey can buy it off market and as-is. Your attorneys confirm who can sign. You can say no.',
+    sections: [
+      {
+        heading: 'Can we sell a Tacoma house during a divorce without listing it?',
+        paragraphs: [
+          'Yes, once the people with authority to sign are ready. A private sale does not require a yard sign, an open house, or a finished repair list. KindKey buys Tacoma houses as they sit.',
+          'The house is often the largest asset, whether it is a North End, Hilltop, Eastside, or South Tacoma house. You do not have to empty the rooms before you ask for a number. Accept an offer only when your attorney says the signer is clear. The [Tacoma city page](/areas/tacoma) is the local guide. University Place, Fircrest, and Ruston are separate cities.',
+        ],
+      },
+      {
+        heading: 'Where is a Tacoma divorce filed, and what is LINX?',
+        paragraphs: [
+          'A dissolution is a superior-court case, filed with the Pierce County Superior Court Clerk if the petitioner lives in Pierce County. City Hall does not file the divorce. LINX is the clerk’s online case system.',
+          '[RCW 26.09.010](https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.010) says a dissolution, legal separation, or a declaration concerning the validity of a marriage may be filed in the superior court of the county where the petitioner resides. A person who lives in Tacoma lives in Pierce County. Filings go to the [Clerk of the Superior Court](https://www.piercecountywa.gov/95/Clerk-of-the-Superior-Court) at the County-City Building, 930 Tacoma Ave. S., Room 110, Tacoma, WA 98402, phone (253) 798-7455. The [divorce, legal separation, or invalidity](https://www.piercecountywa.gov/7781/Divorce-Legal-Separation-or-Invalidity) page lists a $364 filing payment. Confirm the current fee with the clerk. The same page lists Court Facilitators at (253) 798-3627.',
+          'The [family law](https://www.piercecountywa.gov/7252/Family-Law) page collects Pierce County family-court tools. The [e-filing and LINX access](https://www.piercecountywa.gov/9109/E-Filing-LINX-Access) page says a case participant can request a free LINX account to view and file documents. [LINX search](https://linxonline.co.pierce.wa.us/linxweb/Search.cfm) lists Domestic cases as family-law matters such as dissolution and legal separation. A spouse who has already moved to Lakewood, Puyallup, or Federal Way does not move the house. If that person is the petitioner and lives in a different county, the case may be filed there. Ask your attorney or the clerk.',
+        ],
+      },
+      {
+        heading: 'Does one name on the deed mean only one signature is needed?',
+        paragraphs: [
+          'Not by itself. Washington is a community-property state. A house the marriage acquired is generally community real property even when only one spouse is named on the deed. Your attorney reads the deed.',
+          '[RCW 26.16.030](https://app.leg.wa.gov/RCW/default.aspx?cite=26.16.030) says neither spouse shall sell, convey, or encumber community real property unless the other spouse joins in the deed or other instrument, and both acknowledge it. A text message or one signature is not that joinder. Title will ask for the missing signature or for a court order. [RCW 26.16.050](https://app.leg.wa.gov/RCW/default.aspx?cite=26.16.050) is a different path: one spouse may deed a community interest directly to the other. That transfer is between the two of you. It is not a sale to KindKey.',
+          '[RCW 26.09.080](https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.080) tells the court to divide property and liabilities in a way that is just and equitable, considering community property, separate property, the length of the marriage, and each spouse’s economic circumstances, including whether the family home should go for a time to the parent the children live with most of the time. KindKey does not predict that division. A buyout is one path when one spouse wants to keep the house. If a buyout is not realistic, a sale turns the house into money your attorneys can divide. The spouse who still lives there does not have to move out so the house looks vacant.',
+        ],
+      },
+      {
+        heading: 'What do temporary orders and a decree do to a Tacoma house sale?',
+        paragraphs: [
+          'Read every order before you sign a purchase agreement. If an order restrains a sale, a cash offer does not lift it. A decree can award the house or order a sale. Your attorney reads those papers.',
+          '[RCW 26.09.060](https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.060) allows temporary orders while the case is open, including a restraining order that can restrict transferring or encumbering property except in the usual course of business or for the necessities of life. Do not deed the Tacoma house to a relative, or into one name, to keep it out of the case. If a tenant lives there, say so. A sale does not, by itself, end a tenancy under [chapter 59.18 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18).',
+          'A decree can assign the monthly payment to one spouse. The promissory note is a contract with the lender, and the decree does not rewrite it. Confirm the loan with your attorney and the servicer. If payments are already late, talk with a Washington attorney about [RCW 61.34](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34) before you sign.',
+        ],
+      },
+      {
+        heading:
+          'Does a divorce transfer change real estate excise tax, and where does a Tacoma deed record?',
+        paragraphs: [
+          'A transfer from one spouse to the other under a dissolution decree can fall outside real estate excise tax. A later sale to a buyer generally does not. A Tacoma deed records with the Pierce County Auditor.',
+          '[RCW 82.45.010](https://app.leg.wa.gov/RCW/default.aspx?cite=82.45.010)(3)(f) says the word “sale,” for real estate excise tax, does not include an assignment from one spouse to the other under a decree of dissolution or a property settlement agreement. [WAC 458-61A-203](https://app.leg.wa.gov/WAC/default.aspx?cite=458-61A-203)(2) says the tax does not apply to that spouse-to-spouse transfer. Subsection (3) says a sale to a third party is subject to the tax even if the sale is pursuant to a decree. The [Department of Revenue exemptions page](https://dor.wa.gov/taxes-rates/other-taxes/real-estate-excise-tax/real-estate-excise-tax-exemptions-commonly-used) states the same third-party rule. A tax professional answers questions about gain.',
+          'The [Pierce County Auditor](https://www.piercecountywa.gov/93/Auditor) records deeds and collects excise tax at 2401 S. 35th St., Room 200, Tacoma, WA 98409, phone (253) 798-7427. The [recording page](https://www.piercecountywa.gov/359/Recorded-Documents) says appointments are recommended. The [excise tax page](https://www.piercecountywa.gov/352/Excise-Tax) says an Excise Tax Affidavit is needed for a conveyance and that tax-exempt transactions are subject to a $10 fee. The county’s current rate sheet lists Tacoma with a 0.50 percent local rate on top of the state rate. The closing agent prepares the affidavit.',
+        ],
+      },
+      {
+        heading: 'Should we list the Tacoma house or sell it as it sits during the divorce?',
+        paragraphs: [
+          'A listing asks both of you to agree on price, photos, repairs, and the days strangers walk through the house. A direct sale is a written offer and a closing date you help choose. KindKey buys the Tacoma house as it sits.',
+          'Hire a licensed broker if you want the listing. KindKey buys directly. There is no public listing and no open house. The [statewide divorce guide](/blog/sell-house-during-divorce-without-listing-washington) is the private-sale overview. The [Tacoma as-is page](/areas/tacoma/sell-house-as-is) is the local as-is guide. KindKey does not promise a specific number of days. Cash means the purchase is not waiting on a retail buyer’s mortgage approval. It does not mean the divorce is over.',
+          'KindKey does not charge an agent commission or a separate assignment fee. Closing-cost responsibility is stated in the purchase agreement and can vary. KindKey does not divide the proceeds. The decree, a written agreement your attorneys approve, or the closing instructions do that. A mortgage or a Pierce County tax bill can reduce what is left. Those amounts appear on the settlement statement before you close. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can we sell the Tacoma house before the divorce is final?',
+        answer:
+          'Sometimes, if both spouses can sign or a court order allows it. KindKey does not decide that. Ask your attorney, then call (206) 519-5463 or use the [cash-offer form](/cash-offer) if a sale is allowed. You can decline.',
+      },
+      {
+        question: 'Where is a Tacoma divorce filed?',
+        answer:
+          'In Pierce County Superior Court if the petitioner lives in Pierce County, under [RCW 26.09.010](https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.010). Filings go to the [Clerk of the Superior Court](https://www.piercecountywa.gov/95/Clerk-of-the-Superior-Court) at the County-City Building, 930 Tacoma Ave. S., Room 110, phone (253) 798-7455. Case documents can be viewed in [LINX](https://www.piercecountywa.gov/9109/E-Filing-LINX-Access). Ask a lawyer.',
+      },
+      {
+        question: 'Does one name on the deed mean only one signature?',
+        answer:
+          'Not by itself. [RCW 26.16.030](https://app.leg.wa.gov/RCW/default.aspx?cite=26.16.030) requires both spouses to join in a deed of community real property unless another statute or a court order applies. Your attorney and the title company make that call.',
+      },
+      {
+        question:
+          'Is a sale of the Tacoma house to a buyer exempt from real estate excise tax because of the divorce?',
+        answer:
+          'No. [WAC 458-61A-203](https://app.leg.wa.gov/WAC/default.aspx?cite=458-61A-203)(3) says a sale to a third party is subject to the tax even if the sale is pursuant to a decree. A spouse-to-spouse transfer under the decree is the different rule in [RCW 82.45.010](https://app.leg.wa.gov/RCW/default.aspx?cite=82.45.010)(3)(f). The [Pierce County Auditor](https://www.piercecountywa.gov/352/Excise-Tax) collects the affidavit.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/tacoma',
+        label: 'Sell a house in Tacoma',
+        description: 'North End, Hilltop, Eastside, and South Tacoma.',
+      },
+      {
+        href: '/blog/sell-house-during-divorce-without-listing-washington',
+        label: 'Sell privately during a Washington divorce',
+        description: 'The statewide guide. Your attorney still confirms who can sign.',
+      },
+      {
+        href: '/areas/tacoma/sell-house-as-is',
+        label: 'Sell a Tacoma house as-is',
+        description: 'Repairs can wait. There is no listing to host.',
+      },
+      {
+        href: '/blog/selling-an-inherited-or-probate-house-tacoma-wa',
+        label: 'Inherited houses in Tacoma',
+        description: 'When a death and a divorce are in the same house.',
+      },
+      {
+        href: '/blog/selling-a-house-during-divorce-auburn-wa',
+        label: 'Divorce sales in Auburn',
+        description: 'KindKey’s home city. Some Auburn parcels are in Pierce County.',
+      },
+      {
+        href: '/blog/selling-a-house-during-divorce-edgewood-wa',
+        label: 'Divorce sales in Edgewood',
+        description: 'The neighboring Pierce County city, and the same clerk.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'A written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for a Tacoma offer while the divorce is open',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. Your attorney confirms who can sign. You can say no after you see the offer.',
+  }),
 ];
