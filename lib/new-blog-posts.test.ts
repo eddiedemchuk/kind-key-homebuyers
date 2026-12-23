@@ -694,6 +694,150 @@ describe('December 22 Federal Way and Tacoma posts', () => {
   });
 });
 
+const kentDivorce = getBlogPost('selling-a-house-during-divorce-kent-wa');
+const auburnTaxes = getBlogPost('behind-on-property-taxes-auburn-wa');
+
+describe('December 23 Kent and Auburn posts', () => {
+  it('adds each city and topic once', () => {
+    assert.equal(
+      blogPosts.filter((post) => post.slug === 'selling-a-house-during-divorce-kent-wa').length,
+      1
+    );
+    assert.equal(
+      blogPosts.filter((post) => post.slug === 'behind-on-property-taxes-auburn-wa').length,
+      1
+    );
+    assert.ok(kentDivorce);
+    assert.ok(auburnTaxes);
+  });
+
+  it('keeps titles, dates, length, and the principal-buyer wording', () => {
+    for (const post of [kentDivorce, auburnTaxes]) {
+      assert.ok(post);
+      assert.equal(post.publishedAt, '2026-12-23');
+      assert.equal(post.updatedAt, '2026-12-23');
+      assert.equal(post.h1, post.title);
+      const words = articleWords(post);
+      assert.ok(words >= 1000 && words <= 1500, `${post.slug} has ${words} words`);
+      const visible = visibleInlineText(
+        [...post.intro, ...post.sections.flatMap((section) => section.paragraphs)].join(' ')
+      );
+      assert.match(visible, /KindKey Home Buyers LLC|KindKey buys/);
+      assert.match(visible, /640 1st St SW, Auburn, WA 98001/);
+      assert.match(visible, /\(206\) 519-5463/);
+      assert.match(visible, /not a real estate agent or broker/);
+      assert.match(visible, /Last updated December 23, 2026/);
+      assert.match(visible, /Snohomish County/);
+      assert.equal(visible.toLowerCase().includes('we pay closing'), false);
+      assert.equal(visible.toLowerCase().includes('kindkey will not'), false);
+      assert.ok(post.sections.every((section) => section.heading.endsWith('?')));
+    }
+    assert.equal(kentDivorce?.title, 'Selling a House During a Divorce in Kent, WA');
+    assert.equal(auburnTaxes?.title, 'Behind on Property Taxes in Auburn, WA');
+  });
+
+  it('links the required pages and official sources', () => {
+    assert.ok(kentDivorce);
+    assert.ok(auburnTaxes);
+    const kentHrefs = new Set([
+      ...(kentDivorce.related ?? []).map((link) => link.href),
+      ...visibleHrefs(kentDivorce),
+    ]);
+    assert.equal(kentHrefs.has('/success'), false);
+    for (const href of [
+      '/areas/kent',
+      '/areas/kent/sell-house-as-is',
+      '/blog/sell-house-during-divorce-without-listing-washington',
+      '/sell-house-as-is',
+      '/cash-offer',
+      'https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-calendars-locations-operations/superior-court-locations/maleng-regional-justice-center',
+      'https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office',
+      'https://kingcounty.gov/en/dept/dja/courts-jails-legal-system/superior-court-local-rules/local-civil-rules/lcr-82',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.010',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.060',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.080',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=26.16.030',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=26.16.050',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=82.45.010',
+      'https://app.leg.wa.gov/WAC/default.aspx?cite=458-61A-203',
+    ]) {
+      assert.ok(kentHrefs.has(href), href);
+    }
+
+    const auburnHrefs = new Set([
+      ...(auburnTaxes.related ?? []).map((link) => link.href),
+      ...visibleHrefs(auburnTaxes),
+    ]);
+    assert.equal(auburnHrefs.has('/success'), false);
+    for (const href of [
+      '/areas/auburn',
+      '/areas/auburn/sell-house-as-is',
+      '/blog/sell-tax-delinquent-house-washington',
+      '/sell-house-as-is',
+      '/cash-offer',
+      'https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations',
+      'https://www.piercecountywa.gov/91/Assessor---Treasurer',
+      'https://www.piercecountywa.gov/716/Foreclosure',
+      'https://www.auburnwa.gov/city_hall/utilities',
+      'https://auburn.municipal.codes/ACC/13.06.290',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=84.64.050',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=84.56.020',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=82.45.010',
+    ]) {
+      assert.ok(auburnHrefs.has(href), href);
+    }
+  });
+
+  it('matches FAQ schema text to the visible answer and renders the official links', () => {
+    assert.ok(kentDivorce);
+    assert.ok(auburnTaxes);
+    const kentSchema = faqJsonLd(kentDivorce.faqs) as {
+      mainEntity: { acceptedAnswer: { text: string } }[];
+    };
+    assert.equal(kentSchema.mainEntity[0]?.acceptedAnswer.text.includes(']('), false);
+    assert.match(
+      kentSchema.mainEntity[1]?.acceptedAnswer.text ?? '',
+      /Maleng Regional Justice Center/
+    );
+    const kentArticle = articleJsonLd(kentDivorce) as { headline: string; dateModified: string };
+    assert.equal(kentArticle.headline, kentDivorce.h1);
+    assert.equal(kentArticle.dateModified, '2026-12-23');
+
+    const kentHtml = renderToStaticMarkup(
+      createElement(LongformPage, { content: kentDivorce, article: kentDivorce })
+    );
+    assert.match(kentHtml, /Maleng Regional Justice Center/);
+    assert.match(
+      kentHtml,
+      /href="https:\/\/app\.leg\.wa\.gov\/RCW\/default\.aspx\?cite=26\.16\.030"/
+    );
+    assert.match(kentHtml, /December 23, 2026/);
+    assert.match(kentHtml, /KindKey Home Buyers LLC/);
+    assert.match(kentHtml, /Last updated December 23, 2026/);
+
+    const taxSchema = faqJsonLd(auburnTaxes.faqs) as {
+      mainEntity: { acceptedAnswer: { text: string } }[];
+    };
+    assert.equal(taxSchema.mainEntity[0]?.acceptedAnswer.text.includes(']('), false);
+    assert.match(taxSchema.mainEntity[1]?.acceptedAnswer.text ?? '', /RCW 84\.64\.050|three-year/);
+    const taxArticle = articleJsonLd(auburnTaxes) as { headline: string; dateModified: string };
+    assert.equal(taxArticle.headline, auburnTaxes.h1);
+    assert.equal(taxArticle.dateModified, '2026-12-23');
+
+    const taxHtml = renderToStaticMarkup(
+      createElement(LongformPage, { content: auburnTaxes, article: auburnTaxes })
+    );
+    assert.match(taxHtml, /Pierce County Assessor-Treasurer/);
+    assert.match(
+      taxHtml,
+      /href="https:\/\/app\.leg\.wa\.gov\/RCW\/default\.aspx\?cite=84\.64\.050"/
+    );
+    assert.match(taxHtml, /December 23, 2026/);
+    assert.match(taxHtml, /KindKey Home Buyers LLC/);
+    assert.match(taxHtml, /Last updated December 23, 2026/);
+  });
+});
+
 function visibleHrefs(post: BlogPost) {
   const chunks = [
     ...post.intro,
