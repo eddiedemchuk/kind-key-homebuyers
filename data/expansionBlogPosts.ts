@@ -20592,4 +20592,269 @@ export const expansionBlogPosts: BlogPost[] = [
     ctaSubtitle:
       'Call (206) 519-5463 or use the cash-offer form. Your attorney confirms who can sign. You can say no after you see the offer.',
   }),
+  post('selling-a-house-during-divorce-kent-wa', {
+    breadcrumbName: 'Divorce sales in Kent',
+    title: 'Selling a House During a Divorce in Kent, WA',
+    description:
+      'How Kent spouses sell a house during a divorce once an attorney confirms who can sign. King County Superior Court at the Maleng center, and the King County Recorder. KindKey buys as a principal. Not legal advice.',
+    h1: 'Selling a House During a Divorce in Kent, WA',
+    publishedAt: '2026-12-23',
+    intro: [
+      'You can sell a house in Kent during a divorce without listing it, repairing it, or hosting showings, once the people with authority to sign are ready to sign. KindKey Home Buyers LLC buys the house as a principal, as it sits.',
+      'KindKey buys in King County, Pierce County, Kitsap County, and Snohomish County from 640 1st St SW, Auburn, WA 98001. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). KindKey is not a real estate agent or broker, and KindKey is not a divorce attorney or a mediator. This article is not legal or tax advice. Last updated December 23, 2026. Talk with a Washington family-law attorney before you sign a deed, and with a Washington CPA if a tax question is open.',
+    ],
+    callout:
+      'You do not have to list the Kent house. KindKey can buy it off market and as-is. Your attorneys confirm who can sign. You can say no.',
+    sections: [
+      {
+        heading: 'Can we sell a house in Kent before the King County divorce is final?',
+        paragraphs: [
+          'Sometimes, if both spouses can sign or a court order allows the sale. Your attorney reads the orders already in the file.',
+          'A private sale does not require a yard sign, an open house, or a finished repair list. KindKey buys Kent houses as they sit. East Hill, West Hill, downtown, Panther Lake, and Lake Meridian are Kent neighborhoods. The [Kent city page](/areas/kent) is the local guide. Accept an offer only when your attorney says the signer is clear.',
+        ],
+      },
+      {
+        heading: 'Where are Kent divorce cases and property deeds filed?',
+        paragraphs: [
+          'A dissolution is a superior-court case. If the petitioner lives in King County, it is filed with the King County Superior Court Clerk. A Kent deed records with the King County Recorder in Seattle, not at the courthouse in Kent.',
+          '[RCW 26.09.010](https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.010) says a dissolution, legal separation, or a declaration concerning the validity of a marriage may be filed in the superior court of the county where the petitioner resides. A person who lives in Kent lives in King County. The [how to ask for a divorce](https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-programs-children-families/divorce-custody-adoption/how-to-resources-family-law/end-marriage/01-01-ask-for-divorce-partners-do-not-agree) instructions say originals can go to the clerk in room 2C at the Maleng Regional Justice Center in Kent, or room E-609 in Seattle, or be filed [online](https://kingcounty.gov/en/dept/dja/courts-jails-legal-system/court-forms-document-filing/filing). The [clerk locations](https://kingcounty.gov/en/dept/dja/courts-jails-legal-system/court-calendars-locations-operations/locations-hours) page lists the Kent clerk at 401 Fourth Avenue N, Room 2C, Kent, WA 98032, and customer service at (206) 296-9300. The [fee schedule](https://kingcounty.gov/en/dept/dja/courts-jails-legal-system/courts-financial/fees-payments) lists a $364 dissolution filing payment. Confirm the current fee with the clerk.',
+          'The [Maleng Regional Justice Center](https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-calendars-locations-operations/superior-court-locations/maleng-regional-justice-center) is at 401 Fourth Avenue North, Kent, WA 98032. [LCR 82](https://kingcounty.gov/en/dept/dja/courts-jails-legal-system/superior-court-local-rules/local-civil-rules/lcr-82) places King County south of Interstate 90, except the cities the rule names with Seattle, in the Kent Case Assignment Area. For family-law cases other than adoption and paternity, the designation follows the area where either the petitioner or the respondent resides. [LFLR 5](https://kingcounty.gov/en/dept/dja/courts-jails-legal-system/superior-court-local-rules/local-family-law-rules/lflr-5) says hearings with a KNT designation are noted at the Maleng center. If one spouse lives in Kent and the other lives in Seattle, ask your attorney or the clerk which box to mark. [Family Law Facilitators](https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-programs-children-families/divorce-custody-adoption/family-law-facilitators) keep a walk-up desk at room 1D in Kent. They do not give legal advice.',
+          'The [King County Recorder](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office) records deeds at 201 S. Jackson St., Suite 204, Seattle, WA 98104, phone (206) 477-6620. The Maleng center hears the case. It does not record the deed. The [King County Parcel Viewer](https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/maps-apps/parcel-viewer) and the closing agent confirm the parcel. A spouse who has already moved to Auburn or Tacoma does not move the house.',
+        ],
+      },
+      {
+        heading: 'Does one name on the Kent deed mean only one signature is needed?',
+        paragraphs: [
+          'Not by itself. Washington is a community-property state. A house the marriage acquired is generally community real property even when only one spouse is named on the deed. Your attorney reads the deed.',
+          '[RCW 26.16.030](https://app.leg.wa.gov/RCW/default.aspx?cite=26.16.030) says neither spouse shall sell, convey, or encumber community real property unless the other spouse joins in the deed or other instrument, and both acknowledge it. A text message or one signature is not that joinder. Title will ask for the missing signature or for a court order. [RCW 26.16.050](https://app.leg.wa.gov/RCW/default.aspx?cite=26.16.050) is a different path: one spouse may deed a community interest directly to the other. That transfer is between the two of you. It is not a sale to KindKey.',
+          '[RCW 26.09.080](https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.080) tells the court to divide property and liabilities in a way that is just and equitable. A buyout is one path when one spouse wants to keep the house. If a buyout is not realistic, a sale turns the house into money your attorneys can divide.',
+        ],
+      },
+      {
+        heading: 'What do temporary orders and a decree do to a Kent house sale?',
+        paragraphs: [
+          'Read every order before you sign a purchase agreement. If an order restrains a sale, a cash offer does not lift it. A decree can award the house or order a sale. Your attorney reads those papers.',
+          '[RCW 26.09.060](https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.060) allows temporary orders while the case is open, including a restraining order that can restrict transferring property. Do not deed the Kent house to a relative, or into one name, to keep it out of the case. If a tenant lives there, say so. A sale does not, by itself, end a tenancy under [chapter 59.18 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18).',
+          'A decree can assign the monthly payment to one spouse. The promissory note is a contract with the lender, and the decree does not rewrite it. Confirm the loan with your attorney and the servicer. If payments are already late, talk with a Washington attorney about [RCW 61.34](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34) before you sign.',
+        ],
+      },
+      {
+        heading:
+          'Does a divorce transfer change real estate excise tax, and who collects it on a Kent sale?',
+        paragraphs: [
+          'A transfer from one spouse to the other under a dissolution decree can fall outside real estate excise tax. A later sale to a buyer generally does not. The King County Recorder collects the tax on a Kent deed.',
+          '[RCW 82.45.010](https://app.leg.wa.gov/RCW/default.aspx?cite=82.45.010)(3)(f) says the word “sale,” for real estate excise tax, does not include an assignment from one spouse to the other under a decree of dissolution or a property settlement agreement. [WAC 458-61A-203](https://app.leg.wa.gov/WAC/default.aspx?cite=458-61A-203)(2) says the tax does not apply to that spouse-to-spouse transfer. Subsection (3) says a sale to a third party is subject to the tax even if the sale is pursuant to a decree. The [Department of Revenue exemptions page](https://dor.wa.gov/taxes-rates/other-taxes/real-estate-excise-tax/real-estate-excise-tax-exemptions-commonly-used) states the same third-party rule. Ask a Washington family-law attorney and a CPA about the decree and about gain. The closing agent prepares the affidavit.',
+          'The [King County real estate excise tax](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office/real-estate-excise-tax) page says the tax must be paid before the conveyance is recorded, and that a Real Estate Excise Tax Affidavit must be signed by all parties. [Chapter 82.45 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=82.45) is the excise-tax chapter.',
+        ],
+      },
+      {
+        heading: 'Should we list the Kent house or sell it as it sits during the divorce?',
+        paragraphs: [
+          'A listing asks both of you to agree on price, photos, repairs, and showings. A direct sale is a written offer and a closing date you help choose. KindKey buys the Kent house as it sits.',
+          'Hire a licensed broker if you want the listing. KindKey buys directly. There is no public listing and no open house. The [statewide divorce guide](/blog/sell-house-during-divorce-without-listing-washington) is the private-sale overview. The [Kent as-is page](/areas/kent/sell-house-as-is) and the [statewide as-is page](/sell-house-as-is) are the as-is guides. KindKey does not promise a specific number of days. Cash means the purchase is not waiting on a retail buyer’s mortgage approval. It does not mean the divorce is over.',
+          'KindKey does not charge an agent commission or a separate assignment fee. Closing-cost responsibility is stated in the purchase agreement and can vary. KindKey does not divide the proceeds. The decree, a written agreement your attorneys approve, or the closing instructions do that. A mortgage or a King County tax bill can reduce what is left. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can we sell the Kent house before the divorce is final?',
+        answer:
+          'Sometimes, if both spouses can sign or a court order allows it. KindKey does not decide that. Ask your attorney, then call (206) 519-5463 or use the [cash-offer form](/cash-offer) if a sale is allowed. You can decline.',
+      },
+      {
+        question: 'Where is a Kent divorce filed?',
+        answer:
+          'In King County Superior Court if the petitioner lives in King County, under [RCW 26.09.010](https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.010). Filings can go to the clerk in room 2C at the [Maleng Regional Justice Center](https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-calendars-locations-operations/superior-court-locations/maleng-regional-justice-center) in Kent, or room E-609 in Seattle, or online. Ask a lawyer.',
+      },
+      {
+        question: 'Does one name on the deed mean only one signature?',
+        answer:
+          'Not by itself. [RCW 26.16.030](https://app.leg.wa.gov/RCW/default.aspx?cite=26.16.030) requires both spouses to join in a deed of community real property unless another statute or a court order applies. Your attorney and the title company make that call.',
+      },
+      {
+        question:
+          'Is a sale of the Kent house to a buyer exempt from real estate excise tax because of the divorce?',
+        answer:
+          'No. [WAC 458-61A-203](https://app.leg.wa.gov/WAC/default.aspx?cite=458-61A-203)(3) says a sale to a third party is subject to the tax even if the sale is pursuant to a decree. A spouse-to-spouse transfer under the decree is the different rule in [RCW 82.45.010](https://app.leg.wa.gov/RCW/default.aspx?cite=82.45.010)(3)(f). The [King County Recorder](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office/real-estate-excise-tax) collects the affidavit.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/kent',
+        label: 'Sell a house in Kent',
+        description: 'East Hill, West Hill, downtown, Panther Lake, and Lake Meridian.',
+      },
+      {
+        href: '/areas/kent/sell-house-as-is',
+        label: 'Sell a Kent house as-is',
+        description: 'Repairs can wait. There is no listing to host.',
+      },
+      {
+        href: '/blog/sell-house-during-divorce-without-listing-washington',
+        label: 'Sell privately during a Washington divorce',
+        description: 'The statewide guide. Your attorney still confirms who can sign.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'No repairs and no showings before a direct sale.',
+      },
+      {
+        href: '/blog/selling-a-house-during-divorce-auburn-wa',
+        label: 'Divorce sales in Auburn',
+        description: 'KindKey’s home city. Some Auburn parcels are in Pierce County.',
+      },
+      {
+        href: '/blog/selling-a-house-during-divorce-tacoma-wa',
+        label: 'Divorce sales in Tacoma',
+        description: 'Pierce County Superior Court, and a different clerk.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'A written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for a Kent offer while the divorce is open',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. Your attorney confirms who can sign. You can say no after you see the offer.',
+  }),
+  post('behind-on-property-taxes-auburn-wa', {
+    breadcrumbName: 'Property taxes in Auburn',
+    title: 'Behind on Property Taxes in Auburn, WA',
+    description:
+      'How Auburn owners sell a house that is behind on King County or Pierce County property taxes. City utility bills are a different account. KindKey buys as a principal. Not tax advice.',
+    h1: 'Behind on Property Taxes in Auburn, WA',
+    publishedAt: '2026-12-23',
+    intro: [
+      'You can sell an Auburn house that is behind on property taxes without paying the county in full before you ask for an offer. Taxes the title company requires can be paid from the proceeds at closing. KindKey Home Buyers LLC buys the house as a principal, as it sits.',
+      'KindKey buys in King County, Pierce County, Kitsap County, and Snohomish County from 640 1st St SW, Auburn, WA 98001. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). KindKey is not a real estate agent or broker, and KindKey is not the county treasurer or a tax advisor. This article is not legal or tax advice. Last updated December 23, 2026. Talk with a Washington attorney or CPA if a payoff, a lien, or a foreclosure date is unclear.',
+    ],
+    callout:
+      'Behind on Auburn property taxes? KindKey can buy the house directly. We work to close before a tax foreclosure, and we do not guarantee the county will stop. You can say no.',
+    sections: [
+      {
+        heading: 'Do I pay Auburn property taxes to King County or Pierce County?',
+        paragraphs: [
+          'The parcel decides. Most of Auburn is in King County, so the bill is a King County Treasury Operations account. A southern portion is in Pierce County, so that bill is a Pierce County Assessor-Treasurer account. City Hall does not collect the property tax.',
+          'The [Auburn city page](/areas/auburn) notes that split. Lea Hill, downtown, Lakeland Hills, and West Valley can share an Auburn mailing address and still sit in different counties. The [King County Parcel Viewer](https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/maps-apps/parcel-viewer) and the closing agent confirm the parcel. Read the header on the bill.',
+          '[King County Treasury Operations](https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations) bills and collects King County property tax. Mail goes to King County Treasury, 201 S. Jackson St., Suite 710, Seattle, WA 98104. The [property-tax page](https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations/property-tax) lists in-person payment at 201 S. Jackson St., second floor, and customer service at (206) 263-2890. The [Pierce County Assessor-Treasurer](https://www.piercecountywa.gov/91/Assessor---Treasurer) is at 2401 S. 35th St., Room 142, Tacoma, WA 98409, phone (253) 798-6111. The [tax bills and payments](https://www.piercecountywa.gov/748/Tax-Bills-Payments) page lists ordinary mail to Pierce County Finance, P.O. Box 11621, Tacoma, WA 98411-6621. A City of Auburn utility payment is a different account from either county tax bill.',
+        ],
+      },
+      {
+        heading: 'When does a county tax foreclosure start on an Auburn house?',
+        paragraphs: [
+          'Washington’s tax-foreclosure statute uses a three-year mark. One late installment is not that foreclosure. The county named on the bill starts the case.',
+          '[RCW 84.64.050](https://app.leg.wa.gov/RCW/default.aspx?cite=84.64.050) says that after three years from the date of delinquency, the county treasurer must issue certificates of delinquency for the taxes, interest, and costs, then foreclose in the county’s name. [Chapter 84.64 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=84.64) is the tax-foreclosure chapter. A mortgage foreclosure is a different notice. If a trustee’s papers arrived with the tax bill, talk with a Washington attorney about [RCW 61.34](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34) before you sign.',
+          'The [King County tax-foreclosure](https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations/tax-foreclosures) page says the process on real property begins when any one tax, assessment, fee, or lien becomes a full three years delinquent. Removal takes payment of all taxes, fees, interest, penalties, and foreclosure costs. The foreclosure unit is (206) 263-2649. The [process page](https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations/tax-foreclosures/process-resources) says that once a parcel is in foreclosure, payment is by certified funds. A King County Auburn certificate is filed in King County Superior Court.',
+          'The [Pierce County foreclosure](https://www.piercecountywa.gov/716/Foreclosure) page says properties in foreclosure are those with tax of more than $100 cumulative that is three or more years delinquent. The Foreclosure Department is at 2401 S. 35th St., Room 142, Tacoma, WA 98409, phone (253) 798-2728. A Pierce County Auburn deed records with the [Pierce County Auditor](https://www.piercecountywa.gov/93/Auditor). A King County Auburn deed records with the [King County Recorder](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office).',
+        ],
+      },
+      {
+        heading: 'What interest applies when an Auburn property-tax installment is late?',
+        paragraphs: [
+          'After the due date, unpaid tax is delinquent and interest applies. Call the treasurer named on the bill with the parcel number and ask for the amount due.',
+          '[RCW 84.56.020](https://app.leg.wa.gov/RCW/default.aspx?cite=84.56.020) sets the April 30 and October 31 installment dates. Beginning January 1, 2023, interest is nine percent per annum for residential real property with four or fewer units, and twelve percent per annum for other property. Penalties of three percent on June 1 and eight percent on December 1 apply to some property types, and they are not assessed on residential real property with four or fewer units. The [Pierce County interest and penalty](https://www.piercecountywa.gov/749/Interest-Penalty-on-Delinquent-Taxes) page states the same residential rates. The [King County property-tax FAQ](https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations/property-tax/faq) says monthly late charges start the day after a missed first-half date.',
+          'Counties publish exemption and deferral programs for some owners. Ask the assessor named on the bill, and a Washington tax professional if you need advice.',
+        ],
+      },
+      {
+        heading: 'Can City of Auburn utility or code liens be paid through escrow at closing?',
+        paragraphs: [
+          'Yes, when the title company requires a payoff to deliver the title the contract requires. Those city amounts are commonly paid from the sale proceeds at closing. You see them on the settlement statement before you sign.',
+          'The [City of Auburn utility billing](https://www.auburnwa.gov/city_hall/utilities) page lists the Customer Service Center at 1 East Main Street, 2nd Floor, and phone (253) 931-3038. Escrow payoff requests go through WebCheck. [ACC 13.06.290](https://auburn.municipal.codes/ACC/13.06.290) says delinquent unpaid water charges shall be a lien against the premises. [ACC 13.20.450](https://auburn.municipal.codes/ACC/13.20.450) says sewer charges, penalties, and interest shall be a lien upon the property.',
+          '[Code Compliance](https://www.auburnwa.gov/city_hall/community_development/code_compliance) is a City of Auburn division. [ACC 8.12.080](https://auburn.municipal.codes/ACC/8.12.080) lets the mayor file a lien for unpaid abatement costs after 30 days. [ACC 8.20.050](https://auburn.municipal.codes/ACC/8.20.050) says the cost of weed abatement shall be a lien upon the property. A city lien, a utility balance, and a county tax bill are different accounts. If the price does not cover the taxes and the other liens, the sale may not close unless those amounts are resolved.',
+        ],
+      },
+      {
+        heading:
+          'Does Washington real estate excise tax still apply when back taxes are paid at closing?',
+        paragraphs: [
+          'Yes, unless a specific exemption applies. Paying delinquent property tax at closing does not, by itself, take the sale out of real estate excise tax. The county that records the deed collects the affidavit.',
+          '[RCW 82.45.010](https://app.leg.wa.gov/RCW/default.aspx?cite=82.45.010) defines a sale for real estate excise tax. [Chapter 82.45 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=82.45) is the excise-tax chapter. The [Department of Revenue exemptions page](https://dor.wa.gov/taxes-rates/other-taxes/real-estate-excise-tax/real-estate-excise-tax-exemptions-commonly-used) lists transfers the tax does not cover. Ask a Washington CPA whether an exemption fits. A King County Auburn sale uses the [King County real estate excise tax](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office/real-estate-excise-tax) desk. A Pierce County Auburn sale uses the [Pierce County excise tax](https://www.piercecountywa.gov/352/Excise-Tax) desk.',
+        ],
+      },
+      {
+        heading: 'Should I catch up the Auburn tax bill, list the house, or sell it as it sits?',
+        paragraphs: [
+          'Catching up a small balance can fit if you want to keep the house and you can fund it. A listing can fit a house that is current and easy to show. KindKey buys the Auburn house as it sits.',
+          'You do not have to bring the taxes current or repair the house before you ask. Tell KindKey the date on any notice and which county issued the bill. The [statewide tax-delinquent guide](/blog/sell-tax-delinquent-house-washington) is the Washington overview. The [Auburn as-is page](/areas/auburn/sell-house-as-is) and the [statewide as-is page](/sell-house-as-is) are the as-is guides. KindKey does not promise a specific number of days. We work to close before a treasurer’s sale when title and the calendar allow it. That is a plan, not a promise that the foreclosure will stop.',
+          'KindKey does not charge an agent commission or a separate assignment fee. Closing-cost responsibility is stated in the purchase agreement and can vary. The offer reflects the house as it sits, so it can be less than a retail price for a house with the taxes already current. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I pay Auburn property tax at City Hall?',
+        answer:
+          'No. City Hall can take a city utility payment. Most Auburn parcels pay King County. A southern portion pays Pierce County. King County mail goes to [King County Treasury](https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations/property-tax), 201 S. Jackson St., Suite 710, Seattle, WA 98104. Pierce County payments go to the [Assessor-Treasurer](https://www.piercecountywa.gov/748/Tax-Bills-Payments). Read the header on the bill.',
+      },
+      {
+        question: 'Does one late installment mean the Auburn house is in tax foreclosure?',
+        answer:
+          'Not by itself. [RCW 84.64.050](https://app.leg.wa.gov/RCW/default.aspx?cite=84.64.050) uses a three-year mark. [King County](https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations/tax-foreclosures) says foreclosure begins when a tax is a full three years delinquent. [Pierce County](https://www.piercecountywa.gov/716/Foreclosure) describes it for taxes of more than $100 that are three or more years delinquent. Call the treasurer named on the bill.',
+      },
+      {
+        question: 'Do I have to pay the back taxes before KindKey will look?',
+        answer:
+          'No. Delinquent taxes that must be paid to close are commonly paid from the sale proceeds and listed on the settlement statement. If the price does not cover them and the other liens, the sale may not close. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). You can say no.',
+      },
+      {
+        question: 'Will KindKey stop a tax foreclosure on an Auburn house?',
+        answer:
+          'KindKey does not guarantee that. We work to close before the treasurer’s sale when title and the calendar allow it. An offer does not stop the county. If a mortgage foreclosure is also open, talk with a Washington attorney about [RCW 61.34](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34).',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/auburn',
+        label: 'Sell a house in Auburn',
+        description: 'KindKey’s home city. Most parcels are in King County.',
+      },
+      {
+        href: '/areas/auburn/sell-house-as-is',
+        label: 'Sell an Auburn house as-is',
+        description: 'You do not have to catch up the taxes before you ask.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'The statewide guide. Your bill still names the county.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'Repairs can wait. The tax payoff is a closing item.',
+      },
+      {
+        href: '/blog/behind-on-property-taxes-edgewood-wa',
+        label: 'Property taxes in Edgewood',
+        description: 'A Pierce County bill. Use it only if the Auburn parcel is in Pierce County.',
+      },
+      {
+        href: '/blog/behind-on-property-taxes-enumclaw-wa',
+        label: 'Property taxes in Enumclaw',
+        description: 'A King County bill, east of Auburn.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'A written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'The form does not pay the treasurer by itself.',
+      },
+    ],
+    ctaTitle: 'Behind on Auburn property taxes? Ask for a direct offer',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to pay the treasurer before you ask. We work to close before a tax sale, and we do not guarantee the county will stop. You can say no.',
+  }),
 ];
