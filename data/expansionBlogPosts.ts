@@ -20592,4 +20592,280 @@ export const expansionBlogPosts: BlogPost[] = [
     ctaSubtitle:
       'Call (206) 519-5463 or use the cash-offer form. Your attorney confirms who can sign. You can say no after you see the offer.',
   }),
+  post('selling-a-house-during-divorce-federal-way-wa', {
+    breadcrumbName: 'Divorce sales in Federal Way',
+    title: 'Selling a House During a Divorce in Federal Way, WA',
+    description:
+      'How Federal Way spouses sell a house during a divorce once an attorney confirms who can sign. King County Superior Court in Kent, the Recorder, and REET. KindKey buys as a principal. Not legal advice.',
+    h1: 'Selling a House During a Divorce in Federal Way, WA',
+    publishedAt: '2026-12-24',
+    intro: [
+      'You can sell a house in Federal Way during a divorce without listing it, repairing it, or hosting showings, once the people with authority to sign are ready to sign. KindKey Home Buyers LLC buys the house as a principal, as it sits.',
+      'KindKey buys in King County, Pierce County, Kitsap County, and Snohomish County from 640 1st St SW, Auburn, WA 98001. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). KindKey is not a real estate agent or broker. This article is not legal or tax advice. Last updated December 24, 2026. Talk with a Washington attorney before you sign a deed.',
+    ],
+    callout:
+      'You do not have to list the Federal Way house. KindKey can buy it off market and as-is. Your attorneys confirm who can sign. You can say no.',
+    sections: [
+      {
+        heading: 'Can we sell a Federal Way house during a divorce without listing it?',
+        paragraphs: [
+          'Yes, once the people with authority to sign are ready. A private sale does not require a yard sign, an open house, or a finished repair list. KindKey buys Federal Way houses as they sit.',
+          'Twin Lakes, Steel Lake, Dash Point, and Marine Hills are Federal Way neighborhoods. You do not have to empty the rooms before you ask. Accept an offer only when your attorney says the signer is clear. The [Federal Way city page](/areas/federal-way) is the local guide. Lakeland, east of I-5, is unincorporated King County.',
+        ],
+      },
+      {
+        heading: 'Where is a Federal Way divorce filed, and which courthouse hears it?',
+        paragraphs: [
+          'A dissolution is filed with the King County Superior Court Clerk if the petitioner lives in King County. City Hall does not file it. South King County cases, including Federal Way, are heard at the Maleng Regional Justice Center in Kent.',
+          '[RCW 26.09.010](https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.010) says a dissolution may be filed in the superior court of the county where the petitioner resides. Filings go to the [Superior Court Clerk](https://kingcounty.gov/en/dept/dja) at 516 Third Avenue, Room E-609, Seattle, or at the [Maleng Regional Justice Center](https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-calendars-locations-operations/superior-court-locations/maleng-regional-justice-center), 401 Fourth Avenue North, Room 2C, Kent, WA 98032. The [clerk’s locations page](https://kingcounty.gov/en/dept/dja/courts-jails-legal-system/court-calendars-locations-operations/locations-hours) lists both counters and (206) 296-9300. The [family law](https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-programs-children-families/divorce-custody-adoption) page collects King County divorce tools.',
+          '[LCR 82](https://kingcounty.gov/en/dept/dja/courts-jails-legal-system/superior-court-local-rules/local-civil-rules/lcr-82) assigns family-law cases to the area where either spouse resides. The Kent area is King County south of Interstate 90, with listed exceptions that do not include Federal Way. A spouse who moved to Tacoma does not move the house. If that person is the petitioner and lives in another county, the case may be filed there.',
+        ],
+      },
+      {
+        heading: 'Can one spouse sell a Federal Way house without the other?',
+        paragraphs: [
+          'Not by itself, when the house is community real property. A house the marriage acquired is generally community property even when only one spouse is named on the deed. Your attorney reads the deed.',
+          '[RCW 26.16.030](https://app.leg.wa.gov/RCW/default.aspx?cite=26.16.030) says neither spouse shall sell, convey, or encumber community real property unless the other spouse joins in the deed, and both acknowledge it. One signature is not that joinder. Both spouses typically sign the purchase agreement and the closing documents. Title will ask for the missing signature or a court order. [RCW 26.16.050](https://app.leg.wa.gov/RCW/default.aspx?cite=26.16.050) lets one spouse deed a community interest to the other. That transfer is between the two of you, not a sale to KindKey.',
+          '[RCW 26.09.080](https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.080) tells the court to divide property and liabilities in a just and equitable way, including whether the family home should go for a time to the parent the children live with most of the time. KindKey does not predict that division. If a buyout or refinance is not realistic, a sale turns the house into money your attorneys can divide. The spouse still living there does not have to move out so the house looks vacant.',
+        ],
+      },
+      {
+        heading:
+          'What do temporary orders, the 90-day wait, and a decree do to a Federal Way house sale?',
+        paragraphs: [
+          'Read every order before you sign. If an order restrains a sale, a cash offer does not lift it. The 90-day waiting period is a court timeline. It is not, by itself, a ban on asking for an offer.',
+          '[RCW 26.09.030](https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.030) says that when ninety days have elapsed since filing and since service or first publication, the court shall proceed on the petition. [RCW 26.09.060](https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.060) allows temporary orders, including a restraint on transferring property except in the usual course of business or for the necessities of life. Do not deed the house to a relative to keep it out of the case. If a tenant lives there, say so. A sale does not, by itself, end a tenancy under [chapter 59.18 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18).',
+          'A decree can assign the monthly payment to one spouse. The promissory note is a contract with the lender, and the decree does not rewrite it. If payments are already late, talk with a Washington attorney about [RCW 61.34](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34) before you sign.',
+        ],
+      },
+      {
+        heading:
+          'Does a divorce transfer change real estate excise tax, and where does a Federal Way deed record?',
+        paragraphs: [
+          'A transfer from one spouse to the other under a dissolution decree can fall outside real estate excise tax. A later sale to a buyer generally does not. A Federal Way deed records with the King County Recorder, and that office also collects the excise-tax affidavit.',
+          '[RCW 82.45.010](https://app.leg.wa.gov/RCW/default.aspx?cite=82.45.010)(3)(f) says a “sale” does not include an assignment from one spouse to the other under a dissolution decree or property settlement agreement. [WAC 458-61A-203](https://app.leg.wa.gov/WAC/default.aspx?cite=458-61A-203)(3) says a sale to a third party is subject to the tax even if the sale is pursuant to a decree. The [Department of Revenue exemptions page](https://dor.wa.gov/taxes-rates/other-taxes/real-estate-excise-tax/real-estate-excise-tax-exemptions-commonly-used) states the same third-party rule.',
+          'The [King County Recorder](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office) records deeds and collects excise tax at 201 S. Jackson St., Suite 204, Seattle, WA 98104, phone (206) 477-6620. The [REET page](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office/real-estate-excise-tax) says all parties sign the affidavit, tax is paid before recording, and a non-taxable affidavit is a $10 fee. A quitclaim deed between spouses records at that office. It is not a sale to KindKey.',
+        ],
+      },
+      {
+        heading: 'Should we list the Federal Way house or sell it as it sits during the divorce?',
+        paragraphs: [
+          'A listing asks both of you to agree on price, photos, repairs, and the days strangers walk through the house. A direct sale is a written offer and a closing date you help choose. KindKey buys the Federal Way house as it sits.',
+          'Hire a licensed broker if you want the listing. KindKey buys directly. The [statewide divorce guide](/blog/sell-house-during-divorce-without-listing-washington) and the [Federal Way as-is page](/areas/federal-way/sell-house-as-is) are the related guides. KindKey does not promise a specific number of days. The [success page](/success) includes a Federal Way divorce sale that closed in 8 days. That is one closed file.',
+          'KindKey does not charge an agent commission or a separate assignment fee. Closing-cost responsibility is stated in the purchase agreement and can vary. KindKey does not divide the proceeds. The decree, a written settlement agreement, or the closing instructions do that. Escrow pays the mortgage and other required amounts, then splits what remains as those papers direct. Those amounts appear on the settlement statement before you close. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can we sell the Federal Way house before the divorce is final?',
+        answer:
+          'Sometimes, if both spouses can sign or a court order allows it. KindKey does not decide that. Ask your attorney, then call (206) 519-5463 or use the [cash-offer form](/cash-offer) if a sale is allowed. You can decline.',
+      },
+      {
+        question: 'Where is a Federal Way divorce filed?',
+        answer:
+          'In King County Superior Court if the petitioner lives in King County, under [RCW 26.09.010](https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.010). South King County cases are heard at the [Maleng Regional Justice Center](https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-calendars-locations-operations/superior-court-locations/maleng-regional-justice-center) in Kent. File with the [Superior Court Clerk](https://kingcounty.gov/en/dept/dja/courts-jails-legal-system/court-calendars-locations-operations/locations-hours), phone (206) 296-9300.',
+      },
+      {
+        question: 'Does one name on the deed mean only one signature?',
+        answer:
+          'Not by itself. [RCW 26.16.030](https://app.leg.wa.gov/RCW/default.aspx?cite=26.16.030) requires both spouses to join in a deed of community real property unless another statute or a court order applies. Your attorney and the title company make that call.',
+      },
+      {
+        question:
+          'Is a sale of the Federal Way house to a buyer exempt from real estate excise tax because of the divorce?',
+        answer:
+          'No. [WAC 458-61A-203](https://app.leg.wa.gov/WAC/default.aspx?cite=458-61A-203)(3) says a sale to a third party is taxable even if it follows a decree. A spouse-to-spouse transfer is the different rule in [RCW 82.45.010](https://app.leg.wa.gov/RCW/default.aspx?cite=82.45.010)(3)(f). The [King County Recorder](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office/real-estate-excise-tax) collects the affidavit.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/federal-way',
+        label: 'Sell a house in Federal Way',
+        description: 'Twin Lakes, Dash Point, Steel Lake, and the west side.',
+      },
+      {
+        href: '/blog/sell-house-during-divorce-without-listing-washington',
+        label: 'Sell privately during a Washington divorce',
+        description: 'The statewide guide. Your attorney still confirms who can sign.',
+      },
+      {
+        href: '/areas/federal-way/sell-house-as-is',
+        label: 'Sell a Federal Way house as-is',
+        description: 'Repairs can wait. There is no listing to host.',
+      },
+      {
+        href: '/success',
+        label: 'A Federal Way divorce closing',
+        description: 'One closed Federal Way divorce file, as-is, in 8 days.',
+      },
+      {
+        href: '/blog/selling-a-house-during-divorce-tacoma-wa',
+        label: 'Divorce sales in Tacoma',
+        description: 'The Pierce County version, and a different clerk.',
+      },
+      {
+        href: '/blog/selling-a-house-during-divorce-auburn-wa',
+        label: 'Divorce sales in Auburn',
+        description: 'KindKey’s home city. Some Auburn parcels are in Pierce County.',
+      },
+      {
+        href: '/blog/avoiding-foreclosure-in-federal-way-wa',
+        label: 'Avoiding foreclosure in Federal Way',
+        description: 'If the loan is behind while the case is open.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'A written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for a Federal Way offer while the divorce is open',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. Your attorney confirms who can sign. You can say no after you see the offer.',
+  }),
+  post('behind-on-property-taxes-tacoma-wa', {
+    breadcrumbName: 'Property taxes in Tacoma',
+    title: 'Behind on Property Taxes in Tacoma, WA',
+    description:
+      'How Tacoma owners sell a house that is behind on Pierce County property taxes, with city utility or nuisance liens still open. KindKey buys as a principal. Not tax advice.',
+    h1: 'Behind on Property Taxes in Tacoma, WA',
+    publishedAt: '2026-12-24',
+    intro: [
+      'You can sell a house in Tacoma that is behind on property taxes without paying the treasurer in full before you ask for an offer. Taxes and recorded liens the title company requires can be paid from the proceeds at closing, and the seller keeps what remains.',
+      'KindKey buys in King County, Pierce County, Kitsap County, and Snohomish County from 640 1st St SW, Auburn, WA 98001. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). KindKey is not a real estate agent or broker. This article is not legal or tax advice. Last updated December 24, 2026. Talk with a Washington attorney or tax advisor before you rely on a sale to clear a lien.',
+    ],
+    callout:
+      'Behind on Tacoma property taxes? KindKey can buy the house directly. We work to close before a tax foreclosure, and we do not guarantee the county will stop. You can say no after you see the offer.',
+    sections: [
+      {
+        heading:
+          'Can I sell a Tacoma house that is behind on property taxes without paying the treasurer first?',
+        paragraphs: [
+          'Yes. You can ask for an offer while the Pierce County tax bill is still open. You do not have to bring the taxes current or repair the house first. Amounts that must be paid to close are commonly paid from the sale proceeds.',
+          'A North End, Hilltop, Eastside, or South Tacoma house is a Pierce County tax account. University Place, Fircrest, and Ruston are separate cities. The [Tacoma city page](/areas/tacoma) is the local guide. City Hall does not collect the property tax. Bring the bill and the parcel number.',
+        ],
+      },
+      {
+        heading: 'When are Tacoma property taxes due, and what interest and penalties apply?',
+        paragraphs: [
+          'Pierce County property tax is due in two installments when the amount is over $50: the first half by April 30 and the second half by October 31. After those dates the unpaid amount is delinquent, and interest applies. Your bill controls the amount.',
+          'The [Assessor-Treasurer](https://www.piercecountywa.gov/91/Assessor---Treasurer) is at 2401 S. 35th St., Room 142, Tacoma, WA 98409, phone (253) 798-6111. The [tax bills and payments](https://www.piercecountywa.gov/748/Tax-Bills-Payments/) page says statements go out in February and that tax status is available at (253) 798-3333. The [Assessor-Treasurer Information Portal](https://atip.piercecountywa.gov/) is the parcel and tax lookup. Mail a regular payment to Pierce County Finance, P.O. Box 11621, Tacoma, WA 98411-6621.',
+          '[RCW 84.56.020](https://app.leg.wa.gov/RCW/default.aspx?cite=84.56.020) sets those due dates. From January 1, 2023, interest is 9 percent a year on residential real property with four or fewer units, and 12 percent a year on other property. Penalties of 3 percent on June 1 and 8 percent on December 1 apply to nonresidential property, residential property with more than four units, and personal property, and not to residential real property with four or fewer units. The [interest and penalty](https://www.piercecountywa.gov/749/Interest-Penalty-on-Delinquent-Taxes) page states the same split.',
+        ],
+      },
+      {
+        heading: 'When does Pierce County start property tax foreclosure on a Tacoma house?',
+        paragraphs: [
+          'Pierce County starts tax foreclosure when tax of more than $100 cumulative is three or more years delinquent. One late installment is not that sale. The treasurer files a Certificate of Delinquency with Pierce County Superior Court.',
+          '[RCW 84.64.050](https://app.leg.wa.gov/RCW/default.aspx?cite=84.64.050) says that after three years from delinquency, the treasurer must issue certificates of delinquency for the taxes, interest, and costs. Except for a parcel declared a nuisance, a certificate may not be filed where the delinquency is $100 or less excluding interest and penalties. The [foreclosure](https://www.piercecountywa.gov/716/Foreclosure) page uses that description and lists the Foreclosure Department at (253) 798-2728. A tax sale follows chapter 84.64 RCW. A mortgage foreclosure follows chapter 61.24 RCW.',
+          'The foreclosure page lists a tentative 2027 sale date as to be determined. Confirm the current date with the Foreclosure Department. KindKey cannot move it. Many owners are one installment behind and still years away from that sale.',
+        ],
+      },
+      {
+        heading:
+          'Can I still redeem a Tacoma house after Pierce County files a Certificate of Delinquency?',
+        paragraphs: [
+          'Yes, until the close of business the day before the tax sale, by paying the amount the treasurer requires. After the sale, Pierce County says there is no right of redemption, except for a minor or a person judged incompetent.',
+          '[RCW 84.64.070](https://app.leg.wa.gov/RCW/default.aspx?cite=84.64.070) allows redemption before the close of business the day before the sale. The [foreclosure payment page](https://www.piercecountywa.gov/721/If-Your-Property-is-in-Foreclosure) sets that cutoff at 4:30 p.m. and lists a senior or disability deferral at (253) 798-2169. KindKey does not decide eligibility.',
+          '[RCW 84.64.080](https://app.leg.wa.gov/RCW/default.aspx?cite=84.64.080) sets the minimum bid at taxes, interest, and costs. Excess over that minimum is refunded, after recorded water-sewer district liens, to the record owner on the certificate date, if claimed within three years. A private sale before the tax sale is different: escrow pays required taxes and liens, and the seller keeps remaining equity if the price covers those amounts.',
+        ],
+      },
+      {
+        heading: 'How do Tacoma utility liens and code-enforcement liens get paid at closing?',
+        paragraphs: [
+          'Unpaid Tacoma utility charges and some city abatement costs can become liens. They are different accounts from the Pierce County property tax. Escrow commonly pays the amounts title requires from the proceeds, and the seller keeps what remains.',
+          'The [Environmental Services](https://www.mytpu.org/payment-billing/understanding-your-bill/environmental-services/) page says a Tacoma utility bill covers Tacoma Public Utilities electricity and water, plus Environmental Services solid waste, wastewater, and stormwater, billed at (253) 502-2100. The [late payments](https://www.mytpu.org/payment-billing/late-payments/) page says bills are due 15 days after printing. The [2026 Customer Services Policies](https://www.mytpu.org/wp-content/uploads/2026-Customer-Services-Policies-10-28-26.pdf) define a statutory utility lien under [RCW 35.21.290](https://app.leg.wa.gov/RCW/default.aspx?cite=35.21.290), [RCW 35.67.200](https://app.leg.wa.gov/RCW/default.aspx?cite=35.67.200), and [chapter 60.80 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=60.80). [RCW 60.80.010](https://app.leg.wa.gov/RCW/default.aspx?cite=60.80.010) says the seller satisfies those utility liens at closing unless the purchaser agrees otherwise in writing.',
+          '[Chapter 8.30](https://ecode360.com/48389383) is Tacoma’s public-nuisance chapter. [TMC 8.30.120](https://ecode360.com/48389383) says unpaid abatement costs may be filed as a lien with the county auditor within 90 days. [Regulatory Compliance](https://tacoma.gov/government/departments/planning-and-development-services/regulatory-compliance/) enforces those codes, phone (253) 591-5049. Ordinance 29125 is listed as effective January 1, 2027. The [Tacoma code-violations guide](/blog/sell-house-with-code-violations-tacoma) is the city-letter page.',
+        ],
+      },
+      {
+        heading:
+          'Should I catch up the Tacoma taxes, list the house, or sell it with the taxes still open?',
+        paragraphs: [
+          'Catching up a small balance can fit if you want to keep the house. A listing can fit a house that is current and easy to show. A direct sale fits when the taxes, a utility balance, or the condition make a retail listing hard. KindKey buys the Tacoma house as it sits.',
+          'Hire a licensed broker if you want the listing. KindKey buys directly. See the [statewide tax-delinquent guide](/blog/sell-tax-delinquent-house-washington), the [Tacoma as-is page](/areas/tacoma/sell-house-as-is), and the [Tacoma foreclosure page](/areas/tacoma/sell-house-before-foreclosure). KindKey does not promise a specific number of days. We work to close before a treasurer’s sale when title and the calendar allow it. That is a plan, not a promise that the foreclosure will stop.',
+          'KindKey does not charge an agent commission or a separate assignment fee. Closing-cost responsibility is stated in the purchase agreement and can vary. Delinquent taxes and recorded liens that must be paid to close are commonly paid from the purchase price. You see them on the settlement statement before you sign. If the price does not cover those amounts, the sale may not close. The seller keeps remaining equity after those payoffs. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I pay Tacoma property tax at City Hall?',
+        answer:
+          'No. Pay the [Pierce County Assessor-Treasurer](https://www.piercecountywa.gov/91/Assessor---Treasurer), 2401 S. 35th St., Room 142, Tacoma, phone (253) 798-6111. A Tacoma utility bill is a different account.',
+      },
+      {
+        question: 'Does one late installment mean the Tacoma house is in tax foreclosure?',
+        answer:
+          'Not by itself. Pierce County describes tax foreclosure for tax of more than $100 that is three or more years delinquent. [RCW 84.64.050](https://app.leg.wa.gov/RCW/default.aspx?cite=84.64.050) uses that three-year mark. Call (253) 798-2728.',
+      },
+      {
+        question: 'Do I have to pay the back taxes before KindKey will look at a Tacoma house?',
+        answer:
+          'No. Delinquent taxes and recorded liens that must be paid to close are commonly paid from the sale proceeds and listed on the settlement statement. If the price does not cover them, the sale may not close. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). You can say no.',
+      },
+      {
+        question: 'Will KindKey stop a Pierce County tax foreclosure on a Tacoma house?',
+        answer:
+          'KindKey does not guarantee that. We work to close before the treasurer’s sale when title and the calendar allow it. Redemption is described in [RCW 84.64.070](https://app.leg.wa.gov/RCW/default.aspx?cite=84.64.070). If a mortgage foreclosure is also open, talk with a Washington attorney about [RCW 61.34](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34).',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/tacoma',
+        label: 'Sell a house in Tacoma',
+        description: 'North End, Hilltop, Eastside, and South Tacoma.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'The statewide guide. Your bill still names Pierce County.',
+      },
+      {
+        href: '/areas/tacoma/sell-house-as-is',
+        label: 'Sell a Tacoma house as-is',
+        description: 'You do not have to catch up the taxes before you ask.',
+      },
+      {
+        href: '/areas/tacoma/sell-house-before-foreclosure',
+        label: 'Sell a Tacoma house before foreclosure',
+        description: 'A mortgage foreclosure is a different notice from a tax sale.',
+      },
+      {
+        href: '/blog/behind-on-property-taxes-edgewood-wa',
+        label: 'Property taxes in Edgewood',
+        description: 'The neighboring Pierce County city, and the same treasurer.',
+      },
+      {
+        href: '/blog/behind-on-payments-tacoma-wa',
+        label: 'Behind on payments in Tacoma',
+        description: 'A trustee’s notice is not the treasurer’s sale.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-tacoma',
+        label: 'Code violations in Tacoma',
+        description: 'A city nuisance letter is not the property-tax bill.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'A written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Behind on Tacoma property taxes? Ask for a direct offer',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. We can buy the house directly. We work to close before a tax foreclosure, and we do not guarantee the county will stop. You can say no.',
+  }),
 ];
