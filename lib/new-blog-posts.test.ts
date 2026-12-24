@@ -694,6 +694,168 @@ describe('December 22 Federal Way and Tacoma posts', () => {
   });
 });
 
+const federalWayDivorce = getBlogPost('selling-a-house-during-divorce-federal-way-wa');
+const tacomaTaxes = getBlogPost('behind-on-property-taxes-tacoma-wa');
+
+describe('December 24 Federal Way and Tacoma posts', () => {
+  it('adds each city and topic once', () => {
+    assert.equal(
+      blogPosts.filter((post) => post.slug === 'selling-a-house-during-divorce-federal-way-wa')
+        .length,
+      1
+    );
+    assert.equal(
+      blogPosts.filter((post) => post.slug === 'behind-on-property-taxes-tacoma-wa').length,
+      1
+    );
+    assert.ok(federalWayDivorce);
+    assert.ok(tacomaTaxes);
+  });
+
+  it('keeps titles, dates, length, and the principal-buyer wording', () => {
+    for (const post of [federalWayDivorce, tacomaTaxes]) {
+      assert.ok(post);
+      assert.equal(post.publishedAt, '2026-12-24');
+      assert.equal(post.updatedAt, '2026-12-24');
+      assert.equal(post.h1, post.title);
+      const words = articleWords(post);
+      assert.ok(words >= 1000 && words <= 1500, `${post.slug} has ${words} words`);
+      const visible = visibleInlineText(
+        [...post.intro, ...post.sections.flatMap((section) => section.paragraphs)].join(' ')
+      );
+      assert.match(visible, /KindKey Home Buyers LLC|KindKey buys/);
+      assert.match(visible, /640 1st St SW, Auburn, WA 98001/);
+      assert.match(visible, /\(206\) 519-5463/);
+      assert.match(visible, /not a real estate agent or broker/);
+      assert.match(visible, /Last updated December 24, 2026/);
+      assert.equal(visible.toLowerCase().includes('we pay closing'), false);
+      assert.equal(visible.toLowerCase().includes('kindkey will not'), false);
+      assert.ok(post.sections.every((section) => section.heading.endsWith('?')));
+    }
+    assert.equal(federalWayDivorce?.title, 'Selling a House During a Divorce in Federal Way, WA');
+    assert.equal(tacomaTaxes?.title, 'Behind on Property Taxes in Tacoma, WA');
+  });
+
+  it('links the required pages and official sources', () => {
+    assert.ok(federalWayDivorce);
+    assert.ok(tacomaTaxes);
+    const federalWayHrefs = new Set([
+      ...(federalWayDivorce.related ?? []).map((link) => link.href),
+      ...visibleHrefs(federalWayDivorce),
+    ]);
+    for (const href of [
+      '/areas/federal-way',
+      '/blog/sell-house-during-divorce-without-listing-washington',
+      '/cash-offer',
+      '/success',
+      'https://kingcounty.gov/en/dept/dja',
+      'https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-calendars-locations-operations/superior-court-locations/maleng-regional-justice-center',
+      'https://kingcounty.gov/en/dept/dja/courts-jails-legal-system/court-calendars-locations-operations/locations-hours',
+      'https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-programs-children-families/divorce-custody-adoption',
+      'https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office',
+      'https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office/real-estate-excise-tax',
+      'https://dor.wa.gov/taxes-rates/other-taxes/real-estate-excise-tax/real-estate-excise-tax-exemptions-commonly-used',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.010',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.030',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.060',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.080',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=26.16.030',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=26.16.050',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=82.45.010',
+      'https://app.leg.wa.gov/WAC/default.aspx?cite=458-61A-203',
+    ]) {
+      assert.ok(federalWayHrefs.has(href), href);
+    }
+
+    const tacomaHrefs = new Set([
+      ...(tacomaTaxes.related ?? []).map((link) => link.href),
+      ...visibleHrefs(tacomaTaxes),
+    ]);
+    assert.equal(tacomaHrefs.has('/success'), false);
+    for (const href of [
+      '/areas/tacoma',
+      '/blog/sell-tax-delinquent-house-washington',
+      '/cash-offer',
+      'https://www.piercecountywa.gov/91/Assessor---Treasurer',
+      'https://www.piercecountywa.gov/748/Tax-Bills-Payments/',
+      'https://www.piercecountywa.gov/749/Interest-Penalty-on-Delinquent-Taxes',
+      'https://www.piercecountywa.gov/716/Foreclosure',
+      'https://www.piercecountywa.gov/721/If-Your-Property-is-in-Foreclosure',
+      'https://atip.piercecountywa.gov/',
+      'https://www.mytpu.org/payment-billing/understanding-your-bill/environmental-services/',
+      'https://www.mytpu.org/payment-billing/late-payments/',
+      'https://tacoma.gov/government/departments/planning-and-development-services/regulatory-compliance/',
+      'https://ecode360.com/48389383',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=84.56.020',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=84.64.050',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=84.64.070',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=84.64.080',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=35.21.290',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=35.67.200',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=60.80',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=60.80.010',
+    ]) {
+      assert.ok(tacomaHrefs.has(href), href);
+    }
+  });
+
+  it('matches FAQ schema text to the visible answer and renders the official links', () => {
+    assert.ok(federalWayDivorce);
+    assert.ok(tacomaTaxes);
+    const divorceSchema = faqJsonLd(federalWayDivorce.faqs) as {
+      mainEntity: { acceptedAnswer: { text: string } }[];
+    };
+    assert.equal(divorceSchema.mainEntity[0]?.acceptedAnswer.text.includes(']('), false);
+    assert.match(
+      divorceSchema.mainEntity[1]?.acceptedAnswer.text ?? '',
+      /Maleng Regional Justice Center/
+    );
+    const divorceArticle = articleJsonLd(federalWayDivorce) as {
+      headline: string;
+      dateModified: string;
+    };
+    assert.equal(divorceArticle.headline, federalWayDivorce.h1);
+    assert.equal(divorceArticle.dateModified, '2026-12-24');
+
+    const divorceHtml = renderToStaticMarkup(
+      createElement(LongformPage, { content: federalWayDivorce, article: federalWayDivorce })
+    );
+    assert.match(divorceHtml, /Maleng Regional Justice Center/);
+    assert.match(
+      divorceHtml,
+      /href="https:\/\/app\.leg\.wa\.gov\/RCW\/default\.aspx\?cite=26\.16\.030"/
+    );
+    assert.match(divorceHtml, /href="\/success"/);
+    assert.match(divorceHtml, /December 24, 2026/);
+    assert.match(divorceHtml, /KindKey Home Buyers LLC/);
+    assert.match(divorceHtml, /Last updated December 24, 2026/);
+
+    const taxSchema = faqJsonLd(tacomaTaxes.faqs) as {
+      mainEntity: { acceptedAnswer: { text: string } }[];
+    };
+    assert.equal(taxSchema.mainEntity[0]?.acceptedAnswer.text.includes(']('), false);
+    assert.match(taxSchema.mainEntity[0]?.acceptedAnswer.text ?? '', /Assessor-Treasurer/);
+    const taxArticle = articleJsonLd(tacomaTaxes) as {
+      headline: string;
+      dateModified: string;
+    };
+    assert.equal(taxArticle.headline, tacomaTaxes.h1);
+    assert.equal(taxArticle.dateModified, '2026-12-24');
+
+    const taxHtml = renderToStaticMarkup(
+      createElement(LongformPage, { content: tacomaTaxes, article: tacomaTaxes })
+    );
+    assert.match(taxHtml, /Assessor-Treasurer/);
+    assert.match(
+      taxHtml,
+      /href="https:\/\/app\.leg\.wa\.gov\/RCW\/default\.aspx\?cite=84\.64\.050"/
+    );
+    assert.match(taxHtml, /December 24, 2026/);
+    assert.match(taxHtml, /KindKey Home Buyers LLC/);
+    assert.match(taxHtml, /Last updated December 24, 2026/);
+  });
+});
+
 function visibleHrefs(post: BlogPost) {
   const chunks = [
     ...post.intro,
