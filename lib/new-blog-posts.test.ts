@@ -694,6 +694,166 @@ describe('December 22 Federal Way and Tacoma posts', () => {
   });
 });
 
+const kentTaxes = getBlogPost('behind-on-property-taxes-kent-wa');
+const tacomaVacant = getBlogPost('selling-a-vacant-house-tacoma-wa');
+
+describe('December 25 Kent and Tacoma posts', () => {
+  it('adds each city and topic once', () => {
+    assert.equal(
+      blogPosts.filter((post) => post.slug === 'behind-on-property-taxes-kent-wa').length,
+      1
+    );
+    assert.equal(
+      blogPosts.filter((post) => post.slug === 'selling-a-vacant-house-tacoma-wa').length,
+      1
+    );
+    assert.ok(kentTaxes);
+    assert.ok(tacomaVacant);
+  });
+
+  it('keeps titles, dates, length, and the principal-buyer wording', () => {
+    for (const post of [kentTaxes, tacomaVacant]) {
+      assert.ok(post);
+      assert.equal(post.publishedAt, '2026-12-25');
+      assert.equal(post.updatedAt, '2026-12-25');
+      assert.equal(post.h1, post.title);
+      const words = articleWords(post);
+      assert.ok(words >= 1000 && words <= 1500, `${post.slug} has ${words} words`);
+      const visible = visibleInlineText(
+        [...post.intro, ...post.sections.flatMap((section) => section.paragraphs)].join(' ')
+      );
+      assert.match(visible, /KindKey Home Buyers LLC|KindKey buys/);
+      assert.match(visible, /640 1st St SW, Auburn, WA 98001/);
+      assert.match(visible, /\(206\) 519-5463/);
+      assert.match(visible, /not a real estate agent or broker/);
+      assert.match(visible, /Last updated December 25, 2026/);
+      assert.equal(visible.toLowerCase().includes('we pay closing'), false);
+      assert.equal(visible.toLowerCase().includes('kindkey will not'), false);
+      assert.ok(post.sections.every((section) => section.heading.endsWith('?')));
+    }
+    assert.equal(kentTaxes?.title, 'Behind on Property Taxes in Kent, WA');
+    assert.equal(tacomaVacant?.title, 'Selling a Vacant House in Tacoma, WA');
+  });
+
+  it('links the required pages and official sources', () => {
+    assert.ok(kentTaxes);
+    assert.ok(tacomaVacant);
+    const kentHrefs = new Set([
+      ...(kentTaxes.related ?? []).map((link) => link.href),
+      ...visibleHrefs(kentTaxes),
+    ]);
+    assert.equal(kentHrefs.has('/success'), false);
+    for (const href of [
+      '/areas/kent',
+      '/areas/kent/sell-house-before-foreclosure',
+      '/areas/kent/sell-house-as-is',
+      '/sell-house-before-foreclosure',
+      '/cash-offer',
+      'https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations/property-tax',
+      'https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations/property-tax/faq',
+      'https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations/tax-foreclosures',
+      'https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations/tax-foreclosures/process-resources',
+      'https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations/tax-foreclosures/excess-auction-money',
+      'https://kingcounty.gov/en/dept/assessor',
+      'https://blue.kingcounty.com/Assessor/eRealProperty/default.aspx',
+      'https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/maps-apps/parcel-viewer',
+      'https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office',
+      'https://www.kentwa.gov/pay-and-apply/utility-services-and-billing',
+      'https://www.kentwa.gov/departments/police-department/code-enforcement',
+      'https://www.codepublishing.com/WA/Kent/html/Kent07/Kent0701.html',
+      'https://www.codepublishing.com/WA/Kent/html/Kent01/Kent0104.html',
+      'https://aqua.kingcounty.gov/council/clerk/code/32_Title_23.htm',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=84.56.020',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=84.64.050',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=84.64.070',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=84.64.080',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=35.21.290',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=35.67.200',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=61.34',
+    ]) {
+      assert.ok(kentHrefs.has(href), href);
+    }
+
+    const tacomaHrefs = new Set([
+      ...(tacomaVacant.related ?? []).map((link) => link.href),
+      ...visibleHrefs(tacomaVacant),
+    ]);
+    assert.equal(tacomaHrefs.has('/success'), false);
+    for (const href of [
+      '/areas/tacoma',
+      '/areas/tacoma/sell-vacant-house',
+      '/sell-vacant-house',
+      '/cash-offer',
+      'https://ecode360.com/48381745',
+      'https://ecode360.com/48389383',
+      'https://tacoma.gov/government/departments/planning-and-development-services/regulatory-compliance/',
+      'https://tacoma.gov/government/departments/planning-and-development-services/regulatory-compliance/international-property-maintenance-code/',
+      'https://www.piercecountywa.gov/91/Assessor---Treasurer',
+      'https://atip.piercecountywa.gov/',
+      'https://www.piercecountywa.gov/716/Foreclosure',
+      'https://www.piercecountywa.gov/721/If-Your-Property-is-in-Foreclosure',
+      'https://www.piercecountywa.gov/93/Auditor',
+      'https://tacoma.gov/government/departments/environmental-services/rates/',
+      'https://www.mytpu.org/payment-billing/late-payments/',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=35.21.290',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=35.67.200',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=84.56.020',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=64.06',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.020',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.010',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=61.34',
+    ]) {
+      assert.ok(tacomaHrefs.has(href), href);
+    }
+  });
+
+  it('matches FAQ schema text to the visible answer and renders the official links', () => {
+    assert.ok(kentTaxes);
+    assert.ok(tacomaVacant);
+    const kentSchema = faqJsonLd(kentTaxes.faqs) as {
+      mainEntity: { acceptedAnswer: { text: string } }[];
+    };
+    assert.equal(kentSchema.mainEntity[0]?.acceptedAnswer.text.includes(']('), false);
+    assert.match(kentSchema.mainEntity[1]?.acceptedAnswer.text ?? '', /three years delinquent/);
+    const kentArticle = articleJsonLd(kentTaxes) as { headline: string; dateModified: string };
+    assert.equal(kentArticle.headline, kentTaxes.h1);
+    assert.equal(kentArticle.dateModified, '2026-12-25');
+
+    const kentHtml = renderToStaticMarkup(
+      createElement(LongformPage, { content: kentTaxes, article: kentTaxes })
+    );
+    assert.match(kentHtml, /Certificate of Delinquency/);
+    assert.match(
+      kentHtml,
+      /href="https:\/\/app\.leg\.wa\.gov\/RCW\/default\.aspx\?cite=84\.64\.050"/
+    );
+    assert.match(kentHtml, /December 25, 2026/);
+    assert.match(kentHtml, /KindKey Home Buyers LLC/);
+    assert.match(kentHtml, /Last updated December 25, 2026/);
+
+    const vacantSchema = faqJsonLd(tacomaVacant.faqs) as {
+      mainEntity: { acceptedAnswer: { text: string } }[];
+    };
+    assert.equal(vacantSchema.mainEntity[0]?.acceptedAnswer.text.includes(']('), false);
+    assert.match(vacantSchema.mainEntity[1]?.acceptedAnswer.text ?? '', /Certificate of Complaint/);
+    const vacantArticle = articleJsonLd(tacomaVacant) as {
+      headline: string;
+      dateModified: string;
+    };
+    assert.equal(vacantArticle.headline, tacomaVacant.h1);
+    assert.equal(vacantArticle.dateModified, '2026-12-25');
+
+    const vacantHtml = renderToStaticMarkup(
+      createElement(LongformPage, { content: tacomaVacant, article: tacomaVacant })
+    );
+    assert.match(vacantHtml, /Chapter 2\.01/);
+    assert.match(vacantHtml, /href="https:\/\/ecode360.com\/48381745"/);
+    assert.match(vacantHtml, /December 25, 2026/);
+    assert.match(vacantHtml, /KindKey Home Buyers LLC/);
+    assert.match(vacantHtml, /Last updated December 25, 2026/);
+  });
+});
+
 function visibleHrefs(post: BlogPost) {
   const chunks = [
     ...post.intro,
