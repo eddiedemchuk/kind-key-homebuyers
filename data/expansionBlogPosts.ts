@@ -20592,4 +20592,283 @@ export const expansionBlogPosts: BlogPost[] = [
     ctaSubtitle:
       'Call (206) 519-5463 or use the cash-offer form. Your attorney confirms who can sign. You can say no after you see the offer.',
   }),
+  post('behind-on-property-taxes-kent-wa', {
+    breadcrumbName: 'Property taxes in Kent',
+    title: 'Behind on Property Taxes in Kent, WA',
+    description:
+      'How Kent owners sell a house that is behind on King County property taxes, city utility liens, or code charges. KindKey buys as a principal. Not tax advice.',
+    h1: 'Behind on Property Taxes in Kent, WA',
+    publishedAt: '2026-12-25',
+    intro: [
+      'You can sell a Kent house that is behind on property taxes without paying King County in full before you ask for an offer. Delinquent taxes, city utility liens, and other amounts title requires can be paid from the sale proceeds at closing.',
+      'KindKey Home Buyers LLC buys as a principal in King County, Pierce County, Kitsap County, and Snohomish County from 640 1st St SW, Auburn, WA 98001. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). KindKey is not a real estate agent or broker. This article is not legal or tax advice. Last updated December 25, 2026. Talk with a Washington attorney or tax advisor about the bill, and about [chapter 61.34 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34) if a distressed-property question is in the file.',
+    ],
+    callout:
+      'You can ask for a cash offer while the Kent tax bill is still open. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'Can I sell a Kent house that is behind on property taxes?',
+        paragraphs: [
+          'Yes. KindKey buys Kent houses that are behind on King County property taxes. You do not have to bring the account current before the visit. Amounts that must be paid to close are commonly paid from the proceeds.',
+          'East Hill, West Hill, downtown, Panther Lake, and Lake Meridian can share a Kent address. The [Kent city page](/areas/kent) is the local guide. The parcel number on the bill is the account to use. The [King County Assessor](https://kingcounty.gov/en/dept/assessor) sets the assessed value. [eReal Property](https://blue.kingcounty.com/Assessor/eRealProperty/default.aspx) looks up the parcel. The [Parcel Viewer](https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/maps-apps/parcel-viewer) is the map. The assessor’s line is (206) 296-7300.',
+        ],
+      },
+      {
+        heading:
+          'When are King County property taxes due, and what happens after a missed installment?',
+        paragraphs: [
+          'King County property taxes are due in two installments: April 30 and October 31. If a date falls on a weekend or a King County holiday, the tax is due the next business day. One late installment is not a tax foreclosure.',
+          'The [property-tax FAQ](https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations/property-tax/faq) says first-half taxes become delinquent on May 1 if unpaid, and second-half taxes become delinquent on November 1. The second half of 2026 was due November 2, 2026. The [payment page](https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations/property-tax) lists King County Treasury, 201 S. Jackson St., Suite 710, Seattle, WA 98104, and in-person payment at the Customer Service Center, second floor, weekdays 8:30 a.m. to 4:30 p.m. Customer service is (206) 263-2890.',
+          '[RCW 84.56.020](https://app.leg.wa.gov/RCW/default.aspx?cite=84.56.020) sets due dates, interest, and penalties. Since January 1, 2023, interest is nine percent per annum on residential real property with four or fewer units, and twelve percent on other property. Penalties of three percent on June 1 and eight percent on December 1 apply to nonresidential property, larger residential parcels, and personal property, and not to residential property with four or fewer units. Ask the treasurer, and a Washington tax advisor, for your parcel’s amount.',
+        ],
+      },
+      {
+        heading:
+          'When does a King County tax delinquency become a Certificate of Delinquency or tax foreclosure?',
+        paragraphs: [
+          'King County says tax foreclosure begins when any one tax, assessment, fee, or lien becomes a full three years delinquent. The treasurer then files a Certificate of Delinquency in superior court. That process is not a mortgage foreclosure.',
+          'The [tax-foreclosure page](https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations/tax-foreclosures) says those parcels are subject to auction, and that removal takes payment of all taxes, fees, interest, penalties, and foreclosure costs. The auction is in September. For the 2026 cycle, the page lists a November 2026 filing for parcels delinquent for 2023 and prior years, and a sale date of September 15, 2027. The notice in your hand, and (206) 263-2649 or TaxForeclosures@kingcounty.gov, control.',
+          '[RCW 84.64.050](https://app.leg.wa.gov/RCW/default.aspx?cite=84.64.050) requires certificates after three years from delinquency, and generally bars a certificate when the delinquency is one hundred dollars or less, excluding interest and penalties, unless the parcel has been declared a nuisance. The [process page](https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations/tax-foreclosures/process-resources) says a certificate was filed on November 24, 2026, that foreclosure payments are by certified funds, and that online payment is unavailable for those parcels. A Kent deed records with the [King County Recorder](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office).',
+        ],
+      },
+      {
+        heading:
+          'Can I redeem a Kent house before a tax sale, and what happens to excess auction money?',
+        paragraphs: [
+          'Yes, until the close of business the day before the sale. Redemption is a payment of the amount due, including later taxes, interest, and costs. After a sale, excess proceeds can still be claimed by the record owner.',
+          '[RCW 84.64.070](https://app.leg.wa.gov/RCW/default.aspx?cite=84.64.070) allows redemption before the close of business the day before the sale. [RCW 84.64.080](https://app.leg.wa.gov/RCW/default.aspx?cite=84.64.080)(10) refunds a bid above the minimum, after recorded water-sewer district liens, to the record owner on the date the certificate was issued. If no claim arrives within three years, the excess goes to the county current expense fund. King County’s [auction surplus funds](https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations/tax-foreclosures/excess-auction-money) page states the same three-year window. Selling before the auction is a different path from waiting for a surplus after a tax deed.',
+        ],
+      },
+      {
+        heading:
+          'Are City of Kent utility bills and code charges the same as the property-tax bill?',
+        paragraphs: [
+          'No. A City of Kent utility bill, the King County property tax, and a code penalty are three different accounts. Paying one of them does not pay the others.',
+          'The [utility billing](https://www.kentwa.gov/pay-and-apply/utility-services-and-billing) page says Kent operates water, sewer, and storm drainage, and that not all properties are served by the city. Customer service is (253) 856-5201, at the Centennial Building, 400 W Gowe St., Suite 122. Highline Water District, Soos Creek, and Water District 111 are other providers. [KCC 7.01.050](https://www.codepublishing.com/WA/Kent/html/Kent07/Kent0701.html) says bills are due in 15 days and delinquent after 21 days, with shutoff on seven calendar days’ notice, and that a sewerage lien is effective for up to 12 months of delinquent charges without recording. A longer lien is recorded with the King County recorder. Interest may follow [RCW 35.67.200](https://app.leg.wa.gov/RCW/default.aspx?cite=35.67.200). [RCW 35.67.210](https://app.leg.wa.gov/RCW/default.aspx?cite=35.67.210) is the state sewer-lien recording rule. Water-service liens follow [RCW 35.21.290](https://app.leg.wa.gov/RCW/default.aspx?cite=35.21.290) for four months of charges.',
+          '[Kent Code Enforcement](https://www.kentwa.gov/departments/police-department/code-enforcement) is (253) 856-5909. [KCC 1.04.230](https://www.codepublishing.com/WA/Kent/html/Kent01/Kent0104.html) says city abatement costs may be assessed against the person, the property, or both. On unincorporated King County land, [KCC 23.40.010](https://aqua.kingcounty.gov/council/clerk/code/32_Title_23.htm) lets a director record a lien within ninety days after a penalty or abatement cost is due. Title reads the report.',
+        ],
+      },
+      {
+        heading:
+          'How are delinquent taxes, utility liens, and judgment liens paid at closing, and should I sell as-is?',
+        paragraphs: [
+          'The closing agent orders title. Delinquent property taxes, recorded utility liens, and judgment liens that must be paid to close are commonly paid from the purchase price. You see them on the settlement statement before you sign the deed.',
+          'A purchase agreement does not, by itself, remove a parcel from a certificate of delinquency. The account changes when the treasurer receives the required payment, including a payment through closing. If the price does not cover the taxes and other liens, the sale may not close. If a trustee’s notice arrived with the tax bill, talk with a Washington attorney about [chapter 61.34 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34). A mortgage foreclosure follows [chapter 61.24 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=61.24). A tax sale follows [chapter 84.64 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=84.64).',
+          'Catching up a small balance can fit if you want to keep the house. A listing can fit a house that is current and easy to show. Hire a licensed broker for that path. KindKey buys the Kent house as it sits, without repairs or a cleanout, and helps from the first call through closing. KindKey can close in as little as 7 days when title allows it, or on a later date you choose. The [statewide tax-delinquent guide](/blog/sell-tax-delinquent-house-washington) is the longer county overview. Closing-cost responsibility is stated in the purchase agreement and can vary. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I have to pay the back taxes before KindKey will look at a Kent house?',
+        answer:
+          'No. Delinquent taxes that must be paid to close are commonly paid from the sale proceeds and listed on the settlement statement. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). You can say no.',
+      },
+      {
+        question: 'Does one late Kent property-tax installment mean the house is in foreclosure?',
+        answer:
+          'No. King County says tax foreclosure on real property begins when any one tax, assessment, fee, or lien becomes a full three years delinquent. April 30 and October 31 are the installment dates, moving to the next business day when they fall on a weekend or a county holiday. Call Treasury Operations at (206) 263-2890 with the parcel number.',
+      },
+      {
+        question: 'Can I pay a King County property-tax bill at Kent City Hall?',
+        answer:
+          'City Hall and the Centennial Building take City of Kent utility payments. King County property tax is paid to the treasurer. Mail it to King County Treasury, 201 S. Jackson St., Suite 710, Seattle, WA 98104, or use the county’s [property-tax page](https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations/property-tax).',
+      },
+      {
+        question: 'Will a cash offer stop a King County tax foreclosure on a Kent house?',
+        answer:
+          'An offer does not stop the county. Removal takes payment of all taxes, fees, interest, penalties, and foreclosure costs. Redemption is available until the close of business the day before the sale under [RCW 84.64.070](https://app.leg.wa.gov/RCW/default.aspx?cite=84.64.070). If a mortgage foreclosure is also open, talk with a Washington attorney about [chapter 61.34 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34).',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/kent',
+        label: 'Sell a house in Kent',
+        description: 'East Hill, West Hill, the valley, and the lake neighborhoods.',
+      },
+      {
+        href: '/areas/kent/sell-house-before-foreclosure',
+        label: 'Kent houses before foreclosure',
+        description: 'A trustee’s notice is a different clock from a tax sale.',
+      },
+      {
+        href: '/areas/kent/sell-house-as-is',
+        label: 'Sell a Kent house as-is',
+        description: 'You do not have to catch up the taxes before you ask.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'The statewide page. A tax sale is not a trustee sale.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'King County and Pierce County, and what RCW 84.64.050 says.',
+      },
+      {
+        href: '/blog/behind-on-payments-kent-wa',
+        label: 'Behind on payments in Kent',
+        description: 'The mortgage clock, if the loan is also behind.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-kent-wa',
+        label: 'Code violations in Kent',
+        description: 'A city letter is not the treasurer’s sale.',
+      },
+      {
+        href: '/areas/kent/sell-vacant-house',
+        label: 'Sell a vacant house in Kent',
+        description: 'An empty house can still carry a tax bill.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'A written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Behind on Kent property taxes? Ask for a direct offer',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to pay the treasurer before you ask. Talk with a Washington attorney or tax advisor if a sale date is already set. You can say no.',
+  }),
+  post('selling-a-vacant-house-tacoma-wa', {
+    breadcrumbName: 'Vacant houses in Tacoma',
+    title: 'Selling a Vacant House in Tacoma, WA',
+    description:
+      'How Tacoma owners sell a vacant house as-is. City vacant-building rules, Pierce County taxes, and Tacoma utilities. KindKey buys as a principal. Not legal advice.',
+    h1: 'Selling a Vacant House in Tacoma, WA',
+    publishedAt: '2026-12-25',
+    intro: [
+      'You can sell a vacant house in Tacoma as-is without repairing it, cleaning it out, or preparing it for a listing. KindKey Home Buyers LLC buys vacant Tacoma houses as a principal, as they sit.',
+      'KindKey buys in King County, Pierce County, Kitsap County, and Snohomish County from 640 1st St SW, Auburn, WA 98001. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). KindKey is not a real estate agent or broker. This article is not legal or tax advice. Last updated December 25, 2026. Talk with a Washington attorney if a posting, a registration, or a lender payoff is unclear.',
+    ],
+    callout:
+      'You can ask for a cash offer while the Tacoma house is still vacant. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'Can I sell a vacant house in Tacoma without repairing or cleaning it first?',
+        paragraphs: [
+          'Yes. KindKey buys vacant Tacoma houses as they sit. You do not have to repair the roof, empty the rooms, restore the utilities, or stage the house before you ask.',
+          'Vacant means nobody lives there. North End, Hilltop, Eastside, and South Tacoma are Tacoma neighborhoods. University Place, Fircrest, and Ruston are separate cities. The [Tacoma city page](/areas/tacoma) is the local guide. Tell us who has a key. Photos from outside are enough if the floor is not safe to walk. If someone still lives there, say so. A sale does not, by itself, end a tenancy under [chapter 59.18 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18).',
+        ],
+      },
+      {
+        heading: 'What does Tacoma require for vacant or derelict buildings?',
+        paragraphs: [
+          'Until January 1, 2027, Tacoma’s published minimum building code is Chapter 2.01. A vacant house is not automatically a derelict building. A posting or a registration duty comes from the city’s process.',
+          '[Chapter 2.01](https://ecode360.com/48381745) is the Minimum Building and Structures Code. [TMC 2.01.050](https://ecode360.com/48381745) says a derelict building is not approved for human occupancy based on Table B, is posted “MUST NOT BE OCCUPIED,” and may have utility restraints. The owner has 21 calendar days to negotiate a repair plan, and may have ten calendar days to secure a derelict building under [TMC 2.01.070](https://ecode360.com/48381745). Leave a posting where it is.',
+          '[TMC 2.01.070](https://ecode360.com/48381745) requires secured openings, weather protection, a nuisance-free property under [Chapter 8.30](https://ecode360.com/48389383), heat or winterizing against frozen plumbing, capped sewer lines, and periodic owner inspections. Temporary paneling on openings is limited to 30 calendar days. If the city secures a vacant building open to entry, the costs are assessed to the owner. After a Certificate of Complaint is filed with the Pierce County Auditor, a derelict building must be registered within ten calendar days, with a $250 initial fee and $500 on the annual anniversary. [Regulatory Compliance](https://tacoma.gov/government/departments/planning-and-development-services/regulatory-compliance/) lists Code Compliance at (253) 591-5049. The [IPMC page](https://tacoma.gov/government/departments/planning-and-development-services/regulatory-compliance/international-property-maintenance-code/) says Ordinance No. 29125 takes effect January 1, 2027. If a notice has a hearing, talk with a Washington attorney.',
+        ],
+      },
+      {
+        heading:
+          'Who collects property tax on a vacant Tacoma house, and where does the deed record?',
+        paragraphs: [
+          'A vacant Tacoma house still owes Pierce County property tax. The Assessor-Treasurer handles that bill. A Tacoma deed records with the Pierce County Auditor.',
+          'The [Assessor-Treasurer](https://www.piercecountywa.gov/91/Assessor---Treasurer) is at 2401 S. 35th St., Room 142, phone (253) 798-6111. The [ATIP portal](https://atip.piercecountywa.gov/) is the parcel search. The county FAQ says taxes are due April 30 and October 31, and that the 2026 second half was due November 2. [RCW 84.56.020](https://app.leg.wa.gov/RCW/default.aspx?cite=84.56.020) is the state due-date statute. The [foreclosure page](https://www.piercecountywa.gov/716/Foreclosure) covers tax more than $100 that is three or more years delinquent, phone (253) 798-2728. [Redemption](https://www.piercecountywa.gov/721/If-Your-Property-is-in-Foreclosure) runs until 4:30 p.m. the day before the sale. The [Pierce County Auditor](https://www.piercecountywa.gov/93/Auditor) is at 2401 S. 35th St., Room 200, phone (253) 798-7427.',
+        ],
+      },
+      {
+        heading: 'What happens to Tacoma utility bills, shutoffs, and liens on a vacant house?',
+        paragraphs: [
+          'A vacant house can still carry a utility bill. Tacoma Public Utilities bills water and electricity. Environmental Services bills solid waste, wastewater, and stormwater on one combined bill. Unpaid charges can lead to a shutoff and a statutory lien.',
+          'The [rates page](https://tacoma.gov/government/departments/environmental-services/rates/) says service is not shut off without at least seven days’ written notice. [Late payments](https://www.mytpu.org/payment-billing/late-payments/) says bills are due 15 days after printing, with a late charge of $3 or 1 percent, whichever is greater. Customer service is (253) 502-8600 at 3628 South 35th Street. [RCW 35.21.290](https://app.leg.wa.gov/RCW/default.aspx?cite=35.21.290) is the four-month water and power lien. [RCW 35.67.200](https://app.leg.wa.gov/RCW/default.aspx?cite=35.67.200) is the sewer lien. You do not have to turn service back on before you ask for an offer.',
+        ],
+      },
+      {
+        heading:
+          'What holding risks come with a vacant Tacoma house, and does seller disclosure still apply?',
+        paragraphs: [
+          'An empty Tacoma house still has holding costs: property tax, utilities, insurance, and the chance of a break-in, vandalism, or winter pipe freeze. Seller disclosure still applies unless a statutory exception fits the transfer.',
+          'Ask your insurer what a vacant-property policy requires. Until the deed records, that policy is still yours. [TMC 2.01.070](https://ecode360.com/48381745) already requires heat or approved winterizing. [Chapter 64.06 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06) is the seller-disclosure chapter. [RCW 64.06.020](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.020) is the form commonly called Form 17. It asks whether the seller occupies the property, and it asks about water, sewer, plumbing, and material damage. [RCW 64.06.010](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.010) lists transfers the chapter does not cover. Answer with what you actually know.',
+        ],
+      },
+      {
+        heading: 'Should I hold the vacant Tacoma house, list it, or sell it as it sits?',
+        paragraphs: [
+          'Holding can fit if you plan to move back or fund the repairs. A listing can fit a house that is safe to show. A direct sale fits when the empty house is costing more time and money than you want to spend.',
+          'Hire a licensed broker if you want the listing. KindKey buys the vacant Tacoma house as it sits, without repairs, a cleanout, or listing prep, and helps from the first call through closing. KindKey can close in as little as 7 days when title allows it, or on a later date you choose. The [Tacoma vacant-house page](/areas/tacoma/sell-vacant-house) and the [statewide vacant-house page](/sell-vacant-house) are the related guides. If a foreclosure notice is also in the file, talk with a Washington attorney about [chapter 61.34 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34) before you sign. Closing-cost responsibility is stated in the purchase agreement and can vary. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question:
+          'Do I have to clean out or repair a vacant Tacoma house before KindKey will look?',
+        answer:
+          'No. KindKey buys vacant Tacoma houses as they sit. Furniture you do not want can stay. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). You can say no.',
+      },
+      {
+        question: 'Does an empty Tacoma house have to be registered as a derelict building?',
+        answer:
+          'Not for vacancy alone. [TMC 2.01.050](https://ecode360.com/48381745) requires registration after a Certificate of Complaint is filed with the Pierce County Auditor for a derelict building. The fee in that section is $250 at initial registration and $500 on the annual anniversary. Read the notice you were served.',
+      },
+      {
+        question: 'Who do I call about a vacant Tacoma utility bill or a shutoff?',
+        answer:
+          'Tacoma Public Utilities customer service is (253) 502-8600. [Late payments](https://www.mytpu.org/payment-billing/late-payments/) describes the 15-day due date and the late charge. Environmental Services is (253) 502-2100. A water or power lien follows [RCW 35.21.290](https://app.leg.wa.gov/RCW/default.aspx?cite=35.21.290).',
+      },
+      {
+        question:
+          'Do I still fill out Form 17 if the Tacoma house is vacant and KindKey buys it as-is?',
+        answer:
+          'Unless an exception in [RCW 64.06.010](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.010) applies, [chapter 64.06 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06) still applies. [RCW 64.06.020](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.020) is the disclosure form commonly called Form 17. Answer with what you know, including that the house is not occupied.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/tacoma',
+        label: 'Sell a house in Tacoma',
+        description: 'North End, Hilltop, Eastside, and South Tacoma.',
+      },
+      {
+        href: '/areas/tacoma/sell-vacant-house',
+        label: 'Sell a vacant house in Tacoma',
+        description: 'The city page for an empty house.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'The statewide page for empty houses.',
+      },
+      {
+        href: '/areas/tacoma/sell-house-as-is',
+        label: 'Sell a Tacoma house as-is',
+        description: 'Repairs and a cleanout are not a precondition of an offer.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-tacoma',
+        label: 'Code violations in Tacoma',
+        description: 'A city letter is a different file from vacancy alone.',
+      },
+      {
+        href: '/blog/selling-an-inherited-or-probate-house-tacoma-wa',
+        label: 'Inherited houses in Tacoma',
+        description: 'When the vacant house came from an estate.',
+      },
+      {
+        href: '/blog/behind-on-payments-tacoma-wa',
+        label: 'Behind on payments in Tacoma',
+        description: 'If the loan is behind while the house sits empty.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'A written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Say the house is empty and who has a key.',
+      },
+    ],
+    ctaTitle: 'Ask for a Tacoma offer on the vacant house as it sits',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to repair, clean out, or list the house first. You can say no.',
+  }),
 ];
