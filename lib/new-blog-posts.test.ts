@@ -694,6 +694,169 @@ describe('December 22 Federal Way and Tacoma posts', () => {
   });
 });
 
+const federalWayTaxes = getBlogPost('behind-on-property-taxes-federal-way-wa');
+const auburnVacant = getBlogPost('selling-a-vacant-house-auburn-wa');
+
+describe('December 26 Federal Way and Auburn posts', () => {
+  it('adds each city and topic once', () => {
+    assert.equal(
+      blogPosts.filter((post) => post.slug === 'behind-on-property-taxes-federal-way-wa').length,
+      1
+    );
+    assert.equal(
+      blogPosts.filter((post) => post.slug === 'selling-a-vacant-house-auburn-wa').length,
+      1
+    );
+    assert.ok(federalWayTaxes);
+    assert.ok(auburnVacant);
+  });
+
+  it('keeps titles, dates, length, and the principal-buyer wording', () => {
+    for (const post of [federalWayTaxes, auburnVacant]) {
+      assert.ok(post);
+      assert.equal(post.publishedAt, '2026-12-26');
+      assert.equal(post.updatedAt, '2026-12-26');
+      assert.equal(post.h1, post.title);
+      const words = articleWords(post);
+      assert.ok(words >= 1000 && words <= 1500, `${post.slug} has ${words} words`);
+      const visible = visibleInlineText(
+        [...post.intro, ...post.sections.flatMap((section) => section.paragraphs)].join(' ')
+      );
+      assert.match(visible, /KindKey Home Buyers LLC|KindKey buys/);
+      assert.match(visible, /640 1st St SW, Auburn, WA 98001/);
+      assert.match(visible, /\(206\) 519-5463/);
+      assert.match(visible, /not a real estate agent or broker/);
+      assert.match(visible, /Last updated December 26, 2026/);
+      assert.equal(visible.toLowerCase().includes('we pay closing'), false);
+      assert.equal(visible.toLowerCase().includes('kindkey will not'), false);
+      assert.ok(post.sections.every((section) => section.heading.endsWith('?')));
+    }
+    assert.equal(federalWayTaxes?.title, 'Behind on Property Taxes in Federal Way, WA');
+    assert.equal(auburnVacant?.title, 'Selling a Vacant House in Auburn, WA');
+  });
+
+  it('links the required pages and official sources', () => {
+    assert.ok(federalWayTaxes);
+    assert.ok(auburnVacant);
+    const federalWayHrefs = new Set([
+      ...(federalWayTaxes.related ?? []).map((link) => link.href),
+      ...visibleHrefs(federalWayTaxes),
+    ]);
+    assert.equal(federalWayHrefs.has('/success'), false);
+    for (const href of [
+      '/areas/federal-way',
+      '/areas/federal-way/sell-house-before-foreclosure',
+      '/areas/federal-way/sell-house-as-is',
+      '/sell-house-before-foreclosure',
+      '/blog/sell-tax-delinquent-house-washington',
+      '/cash-offer',
+      'https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations/property-tax',
+      'https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations/property-tax/faq',
+      'https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations/tax-foreclosures',
+      'https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations/tax-foreclosures/process-resources',
+      'https://kingcounty.gov/en/dept/dja/courts-jails-legal-system/court-calendars-locations-operations/locations-hours',
+      'https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office',
+      'https://kingcounty.gov/en/dept/assessor',
+      'https://www.federalwaywa.gov/SWM',
+      'https://www.federalwaywa.gov/page/code-compliance',
+      'https://www.codepublishing.com/WA/FederalWay/html/FederalWay01/FederalWay0115.html',
+      'https://www.lakehavenwsd.gov/153/Areas-Served',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=84.56.020',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=84.64.050',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=84.60.010',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=57.08.081',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=35.80.030',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=61.34',
+    ]) {
+      assert.ok(federalWayHrefs.has(href), href);
+    }
+
+    const auburnHrefs = new Set([
+      ...(auburnVacant.related ?? []).map((link) => link.href),
+      ...visibleHrefs(auburnVacant),
+    ]);
+    assert.equal(auburnHrefs.has('/success'), false);
+    for (const href of [
+      '/areas/auburn',
+      '/areas/auburn/sell-vacant-house',
+      '/sell-vacant-house',
+      '/areas/auburn/sell-house-as-is',
+      '/cash-offer',
+      'https://www.auburnwa.gov/city_hall/community_development/code_compliance',
+      'https://www.auburnwa.gov/city_hall/utilities',
+      'https://auburn.municipal.codes/ACC/15.20.100',
+      'https://auburn.municipal.codes/ACC/8.12.060',
+      'https://auburn.municipal.codes/ACC/8.12.080',
+      'https://auburn.municipal.codes/ACC/13.06.290',
+      'https://auburn.municipal.codes/ACC/13.20.450',
+      'https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations/property-tax',
+      'https://www.piercecountywa.gov/91/Assessor---Treasurer',
+      'https://www.piercecountywa.gov/748/Tax-Bills-Payments/',
+      'https://www.piercecountywa.gov/93/Auditor',
+      'https://www.piercecountywa.gov/95/Clerk-of-the-Superior-Court',
+      'https://www.piercecountywa.gov/716/Foreclosure',
+      'https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=84.56.020',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=59.18',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=61.34',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=84.56.035',
+      'https://auburn.municipal.codes/ACC/1.25',
+      'https://www.lakehavenwsd.gov/153/Areas-Served',
+    ]) {
+      assert.ok(auburnHrefs.has(href), href);
+    }
+  });
+
+  it('matches FAQ schema text to the visible answer and renders the official links', () => {
+    assert.ok(federalWayTaxes);
+    assert.ok(auburnVacant);
+    const taxSchema = faqJsonLd(federalWayTaxes.faqs) as {
+      mainEntity: { acceptedAnswer: { text: string } }[];
+    };
+    assert.equal(taxSchema.mainEntity[0]?.acceptedAnswer.text.includes(']('), false);
+    assert.match(taxSchema.mainEntity[1]?.acceptedAnswer.text ?? '', /three years delinquent/);
+    const taxArticle = articleJsonLd(federalWayTaxes) as {
+      headline: string;
+      dateModified: string;
+    };
+    assert.equal(taxArticle.headline, federalWayTaxes.h1);
+    assert.equal(taxArticle.dateModified, '2026-12-26');
+
+    const taxHtml = renderToStaticMarkup(
+      createElement(LongformPage, { content: federalWayTaxes, article: federalWayTaxes })
+    );
+    assert.match(taxHtml, /Treasury Operations/);
+    assert.match(
+      taxHtml,
+      /href="https:\/\/app\.leg\.wa\.gov\/RCW\/default\.aspx\?cite=84\.64\.050"/
+    );
+    assert.match(taxHtml, /December 26, 2026/);
+    assert.match(taxHtml, /KindKey Home Buyers LLC/);
+    assert.match(taxHtml, /Last updated December 26, 2026/);
+
+    const vacantSchema = faqJsonLd(auburnVacant.faqs) as {
+      mainEntity: { acceptedAnswer: { text: string } }[];
+    };
+    assert.equal(vacantSchema.mainEntity[0]?.acceptedAnswer.text.includes(']('), false);
+    assert.match(vacantSchema.mainEntity[1]?.acceptedAnswer.text ?? '', /Pierce County/);
+    const vacantArticle = articleJsonLd(auburnVacant) as {
+      headline: string;
+      dateModified: string;
+    };
+    assert.equal(vacantArticle.headline, auburnVacant.h1);
+    assert.equal(vacantArticle.dateModified, '2026-12-26');
+
+    const vacantHtml = renderToStaticMarkup(
+      createElement(LongformPage, { content: auburnVacant, article: auburnVacant })
+    );
+    assert.match(vacantHtml, /15\.20\.100/);
+    assert.match(vacantHtml, /href="https:\/\/auburn\.municipal\.codes\/ACC\/15\.20\.100"/);
+    assert.match(vacantHtml, /December 26, 2026/);
+    assert.match(vacantHtml, /KindKey Home Buyers LLC/);
+    assert.match(vacantHtml, /Last updated December 26, 2026/);
+  });
+});
+
 function visibleHrefs(post: BlogPost) {
   const chunks = [
     ...post.intro,

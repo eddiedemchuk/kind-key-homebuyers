@@ -20592,4 +20592,282 @@ export const expansionBlogPosts: BlogPost[] = [
     ctaSubtitle:
       'Call (206) 519-5463 or use the cash-offer form. Your attorney confirms who can sign. You can say no after you see the offer.',
   }),
+  post('behind-on-property-taxes-federal-way-wa', {
+    breadcrumbName: 'Property taxes in Federal Way',
+    title: 'Behind on Property Taxes in Federal Way, WA',
+    description:
+      'How Federal Way owners sell a house that is behind on King County property taxes. City Hall does not collect the tax. KindKey buys as a principal. Not tax advice.',
+    h1: 'Behind on Property Taxes in Federal Way, WA',
+    publishedAt: '2026-12-26',
+    intro: [
+      'You can sell a Federal Way house that is behind on property taxes without paying King County in full before you ask for an offer. Taxes the closing agent requires can be paid from the sale proceeds.',
+      'KindKey Home Buyers LLC buys in King County, Pierce County, Kitsap County, and Snohomish County from 640 1st St SW, Auburn, WA 98001. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). KindKey is not a real estate agent or broker. This article is not legal or tax advice. Last updated December 26, 2026. Talk with a Washington attorney or a tax professional if a bill, a lien, or a court paper is unclear.',
+    ],
+    callout:
+      'You can ask for a cash offer while the Federal Way tax bill is still open. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'Can I sell a Federal Way house that is behind on property taxes?',
+        paragraphs: [
+          'Yes. KindKey buys Federal Way houses as they sit, including houses with unpaid King County taxes. You do not have to bring the account current, repair the house, or clean it out before you ask.',
+          'Tell us the parcel number and whether a foreclosure paper has arrived. Twin Lakes, Steel Lake, Dash Point, and Marine Hills are Federal Way neighborhoods. The [Federal Way city page](/areas/federal-way) is the local guide. Lakeland, east of Interstate 5, is unincorporated King County, and the tax bill is still a King County bill. The [King County Parcel Viewer](https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/maps-apps/parcel-viewer) confirms the parcel.',
+        ],
+      },
+      {
+        heading: 'Who collects Federal Way property taxes, and when are they due?',
+        paragraphs: [
+          'King County Treasury Operations collects the property tax. Federal Way City Hall does not. The first half is due April 30 and the second half is due October 31, unless that date falls on a weekend or a King County holiday.',
+          'The [property-tax FAQ](https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations/property-tax/faq) states those dates and the next-business-day rule. The [property-tax page](https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations/property-tax) says the second half of 2026 taxes was due November 2, 2026. Mail payment to King County Treasury, 201 S. Jackson St., Suite 710, Seattle, WA 98104. In-person payment is at the same address, second floor, weekdays 8:30 a.m. to 4:30 p.m. Customer service is (206) 263-2890. City Hall, 33325 8th Avenue South, phone (253) 835-7000, is not the treasurer.',
+          '[RCW 84.56.020](https://app.leg.wa.gov/RCW/default.aspx?cite=84.56.020) makes the county treasurer the collector. Taxes are due on or before April 30, and when the tax is $50 or more and half is paid by then, the rest is due on or before October 31. The [King County Assessor](https://kingcounty.gov/en/dept/assessor), phone (206) 296-7300, sets value and runs exemptions. A tax professional answers income-tax questions about charges on the statement.',
+        ],
+      },
+      {
+        heading: 'What happens after a missed April 30 or October 31 payment?',
+        paragraphs: [
+          'A missed installment becomes delinquent the next day, and interest can apply. One late payment is not, by itself, a tax foreclosure. Call Treasury Operations with the parcel number for the amount due.',
+          'The FAQ says the full year is delinquent on May 1 if the first half is unpaid, and the second half is delinquent on November 1. [RCW 84.56.020](https://app.leg.wa.gov/RCW/default.aspx?cite=84.56.020) sets monthly interest. From January 1, 2023, it states 9 percent a year for residential property with four or fewer units, and 12 percent for other property. Penalties in that section do not apply to residential property with four or fewer units. The treasurer’s figure controls.',
+          'The assessor describes a Washington exemption for some owners who are 61 and meet the published income limit. The foreclosure-process page describes a one-time waiver of delinquent interest and penalties for some owners already in or near foreclosure. Eligibility is a county question. The [Federal Way as-is page](/areas/federal-way/sell-house-as-is) is the local as-is guide.',
+        ],
+      },
+      {
+        heading: 'When does King County start a tax foreclosure, and where is it filed?',
+        paragraphs: [
+          'King County starts tax foreclosure on real property when any one tax, assessment, fee, or lien becomes a full three years delinquent. The treasurer files a certificate of delinquency in King County Superior Court. That case is not a mortgage foreclosure.',
+          'The [tax-foreclosure page](https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations/tax-foreclosures) says the auction is in September and prints a September 15, 2027 sale date for the 2026 cycle. That date can change. The notice in your hand and the foreclosure desk at (206) 263-2649 control. The [process page](https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations/tax-foreclosures/process-resources) says a certificate covering parcels delinquent for 2023 and prior years was filed in King County Superior Court on November 24, 2026. Removal takes certified funds for all taxes, fees, interest, penalties, and foreclosure costs.',
+          '[RCW 84.64.050](https://app.leg.wa.gov/RCW/default.aspx?cite=84.64.050) says that after three years from delinquency, the treasurer issues certificates and files them with the clerk of the court. [Chapter 84.64 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=84.64) is the foreclosure chapter. [RCW 84.60.010](https://app.leg.wa.gov/RCW/default.aspx?cite=84.60.010) gives the tax lien priority over a mortgage, with the deferred-tax exception the statute states. The [clerk](https://kingcounty.gov/en/dept/dja/courts-jails-legal-system/court-calendars-locations-operations/locations-hours) sits at 516 Third Avenue, Room E-609, Seattle, and at the Maleng Regional Justice Center, 401 Fourth Avenue N, Room 2C, Kent, phone (206) 296-9300. A Federal Way deed records with the [King County Recorder](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office). The [statewide tax guide](/blog/sell-tax-delinquent-house-washington) is the longer comparison.',
+        ],
+      },
+      {
+        heading:
+          'Are a Lakehaven bill, a surface-water charge, and a city code lien the same as the tax bill?',
+        paragraphs: [
+          'No. A water-and-sewer bill, the city’s surface-water charge, and a code-abatement assessment are different accounts from the property-tax installment, even when one of them later appears on a county statement.',
+          'The [surface-water page](https://www.federalwaywa.gov/SWM) says Surface Water Management is separate from the water districts, and it names [Lakehaven Water and Sewer District](https://www.lakehavenwsd.gov/153/Areas-Served) at (253) 941-1516 and Tacoma Water. Check the bill. Lakehaven lists Federal Way and sits at 31627A 1st Avenue S. Its [FAQ](https://www.lakehavenwsd.gov/m/faq?cat=16) says charges attach to the property, and an unpaid final bill can follow the house if it is not paid at closing. [RCW 57.08.081](https://app.leg.wa.gov/RCW/default.aspx?cite=57.08.081) lets a district certify delinquencies to the county auditor, after which they can be a lien subject only to general taxes. The city says [surface-water charges](https://www.federalwaywa.gov/faq/do-i-pay-utility-fee-surface-water-management) appear on the property-tax statement. [Chapter 11.35](https://www.codepublishing.com/WA/FederalWay/html/FederalWay11/FederalWay1135.html) is that utility chapter.',
+          '[FWRC 1.15.080](https://www.codepublishing.com/WA/FederalWay/html/FederalWay01/FederalWay0115.html) says a confirmed abatement amount is certified to the county treasurer, entered on the tax rolls, and collected with interest under RCW 84.56.020, of equal rank with state, county, and municipal taxes. [FWRC 1.15.260](https://www.codepublishing.com/WA/FederalWay/html/FederalWay01/FederalWay0115.html) sends certain building-official costs to the rolls under [RCW 35.80.030](https://app.leg.wa.gov/RCW/default.aspx?cite=35.80.030). [Code Compliance](https://www.federalwaywa.gov/page/code-compliance) is (253) 835-2617. Amounts that must be paid show on the settlement statement.',
+        ],
+      },
+      {
+        heading:
+          'Should I catch up the taxes, list the house, or sell the Federal Way house as it sits?',
+        paragraphs: [
+          'Catching up a small balance can fit if you want to keep the house and you can fund it. A listing can fit a house that is current, or that will be current, and that is easy to show. A direct sale fits when the taxes, the repairs, or the calendar are larger than the time you have.',
+          'Hire a licensed broker if you want a listing. KindKey buys the Federal Way house as a principal, as it sits. The [Federal Way foreclosure page](/areas/federal-way/sell-house-before-foreclosure) covers a mortgage notice, a different clock from a tax sale. If a trustee’s notice arrived with the tax bill, talk with a Washington attorney about [RCW 61.34](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34) before you sign. The sale is a walkthrough, a written offer, and a closing date you help choose. KindKey does not promise a specific number of days. Closing before a treasurer’s sale is a plan, not a guarantee.',
+          'KindKey does not charge an agent commission or a separate assignment fee. Closing-cost responsibility is stated in the purchase agreement and can vary. The offer reflects the house as it sits. Payoffs and taxes are on the settlement statement before you close. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I pay Federal Way property tax at City Hall?',
+        answer:
+          'No. King County Treasury Operations collects the property tax. City Hall is at 33325 8th Avenue South, phone (253) 835-7000. Property-tax customer service is (206) 263-2890. Call (206) 519-5463 or use the cash-offer form if you want an offer while the bill is open.',
+      },
+      {
+        question: 'Does one late installment mean the Federal Way house is in tax foreclosure?',
+        answer:
+          'No. King County says tax foreclosure on real property begins when any one tax, assessment, fee, or lien becomes a full three years delinquent. April 30 and October 31 are the installment dates, moving to the next business day on a weekend or county holiday. The foreclosure desk is (206) 263-2649.',
+      },
+      {
+        question: 'Do I have to pay the back taxes before KindKey will look?',
+        answer:
+          'No. Delinquent taxes that must be paid to close are commonly paid from the sale proceeds and listed on the settlement statement. If the price does not cover them and the other liens, the sale may not close. You can say no.',
+      },
+      {
+        question: 'Is a Lakehaven bill the same debt as the King County tax bill?',
+        answer:
+          'No. Lakehaven Water and Sewer District bills water and sewer. The city says surface-water charges appear on the property-tax statement. RCW 57.08.081 is the district-lien statute. Ask the district, and a tax professional, which account a payment covers.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/federal-way',
+        label: 'Sell a house in Federal Way',
+        description: 'Twin Lakes, Dash Point, Steel Lake, and the west side.',
+      },
+      {
+        href: '/areas/federal-way/sell-house-before-foreclosure',
+        label: 'Federal Way houses before foreclosure',
+        description: 'A trustee’s notice is a different clock from a tax sale.',
+      },
+      {
+        href: '/areas/federal-way/sell-house-as-is',
+        label: 'Sell a Federal Way house as-is',
+        description: 'You do not have to catch up the taxes before you ask.',
+      },
+      {
+        href: '/blog/sell-tax-delinquent-house-washington',
+        label: 'Tax-delinquent houses in Washington',
+        description: 'The statewide guide. Your bill still names King County.',
+      },
+      {
+        href: '/sell-house-before-foreclosure',
+        label: 'Sell a house before foreclosure',
+        description: 'A mortgage foreclosure is not the treasurer’s sale.',
+      },
+      {
+        href: '/blog/avoiding-foreclosure-in-federal-way-wa',
+        label: 'Avoiding foreclosure in Federal Way',
+        description: 'The local page for a trustee’s date.',
+      },
+      {
+        href: '/blog/foreclosure-in-king-county-washington',
+        label: 'Foreclosure in King County',
+        description: 'A Federal Way deed of trust is a King County file.',
+      },
+      {
+        href: '/areas/federal-way/sell-vacant-house',
+        label: 'Vacant houses in Federal Way',
+        description: 'An empty house can still carry a tax bill.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Behind on Federal Way property taxes? Ask for a direct offer',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to pay the treasurer before you ask. You can say no.',
+  }),
+  post('selling-a-vacant-house-auburn-wa', {
+    breadcrumbName: 'Vacant houses in Auburn',
+    title: 'Selling a Vacant House in Auburn, WA',
+    description:
+      'How Auburn owners sell a vacant house as-is. The parcel can be in King County or Pierce County. City vacant-property rules still apply inside Auburn. KindKey buys as a principal. Not legal advice.',
+    h1: 'Selling a Vacant House in Auburn, WA',
+    publishedAt: '2026-12-26',
+    intro: [
+      'You can sell a vacant house in Auburn without moving back in, finishing the city’s vacant-property list, or hosting showings. KindKey Home Buyers LLC buys the house as a principal, as it sits.',
+      'KindKey buys in King County, Pierce County, Kitsap County, and Snohomish County from 640 1st St SW, Auburn, WA 98001. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). KindKey is not a real estate agent or broker. This article is not legal or tax advice. Last updated December 26, 2026. Talk with a Washington attorney if a city notice, a lien, or who can sign is unclear.',
+    ],
+    callout:
+      'You can ask for a cash offer while the Auburn house is still vacant. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'Can I sell a vacant house in Auburn without moving back in?',
+        paragraphs: [
+          'Yes. KindKey buys vacant Auburn houses as they sit. You do not have to reoccupy the house, restore every utility, or mow it to a listing standard before you ask.',
+          'Tell us how long the house has been empty, whether the water is off, and whether a city letter has arrived. Downtown Auburn, Lea Hill, Lakeland Hills, and West Valley can share an Auburn mailing address and still be different parcels. Algona and Pacific are separate cities. The [Auburn city page](/areas/auburn) is the local guide. KindKey’s office is in Auburn. Photos of the front, the yard, any boarding, and any posting are enough to start. If the floor or the roof is not safe to walk, say so.',
+        ],
+      },
+      {
+        heading: 'Is the vacant Auburn house in King County or Pierce County?',
+        paragraphs: [
+          'The parcel decides. Most of Auburn is in King County. A southern portion is in Pierce County. Property taxes, recording, and the superior court follow that county. City of Auburn rules can still apply inside the city limits either way.',
+          'The city’s [FAQ](https://www.auburnwa.gov/city_hall/community_development/code_compliance/frequently_asked_questions) says some Auburn addresses are in unincorporated King or Pierce County. A King County bill goes to [Treasury Operations](https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations/property-tax). A Pierce County bill goes to the [Assessor-Treasurer](https://www.piercecountywa.gov/91/Assessor---Treasurer) at 2401 S. 35th St., Room 142, Tacoma, phone (253) 798-6111. The [tax-bills page](https://www.piercecountywa.gov/748/Tax-Bills-Payments/) uses April 30 and October 31, under [RCW 84.56.020](https://app.leg.wa.gov/RCW/default.aspx?cite=84.56.020).',
+          'A King County deed records with the [King County Recorder](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office). A Pierce County deed records with the [Pierce County Auditor](https://www.piercecountywa.gov/93/Auditor), phone (253) 798-7427. Pierce County’s [foreclosure page](https://www.piercecountywa.gov/716/Foreclosure) says the certificate of delinquency is filed with Pierce County Superior Court. The [clerk](https://www.piercecountywa.gov/95/Clerk-of-the-Superior-Court) is at 930 Tacoma Ave. S., Room 110, phone (253) 798-7455. The [Parcel Viewer](https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/maps-apps/parcel-viewer) and [Pierce parcel tools](https://www.piercecountywa.gov/969/Parcel-Property-Information) help. The closing agent confirms the parcel.',
+        ],
+      },
+      {
+        heading: 'What does Auburn require when a house stays vacant more than 30 days?',
+        paragraphs: [
+          'Inside Auburn, a house that stays vacant more than 30 days generally has to be registered with the city, unless an exception in the code applies. Registration is a city filing. It is not a step KindKey requires before an offer.',
+          '[Code Compliance](https://www.auburnwa.gov/city_hall/community_development/code_compliance) points owners to ACC 15.20.100 and the Vacant Property Registration Form. The line is (253) 931-3090, option 5. [ACC 15.20.100](https://auburn.municipal.codes/ACC/15.20.100) requires registration after more than 30 days vacant. Failure to register is punishable under [chapter 1.25](https://auburn.municipal.codes/ACC/1.25). The section does not apply to a current rental license under [chapter 5.22](https://auburn.municipal.codes/ACC/5.22), or to a house the owner inhabits part-time.',
+          'The same section requires the property to stay free of code violations and secured, with doors and windows locked. It also calls for a functional roof and gutters, timed exterior lighting, water disconnected, maintained vegetation, winterization, a visible contact notice, and registration with the Auburn police trespass program. Tarps are not a lasting cover for a damaged roof, door, window, or wall. The [Auburn vacant-house page](/areas/auburn/sell-vacant-house) is the local situation page.',
+        ],
+      },
+      {
+        heading: 'What vacant-building conditions does Auburn treat as a public nuisance?',
+        paragraphs: [
+          'Auburn treats an unsecured vacant building as a public nuisance when broken, missing, or open doors, windows, or other openings allow unauthorized people in. A decayed exterior that will soon make the building unsafe is a separate nuisance sentence.',
+          '[ACC 8.12.060](https://auburn.municipal.codes/ACC/8.12.060)(B) says it is a public nuisance for any vacant, unused, or unoccupied building or structure in the city to have broken, missing, or open doors, windows, or other openings that allow access by unauthorized persons or the general public. Subsection (C) treats a building as a nuisance if exterior elements are defective or decayed and, if not repaired, the building will become unsafe or uninhabitable in a relatively short time. The city’s FAQ says excessive vegetation, garbage, litter, inoperable vehicles, and junk are public-nuisance issues under Title 8.',
+          '[ACC 8.12.080](https://auburn.municipal.codes/ACC/8.12.080) lets the city order abatement and gives 10 calendar days to appeal. If costs stay unpaid after 30 days, the mayor may levy a special assessment collectible by the county treasurer under [RCW 84.56.035](https://app.leg.wa.gov/RCW/default.aspx?cite=84.56.035), or file a lien. The county follows the parcel. If the notice has a hearing or a fine, talk with a Washington attorney. The [code-violations page](/areas/auburn/sell-house-with-code-violations) is the related city guide.',
+        ],
+      },
+      {
+        heading:
+          'What happens to an unpaid Auburn utility bill, and what risks come with an empty house?',
+        paragraphs: [
+          'Unpaid City of Auburn water and sewer charges can become a lien on the premises. An empty house also carries insurance, trespass, weather, and maintenance risk until the deed records. Ask your insurer what the vacant-house policy requires.',
+          '[Utility billing](https://www.auburnwa.gov/city_hall/utilities) is at 25 West Main St., phone (253) 931-3038. The city lists a $25 WebCheck charge for escrow estimates. [ACC 13.06.290](https://auburn.municipal.codes/ACC/13.06.290) says delinquent water charges are a lien, and water is shut off until they are paid. [ACC 13.20.450](https://auburn.municipal.codes/ACC/13.20.450) says sewer charges are a lien, superior to other liens except general taxes and local special assessments. [Lakehaven](https://www.lakehavenwsd.gov/153/Areas-Served) also lists Auburn, so the bill names the provider.',
+          'Until recording, insurance, registration, and any city deadline stay with the owner. Ask your insurer what the vacant policy requires. If someone still has a right to be there, say so. A sale does not end a tenancy under [chapter 59.18 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18). If the owner died, a Washington attorney confirms who can sign. A county tax bill is a different account from a utility lien. The [tax-delinquent guide](/blog/sell-tax-delinquent-house-washington) is that distinction.',
+        ],
+      },
+      {
+        heading: 'Should I secure the Auburn house and list it, or sell it vacant as it sits?',
+        paragraphs: [
+          'Securing the house and listing it can fit if you want a retail sale and you can keep up the city’s vacant-property rules. A direct sale fits when the vacancy, the repairs, or the distance from the house are more than you want to carry.',
+          'Hire a licensed broker if you want a listing. KindKey buys the Auburn house as a principal, as it sits, from the office at 640 1st St SW. The [Auburn as-is page](/areas/auburn/sell-house-as-is) is the local as-is guide. The sale is a walkthrough when the house is safe to enter, a written offer, and a closing date you help choose. KindKey does not promise a specific number of days. If a foreclosure notice is also in the file, talk with a Washington attorney about [RCW 61.34](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34) before you sign. The [Auburn foreclosure page](/areas/auburn/sell-house-before-foreclosure) is the local mortgage-notice page.',
+          'KindKey does not charge an agent commission or a separate assignment fee. Closing-cost responsibility is stated in the purchase agreement and can vary. The offer reflects the house as it sits, including the vacancy, so it can be less than a retail price for a house that has been secured and repaired. Payoffs, taxes, and utility balances are on the settlement statement before you close. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I have to register or board a vacant Auburn house before KindKey will look?',
+        answer:
+          'No. KindKey buys vacant Auburn houses as they sit. City registration under ACC 15.20.100 is still the owner’s filing while the house is vacant. Call (206) 519-5463 or use the cash-offer form. You can say no.',
+      },
+      {
+        question: 'Does an Auburn mailing address decide the county for taxes and recording?',
+        answer:
+          'No. The parcel decides. Most of Auburn is King County. A southern portion is Pierce County. City of Auburn vacant-property rules can still apply inside the city limits. The closing agent confirms the parcel.',
+      },
+      {
+        question: 'Can unpaid Auburn water or sewer charges become a lien?',
+        answer:
+          'Yes. ACC 13.06.290 says delinquent water charges are a lien against the premises. ACC 13.20.450 says sewer charges are a lien on the property served. Utility billing is (253) 931-3038. The settlement statement shows amounts that must be paid.',
+      },
+      {
+        question: 'Who enforces Auburn vacant-house rules?',
+        answer:
+          'City of Auburn Code Compliance. The published line is (253) 931-3090, option 5. ACC 8.12.060 treats an unsecured vacant building as a public nuisance. If a notice has a hearing or a fine, talk with a Washington attorney.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/auburn',
+        label: 'Sell a house in Auburn',
+        description: 'KindKey’s home city. Some parcels are in Pierce County.',
+      },
+      {
+        href: '/areas/auburn/sell-vacant-house',
+        label: 'Vacant houses in Auburn',
+        description: 'The Auburn situation page for an empty house.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'The statewide page for a house nobody is living in.',
+      },
+      {
+        href: '/areas/auburn/sell-house-as-is',
+        label: 'Sell an Auburn house as-is',
+        description: 'The vacancy and the repairs can stay as they are.',
+      },
+      {
+        href: '/areas/auburn/sell-house-with-code-violations',
+        label: 'Code violations in Auburn',
+        description: 'A vacant-house letter is often a city code case.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-auburn-wa',
+        label: 'Selling with Auburn code violations',
+        description: 'The local guide when a notice is already open.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'Open notices that can travel with the house.',
+      },
+      {
+        href: '/areas/auburn/sell-house-before-foreclosure',
+        label: 'Auburn houses before foreclosure',
+        description: 'A trustee’s date is a different clock from a vacant-house letter.',
+      },
+      {
+        href: '/blog/selling-a-vacant-or-inherited-house',
+        label: 'Vacant or inherited houses',
+        description: 'When the empty house also needs a signer with authority.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for an Auburn offer on the vacant house as it sits',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to move back in first. You can say no.',
+  }),
 ];
