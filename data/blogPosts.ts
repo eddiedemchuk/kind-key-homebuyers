@@ -4581,6 +4581,258 @@ export const blogPosts: BlogPost[] = [
     ctaSubtitle:
       'Call (206) 519-5463 or use the cash-offer form. Your attorney confirms authority. You can say no.',
   }),
+  post('sell-hoarder-house-auburn-wa', {
+    breadcrumbName: 'Hoarder houses in Auburn',
+    title: 'Selling a Hoarder or Heavy-Repair House in Auburn, WA',
+    description:
+      'How Auburn owners sell a house packed with belongings, or a house that needs a roof, sewer, or foundation, without a clean-out first. KindKey buys as a principal. Not legal advice.',
+    h1: 'Selling a Hoarder or Heavy-Repair House in Auburn, WA',
+    publishedAt: '2026-12-28',
+    intro: [
+      'You can sell a hoarder house or a heavy-repair house in Auburn without emptying the rooms, hauling the yard, or hiring a contractor first. KindKey Home Buyers LLC buys the house as a principal, as it sits.',
+      'KindKey buys in King County, Pierce County, Kitsap County, and Snohomish County from 640 1st St SW, Auburn, WA 98001. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). KindKey is not a real estate agent or broker, and KindKey is not code enforcement or a hauling company. This article is not legal or tax advice. Last updated December 28, 2026. Talk with a Washington attorney if a notice, a lien, or who can sign is unclear.',
+    ],
+    callout:
+      'You do not have to clean out the Auburn house, haul the yard, or finish a repair list before you ask. KindKey buys the house as it sits. You can say no.',
+    sections: [
+      {
+        heading:
+          'Can I sell a hoarder or heavy-repair house in Auburn without cleaning it out first?',
+        paragraphs: [
+          'Yes. KindKey buys Auburn houses with belongings still in the rooms, and with roofs, plumbing, or foundations that have failed. You do not have to bag the contents, rent a dumpster, or finish a contractor bid before you ask for a number.',
+          'Downtown Auburn, Lea Hill, Lakeland Hills, and West Valley can share an Auburn mailing address and still be different parcels. Algona and Pacific are separate cities. The [Auburn city page](/areas/auburn) is the local guide. The [King County Parcel Viewer](https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/maps-apps/parcel-viewer) shows a King County parcel. A southern Auburn parcel that records in Pierce County is looked up with the [Pierce County Assessor-Treasurer](https://www.piercecountywa.gov/91/Assessor---Treasurer). If someone still lives there, say so. A sale does not, by itself, end a tenancy under [chapter 59.18 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18). If the owner died, a Washington attorney answers who can sign. The [Auburn probate guide](/blog/selling-an-inherited-or-probate-house-auburn) is that file.',
+        ],
+      },
+      {
+        heading:
+          'Which Auburn rules apply when belongings, junk, or a failing structure draw a city notice?',
+        paragraphs: [
+          'Inside Auburn city limits, a yard of junk, a trash-covered lot, or a building the city treats as unsightly and dangerous can draw a City of Auburn notice. Unincorporated land with an Auburn mailing address is a county case. Read the letterhead.',
+          '[City of Auburn Code Compliance](https://www.auburnwa.gov/city_hall/community_development/code_compliance) enforces public-nuisance ordinances, including junked vehicles, tall grass, and junk, and it checks permits for construction and zoning. Reports go to (253) 931-3090, option 5. The [code compliance FAQ](https://www.auburnwa.gov/city_hall/community_development/code_compliance/frequently_asked_questions) says some Auburn addresses are in unincorporated King or Pierce County. Failure to comply can lead to penalties under [Auburn City Code 1.25](https://auburn.municipal.codes/ACC/1.25).',
+          '[ACC 8.12.020](https://auburn.municipal.codes/ACC/8.12.020) lists filthy or trash-covered premises, pest-harboring accumulations of mattresses and lumber, and any unsightly and dangerous building as determined by the building official. Subsection Q treats junk as a nuisance unless stored as that subsection allows, and it includes discarded appliances, furniture, and demolition debris. [ACC 8.12.060](https://auburn.municipal.codes/ACC/8.12.060) treats a building as a nuisance if defective exterior elements, left unrepaired, will make it unsafe or uninhabitable in a relatively short time. [ACC 15.07.010](https://auburn.municipal.codes/ACC/15.07.010) adopts the 2021 International Property Maintenance Code, with amendments in [chapter 15.20](https://auburn.municipal.codes/ACC/15.20.010). The city decides whether a notice fits. Photos of the rooms, the yard, and any posting are enough to start.',
+        ],
+      },
+      {
+        heading:
+          'Does the county line change who records an Auburn deed or which health office covers mold?',
+        paragraphs: [
+          'Yes. Most of Auburn is in King County. A southern portion is in Pierce County. The parcel decides the recording office and the county health department. The city code can still apply inside Auburn city limits either way.',
+          'A King County Auburn deed records with the [King County Recorder](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office) at 201 S. Jackson St., Suite 204, Seattle, WA 98104. Recording ends at 3:30 p.m. on weekdays. A Pierce County Auburn deed records with the [Pierce County Auditor](https://www.piercecountywa.gov/93/Auditor) at 2401 S. 35th St., Room 200, Tacoma, WA 98409, phone (253) 798-7427. Confirm the hours.',
+          'If moisture is part of the same house, [Public Health – Seattle & King County](https://kingcounty.gov/en/dept/dph/health-safety/environmental-health/healthy-water-air-soil/indoor-air-quality-mold/mold) says it does not conduct mold assessments. The [complaints page](https://kingcounty.gov/en/dept/dph/about-king-county/about-public-health/administration/complaints) says it does not investigate mold complaints. A Pierce County Auburn parcel is in the [Tacoma-Pierce County Health Department](https://tpchd.org/homes/healthy-homes/mold/) area, which says it does not provide mold inspections, testing, cleaning, or repairs. Building permits inside the city go through Auburn’s [Building Services](https://www.auburnwa.gov/city_hall/community_development/building_services___permitting) at (253) 931-3090, option 2. You do not need that permit before KindKey looks.',
+        ],
+      },
+      {
+        heading:
+          'What happens to fines, abatement costs, and a disclosure form when the Auburn house is packed or damaged?',
+        paragraphs: [
+          'An open city case does not, by itself, stop a deed. It also does not close because you requested an offer. Amounts the city can collect can reduce proceeds the same way a mortgage payoff can. The settlement statement shows them.',
+          '[ACC 8.12.080](https://auburn.municipal.codes/ACC/8.12.080) lets the city order abatement. If the work is not done, or the notice is not appealed, within 10 calendar days after service, the city may abate it. An appeal goes to the hearing examiner within 10 calendar days, by a written request to the city clerk. Unpaid city costs after 30 calendar days can become a special assessment or a lien. KindKey does not promise that every Auburn fine disappears when you sign. If the notice has a hearing or a fine, talk with a Washington attorney. Do not skip a hearing because a buyer is looking.',
+          'Washington’s seller disclosure law is [chapter 64.06 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06). [RCW 64.06.020](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.020) is the form, including questions about a roof leak in the last five years, a basement that flooded or leaked, and defects in interior walls. [RCW 64.06.010](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.010) lists transfers the chapter does not cover, including a transfer by the personal representative of an estate. KindKey does not tell you how to mark the form. Answer with what you actually know. If a foreclosure notice is also in the file, talk with a Washington attorney about [RCW 61.34](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34) before you sign.',
+        ],
+      },
+      {
+        heading: 'Should I clean out the Auburn house and list it, or sell it as it sits?',
+        paragraphs: [
+          'A clean-out and a listing can fit if you want a retail price and you can host the work. A direct sale is a walkthrough, a written offer, and a closing date you help choose. KindKey buys the Auburn house as it sits.',
+          'Hire a licensed broker if you want the listing. KindKey buys directly. There is no public listing of the interior. The [Auburn hoarder-house page](/areas/auburn/sell-hoarder-house) and the [statewide hoarder-house page](/sell-hoarder-house) are the local and general guides. The [Auburn as-is page](/areas/auburn/sell-house-as-is) is the same purchase when the issue is condition rather than contents. The [Auburn code-violations guide](/blog/sell-house-with-code-violations-auburn-wa) is the city letter if one has already arrived. KindKey does not promise a specific number of days. Cash means the purchase is not waiting on a retail buyer’s mortgage approval.',
+          'KindKey does not charge an agent commission or a separate assignment fee. Closing-cost responsibility is stated in the purchase agreement and can vary. A mortgage, a county tax bill, or a city assessment can reduce what is left. Those amounts appear on the settlement statement before you close. The offer reflects the house as it sits, so it can be less than a retail price for a repaired, empty house. Take the papers, photos, and keepsakes you want. The rest can stay. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I have to clean out an Auburn hoarder house before KindKey makes an offer?',
+        answer:
+          'No. KindKey makes offers with belongings still in the house. Keep what matters and leave the rest. Call (206) 519-5463 or use the cash-offer form. You can say no.',
+      },
+      {
+        question: 'Can KindKey buy an Auburn house if the roof, sewer, or foundation has failed?',
+        answer:
+          'Yes. Heavy repair is part of this page even when contents are not the issue. You can share a bid if you already have one. You do not need one to start. The [Auburn hoarder-house page](/areas/auburn/sell-hoarder-house) is the city guide.',
+      },
+      {
+        question:
+          'My Auburn house drew a city notice about junk or a dangerous building. Can I still sell?',
+        answer:
+          'Yes. Tell KindKey about the notice. You do not have to finish the city’s list first. [ACC 8.12.020](https://auburn.municipal.codes/ACC/8.12.020) and [ACC 8.12.080](https://auburn.municipal.codes/ACC/8.12.080) are the nuisance and abatement sections. Talk with a Washington attorney if the notice has a hearing or a fine.',
+      },
+      {
+        question: 'Does a southern Auburn parcel record in King County?',
+        answer:
+          'Not always. Most of Auburn is King County. A southern portion records in Pierce County. The [King County Recorder](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office) and the [Pierce County Auditor](https://www.piercecountywa.gov/93/Auditor) are the two offices. The closing agent confirms the parcel.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/auburn',
+        label: 'Sell a house in Auburn',
+        description: 'KindKey’s home city. Downtown, Lea Hill, Lakeland Hills, and West Valley.',
+      },
+      {
+        href: '/areas/auburn/sell-hoarder-house',
+        label: 'Hoarder or heavy-repair houses in Auburn',
+        description: 'The city page. No clean-out is required before an offer.',
+      },
+      {
+        href: '/sell-hoarder-house',
+        label: 'Sell a hoarder or heavy-repair house',
+        description: 'The statewide page. Belongings can stay.',
+      },
+      {
+        href: '/areas/auburn/sell-house-as-is',
+        label: 'Sell an Auburn house as-is',
+        description: 'Repairs and a clean-out can wait.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-auburn-wa',
+        label: 'Code violations in Auburn',
+        description: 'When the yard or the structure has already drawn a city letter.',
+      },
+      {
+        href: '/blog/selling-an-inherited-or-probate-house-auburn',
+        label: 'Inherited houses in Auburn',
+        description: 'Who can sign when the packed house came from an estate.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'A written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for an Auburn offer on the house as it sits',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to clean it out first. You can say no.',
+  }),
+  post('sell-house-with-mold-or-water-damage-kent-wa', {
+    breadcrumbName: 'Mold or water damage in Kent',
+    title: 'Selling a House with Mold or Water Damage in Kent, WA',
+    description:
+      'How Kent owners sell a house with mold, a leak, or wet drywall without testing or remediating first. KindKey buys as a principal. Not a mold inspection.',
+    h1: 'Selling a House with Mold or Water Damage in Kent, WA',
+    publishedAt: '2026-12-28',
+    intro: [
+      'You can sell a Kent house with visible mold, a musty smell, a roof leak, or wet drywall without testing the air, tearing out the ceiling, or finishing a cleanup first. KindKey Home Buyers LLC buys the house as a principal, as it sits.',
+      'KindKey buys in King County, Pierce County, Kitsap County, and Snohomish County from 640 1st St SW, Auburn, WA 98001. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). KindKey is not a real estate agent or broker, and KindKey is not a mold inspector, a remediation contractor, or Public Health – Seattle & King County. This article is not a mold test, not cleanup instructions, and not legal, tax, or medical advice. Last updated December 28, 2026. Talk with a Washington attorney if a notice, a lien, or who can sign is unclear, and ask a doctor if someone in the house is sick.',
+    ],
+    callout:
+      'You do not have to test the air, patch the leak, or hire a remediation crew before you ask. KindKey buys the Kent house as it sits. You can say no.',
+    sections: [
+      {
+        heading:
+          'Can I sell a Kent house with mold or water damage without testing or remediating first?',
+        paragraphs: [
+          'Yes. KindKey buys Kent houses with a leak, wet drywall, a musty closet, or a crawlspace that has taken water. You do not have to sample the air, open a wall, or pay for a lab before you ask for a number.',
+          'East Hill, West Hill, downtown, Panther Lake, and Lake Meridian are Kent neighborhoods. A Kent mailing address is not always inside the city. The [King County Parcel Viewer](https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/maps-apps/parcel-viewer) shows the parcel. The [Kent city page](/areas/kent) is the local guide. Tell KindKey what you have seen, in plain words. Photos of the ceiling, the closet, the crawlspace access, and any report you already have are enough to start. If the house is not safe to enter, say so. An exterior look can begin the conversation. If someone still lives there, say so. A sale does not, by itself, end a tenancy under [chapter 59.18 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18).',
+        ],
+      },
+      {
+        heading: 'Who handles a mold complaint or a water leak in Kent?',
+        paragraphs: [
+          'Public Health – Seattle & King County publishes mold information. It does not inspect your house. Inside Kent city limits, a rental leak or mold complaint can also reach City of Kent Code Enforcement. Read the letterhead.',
+          'The [mold resources page](https://kingcounty.gov/en/dept/dph/health-safety/environmental-health/healthy-water-air-soil/indoor-air-quality-mold/mold) says mold is a form of fungi found in moist environments, and that daily exposures can trigger asthma and respiratory problems. It says King County’s wet seasons can mean more indoor moisture. The same page says Public Health does not conduct mold assessments. The [complaints page](https://kingcounty.gov/en/dept/dph/about-king-county/about-public-health/administration/complaints) says it does not investigate mold complaints. Those are the department’s sentences, not a finding about your house.',
+          '[City of Kent Code Enforcement](https://www.kentwa.gov/departments/police-department/code-enforcement) enforces the Kent City Code and building and property-maintenance rules. The page lists mold in a rental, a broken rental appliance, and water leaks in a rental among common issues. Questions go to (253) 856-5909. City Hall is at 220 Fourth Ave. S., Kent, WA 98032. Unincorporated land with a Kent address is a King County case. If a tenant has written about a leak, [RCW 59.18.060](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.060) is the landlord-duty statute, including weathertightness and Department of Health mold information. Ask a Washington attorney if a tenant dispute is already open.',
+        ],
+      },
+      {
+        heading:
+          'What does Kent’s unfit-dwelling chapter say about a wet, decayed, or unsanitary house?',
+        paragraphs: [
+          'Kent’s unfit-dwelling chapter is a city process for buildings that are unsafe or unsanitary. It is not a mold test. A leak does not automatically put a house in that chapter. The city decides.',
+          '[Chapter 14.02](https://www.codepublishing.com/WA/Kent/html/Kent14/Kent1402.html) implements [chapter 35.80 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=35.80). [KCC 14.02.010](https://www.codepublishing.com/WA/Kent/html/Kent14/Kent1402.html) says dwellings can become unfit from dilapidation, disrepair, structural defects, inadequate ventilation, uncleanliness, or inadequate drainage. [KCC 14.02.080](https://www.codepublishing.com/WA/Kent/html/Kent14/Kent1402.html) includes a building so dilapidated, decayed, unsafe, or unsanitary that it is unfit or likely to cause sickness or disease. [KCC 14.02.090](https://www.codepublishing.com/WA/Kent/html/Kent14/Kent1402.html) says that if estimated repair cost is 50 percent or more of current assessed value, the building will be demolished. KindKey does not decide whether your house meets those standards. The [city clerk](https://www.kentwa.gov/pay-and-apply/research-the-kent-city-code) keeps the official code.',
+          'A later roof or plumbing repair can need a city permit. The [residential building permits page](https://www.kentwa.gov/pay-and-apply/apply-for-a-permit/residential-building-permits) lists adding, repairing, or removing a roof, and altering a plumbing system. The [Permit Center](https://www.kentwa.gov/pay-and-apply/apply-for-a-permit) is at 400 W. Gowe St., Kent, WA 98032, weekdays 9:00 a.m. to 4:00 p.m., phone (253) 856-5300. You do not need that permit before KindKey looks. A Kent deed records with the [King County Recorder](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office) at 201 S. Jackson St., Suite 204, Seattle, WA 98104. Recording ends at 3:30 p.m. on weekdays.',
+        ],
+      },
+      {
+        heading:
+          'What do Washington’s disclosure form and a Kent rental notice ask about water damage?',
+        paragraphs: [
+          'The seller disclosure form asks about leaks and water. It does not use the word mold. A rental has a separate mold-information duty. Answer with what you actually know.',
+          'Washington’s seller disclosure law is [chapter 64.06 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06). [RCW 64.06.020](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.020) asks whether the roof leaked within the last five years, whether the basement flooded or leaked, whether ceilings or interior walls have defects, and whether there have been flooding, standing water, or drainage problems. The environmental question lists examples that do not include mold. [RCW 64.06.010](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.010) lists transfers the chapter does not cover. KindKey does not tell you how to mark the boxes. Answer with what you actually know.',
+          'If the house is a rental, [RCW 59.18.060](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.060)(14) requires Department of Health mold information for tenants. The Public Health mold page says a landlord is responsible for fixing leaks and moisture problems. If the owner died, the [Kent probate guide](/blog/selling-an-inherited-or-probate-house-kent-wa) is the signature question. If a foreclosure notice is also in the file, talk with a Washington attorney about [RCW 61.34](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34) before you sign. Unpaid chapter 14.02 abatement costs can be certified to the county treasurer and can reduce proceeds. The settlement statement shows them.',
+        ],
+      },
+      {
+        heading: 'Should I repair the leak and list the Kent house, or sell it as it sits?',
+        paragraphs: [
+          'A repair and a listing can fit if you want to keep the house, or if a broker will take it after the water is stopped. A direct sale is a written offer and a closing date you help choose. KindKey buys the Kent house as it sits.',
+          'Hire a licensed broker if you want the listing. KindKey buys directly. There is no public listing and no open house. The [Kent as-is page](/areas/kent/sell-house-as-is) and the [statewide as-is page](/sell-house-as-is) are the local and general guides. The [Kent code-violations guide](/blog/sell-house-with-code-violations-kent-wa) is the city letter if one has already arrived. The [Kent fire-damage guide](/blog/sell-fire-damaged-house-kent-wa) is the overlap when hoses, not a roof, put the water in the house. KindKey does not promise a specific number of days. Cash means the purchase is not waiting on a retail buyer’s mortgage approval.',
+          'KindKey does not charge an agent commission or a separate assignment fee. Closing-cost responsibility is stated in the purchase agreement and can vary. A mortgage, a King County tax bill, or a city assessment can reduce what is left. Those amounts appear on the settlement statement before you close. The offer reflects the house as it sits, so it can be less than a retail price for a dry, repaired house. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I have to test for mold before KindKey looks at a Kent house?',
+        answer:
+          'No. KindKey buys the house as it sits. Public Health – Seattle & King County says it does not conduct mold assessments. Call (206) 519-5463 or use the cash-offer form. You can say no.',
+      },
+      {
+        question: 'Does Public Health inspect a Kent house for mold?',
+        answer:
+          'No. The [complaints page](https://kingcounty.gov/en/dept/dph/about-king-county/about-public-health/administration/complaints) says Public Health does not investigate mold complaints or conduct mold assessments. City of Kent Code Enforcement lists mold and water leaks in a rental among common issues. Call (253) 856-5909 for that city office.',
+      },
+      {
+        question: 'Does a roof leak in Kent need a city permit before I can sell?',
+        answer:
+          'A later repair can need a permit. The [residential permits page](https://www.kentwa.gov/pay-and-apply/apply-for-a-permit/residential-building-permits) lists adding, repairing, or removing a roof. You do not need that permit before KindKey looks. The [Kent as-is page](/areas/kent/sell-house-as-is) is the city guide.',
+      },
+      {
+        question: 'Does the Washington seller disclosure form ask about mold by name?',
+        answer:
+          'No. [RCW 64.06.020](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.020) asks about a roof leak, a basement that flooded or leaked, defects in ceilings and interior walls, and flooding or standing water. KindKey does not tell you how to mark the form. Answer with what you actually know.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/kent',
+        label: 'Sell a house in Kent',
+        description: 'East Hill, West Hill, the valley, and the lake neighborhoods.',
+      },
+      {
+        href: '/areas/kent/sell-house-as-is',
+        label: 'Sell a Kent house as-is',
+        description: 'A leak or a cleanup can wait.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'The statewide page. Repairs are not a precondition of an offer.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-kent-wa',
+        label: 'Code violations in Kent',
+        description: 'When a leak or a rental complaint has already drawn a city letter.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-kent-wa',
+        label: 'Fire damage in Kent',
+        description: 'Water from the hoses is a different start to the same wet house.',
+      },
+      {
+        href: '/blog/selling-an-inherited-or-probate-house-kent-wa',
+        label: 'Inherited houses in Kent',
+        description: 'Who can sign when the wet house came from an estate.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'A written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for a Kent offer on the house as it sits',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to test or remediate first. You can say no.',
+  }),
   ...expansionBlogPosts,
 ];
 
