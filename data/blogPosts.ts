@@ -1,4 +1,5 @@
 import { expansionBlogPosts } from '@/data/expansionBlogPosts';
+import { dec31BlogPosts } from '@/data/dec31BlogPosts';
 import type { BlogPost } from '@/lib/content';
 
 const home = { name: 'Home', path: '/' };
@@ -4582,6 +4583,7 @@ export const blogPosts: BlogPost[] = [
       'Call (206) 519-5463 or use the cash-offer form. Your attorney confirms authority. You can say no.',
   }),
   ...expansionBlogPosts,
+  ...dec31BlogPosts,
 ];
 
 export function getBlogPost(slug: string) {
