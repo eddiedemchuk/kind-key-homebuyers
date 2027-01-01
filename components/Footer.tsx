@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { citiesByCounty } from '@/data/cities';
 import { APPROVED_TRANSACTION_DISCLOSURE } from '@/data/disclosures';
 import TrackingPhoneLink from '@/components/TrackingPhoneLink';
+import { BUSINESS } from '@/lib/site';
 
 export default function Footer() {
   const currentYear = new Date().getFullYear();
@@ -132,6 +133,13 @@ export default function Footer() {
           <div>
             <h4 className="mb-4 font-semibold text-text-primary">Contact</h4>
             <ul className="space-y-2">
+              <li className="text-text-secondary">
+                <p className="font-semibold text-text-primary">{BUSINESS.legalName}</p>
+                <p>{BUSINESS.streetAddress}</p>
+                <p>
+                  {BUSINESS.addressLocality}, {BUSINESS.addressRegion} {BUSINESS.postalCode}
+                </p>
+              </li>
               <li>
                 <TrackingPhoneLink className="text-text-secondary transition-colors hover:text-divider" />
               </li>

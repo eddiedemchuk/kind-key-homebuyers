@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import LeadForm from '@/components/LeadForm';
 import { ORGANIC_PHONE } from '@/lib/phones';
-import { SITE_URL } from '@/lib/site';
+import { BUSINESS, SITE_URL } from '@/lib/site';
 
 export const metadata: Metadata = {
   title: 'Contact Us - Get Your Cash Offer Today',
@@ -36,6 +36,14 @@ export default function ContactPage() {
                   Alternative Contact Methods
                 </h3>
                 <div className="space-y-4 text-text-secondary">
+                  <div>
+                    <p className="mb-1 font-medium text-text-primary">{BUSINESS.legalName}</p>
+                    <p className="text-sm">
+                      {BUSINESS.streetAddress}
+                      <br />
+                      {BUSINESS.addressLocality}, {BUSINESS.addressRegion} {BUSINESS.postalCode}
+                    </p>
+                  </div>
                   <div>
                     <p className="mb-1 font-medium text-text-primary">Phone Call</p>
                     <a

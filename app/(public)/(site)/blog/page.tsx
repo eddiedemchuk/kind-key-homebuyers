@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { blogPosts } from '@/data/blogPosts';
+import { blogPostsNewestFirst } from '@/data/blogPosts';
 import { pageMetadata } from '@/lib/seo';
 
 const content = {
@@ -22,6 +22,8 @@ function formatPublishedDate(isoDate: string) {
 }
 
 export default function BlogIndexPage() {
+  const posts = blogPostsNewestFirst();
+
   return (
     <section className="bg-primary py-16">
       <div className="container mx-auto max-w-3xl px-4 sm:px-6 lg:px-8">
@@ -36,7 +38,7 @@ export default function BlogIndexPage() {
           articles are not legal or tax advice.
         </p>
         <ul className="divide-y divide-divider border-y border-divider">
-          {blogPosts.map((post) => (
+          {posts.map((post) => (
             <li key={post.slug} className="py-8">
               <p className="mb-2 text-sm text-text-secondary">
                 <time dateTime={post.publishedAt}>{formatPublishedDate(post.publishedAt)}</time>

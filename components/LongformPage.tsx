@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import ArticleFaq from '@/components/ArticleFaq';
 import CTASection from '@/components/CTASection';
 import FAQAccordion from '@/components/FAQAccordion';
 import InlineText from '@/components/InlineText';
@@ -75,7 +76,16 @@ export default function LongformPage({
                 <time dateTime={article.publishedAt}>
                   {formatPublishedDate(article.publishedAt)}
                 </time>
-                {' · '}KindKey Home Buyers LLC
+                {article.lastUpdated ? (
+                  <>
+                    {' · Last updated '}
+                    <time dateTime={article.lastUpdated}>
+                      {formatPublishedDate(article.lastUpdated)}
+                    </time>
+                  </>
+                ) : null}
+                {' · '}
+                {article.authorName ?? 'KindKey Home Buyers LLC'}
               </p>
             ) : null}
             <h1 className="mb-6 text-4xl font-bold text-text-primary md:text-5xl">{content.h1}</h1>
@@ -156,7 +166,7 @@ export default function LongformPage({
             <h2 className="mb-8 text-3xl font-bold text-text-primary">
               Frequently asked questions
             </h2>
-            <FAQAccordion items={content.faqs} />
+            {article ? <ArticleFaq items={content.faqs} /> : <FAQAccordion items={content.faqs} />}
             {content.callout ? (
               <div className="mt-12">
                 <GuideCallout text={content.callout} />
