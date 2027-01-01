@@ -694,6 +694,149 @@ describe('December 22 Federal Way and Tacoma posts', () => {
   });
 });
 
+const auburnUnpermitted = getBlogPost('sell-house-with-unpermitted-work-auburn-wa');
+const tacomaUnpermitted = getBlogPost('sell-house-with-unpermitted-work-tacoma-wa');
+
+describe('January 1 Auburn and Tacoma posts', () => {
+  it('adds each city and topic once', () => {
+    assert.equal(
+      blogPosts.filter((post) => post.slug === 'sell-house-with-unpermitted-work-auburn-wa').length,
+      1
+    );
+    assert.equal(
+      blogPosts.filter((post) => post.slug === 'sell-house-with-unpermitted-work-tacoma-wa').length,
+      1
+    );
+    assert.ok(auburnUnpermitted);
+    assert.ok(tacomaUnpermitted);
+  });
+
+  it('keeps titles, dates, length, and the principal-buyer wording', () => {
+    for (const post of [auburnUnpermitted, tacomaUnpermitted]) {
+      assert.ok(post);
+      assert.equal(post.publishedAt, '2027-01-01');
+      assert.equal(post.updatedAt, '2027-01-01');
+      assert.equal(post.h1, post.title);
+      const words = articleWords(post);
+      assert.ok(words >= 1000 && words <= 1500, `${post.slug} has ${words} words`);
+      const visible = visibleInlineText(
+        [...post.intro, ...post.sections.flatMap((section) => section.paragraphs)].join(' ')
+      );
+      assert.match(visible, /KindKey Home Buyers LLC|KindKey buys/);
+      assert.match(visible, /640 1st St SW, Auburn, WA 98001/);
+      assert.match(visible, /\(206\) 519-5463/);
+      assert.match(visible, /not a real estate agent or broker/);
+      assert.match(visible, /Last updated January 1, 2027/);
+      assert.equal(visible.toLowerCase().includes('we pay closing'), false);
+      assert.equal(visible.toLowerCase().includes('kindkey will not'), false);
+      assert.ok(post.sections.every((section) => section.heading.endsWith('?')));
+    }
+    assert.equal(auburnUnpermitted?.title, 'Selling a House with Unpermitted Work in Auburn, WA');
+    assert.equal(tacomaUnpermitted?.title, 'Selling a House with Unpermitted Work in Tacoma, WA');
+  });
+
+  it('links the required pages and official sources', () => {
+    assert.ok(auburnUnpermitted);
+    assert.ok(tacomaUnpermitted);
+    const auburnHrefs = new Set([
+      ...(auburnUnpermitted.related ?? []).map((link) => link.href),
+      ...visibleHrefs(auburnUnpermitted),
+    ]);
+    assert.equal(auburnHrefs.has('/success'), false);
+    for (const href of [
+      '/areas/auburn',
+      '/areas/auburn/sell-house-with-code-violations',
+      '/areas/auburn/sell-house-as-is',
+      '/sell-house-with-code-violations',
+      '/sell-house-as-is',
+      '/cash-offer',
+      'https://www.auburnwa.gov/city_hall/community_development/permits_licenses_inspections',
+      'https://www.auburnwa.gov/city_hall/community_development/code_compliance',
+      'https://auburn.municipal.codes/ACC/15.08A.025',
+      'https://auburn.municipal.codes/ACC/1.25.030',
+      'https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=64.06',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.020',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=19.27.050',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=61.34',
+    ]) {
+      assert.ok(auburnHrefs.has(href), href);
+    }
+
+    const tacomaHrefs = new Set([
+      ...(tacomaUnpermitted.related ?? []).map((link) => link.href),
+      ...visibleHrefs(tacomaUnpermitted),
+    ]);
+    assert.equal(tacomaHrefs.has('/success'), false);
+    for (const href of [
+      '/areas/tacoma',
+      '/areas/tacoma/sell-house-with-code-violations',
+      '/areas/tacoma/sell-house-as-is',
+      '/sell-house-with-code-violations',
+      '/sell-house-as-is',
+      '/cash-offer',
+      'https://tacoma.gov/government/departments/planning-and-development-services/',
+      'https://tacoma.gov/government/departments/planning-and-development-services/regulatory-compliance/',
+      'https://ecode360.com/48382084',
+      'https://ecode360.com/48359370',
+      'https://ecode360.com/48359528',
+      'https://www.piercecountywa.gov/93/Auditor',
+      'https://www.mytpu.org/construction-development/electrical-permitting-inspections/',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=64.06',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.020',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=61.34',
+    ]) {
+      assert.ok(tacomaHrefs.has(href), href);
+    }
+  });
+
+  it('matches FAQ schema text to the visible answer and renders the official links', () => {
+    assert.ok(auburnUnpermitted);
+    assert.ok(tacomaUnpermitted);
+    const auburnSchema = faqJsonLd(auburnUnpermitted.faqs) as {
+      mainEntity: { acceptedAnswer: { text: string } }[];
+    };
+    assert.equal(auburnSchema.mainEntity[0]?.acceptedAnswer.text.includes(']('), false);
+    assert.match(auburnSchema.mainEntity[1]?.acceptedAnswer.text ?? '', /city limit tool/);
+    const auburnArticle = articleJsonLd(auburnUnpermitted) as {
+      headline: string;
+      dateModified: string;
+    };
+    assert.equal(auburnArticle.headline, auburnUnpermitted.h1);
+    assert.equal(auburnArticle.dateModified, '2027-01-01');
+
+    const auburnHtml = renderToStaticMarkup(
+      createElement(LongformPage, { content: auburnUnpermitted, article: auburnUnpermitted })
+    );
+    assert.match(auburnHtml, /ACC 15.08A.025/);
+    assert.match(auburnHtml, /href="https:\/\/auburn\.municipal\.codes\/ACC\/15\.08A\.025"/);
+    assert.match(auburnHtml, /January 1, 2027/);
+    assert.match(auburnHtml, /KindKey Home Buyers LLC/);
+    assert.match(auburnHtml, /Last updated January 1, 2027/);
+
+    const tacomaSchema = faqJsonLd(tacomaUnpermitted.faqs) as {
+      mainEntity: { acceptedAnswer: { text: string } }[];
+    };
+    assert.equal(tacomaSchema.mainEntity[0]?.acceptedAnswer.text.includes(']('), false);
+    assert.match(tacomaSchema.mainEntity[1]?.acceptedAnswer.text ?? '', /Development Center/);
+    const tacomaArticle = articleJsonLd(tacomaUnpermitted) as {
+      headline: string;
+      dateModified: string;
+    };
+    assert.equal(tacomaArticle.headline, tacomaUnpermitted.h1);
+    assert.equal(tacomaArticle.dateModified, '2027-01-01');
+
+    const tacomaHtml = renderToStaticMarkup(
+      createElement(LongformPage, { content: tacomaUnpermitted, article: tacomaUnpermitted })
+    );
+    assert.match(tacomaHtml, /TMC 2.02.090/);
+    assert.match(tacomaHtml, /href="https:\/\/ecode360.com\/48382084"/);
+    assert.match(tacomaHtml, /January 1, 2027/);
+    assert.match(tacomaHtml, /KindKey Home Buyers LLC/);
+    assert.match(tacomaHtml, /Last updated January 1, 2027/);
+  });
+});
+
 function visibleHrefs(post: BlogPost) {
   const chunks = [
     ...post.intro,
