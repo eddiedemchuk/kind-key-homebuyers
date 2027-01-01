@@ -20592,4 +20592,281 @@ export const expansionBlogPosts: BlogPost[] = [
     ctaSubtitle:
       'Call (206) 519-5463 or use the cash-offer form. Your attorney confirms who can sign. You can say no after you see the offer.',
   }),
+  post('sell-house-with-unpermitted-work-auburn-wa', {
+    breadcrumbName: 'Unpermitted work in Auburn',
+    title: 'Selling a House with Unpermitted Work in Auburn, WA',
+    description:
+      'How Auburn owners sell a house with an unpermitted garage conversion, addition, or shop without permitting it first. KindKey buys as a principal. Not legal advice.',
+    h1: 'Selling a House with Unpermitted Work in Auburn, WA',
+    publishedAt: '2027-01-01',
+    intro: [
+      'You can sell a house with unpermitted work in Auburn without pulling the missing permit, passing a final inspection, or tearing the addition out first. KindKey Home Buyers LLC buys the house as a principal, as it sits.',
+      'KindKey buys in King County, Pierce County, Kitsap County, and Snohomish County from 640 1st St SW, Auburn, WA 98001. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). KindKey is not a real estate agent or broker. This article is not legal or code advice. Last updated January 1, 2027. Talk with a Washington attorney if a notice, a hearing, or a payoff is unclear.',
+    ],
+    callout:
+      'You can ask for a cash offer while the Auburn work is still unpermitted. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'Can I sell an Auburn house with unpermitted work without getting a permit first?',
+        paragraphs: [
+          'Yes. KindKey buys Auburn houses with unpermitted additions, garage conversions, finished basements, and shops as they sit. You do not have to legalize the work, open the walls, or empty the rooms before you ask.',
+          'Tell us what was built, roughly when, and whether the city ever sent a letter. Photos are enough to start. If a floor or roof is not safe, say so. Lea Hill, Lakeland Hills, downtown, and West Valley are Auburn neighborhoods. The [Auburn city page](/areas/auburn) is the local guide.',
+        ],
+      },
+      {
+        heading: 'Is the house inside Auburn city limits, or is the permit a county file?',
+        paragraphs: [
+          'The parcel decides. Inside the city, Auburn issues the building permit. Outside the city, an Auburn mailing address can still sit in unincorporated King County or unincorporated Pierce County, and the permit is then a county file.',
+          'The [permits page](https://www.auburnwa.gov/city_hall/community_development/permits_licenses_inspections) says some addresses that include Auburn are under King County, Kent, or Federal Way, and it points owners to the [city limit tool](https://www.auburnwa.gov/city_hall/community_development/permits_licenses_inspections/city_limit_tool). The [code compliance FAQ](https://www.auburnwa.gov/city_hall/community_development/code_compliance/frequently_asked_questions) says some Auburn addresses are in unincorporated King or Pierce County. The [King County Parcel Viewer](https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/maps-apps/parcel-viewer) and the [Pierce County parcel page](https://www.piercecountywa.gov/969/Parcel-Property-Information) help confirm the county. A King County Auburn deed records with the [King County Recorder](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office) at 201 S. Jackson St., Suite 204, Seattle. A Pierce County Auburn deed records with the [Pierce County Auditor](https://www.piercecountywa.gov/93/Auditor) at 2401 S. 35th St., Room 200, Tacoma. Algona and Pacific are separate cities.',
+        ],
+      },
+      {
+        heading: 'What work in Auburn usually needs a building permit?',
+        paragraphs: [
+          'Auburn adopts the state building codes and then lists the work those codes exempt from a permit. A garage conversion, a new room, a structural remodel, or a shop that is not a small storage shed is usually outside that exemption list. The city decides whether your project needed a permit.',
+          '[ACC 15.07.010](https://auburn.municipal.codes/ACC/15.07.010) adopts the 2021 International Building Code and the 2021 International Residential Code. [ACC 15.08A.011](https://auburn.municipal.codes/ACC/15.08A.011) adopts the International Building Code as the city’s building code. [ACC 15.08A.025](https://auburn.municipal.codes/ACC/15.08A.025) amends IBC Section 105.2. The exemptions include a one-story detached shed, playhouse, or similar use if the floor area is not greater than 200 square feet, plus painting, cabinets, and similar finish work. A room someone sleeps in is not that shed. [ACC 15.07.100](https://auburn.municipal.codes/ACC/15.07.100) says no building shall be used or occupied until the building official issues a certificate of occupancy, with exceptions for permit-exempt work and for R-3 and U occupancies. The [Building Services](https://www.auburnwa.gov/city_hall/community_development/building_services___permitting) Permit Center is (253) 931-3090, option 2. Most applications go through [MyBuildingPermit.com](https://www.mybuildingpermit.com/). [Chapter 19.27 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=19.27) is the state building code, and [RCW 19.27.050](https://app.leg.wa.gov/RCW/default.aspx?cite=19.27.050) places enforcement with the city or county.',
+        ],
+      },
+      {
+        heading: 'Who issues the electrical permit for an Auburn house?',
+        paragraphs: [
+          'Inside Auburn city limits, the Washington State Department of Labor & Industries issues electrical permits. A city building permit is a different paper from that electrical permit.',
+          'The city’s [permits page](https://www.auburnwa.gov/city_hall/community_development/permits_licenses_inspections) says Labor & Industries issues all electrical permits for properties within Auburn city limits, and it lists (206) 835-1000. The [L&I city electrical list](https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/city-electrical-permits-inspections/) names cities that issue their own electrical permits. Auburn is not on that list. A southern Auburn parcel that records in Pierce County is still an Auburn electrical file if the house is inside the city. You do not have to pull that permit before KindKey looks at the house.',
+        ],
+      },
+      {
+        heading: 'What happens if Auburn already sent a notice about the unpermitted work?',
+        paragraphs: [
+          'KindKey can still make an offer. The city still controls its case. Read the notice, keep any date on it, and talk with a Washington attorney if the paper has a hearing, a fine, or a deadline you do not understand.',
+          '[Code Compliance](https://www.auburnwa.gov/city_hall/community_development/code_compliance) checks that proper permits were issued for construction, land clearing, and grading. The report line is (253) 931-3090, option 5. [ACC 1.25.030](https://auburn.municipal.codes/ACC/1.25.030) lets the code enforcement official issue a notice to correct a violation. [ACC 1.25.035](https://auburn.municipal.codes/ACC/1.25.035) authorizes a stop-work order. [ACC 1.25.050](https://auburn.municipal.codes/ACC/1.25.050) says a noncriminal infraction carries a maximum penalty of $250, and that each day is a separate infraction. [ACC 15.07.140](https://auburn.municipal.codes/ACC/15.07.140) lets the building official record notices of building-permit compliance activity with the county recorder. [ACC 15.07.130](https://auburn.municipal.codes/ACC/15.07.130) lets a person appeal a building-official decision to the hearing examiner within 20 calendar days of receipt. The [2027 fee schedule](https://www.auburnwa.gov/city_hall/documents) adds 100 percent to the standard fees when work that needed a permit was done without one, and it says a violation that existed before the current owner bought the house does not relieve the city of seeking compliance. Amounts that must be paid can reduce proceeds. Until the deed records, a deadline on the notice is still yours. The [Auburn code-violations page](/areas/auburn/sell-house-with-code-violations) covers an open city letter.',
+        ],
+      },
+      {
+        heading: 'Does Washington seller disclosure still apply if I sell the Auburn house as-is?',
+        paragraphs: [
+          'Washington’s seller-disclosure chapter still applies unless an exception in the statute fits the transfer. Selling as-is does not erase a known missing permit. Answer with what you actually know.',
+          '[Chapter 64.06 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06) is the seller-disclosure chapter. [RCW 64.06.020](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.020) asks whether building permits were obtained for construction and for alterations. [RCW 64.06.010](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.010) lists transfers the chapter does not cover, including a sale by a personal representative. A Washington real estate attorney reads whether an exception applies. If you do not know whether a past owner pulled a permit, say that. If the house came through an estate, the [Auburn probate guide](/blog/selling-an-inherited-or-probate-house-auburn) is the signature question.',
+        ],
+      },
+      {
+        heading: 'Should I permit the work, list the house, or sell it as it sits?',
+        paragraphs: [
+          'Permitting after the fact can mean drawings, opening walls, and bringing work up to the current code. A listing can fit a house a retail buyer can finance. Selling as-is is the path when you do not have the time or the cash for either. KindKey buys the Auburn house as it sits.',
+          'Hire a licensed broker if you want the listing. KindKey buys directly. A buyer using a retail mortgage may still stall while a permit is open. The [Auburn as-is page](/areas/auburn/sell-house-as-is), the [statewide as-is page](/sell-house-as-is), and the [statewide code-violations page](/sell-house-with-code-violations) are the related guides. KindKey does not promise a specific number of days.',
+          'KindKey does not charge an agent commission or a separate assignment fee. Closing-cost responsibility is stated in the purchase agreement and can vary. The offer reflects the house as it sits, so it can be less than a retail price for a house where the final inspection is already signed. A mortgage, a county tax bill, or a recorded penalty can reduce what is left, and those amounts appear on the settlement statement before you close. If someone still lives in the converted space, say so. A sale does not, by itself, end a tenancy under [chapter 59.18 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18). If a foreclosure notice is also in the file, talk with a Washington attorney about [RCW 61.34](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34) before you sign. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I have to close the Auburn permit before KindKey will look?',
+        answer:
+          'No. KindKey buys the house as it sits. You do not need a final inspection, a tear-out, or a new permit in hand before you ask. The city or the county still controls its file. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). You can say no.',
+      },
+      {
+        question: 'Is every Auburn mailing address inside the city?',
+        answer:
+          'No. The city’s [permits page](https://www.auburnwa.gov/city_hall/community_development/permits_licenses_inspections) says some Auburn addresses are under King County, Kent, or Federal Way. The [city limit tool](https://www.auburnwa.gov/city_hall/community_development/permits_licenses_inspections/city_limit_tool) shows whether the parcel is inside Auburn. A city permit and a county permit are different files.',
+      },
+      {
+        question: 'Does paying the extra Auburn permit fee close the case?',
+        answer:
+          'The [2027 fee schedule](https://www.auburnwa.gov/city_hall/documents) adds 100 percent to the standard fees when work that needed a permit was done without one. [ACC 1.25.030](https://auburn.municipal.codes/ACC/1.25.030) still requires the violation to be corrected. Talk with a Washington attorney if the notice has a fine or a deadline you do not understand.',
+      },
+      {
+        question: 'Who issues an electrical permit in Auburn?',
+        answer:
+          'The city’s [permits page](https://www.auburnwa.gov/city_hall/community_development/permits_licenses_inspections) says Labor & Industries issues electrical permits inside Auburn city limits, at (206) 835-1000. A building permit from the city is a separate paper.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/auburn',
+        label: 'Sell a house in Auburn',
+        description: 'Lea Hill, Lakeland Hills, downtown, and West Valley.',
+      },
+      {
+        href: '/areas/auburn/sell-house-with-code-violations',
+        label: 'Code violations in Auburn',
+        description: 'The city page for an open notice.',
+      },
+      {
+        href: '/areas/auburn/sell-house-as-is',
+        label: 'Sell an Auburn house as-is',
+        description: 'Repairs and missing permits are not a precondition of an offer.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'The statewide guide.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'The statewide as-is page.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-auburn-wa',
+        label: 'Auburn code-violations guide',
+        description: 'When the city has already opened a case.',
+      },
+      {
+        href: '/blog/sell-house-with-unpermitted-work-maple-valley-wa',
+        label: 'Unpermitted work in Maple Valley',
+        description: 'A different King County permit counter.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'A written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for an Auburn offer while the work is still unpermitted',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. Share what was built. You do not have to finish the permit first. You can say no.',
+  }),
+  post('sell-house-with-unpermitted-work-tacoma-wa', {
+    breadcrumbName: 'Unpermitted work in Tacoma',
+    title: 'Selling a House with Unpermitted Work in Tacoma, WA',
+    description:
+      'How Tacoma owners sell a house with an unpermitted remodel, addition, or garage conversion without permitting it first. KindKey buys as a principal. Not legal advice.',
+    h1: 'Selling a House with Unpermitted Work in Tacoma, WA',
+    publishedAt: '2027-01-01',
+    intro: [
+      'You can sell a house with unpermitted work in Tacoma without pulling the missing permit, passing a final inspection, or tearing the remodel out first. KindKey Home Buyers LLC buys the house as a principal, as it sits.',
+      'KindKey buys in King County, Pierce County, Kitsap County, and Snohomish County from 640 1st St SW, Auburn, WA 98001. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). KindKey is not a real estate agent or broker. This article is not legal or code advice. Last updated January 1, 2027. Talk with a Washington attorney if a notice, a hearing, or a payoff is unclear.',
+    ],
+    callout:
+      'You can ask for a cash offer while the Tacoma work is still unpermitted. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'Can I sell a Tacoma house with unpermitted work without getting a permit first?',
+        paragraphs: [
+          'Yes. KindKey buys Tacoma houses with unpermitted remodels, additions, finished basements, and garage conversions as they sit. You do not have to legalize the work, open the walls, or empty the rooms before you ask.',
+          'Tell us what was built, roughly when, and whether the city ever sent a letter. Photos are enough to start. If a floor or roof is not safe, say so. North End, Hilltop, Eastside, and South Tacoma are Tacoma neighborhoods. The [Tacoma city page](/areas/tacoma) is the local guide. University Place, Fircrest, and Ruston are separate cities.',
+        ],
+      },
+      {
+        heading: 'Is the house inside Tacoma city limits, or is the permit a Pierce County file?',
+        paragraphs: [
+          'The parcel decides. Inside the city, Tacoma Planning and Development Services issues the building permit. Outside the city, a Tacoma mailing address can still sit in unincorporated Pierce County, and the permit is then a county file.',
+          '[Planning and Development Services](https://tacoma.gov/government/departments/planning-and-development-services/) is at 747 Market Street, Third Floor, Tacoma, WA 98402, phone (253) 591-5030. The [Pierce County Development Center](https://www.piercecountywa.gov/903/Development-Center) at 2401 S. 35th St., phone (253) 798-3739, handles unincorporated permits. [Pierce County Code Enforcement](https://www.piercecountywa.gov/codeenforcement) lists building without permits among unincorporated complaint types. The [Pierce County parcel page](https://www.piercecountywa.gov/969/Parcel-Property-Information) and the closing agent confirm the parcel. A Tacoma deed records with the [Pierce County Auditor](https://www.piercecountywa.gov/93/Auditor).',
+        ],
+      },
+      {
+        heading: 'What work in Tacoma usually needs a building permit?',
+        paragraphs: [
+          'Tacoma’s building code requires a permit for most construction, including remodeling, window replacement, deck repairs, and new plumbing fixtures, unless the work is on the city’s exemption list. The city decides whether your project needed a permit.',
+          '[TMC 2.02.010](https://ecode360.com/48382084) adopts the International Building Code, International Residential Code, and International Existing Building Code. [TMC 2.02.090](https://ecode360.com/48382084) amends IBC Section 105.2. The exemptions include a one-story detached shed, playhouse, or similar use if the floor area does not exceed 120 square feet, plus painting, cabinets, and similar finish work. [TMC 2.02.540](https://ecode360.com/48382084) amends IRC Section R105.2. The [residential alterations page](https://tacoma.gov/government/departments/planning-and-development-services/permits-and-development-services/residential-permits/residential-alterations-and-new-construction/) says a BLDRA permit covers remodels, additions, finishing a basement or attic, and creating additional rooms. The [violation tip sheet](https://www.tacomapermits.org/tip-sheet-index/obtaining-permits-to-resolve-a-violation) says the municipal code requires a permit for most construction. [Chapter 19.27 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=19.27) is the state building code.',
+        ],
+      },
+      {
+        heading: 'Who issues the electrical permit for a Tacoma house?',
+        paragraphs: [
+          'Tacoma Power issues electrical permits and performs electrical inspections in its service area. A city building permit is a different paper from that electrical permit.',
+          'The [Tacoma Public Utilities electrical page](https://www.mytpu.org/construction-development/electrical-permitting-inspections/) says most electrical work requires a permit before work begins, and it lists the Electrical Inspections Office at 3628 South 35th Street, phone (253) 502-8277. [TMC 12.06A.210](https://ecode360.com/48392841) says an electrical permit shall be applied for and purchased before electrical equipment may be installed, altered, or repaired. The [L&I city electrical list](https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/city-electrical-permits-inspections/) says Tacoma Power issues permits for properties it serves in Tacoma, and that L&I does not issue those permits. You do not have to pull that permit before KindKey looks at the house.',
+        ],
+      },
+      {
+        heading: 'What happens if Tacoma already sent a notice about the unpermitted work?',
+        paragraphs: [
+          'KindKey can still make an offer. The city still controls its case. Read the notice, keep any date on it, and talk with a Washington attorney if the paper has a hearing, a fine, or a deadline you do not understand.',
+          '[Regulatory Compliance](https://tacoma.gov/government/departments/planning-and-development-services/regulatory-compliance/) splits enforcement into Permit Compliance and Code Compliance. Permit Compliance handles construction work done without a permit, phone (253) 591-5376. Code Compliance handles nuisances and the Minimum Building and Structures Code, phone (253) 591-5049. The same page says Ordinance 29125 adopts the International Property Maintenance Code effective January 1, 2027. The [violation tip sheet](https://www.tacomapermits.org/tip-sheet-index/obtaining-permits-to-resolve-a-violation) says Permit Compliance may serve a Notice of Violation, which may include a Stop Work Order or a Compliance Order.',
+          '[TMC 2.02.130](https://ecode360.com/48382084) says it is unlawful to construct, alter, or occupy a building in violation of the building code, and that notices follow [Chapter 1.82](https://ecode360.com/48359370). [TMC 1.84.020](https://ecode360.com/48359528) lets a person appeal a notice of civil violation to the Hearing Examiner within ten calendar days after service. [TMC 2.09.176](https://ecode360.com/48382246) says that when work that needed a permit started before the permit, the fees, including plan review, are doubled, and that paying the double fee does not relieve compliance. The [PDS fee schedule](https://www.tacomapermits.org/wp-content/uploads/2026/02/Fee-Schedule-Effective-January-1-2026.pdf) effective January 1, 2026, lists that double fee or $350, whichever is greater. Confirm the current schedule with PDS. Amounts that must be paid can reduce proceeds. The [Tacoma code-violations page](/areas/tacoma/sell-house-with-code-violations) covers an open city letter.',
+        ],
+      },
+      {
+        heading: 'Does Washington seller disclosure still apply if I sell the Tacoma house as-is?',
+        paragraphs: [
+          'Washington’s seller-disclosure chapter still applies unless an exception in the statute fits the transfer. Selling as-is does not erase a known missing permit. Answer with what you actually know.',
+          '[Chapter 64.06 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06) is the seller-disclosure chapter. [RCW 64.06.020](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.020) asks whether building permits were obtained for construction and for alterations. [RCW 64.06.010](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.010) lists transfers the chapter does not cover, including a sale by a personal representative. A Washington real estate attorney reads whether an exception applies. If you do not know whether a past owner pulled a permit, say that. If the house came through an estate, the [Tacoma probate guide](/blog/selling-an-inherited-or-probate-house-tacoma-wa) is the signature question.',
+        ],
+      },
+      {
+        heading: 'Should I permit the work, list the house, or sell it as it sits?',
+        paragraphs: [
+          'Permitting after the fact can mean drawings, opening walls, and bringing work up to the current code. A listing can fit a house a retail buyer can finance. Selling as-is is the path when you do not have the time or the cash for either. KindKey buys the Tacoma house as it sits.',
+          'Hire a licensed broker if you want the listing. KindKey buys directly. A buyer using a retail mortgage may still stall while a permit is open. The [Tacoma as-is page](/areas/tacoma/sell-house-as-is), the [statewide as-is page](/sell-house-as-is), and the [statewide code-violations page](/sell-house-with-code-violations) are the related guides. KindKey does not promise a specific number of days.',
+          'KindKey does not charge an agent commission or a separate assignment fee. Closing-cost responsibility is stated in the purchase agreement and can vary. The offer reflects the house as it sits, so it can be less than a retail price for a house where the final inspection is already signed. A mortgage, a Pierce County tax bill, or a recorded penalty can reduce what is left, and those amounts appear on the settlement statement before you close. If someone still lives in the converted space, say so. A sale does not, by itself, end a tenancy under [chapter 59.18 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18). If a foreclosure notice is also in the file, talk with a Washington attorney about [RCW 61.34](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34) before you sign. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I have to close the Tacoma permit before KindKey will look?',
+        answer:
+          'No. KindKey buys the house as it sits. You do not need a final inspection, a tear-out, or a new permit in hand before you ask. The city or the county still controls its file. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). You can say no.',
+      },
+      {
+        question: 'Is every Tacoma mailing address a City of Tacoma permit?',
+        answer:
+          'No. Parkland, Spanaway, and Midland are unincorporated Pierce County. City permits go to [Planning and Development Services](https://tacoma.gov/government/departments/planning-and-development-services/). Unincorporated permits go to the [Pierce County Development Center](https://www.piercecountywa.gov/903/Development-Center). The [parcel page](https://www.piercecountywa.gov/969/Parcel-Property-Information) confirms the parcel.',
+      },
+      {
+        question: 'Does paying the double Tacoma permit fee close the case?',
+        answer:
+          '[TMC 2.09.176](https://ecode360.com/48382246) says the fees are doubled when work that needed a permit started first, and that paying the double fee does not relieve compliance with the codes. The [January 1, 2026 fee schedule](https://www.tacomapermits.org/wp-content/uploads/2026/02/Fee-Schedule-Effective-January-1-2026.pdf) lists that double fee or $350, whichever is greater. Confirm the current amount with PDS.',
+      },
+      {
+        question: 'Who issues an electrical permit in Tacoma?',
+        answer:
+          '[Tacoma Power](https://www.mytpu.org/construction-development/electrical-permitting-inspections/) issues electrical permits in its service area. [TMC 12.06A.210](https://ecode360.com/48392841) requires the permit before electrical equipment is installed, altered, or repaired. A city building permit is a separate paper.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/tacoma',
+        label: 'Sell a house in Tacoma',
+        description: 'North End, Hilltop, Eastside, and South Tacoma.',
+      },
+      {
+        href: '/areas/tacoma/sell-house-with-code-violations',
+        label: 'Code violations in Tacoma',
+        description: 'The city page for an open notice.',
+      },
+      {
+        href: '/areas/tacoma/sell-house-as-is',
+        label: 'Sell a Tacoma house as-is',
+        description: 'Repairs and missing permits are not a precondition of an offer.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'The statewide guide.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'The statewide as-is page.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-tacoma',
+        label: 'Tacoma code-violations guide',
+        description: 'When the city has already opened a case.',
+      },
+      {
+        href: '/blog/sell-house-with-unpermitted-work-auburn-wa',
+        label: 'Unpermitted work in Auburn',
+        description: 'KindKey’s home city. Some Auburn parcels are in Pierce County.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'A written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for a Tacoma offer while the work is still unpermitted',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. Share what was built. You do not have to finish the permit first. You can say no.',
+  }),
 ];
