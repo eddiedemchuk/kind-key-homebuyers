@@ -1,3 +1,4 @@
+import { dec30BlogPosts } from '@/data/dec30BlogPosts';
 import { expansionBlogPosts } from '@/data/expansionBlogPosts';
 import type { BlogPost } from '@/lib/content';
 
@@ -29,6 +30,7 @@ function post(
 }
 
 export const blogPosts: BlogPost[] = [
+  ...dec30BlogPosts,
   post('sell-house-with-code-violations-federal-way', {
     breadcrumbName: 'Code violations in Federal Way',
     title: 'Selling a House with Code Violations in Federal Way, WA',
