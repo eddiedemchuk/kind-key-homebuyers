@@ -20869,4 +20869,280 @@ export const expansionBlogPosts: BlogPost[] = [
     ctaSubtitle:
       'Call (206) 519-5463 or use the cash-offer form. Share what was built. You do not have to finish the permit first. You can say no.',
   }),
+  post('selling-a-house-during-divorce-kent-wa', {
+    breadcrumbName: 'Divorce sales in Kent',
+    title: 'Selling a House During a Divorce in Kent, WA',
+    description:
+      'How Kent spouses sell a house during a divorce once an attorney confirms who can sign. King County Superior Court, the Maleng center, and the Recorder. KindKey buys as a principal. Not legal advice.',
+    h1: 'Selling a House During a Divorce in Kent, WA',
+    publishedAt: '2027-01-02',
+    intro: [
+      'You can sell a house in Kent during a divorce without listing it, repairing it, or hosting showings, once the people with authority to sign are ready to sign. KindKey Home Buyers LLC buys the house as a principal, as it sits.',
+      'KindKey buys in King County, Pierce County, Kitsap County, and Snohomish County from 640 1st St SW, Auburn, WA 98001. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). KindKey is not a real estate agent or broker, and KindKey is not a divorce attorney or a mediator. This article is not legal or tax advice. Last updated January 2, 2027. Talk with a Washington family-law attorney before you sign a deed.',
+    ],
+    callout:
+      'You do not have to list the Kent house. KindKey can buy it off market and as-is. Your attorneys confirm who can sign. You can say no.',
+    sections: [
+      {
+        heading: 'Can we sell a Kent house during a divorce without listing it?',
+        paragraphs: [
+          'Yes, once the people with authority to sign are ready. A private sale does not require a yard sign, an open house, or a finished repair list. KindKey buys Kent houses as they sit.',
+          'East Hill, West Hill, the valley, Panther Lake, and Lake Meridian are Kent neighborhoods. You do not have to empty the rooms before you ask for a number. Accept an offer only when your attorney says the signer is clear. The [Kent city page](/areas/kent) is the local guide.',
+        ],
+      },
+      {
+        heading: 'Where is a Kent divorce filed, and does City Hall handle it?',
+        paragraphs: [
+          'A dissolution is a superior-court case. If the petitioner lives in King County, the case is filed with the King County Superior Court Clerk. Kent City Hall does not file the divorce.',
+          '[RCW 26.09.010](https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.010) says a dissolution, legal separation, or a declaration concerning the validity of a marriage may be filed in the superior court of the county where the petitioner resides. A person who lives in Kent lives in King County. [Kent City Hall](https://www.kentwa.gov/government/contact-us) is at 220 Fourth Ave. S., Kent, WA 98032, phone (253) 856-5200. That building is the municipal government.',
+          'The [clerk’s locations page](https://kingcounty.gov/en/dept/dja/courts-jails-legal-system/court-calendars-locations-operations/locations-hours) lists Room E-609 at 516 Third Avenue, Seattle, and Room 2C at the [Norm Maleng Regional Justice Center](https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-calendars-locations-operations/superior-court-locations/maleng-regional-justice-center), 401 Fourth Avenue N, Kent, WA 98032. The published phone is (206) 296-9300. The county’s [divorce instructions](https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-programs-children-families/divorce-custody-adoption/how-to-resources-family-law/end-marriage/01-01-ask-for-divorce-partners-do-not-agree) say you can start the case at either clerk counter or online, and that the clerk gives a Case Schedule and an Order Setting Temporary Financial Restraints when the case is filed. Read that order. The [fee schedule](https://kingcounty.gov/en/dept/dja/courts-jails-legal-system/courts-financial/fees-payments) lists $364 to file a dissolution. Confirm the current fee with the clerk.',
+          '[LCR 82](https://kingcounty.gov/en/dept/dja/courts-jails-legal-system/superior-court-local-rules/local-civil-rules/lcr-82) puts Kent in the Kent Case Assignment Area. For most family-law cases, the designation follows the area where either the petitioner or the respondent resides. If one spouse has moved to Seattle or Bellevue, ask your attorney or the clerk which box to check. A spouse who has already moved does not move the house. [Family Law Facilitators](https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-programs-children-families/divorce-custody-adoption/family-law-facilitators) keep a walk-in desk at the Maleng center in room 1D. They give legal information, not legal advice.',
+        ],
+      },
+      {
+        heading: 'Does one name on the Kent deed mean only one signature is needed?',
+        paragraphs: [
+          'Not by itself. Washington is a community-property state. A house the marriage acquired is generally community real property even when only one spouse is named on the deed. Your attorney reads the deed.',
+          '[RCW 26.16.030](https://app.leg.wa.gov/RCW/default.aspx?cite=26.16.030) says neither spouse shall sell, convey, or encumber community real property unless the other spouse joins in the deed or other instrument, and both acknowledge it. A text message or one signature is not that joinder. [RCW 26.16.050](https://app.leg.wa.gov/RCW/default.aspx?cite=26.16.050) is a different path: one spouse may deed a community interest directly to the other. That transfer is not a sale to KindKey.',
+          '[RCW 26.09.080](https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.080) tells the court to divide property and liabilities in a way that is just and equitable, including whether the family home should go for a time to the parent the children live with most of the time. KindKey does not predict that division. If a buyout is not realistic, a sale turns the house into money your attorneys can divide.',
+        ],
+      },
+      {
+        heading: 'What do temporary orders and a decree do to a Kent house sale?',
+        paragraphs: [
+          'Read every order before you sign a purchase agreement. If an order restrains a sale, a cash offer does not lift it. A decree can award the house or order a sale. Your attorney reads those papers.',
+          '[RCW 26.09.060](https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.060) allows temporary orders while the case is open, including a restraining order that can restrict transferring or encumbering property except in the usual course of business or for the necessities of life. Do not deed the Kent house to a relative to keep it out of the case. If a tenant lives there, say so. A sale does not, by itself, end a tenancy under [chapter 59.18 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18). The [Kent tenants page](/areas/kent/sell-house-with-tenants) covers that occupancy.',
+          'A decree can assign the monthly payment to one spouse. The promissory note is a contract with the lender, and the decree does not rewrite it. If payments are already late, talk with a Washington attorney about [RCW 61.34](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34) before you sign. The [Kent foreclosure page](/areas/kent/sell-house-before-foreclosure) is that notice.',
+        ],
+      },
+      {
+        heading:
+          'Does a divorce transfer change real estate excise tax, and where does a Kent deed record?',
+        paragraphs: [
+          'A transfer from one spouse to the other under a dissolution decree can fall outside real estate excise tax. A later sale to a buyer generally does not. A Kent deed records with the King County Recorder.',
+          '[RCW 82.45.010](https://app.leg.wa.gov/RCW/default.aspx?cite=82.45.010)(3)(f) says the word “sale,” for real estate excise tax, does not include an assignment from one spouse to the other under a decree of dissolution or a property settlement agreement. [WAC 458-61A-203](https://app.leg.wa.gov/WAC/default.aspx?cite=458-61A-203)(3) says a sale to a third party is subject to the tax even if the sale is pursuant to a decree. The [Department of Revenue exemptions page](https://dor.wa.gov/taxes-rates/other-taxes/real-estate-excise-tax/real-estate-excise-tax-exemptions-commonly-used) states the same third-party rule. The [local-rate schedule](https://dor.wa.gov/taxes-rates/other-taxes/real-estate-excise-tax) effective May 1, 2026, lists Kent at 0.50 percent. Confirm the current rate with the closing agent. A tax professional answers questions about gain.',
+          'The [King County Recorder](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office) records deeds and collects excise tax at 201 S. Jackson St., Suite 204, Seattle, WA 98104, phone (206) 477-6620. Recording ends at 3:30 p.m. on weekdays. The [King County Parcel Viewer](https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/maps-apps/parcel-viewer) helps confirm the parcel. A Kent deed records in King County, not at the Pierce County Auditor in Tacoma.',
+        ],
+      },
+      {
+        heading: 'Should we list the Kent house or sell it as it sits during the divorce?',
+        paragraphs: [
+          'A listing asks both of you to agree on price, photos, repairs, and the days strangers walk through the house. A direct sale is a written offer and a closing date you help choose. KindKey buys the Kent house as it sits.',
+          'Hire a licensed broker if you want the listing. KindKey buys directly. The [statewide divorce guide](/blog/sell-house-during-divorce-without-listing-washington) is the private-sale overview. The [Kent as-is page](/areas/kent/sell-house-as-is) and the [statewide as-is page](/sell-house-as-is) cover condition. KindKey does not promise a specific number of days.',
+          'KindKey does not charge an agent commission or a separate assignment fee. Closing-cost responsibility is stated in the purchase agreement and can vary. KindKey does not divide the proceeds. The decree or a written agreement your attorneys approve does that. A mortgage or a King County tax bill can reduce what is left, and those amounts appear on the settlement statement before you close. If a parent’s death is in the same file, the [Kent probate guide](/blog/selling-an-inherited-or-probate-house-kent-wa) is the signature question. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can we sell the Kent house before the divorce is final?',
+        answer:
+          'Sometimes, if both spouses can sign or a court order allows it. KindKey does not decide that. Ask your attorney, then call (206) 519-5463 or use the [cash-offer form](/cash-offer) if a sale is allowed. You can decline.',
+      },
+      {
+        question: 'Where is a Kent divorce filed?',
+        answer:
+          'In King County Superior Court if the petitioner lives in King County, under [RCW 26.09.010](https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.010). The county’s [divorce instructions](https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-programs-children-families/divorce-custody-adoption/how-to-resources-family-law/end-marriage/01-01-ask-for-divorce-partners-do-not-agree) say originals can go to the clerk in room 2C at the [Maleng Regional Justice Center](https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-calendars-locations-operations/superior-court-locations/maleng-regional-justice-center) in Kent, or room E-609 at 516 Third Avenue in Seattle, or online. Kent City Hall does not file the case. Ask a lawyer.',
+      },
+      {
+        question: 'Does one name on the deed mean only one signature?',
+        answer:
+          'Not by itself. [RCW 26.16.030](https://app.leg.wa.gov/RCW/default.aspx?cite=26.16.030) requires both spouses to join in a deed of community real property unless another statute or a court order applies. Your attorney and the title company make that call.',
+      },
+      {
+        question:
+          'Is a sale of the Kent house to a buyer exempt from real estate excise tax because of the divorce?',
+        answer:
+          'No. [WAC 458-61A-203](https://app.leg.wa.gov/WAC/default.aspx?cite=458-61A-203)(3) says a sale to a third party is subject to the tax even if the sale is pursuant to a decree. A spouse-to-spouse transfer under the decree is the different rule in [RCW 82.45.010](https://app.leg.wa.gov/RCW/default.aspx?cite=82.45.010)(3)(f). The [King County Recorder](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office) collects the affidavit.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/kent',
+        label: 'Sell a house in Kent',
+        description: 'East Hill, West Hill, the valley, and the lake neighborhoods.',
+      },
+      {
+        href: '/areas/kent/sell-house-as-is',
+        label: 'Sell a Kent house as-is',
+        description: 'Repairs can wait. There is no listing to host.',
+      },
+      {
+        href: '/areas/kent/sell-house-before-foreclosure',
+        label: 'Kent houses before foreclosure',
+        description: 'If the loan is already behind while the divorce is open.',
+      },
+      {
+        href: '/blog/sell-house-during-divorce-without-listing-washington',
+        label: 'Sell privately during a Washington divorce',
+        description: 'The statewide guide. Your attorney still confirms who can sign.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'The statewide as-is page.',
+      },
+      {
+        href: '/blog/selling-an-inherited-or-probate-house-kent-wa',
+        label: 'Inherited houses in Kent',
+        description: 'When a death and a divorce are in the same house.',
+      },
+      {
+        href: '/blog/selling-a-house-during-divorce-auburn-wa',
+        label: 'Divorce sales in Auburn',
+        description: 'KindKey’s home city. Some Auburn parcels are in Pierce County.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'A written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for a Kent offer while the divorce is open',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. Your attorney confirms who can sign. You can say no after you see the offer.',
+  }),
+  post('selling-a-house-during-divorce-federal-way-wa', {
+    breadcrumbName: 'Divorce sales in Federal Way',
+    title: 'Selling a House During a Divorce in Federal Way, WA',
+    description:
+      'How Federal Way spouses sell a house during a divorce once an attorney confirms who can sign. King County Superior Court, not City Hall. KindKey buys as a principal. Not legal advice.',
+    h1: 'Selling a House During a Divorce in Federal Way, WA',
+    publishedAt: '2027-01-02',
+    intro: [
+      'You can sell a house in Federal Way during a divorce without listing it, repairing it, or hosting showings, once the people with authority to sign are ready to sign. KindKey Home Buyers LLC buys the house as a principal, as it sits.',
+      'KindKey buys in King County, Pierce County, Kitsap County, and Snohomish County from 640 1st St SW, Auburn, WA 98001. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). KindKey is not a real estate agent or broker, and KindKey is not a divorce attorney or a mediator. This article is not legal or tax advice. Last updated January 2, 2027. Talk with a Washington family-law attorney before you sign a deed.',
+    ],
+    callout:
+      'You do not have to list the Federal Way house. KindKey can buy it off market and as-is. Your attorneys confirm who can sign. You can say no.',
+    sections: [
+      {
+        heading: 'Can we sell a Federal Way house during a divorce without listing it?',
+        paragraphs: [
+          'Yes, once the people with authority to sign are ready. A private sale does not require a yard sign, an open house, or a finished repair list. KindKey buys Federal Way houses as they sit.',
+          'Twin Lakes, Steel Lake, Dash Point, Marine Hills, Lakota, and Star Lake are Federal Way neighborhoods. You do not have to empty the rooms before you ask for a number. Accept an offer only when your attorney says the signer is clear. The [Federal Way city page](/areas/federal-way) is the local guide. Milton can sit in King County or Pierce County. Federal Way is King County.',
+        ],
+      },
+      {
+        heading: 'Where is a Federal Way divorce filed, and does City Hall handle it?',
+        paragraphs: [
+          'A dissolution is a superior-court case. If the petitioner lives in King County, the case is filed with the King County Superior Court Clerk. Federal Way City Hall does not file the divorce.',
+          '[RCW 26.09.010](https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.010) says a dissolution may be filed in the superior court of the county where the petitioner resides. A person who lives in Federal Way lives in King County. [Federal Way City Hall](https://www.federalwaywa.gov/page/contact-us) is at 33325 8th Avenue South, Federal Way, WA 98003, phone (253) 835-7000.',
+          'The [clerk’s locations page](https://kingcounty.gov/en/dept/dja/courts-jails-legal-system/court-calendars-locations-operations/locations-hours) lists Room E-609 at 516 Third Avenue, Seattle, and Room 2C at the [Norm Maleng Regional Justice Center](https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-calendars-locations-operations/superior-court-locations/maleng-regional-justice-center), 401 Fourth Avenue N, Kent, WA 98032, phone (206) 296-9300. The county’s [divorce instructions](https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-programs-children-families/divorce-custody-adoption/how-to-resources-family-law/end-marriage/01-01-ask-for-divorce-partners-do-not-agree) say you can start the case at either clerk counter or online, and that the clerk gives an Order Setting Temporary Financial Restraints when the case is filed. Read that order. The [fee schedule](https://kingcounty.gov/en/dept/dja/courts-jails-legal-system/courts-financial/fees-payments) lists $364 to file a dissolution. Confirm the current fee with the clerk.',
+          '[LCR 82](https://kingcounty.gov/en/dept/dja/courts-jails-legal-system/superior-court-local-rules/local-civil-rules/lcr-82) puts Federal Way in the Kent Case Assignment Area. For most family-law cases, the designation follows the area where either the petitioner or the respondent resides. If one spouse has moved to Seattle or Pierce County, ask your attorney or the clerk which court applies. Do not file a Federal Way divorce in Tacoma because Milton is the next city south. [Family Law Facilitators](https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-programs-children-families/divorce-custody-adoption/family-law-facilitators) keep a walk-in desk at the Maleng center in room 1D.',
+        ],
+      },
+      {
+        heading: 'Does one name on the Federal Way deed mean only one signature is needed?',
+        paragraphs: [
+          'Not by itself. Washington is a community-property state. A house the marriage acquired is generally community real property even when only one spouse is named on the deed. Your attorney reads the deed.',
+          '[RCW 26.16.030](https://app.leg.wa.gov/RCW/default.aspx?cite=26.16.030) says neither spouse shall sell, convey, or encumber community real property unless the other spouse joins in the deed or other instrument, and both acknowledge it. A text message or one signature is not that joinder. [RCW 26.16.050](https://app.leg.wa.gov/RCW/default.aspx?cite=26.16.050) is a different path: one spouse may deed a community interest directly to the other. That transfer is not a sale to KindKey.',
+          '[RCW 26.09.080](https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.080) tells the court to divide property and liabilities in a way that is just and equitable, including whether the family home should go for a time to the parent the children live with most of the time. KindKey does not predict that division. If a buyout is not realistic, a sale turns the house into money your attorneys can divide.',
+        ],
+      },
+      {
+        heading: 'What do temporary orders and a decree do to a Federal Way house sale?',
+        paragraphs: [
+          'Read every order before you sign a purchase agreement. If an order restrains a sale, a cash offer does not lift it. A decree can award the house or order a sale. Your attorney reads those papers.',
+          '[RCW 26.09.060](https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.060) allows temporary orders while the case is open, including a restraining order that can restrict transferring or encumbering property except in the usual course of business or for the necessities of life. Do not deed the Federal Way house to a relative to keep it out of the case. If a tenant lives there, say so. A sale does not, by itself, end a tenancy under [chapter 59.18 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18). The [Federal Way tenants page](/areas/federal-way/sell-house-with-tenants) covers that occupancy.',
+          'A decree can assign the monthly payment to one spouse. The promissory note is a contract with the lender, and the decree does not rewrite it. If payments are already late, talk with a Washington attorney about [RCW 61.34](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34) before you sign. The [Federal Way foreclosure page](/areas/federal-way/sell-house-before-foreclosure) is that notice.',
+        ],
+      },
+      {
+        heading:
+          'Does a divorce transfer change real estate excise tax, and where does a Federal Way deed record?',
+        paragraphs: [
+          'A transfer from one spouse to the other under a dissolution decree can fall outside real estate excise tax. A later sale to a buyer generally does not. A Federal Way deed records with the King County Recorder.',
+          '[RCW 82.45.010](https://app.leg.wa.gov/RCW/default.aspx?cite=82.45.010)(3)(f) says the word “sale,” for real estate excise tax, does not include an assignment from one spouse to the other under a decree of dissolution or a property settlement agreement. [WAC 458-61A-203](https://app.leg.wa.gov/WAC/default.aspx?cite=458-61A-203)(3) says a sale to a third party is subject to the tax even if the sale is pursuant to a decree. The [Department of Revenue exemptions page](https://dor.wa.gov/taxes-rates/other-taxes/real-estate-excise-tax/real-estate-excise-tax-exemptions-commonly-used) states the same third-party rule. The [local-rate schedule](https://dor.wa.gov/taxes-rates/other-taxes/real-estate-excise-tax) effective May 1, 2026, lists Federal Way at 0.50 percent. Confirm the current rate with the closing agent. A tax professional answers questions about gain.',
+          'The [King County Recorder](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office) records deeds and collects excise tax at 201 S. Jackson St., Suite 204, Seattle, WA 98104, phone (206) 477-6620. Recording ends at 3:30 p.m. on weekdays. The [King County Parcel Viewer](https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/maps-apps/parcel-viewer) helps confirm the parcel. A Federal Way deed records in King County, not at the Pierce County Auditor in Tacoma.',
+        ],
+      },
+      {
+        heading: 'Should we list the Federal Way house or sell it as it sits during the divorce?',
+        paragraphs: [
+          'A listing asks both of you to agree on price, photos, repairs, and the days strangers walk through the house. A direct sale is a written offer and a closing date you help choose. KindKey buys the Federal Way house as it sits.',
+          'Hire a licensed broker if you want the listing. KindKey buys directly. The [statewide divorce guide](/blog/sell-house-during-divorce-without-listing-washington) is the private-sale overview. The [Federal Way as-is page](/areas/federal-way/sell-house-as-is) and the [statewide as-is page](/sell-house-as-is) cover condition. The [success page](/success) includes one Federal Way divorce sale that closed in 8 days. That is one closed file. KindKey does not promise a specific number of days.',
+          'KindKey does not charge an agent commission or a separate assignment fee. Closing-cost responsibility is stated in the purchase agreement and can vary. KindKey does not divide the proceeds. The decree or a written agreement your attorneys approve does that. A mortgage or a King County tax bill can reduce what is left, and those amounts appear on the settlement statement before you close. If a parent’s death is in the same file, the [Federal Way probate guide](/blog/selling-an-inherited-or-probate-house-federal-way) is the signature question. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can we sell the Federal Way house before the divorce is final?',
+        answer:
+          'Sometimes, if both spouses can sign or a court order allows it. KindKey does not decide that. Ask your attorney, then call (206) 519-5463 or use the [cash-offer form](/cash-offer) if a sale is allowed. You can decline.',
+      },
+      {
+        question: 'Where is a Federal Way divorce filed?',
+        answer:
+          'In King County Superior Court if the petitioner lives in King County, under [RCW 26.09.010](https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.010). The county’s [divorce instructions](https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-programs-children-families/divorce-custody-adoption/how-to-resources-family-law/end-marriage/01-01-ask-for-divorce-partners-do-not-agree) say originals can go to room 2C at the [Maleng Regional Justice Center](https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-calendars-locations-operations/superior-court-locations/maleng-regional-justice-center) in Kent, or room E-609 in Seattle, or online. Federal Way City Hall does not file the case.',
+      },
+      {
+        question: 'Does one name on the deed mean only one signature?',
+        answer:
+          'Not by itself. [RCW 26.16.030](https://app.leg.wa.gov/RCW/default.aspx?cite=26.16.030) requires both spouses to join in a deed of community real property unless another statute or a court order applies. Your attorney and the title company make that call.',
+      },
+      {
+        question:
+          'Is a sale of the Federal Way house to a buyer exempt from real estate excise tax because of the divorce?',
+        answer:
+          'No. [WAC 458-61A-203](https://app.leg.wa.gov/WAC/default.aspx?cite=458-61A-203)(3) says a sale to a third party is subject to the tax even if the sale is pursuant to a decree. A spouse-to-spouse transfer under the decree is the different rule in [RCW 82.45.010](https://app.leg.wa.gov/RCW/default.aspx?cite=82.45.010)(3)(f). The [King County Recorder](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office) collects the affidavit.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/federal-way',
+        label: 'Sell a house in Federal Way',
+        description: 'Twin Lakes, Steel Lake, Dash Point, and the west-side neighborhoods.',
+      },
+      {
+        href: '/areas/federal-way/sell-house-as-is',
+        label: 'Sell a Federal Way house as-is',
+        description: 'Repairs can wait. There is no listing to host.',
+      },
+      {
+        href: '/areas/federal-way/sell-house-before-foreclosure',
+        label: 'Federal Way houses before foreclosure',
+        description: 'If the loan is already behind while the divorce is open.',
+      },
+      {
+        href: '/blog/sell-house-during-divorce-without-listing-washington',
+        label: 'Sell privately during a Washington divorce',
+        description: 'The statewide guide. Your attorney still confirms who can sign.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'The statewide as-is page.',
+      },
+      {
+        href: '/success',
+        label: 'A Federal Way divorce closing',
+        description: 'One published Federal Way divorce sale, closed in 8 days.',
+      },
+      {
+        href: '/blog/selling-an-inherited-or-probate-house-federal-way',
+        label: 'Inherited houses in Federal Way',
+        description: 'When a death and a divorce are in the same house.',
+      },
+      {
+        href: '/blog/selling-a-house-during-divorce-kent-wa',
+        label: 'Divorce sales in Kent',
+        description: 'The same King County clerk, and a different city.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for a Federal Way offer while the divorce is open',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. Your attorney confirms who can sign. You can say no after you see the offer.',
+  }),
 ];

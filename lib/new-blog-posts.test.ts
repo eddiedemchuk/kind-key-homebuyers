@@ -837,6 +837,160 @@ describe('January 1 Auburn and Tacoma posts', () => {
   });
 });
 
+const kentDivorce = getBlogPost('selling-a-house-during-divorce-kent-wa');
+const federalWayDivorce = getBlogPost('selling-a-house-during-divorce-federal-way-wa');
+
+describe('January 2 Kent and Federal Way posts', () => {
+  it('adds each city and topic once', () => {
+    assert.equal(
+      blogPosts.filter((post) => post.slug === 'selling-a-house-during-divorce-kent-wa').length,
+      1
+    );
+    assert.equal(
+      blogPosts.filter((post) => post.slug === 'selling-a-house-during-divorce-federal-way-wa')
+        .length,
+      1
+    );
+    assert.ok(kentDivorce);
+    assert.ok(federalWayDivorce);
+  });
+
+  it('keeps titles, dates, length, and the principal-buyer wording', () => {
+    for (const post of [kentDivorce, federalWayDivorce]) {
+      assert.ok(post);
+      assert.equal(post.publishedAt, '2027-01-02');
+      assert.equal(post.updatedAt, '2027-01-02');
+      assert.equal(post.h1, post.title);
+      const words = articleWords(post);
+      assert.ok(words >= 1000 && words <= 1500, `${post.slug} has ${words} words`);
+      const visible = visibleInlineText(
+        [...post.intro, ...post.sections.flatMap((section) => section.paragraphs)].join(' ')
+      );
+      assert.match(visible, /KindKey Home Buyers LLC|KindKey buys/);
+      assert.match(visible, /640 1st St SW, Auburn, WA 98001/);
+      assert.match(visible, /\(206\) 519-5463/);
+      assert.match(visible, /not a real estate agent or broker/);
+      assert.match(visible, /Last updated January 2, 2027/);
+      assert.equal(visible.toLowerCase().includes('we pay closing'), false);
+      assert.equal(visible.toLowerCase().includes('kindkey will not'), false);
+      assert.ok(post.sections.every((section) => section.heading.endsWith('?')));
+    }
+    assert.equal(kentDivorce?.title, 'Selling a House During a Divorce in Kent, WA');
+    assert.equal(federalWayDivorce?.title, 'Selling a House During a Divorce in Federal Way, WA');
+  });
+
+  it('links the required pages and official sources', () => {
+    assert.ok(kentDivorce);
+    assert.ok(federalWayDivorce);
+    const kentHrefs = new Set([
+      ...(kentDivorce.related ?? []).map((link) => link.href),
+      ...visibleHrefs(kentDivorce),
+    ]);
+    assert.equal(kentHrefs.has('/success'), false);
+    for (const href of [
+      '/areas/kent',
+      '/areas/kent/sell-house-as-is',
+      '/areas/kent/sell-house-before-foreclosure',
+      '/blog/sell-house-during-divorce-without-listing-washington',
+      '/sell-house-as-is',
+      '/cash-offer',
+      'https://www.kentwa.gov/government/contact-us',
+      'https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-calendars-locations-operations/superior-court-locations/maleng-regional-justice-center',
+      'https://kingcounty.gov/en/dept/dja/courts-jails-legal-system/court-calendars-locations-operations/locations-hours',
+      'https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-programs-children-families/divorce-custody-adoption/how-to-resources-family-law/end-marriage/01-01-ask-for-divorce-partners-do-not-agree',
+      'https://kingcounty.gov/en/dept/dja/courts-jails-legal-system/courts-financial/fees-payments',
+      'https://kingcounty.gov/en/dept/dja/courts-jails-legal-system/superior-court-local-rules/local-civil-rules/lcr-82',
+      'https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.010',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.060',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.080',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=26.16.030',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=26.16.050',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=82.45.010',
+      'https://app.leg.wa.gov/WAC/default.aspx?cite=458-61A-203',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=61.34',
+    ]) {
+      assert.ok(kentHrefs.has(href), href);
+    }
+
+    const federalWayHrefs = new Set([
+      ...(federalWayDivorce.related ?? []).map((link) => link.href),
+      ...visibleHrefs(federalWayDivorce),
+    ]);
+    for (const href of [
+      '/areas/federal-way',
+      '/areas/federal-way/sell-house-as-is',
+      '/areas/federal-way/sell-house-before-foreclosure',
+      '/blog/sell-house-during-divorce-without-listing-washington',
+      '/sell-house-as-is',
+      '/cash-offer',
+      '/success',
+      'https://www.federalwaywa.gov/page/contact-us',
+      'https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-calendars-locations-operations/superior-court-locations/maleng-regional-justice-center',
+      'https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.010',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=26.16.030',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=82.45.010',
+      'https://app.leg.wa.gov/WAC/default.aspx?cite=458-61A-203',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=61.34',
+    ]) {
+      assert.ok(federalWayHrefs.has(href), href);
+    }
+  });
+
+  it('matches FAQ schema text to the visible answer and renders the official links', () => {
+    assert.ok(kentDivorce);
+    assert.ok(federalWayDivorce);
+    const kentSchema = faqJsonLd(kentDivorce.faqs) as {
+      mainEntity: { acceptedAnswer: { text: string } }[];
+    };
+    assert.equal(kentSchema.mainEntity[0]?.acceptedAnswer.text.includes(']('), false);
+    assert.match(
+      kentSchema.mainEntity[1]?.acceptedAnswer.text ?? '',
+      /Maleng Regional Justice Center/
+    );
+    const kentArticle = articleJsonLd(kentDivorce) as { headline: string; dateModified: string };
+    assert.equal(kentArticle.headline, kentDivorce.h1);
+    assert.equal(kentArticle.dateModified, '2027-01-02');
+
+    const kentHtml = renderToStaticMarkup(
+      createElement(LongformPage, { content: kentDivorce, article: kentDivorce })
+    );
+    assert.match(kentHtml, /Maleng Regional Justice Center/);
+    assert.match(
+      kentHtml,
+      /href="https:\/\/app\.leg\.wa\.gov\/RCW\/default\.aspx\?cite=26\.16\.030"/
+    );
+    assert.match(kentHtml, /January 2, 2027/);
+    assert.match(kentHtml, /KindKey Home Buyers LLC/);
+    assert.match(kentHtml, /Last updated January 2, 2027/);
+
+    const federalWaySchema = faqJsonLd(federalWayDivorce.faqs) as {
+      mainEntity: { acceptedAnswer: { text: string } }[];
+    };
+    assert.equal(federalWaySchema.mainEntity[0]?.acceptedAnswer.text.includes(']('), false);
+    assert.match(
+      federalWaySchema.mainEntity[1]?.acceptedAnswer.text ?? '',
+      /Maleng Regional Justice Center/
+    );
+    const federalWayArticle = articleJsonLd(federalWayDivorce) as {
+      headline: string;
+      dateModified: string;
+    };
+    assert.equal(federalWayArticle.headline, federalWayDivorce.h1);
+    assert.equal(federalWayArticle.dateModified, '2027-01-02');
+
+    const federalWayHtml = renderToStaticMarkup(
+      createElement(LongformPage, { content: federalWayDivorce, article: federalWayDivorce })
+    );
+    assert.match(federalWayHtml, /Federal Way City Hall/);
+    assert.match(federalWayHtml, /href="\/success"/);
+    assert.match(federalWayHtml, /January 2, 2027/);
+    assert.match(federalWayHtml, /KindKey Home Buyers LLC/);
+    assert.match(federalWayHtml, /Last updated January 2, 2027/);
+  });
+});
+
 function visibleHrefs(post: BlogPost) {
   const chunks = [
     ...post.intro,
