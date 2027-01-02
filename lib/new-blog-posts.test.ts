@@ -837,26 +837,35 @@ describe('January 1 Auburn and Tacoma posts', () => {
   });
 });
 
-const kentDivorce = getBlogPost('selling-a-house-during-divorce-kent-wa');
-const federalWayDivorce = getBlogPost('selling-a-house-during-divorce-federal-way-wa');
+const kentUnpermitted = getBlogPost('sell-house-with-unpermitted-work-kent-wa');
+const federalWayUnpermitted = getBlogPost('sell-house-with-unpermitted-work-federal-way-wa');
 
 describe('January 2 Kent and Federal Way posts', () => {
   it('adds each city and topic once', () => {
     assert.equal(
-      blogPosts.filter((post) => post.slug === 'selling-a-house-during-divorce-kent-wa').length,
+      blogPosts.filter((post) => post.slug === 'sell-house-with-unpermitted-work-kent-wa').length,
       1
+    );
+    assert.equal(
+      blogPosts.filter((post) => post.slug === 'sell-house-with-unpermitted-work-federal-way-wa')
+        .length,
+      1
+    );
+    assert.equal(
+      blogPosts.filter((post) => post.slug === 'selling-a-house-during-divorce-kent-wa').length,
+      0
     );
     assert.equal(
       blogPosts.filter((post) => post.slug === 'selling-a-house-during-divorce-federal-way-wa')
         .length,
-      1
+      0
     );
-    assert.ok(kentDivorce);
-    assert.ok(federalWayDivorce);
+    assert.ok(kentUnpermitted);
+    assert.ok(federalWayUnpermitted);
   });
 
   it('keeps titles, dates, length, and the principal-buyer wording', () => {
-    for (const post of [kentDivorce, federalWayDivorce]) {
+    for (const post of [kentUnpermitted, federalWayUnpermitted]) {
       assert.ok(post);
       assert.equal(post.publishedAt, '2027-01-02');
       assert.equal(post.updatedAt, '2027-01-02');
@@ -875,63 +884,64 @@ describe('January 2 Kent and Federal Way posts', () => {
       assert.equal(visible.toLowerCase().includes('kindkey will not'), false);
       assert.ok(post.sections.every((section) => section.heading.endsWith('?')));
     }
-    assert.equal(kentDivorce?.title, 'Selling a House During a Divorce in Kent, WA');
-    assert.equal(federalWayDivorce?.title, 'Selling a House During a Divorce in Federal Way, WA');
+    assert.equal(kentUnpermitted?.title, 'Selling a House with Unpermitted Work in Kent, WA');
+    assert.equal(
+      federalWayUnpermitted?.title,
+      'Selling a House with Unpermitted Work in Federal Way, WA'
+    );
   });
 
   it('links the required pages and official sources', () => {
-    assert.ok(kentDivorce);
-    assert.ok(federalWayDivorce);
+    assert.ok(kentUnpermitted);
+    assert.ok(federalWayUnpermitted);
     const kentHrefs = new Set([
-      ...(kentDivorce.related ?? []).map((link) => link.href),
-      ...visibleHrefs(kentDivorce),
+      ...(kentUnpermitted.related ?? []).map((link) => link.href),
+      ...visibleHrefs(kentUnpermitted),
     ]);
-    assert.equal(kentHrefs.has('/success'), false);
     for (const href of [
       '/areas/kent',
+      '/areas/kent/sell-house-with-code-violations',
       '/areas/kent/sell-house-as-is',
-      '/areas/kent/sell-house-before-foreclosure',
-      '/blog/sell-house-during-divorce-without-listing-washington',
+      '/sell-house-with-code-violations',
       '/sell-house-as-is',
       '/cash-offer',
-      'https://www.kentwa.gov/government/contact-us',
-      'https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-calendars-locations-operations/superior-court-locations/maleng-regional-justice-center',
-      'https://kingcounty.gov/en/dept/dja/courts-jails-legal-system/court-calendars-locations-operations/locations-hours',
-      'https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-programs-children-families/divorce-custody-adoption/how-to-resources-family-law/end-marriage/01-01-ask-for-divorce-partners-do-not-agree',
-      'https://kingcounty.gov/en/dept/dja/courts-jails-legal-system/courts-financial/fees-payments',
-      'https://kingcounty.gov/en/dept/dja/courts-jails-legal-system/superior-court-local-rules/local-civil-rules/lcr-82',
+      '/success',
+      'https://www.kentwa.gov/pay-and-apply/apply-for-a-permit/',
+      'https://www.kentwa.gov/pay-and-apply/apply-for-a-permit/do-i-need-a-permit',
+      'https://www.kentwa.gov/government/frequently-asked-questions',
+      'https://www.codepublishing.com/WA/Kent/html/Kent14/Kent1401.html',
+      'https://www.codepublishing.com/WA/Kent/html/Kent01/Kent0104.html',
+      'https://kingcounty.gov/en/dept/local-services/certificates-permits-licenses/permits/permits-inspections-codes-buildings-land-use/do-you-need-a-permit',
       'https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office',
-      'https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.010',
-      'https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.060',
-      'https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.080',
-      'https://app.leg.wa.gov/RCW/default.aspx?cite=26.16.030',
-      'https://app.leg.wa.gov/RCW/default.aspx?cite=26.16.050',
-      'https://app.leg.wa.gov/RCW/default.aspx?cite=82.45.010',
-      'https://app.leg.wa.gov/WAC/default.aspx?cite=458-61A-203',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=64.06',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.020',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=19.27.050',
       'https://app.leg.wa.gov/RCW/default.aspx?cite=61.34',
     ]) {
       assert.ok(kentHrefs.has(href), href);
     }
 
     const federalWayHrefs = new Set([
-      ...(federalWayDivorce.related ?? []).map((link) => link.href),
-      ...visibleHrefs(federalWayDivorce),
+      ...(federalWayUnpermitted.related ?? []).map((link) => link.href),
+      ...visibleHrefs(federalWayUnpermitted),
     ]);
+    assert.equal(federalWayHrefs.has('/success'), false);
     for (const href of [
       '/areas/federal-way',
+      '/areas/federal-way/sell-house-with-code-violations',
       '/areas/federal-way/sell-house-as-is',
-      '/areas/federal-way/sell-house-before-foreclosure',
-      '/blog/sell-house-during-divorce-without-listing-washington',
+      '/sell-house-with-code-violations',
       '/sell-house-as-is',
       '/cash-offer',
-      '/success',
-      'https://www.federalwaywa.gov/page/contact-us',
-      'https://kingcounty.gov/en/court/superior-court/courts-jails-legal-system/court-calendars-locations-operations/superior-court-locations/maleng-regional-justice-center',
+      'https://www.federalwaywa.gov/page/permit-center',
+      'https://www.federalwaywa.gov/page/residential-permit-exemptions',
+      'https://www.federalwaywa.gov/page/code-compliance',
+      'https://www.codepublishing.com/WA/FederalWay/html/FederalWay13/FederalWay1316.html',
+      'https://www.codepublishing.com/WA/FederalWay/html/FederalWay13/FederalWay1322.html',
+      'https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/city-electrical-permits-inspections/',
       'https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office',
-      'https://app.leg.wa.gov/RCW/default.aspx?cite=26.09.010',
-      'https://app.leg.wa.gov/RCW/default.aspx?cite=26.16.030',
-      'https://app.leg.wa.gov/RCW/default.aspx?cite=82.45.010',
-      'https://app.leg.wa.gov/WAC/default.aspx?cite=458-61A-203',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=64.06',
+      'https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.020',
       'https://app.leg.wa.gov/RCW/default.aspx?cite=61.34',
     ]) {
       assert.ok(federalWayHrefs.has(href), href);
@@ -939,52 +949,56 @@ describe('January 2 Kent and Federal Way posts', () => {
   });
 
   it('matches FAQ schema text to the visible answer and renders the official links', () => {
-    assert.ok(kentDivorce);
-    assert.ok(federalWayDivorce);
-    const kentSchema = faqJsonLd(kentDivorce.faqs) as {
+    assert.ok(kentUnpermitted);
+    assert.ok(federalWayUnpermitted);
+    const kentSchema = faqJsonLd(kentUnpermitted.faqs) as {
       mainEntity: { acceptedAnswer: { text: string } }[];
     };
     assert.equal(kentSchema.mainEntity[0]?.acceptedAnswer.text.includes(']('), false);
-    assert.match(
-      kentSchema.mainEntity[1]?.acceptedAnswer.text ?? '',
-      /Maleng Regional Justice Center/
-    );
-    const kentArticle = articleJsonLd(kentDivorce) as { headline: string; dateModified: string };
-    assert.equal(kentArticle.headline, kentDivorce.h1);
+    assert.match(kentSchema.mainEntity[1]?.acceptedAnswer.text ?? '', /Parcel Viewer/);
+    const kentArticle = articleJsonLd(kentUnpermitted) as {
+      headline: string;
+      dateModified: string;
+    };
+    assert.equal(kentArticle.headline, kentUnpermitted.h1);
     assert.equal(kentArticle.dateModified, '2027-01-02');
 
     const kentHtml = renderToStaticMarkup(
-      createElement(LongformPage, { content: kentDivorce, article: kentDivorce })
+      createElement(LongformPage, { content: kentUnpermitted, article: kentUnpermitted })
     );
-    assert.match(kentHtml, /Maleng Regional Justice Center/);
+    assert.match(kentHtml, /KCC 14.01.010/);
     assert.match(
       kentHtml,
-      /href="https:\/\/app\.leg\.wa\.gov\/RCW\/default\.aspx\?cite=26\.16\.030"/
+      /href="https:\/\/www\.codepublishing\.com\/WA\/Kent\/html\/Kent14\/Kent1401\.html"/
     );
+    assert.match(kentHtml, /href="\/success"/);
     assert.match(kentHtml, /January 2, 2027/);
     assert.match(kentHtml, /KindKey Home Buyers LLC/);
     assert.match(kentHtml, /Last updated January 2, 2027/);
 
-    const federalWaySchema = faqJsonLd(federalWayDivorce.faqs) as {
+    const federalWaySchema = faqJsonLd(federalWayUnpermitted.faqs) as {
       mainEntity: { acceptedAnswer: { text: string } }[];
     };
     assert.equal(federalWaySchema.mainEntity[0]?.acceptedAnswer.text.includes(']('), false);
-    assert.match(
-      federalWaySchema.mainEntity[1]?.acceptedAnswer.text ?? '',
-      /Maleng Regional Justice Center/
-    );
-    const federalWayArticle = articleJsonLd(federalWayDivorce) as {
+    assert.match(federalWaySchema.mainEntity[1]?.acceptedAnswer.text ?? '', /Parcel Viewer/);
+    const federalWayArticle = articleJsonLd(federalWayUnpermitted) as {
       headline: string;
       dateModified: string;
     };
-    assert.equal(federalWayArticle.headline, federalWayDivorce.h1);
+    assert.equal(federalWayArticle.headline, federalWayUnpermitted.h1);
     assert.equal(federalWayArticle.dateModified, '2027-01-02');
 
     const federalWayHtml = renderToStaticMarkup(
-      createElement(LongformPage, { content: federalWayDivorce, article: federalWayDivorce })
+      createElement(LongformPage, {
+        content: federalWayUnpermitted,
+        article: federalWayUnpermitted,
+      })
     );
-    assert.match(federalWayHtml, /Federal Way City Hall/);
-    assert.match(federalWayHtml, /href="\/success"/);
+    assert.match(federalWayHtml, /FWRC 13.22.020/);
+    assert.match(
+      federalWayHtml,
+      /href="https:\/\/www\.codepublishing\.com\/WA\/FederalWay\/html\/FederalWay13\/FederalWay1322\.html"/
+    );
     assert.match(federalWayHtml, /January 2, 2027/);
     assert.match(federalWayHtml, /KindKey Home Buyers LLC/);
     assert.match(federalWayHtml, /Last updated January 2, 2027/);
