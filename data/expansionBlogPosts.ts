@@ -30,6 +30,255 @@ const closing =
   'KindKey does not charge an agent commission or a separate assignment fee. Closing-cost responsibility is stated in the purchase agreement and can vary. Payoffs, liens, and taxes can reduce proceeds. The settlement statement shows them before you close.';
 
 export const expansionBlogPosts: BlogPost[] = [
+  post('sell-hoarder-house-kent-wa', {
+    breadcrumbName: 'Hoarder houses in Kent',
+    title: 'Selling a Hoarder or Heavy-Repair House in Kent, WA',
+    description:
+      'How Kent owners sell a house packed with belongings, or a house that needs a roof, plumbing, or structural repair, without a clean-out first. KindKey buys as a principal. Not legal advice.',
+    h1: 'Selling a Hoarder or Heavy-Repair House in Kent, WA',
+    publishedAt: '2026-12-29',
+    intro: [
+      'You can sell a hoarder house or a heavy-repair house in Kent without emptying the rooms, hauling the yard, or hiring a contractor first. KindKey Home Buyers LLC buys the house as a principal, as it sits.',
+      'KindKey buys in King County, Pierce County, Kitsap County, and Snohomish County from 640 1st St SW, Auburn, WA 98001. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). KindKey is not a real estate agent or broker, and KindKey is not code enforcement or a hauling company. This article is not legal or tax advice. Last updated December 29, 2026. Talk with a Washington attorney if a notice, a lien, or who can sign is unclear.',
+    ],
+    callout:
+      'You do not have to clean out the Kent house, haul the yard, or finish a repair list before you ask. KindKey buys the house as it sits. You can say no.',
+    sections: [
+      {
+        heading:
+          'Can I sell a hoarder or heavy-repair house in Kent without cleaning it out first?',
+        paragraphs: [
+          'Yes. KindKey buys Kent houses with belongings still in the rooms, and with roofs, plumbing, or structures that have failed. You do not have to bag the contents, rent a dumpster, or finish a contractor bid before you ask for a number.',
+          'East Hill, West Hill, downtown, Panther Lake, and Lake Meridian are Kent neighborhoods. A Kent mailing address is not always inside the city. The [King County Parcel Viewer](https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/maps-apps/parcel-viewer) shows the parcel. The [Kent city page](/areas/kent) is the local guide. Photos of the rooms, the yard, the roof, and any posting are enough to start. If a floor or a roof is not safe to walk, say so. An exterior look can begin the conversation. If someone still lives there, say so. A sale does not, by itself, end a tenancy under [chapter 59.18 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18). If the owner died, a Washington attorney answers who can sign. The [Kent probate guide](/blog/selling-an-inherited-or-probate-house-kent-wa) is that file.',
+        ],
+      },
+      {
+        heading:
+          'Is a junk, trash, or failing-structure notice from the City of Kent or King County?',
+        paragraphs: [
+          'Read the letterhead. A notice from the City of Kent is a city case. A notice from King County is a county case for unincorporated land. A Kent mailing address is not the city limit.',
+          '[City of Kent Code Enforcement](https://www.kentwa.gov/departments/police-department/code-enforcement) enforces the Kent City Code and building and property-maintenance rules. Common issues on that page include junk or inoperable vehicles on private property, garbage and trash, and a building that has been abandoned or is falling down. Questions go to (253) 856-5909. City Hall is at 220 Fourth Ave. S., Kent, WA 98032. The [city clerk](https://www.kentwa.gov/government/city-clerk) keeps the Kent City Code.',
+          'If the parcel is outside the city, [King County Code Enforcement](https://kingcounty.gov/en/dept/local-services/buildings-property/codes-complaints/code-enforcement) investigates unincorporated King County under King County Code Title 23. Eligible complaints include junk and debris, dangerous or open-to-entry buildings, substandard housing, and junk cars. The published line is (206) 296-6680. Mail goes to 919 SW Grady Way, Suite 300, Renton, WA 98057. The county FAQ says King County does not interfere in a sale while code violations remain. A recorded Notice and Order can still sit on title.',
+        ],
+      },
+      {
+        heading: 'Which Kent nuisance, junk-vehicle, and unfit-dwelling rules usually apply?',
+        paragraphs: [
+          'Yard and junk letters usually cite Title 8. Unfit-building letters usually cite Chapter 14.02. The section printed on your notice is the one that matters. The city decides whether a notice fits.',
+          '[Chapter 8.01](https://www.codepublishing.com/WA/Kent/html/Kent08/Kent0801.html) is public nuisances. [KCC 8.01.030](https://www.codepublishing.com/WA/Kent/html/Kent08/Kent0801.html) lists trash, an accumulation of mattresses, bedding, or building materials that is not properly stored, wrecked vehicles or appliances, a sagging fence, and an attractive nuisance such as an abandoned refrigerator. [KCC 8.01.050](https://www.codepublishing.com/WA/Kent/html/Kent08/Kent0801.html) says a violation of that chapter is a civil violation under [Chapter 1.04](https://www.codepublishing.com/WA/Kent/html/Kent01/Kent0104.html). [Chapter 8.08](https://www.codepublishing.com/WA/Kent/html/Kent08/Kent0808.html) is junk vehicles. [KCC 8.08.020](https://www.codepublishing.com/WA/Kent/html/Kent08/Kent0808.html) uses the three-of-four test in [RCW 46.55.010](https://app.leg.wa.gov/RCW/default.aspx?cite=46.55.010). [KCC 8.08.040](https://www.codepublishing.com/WA/Kent/html/Kent08/Kent0808.html) exempts a vehicle completely enclosed in a lawful building where it is not visible from the street or other property.',
+          '[Chapter 14.02](https://www.codepublishing.com/WA/Kent/html/Kent14/Kent1402.html) implements [chapter 35.80 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=35.80). [KCC 14.02.010](https://www.codepublishing.com/WA/Kent/html/Kent14/Kent1402.html) says dwellings can become unfit from dilapidation, disrepair, structural defects, uncleanliness, or inadequate drainage. [KCC 14.02.080](https://www.codepublishing.com/WA/Kent/html/Kent14/Kent1402.html) includes a building so dilapidated, decayed, unsafe, or unsanitary that it is unfit. [KCC 14.02.090](https://www.codepublishing.com/WA/Kent/html/Kent14/Kent1402.html) says that if estimated repair cost is 50 percent or more of current assessed value, the building will be demolished. [KCC 14.01.010](https://www.codepublishing.com/WA/Kent/html/Kent14/Kent1401.html) adopts the 2021 International Property Maintenance Code. A later roof or plumbing repair can need a city permit. The [residential building permits](https://www.kentwa.gov/pay-and-apply/apply-for-a-permit/residential-building-permits) page lists adding, repairing, or removing a roof, and altering a plumbing system. The [Permit Center](https://www.kentwa.gov/pay-and-apply/apply-for-a-permit) is at 400 W. Gowe St., Kent, WA 98032, weekdays 9:00 a.m. to 4:00 p.m., phone (253) 856-5300. You do not need that permit before KindKey looks.',
+        ],
+      },
+      {
+        heading: 'What happens to fines, recorded notices, and the seller disclosure form?',
+        paragraphs: [
+          'An open case does not, by itself, stop a deed. It also does not close because you requested an offer. Amounts the city or the county can collect can reduce proceeds the same way a mortgage payoff can. The settlement statement shows them.',
+          '[KCC 14.02.130](https://www.codepublishing.com/WA/Kent/html/Kent14/Kent1402.html) says a notice and order for an unfit property is posted and filed with the county recorder, and that the filing has the same force as other lis pendens notices. [KCC 14.02.140](https://www.codepublishing.com/WA/Kent/html/Kent14/Kent1402.html) says city costs and administrative fees can be specially assessed and become a lien if they are not paid. [RCW 35.80.030](https://app.leg.wa.gov/RCW/default.aspx?cite=35.80.030) is the state unfit-building statute those city rules implement, including assessment of municipal abatement costs on the tax rolls. A Kent deed records with the [King County Recorder](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office) at 201 S. Jackson St., Suite 204, Seattle, WA 98104. Recording ends at 3:30 p.m. on weekdays. If the notice has a hearing or a fine, talk with a Washington attorney. Do not skip a hearing because a buyer is looking.',
+          'Washington’s seller disclosure law is [chapter 64.06 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06). [RCW 64.06.020](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.020) is the form, including questions about a roof leak in the last five years, a basement that flooded or leaked, and defects in interior walls, ceilings, foundations, and the plumbing system. [RCW 64.06.010](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.010) lists transfers the chapter does not cover, including a transfer by the personal representative of an estate. Answer with what you actually know. If a foreclosure notice is also in the file, talk with a Washington attorney about [RCW 61.34](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34) before you sign.',
+        ],
+      },
+      {
+        heading: 'Should I clean out the Kent house and list it, or sell it as it sits?',
+        paragraphs: [
+          'A clean-out and a listing can fit if you want a retail price and you can host the work. A direct sale is a walkthrough, a written offer, and a closing date you help choose. KindKey buys the Kent house as it sits.',
+          'Hire a licensed broker if you want the listing. KindKey buys directly. There is no public listing of the interior. The [Kent hoarder-house page](/areas/kent/sell-hoarder-house) and the [statewide hoarder-house page](/sell-hoarder-house) are the local and general guides. The [Kent as-is page](/areas/kent/sell-house-as-is) is the same purchase when the issue is condition rather than contents. The [Kent code-violations guide](/blog/sell-house-with-code-violations-kent-wa) is the city letter if one has already arrived. The [success page](/success) includes a Kent inherited house that needed major repairs. KindKey bought it as-is and closed in 12 days. KindKey does not promise a specific number of days.',
+          'KindKey does not charge an agent commission or a separate assignment fee. Closing-cost responsibility is stated in the purchase agreement and can vary. A mortgage, a King County tax bill, or a city assessment can reduce what is left. Those amounts appear on the settlement statement before you close. The offer reflects the house as it sits, so it can be less than a retail price for a repaired, empty house. Take the papers, photos, and belongings the family wants before the date you agree to. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I have to clean out a Kent house before KindKey will look?',
+        answer:
+          'No. Belongings, yard contents, and vehicles you do not want can stay. You do not need a dumpster, a permit, or a finished repair first. If the house is not safe to enter, say so. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). You can say no.',
+      },
+      {
+        question: 'Who writes a junk or heavy-repair letter for a Kent address?',
+        answer:
+          'Read the letterhead. City of Kent notices follow [Chapter 1.04](https://www.codepublishing.com/WA/Kent/html/Kent01/Kent0104.html) and [Chapter 8.01](https://www.codepublishing.com/WA/Kent/html/Kent08/Kent0801.html). Unincorporated King County notices follow [King County Code Enforcement](https://kingcounty.gov/en/dept/local-services/buildings-property/codes-complaints/code-enforcement). The [Parcel Viewer](https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/maps-apps/parcel-viewer) and the closing agent confirm the parcel.',
+      },
+      {
+        question: 'Does a city fine or an abatement cost disappear when I sell?',
+        answer:
+          'KindKey does not promise that. [KCC 14.02.140](https://www.codepublishing.com/WA/Kent/html/Kent14/Kent1402.html) says unpaid city costs can become a lien. [RCW 35.80.030](https://app.leg.wa.gov/RCW/default.aspx?cite=35.80.030) lets a municipality assess abatement costs on the tax rolls. Amounts that must be paid appear on the settlement statement. Talk with a Washington attorney if the notice has a hearing or a fine.',
+      },
+      {
+        question: 'Has KindKey bought a Kent house that needed major repairs?',
+        answer:
+          'Yes. The [success page](/success) includes a Kent inherited house that needed major repairs. KindKey bought it as-is and closed in 12 days. That is one closed file, not a promise about the next house. Call (206) 519-5463 or use the [cash-offer form](/cash-offer).',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/kent',
+        label: 'Sell a house in Kent',
+        description: 'East Hill, West Hill, the valley, and the lake neighborhoods.',
+      },
+      {
+        href: '/areas/kent/sell-hoarder-house',
+        label: 'Hoarder or heavy-repair houses in Kent',
+        description: 'The city page. No clean-out is required before an offer.',
+      },
+      {
+        href: '/sell-hoarder-house',
+        label: 'Sell a hoarder or heavy-repair house',
+        description: 'The statewide page. Belongings can stay.',
+      },
+      {
+        href: '/areas/kent/sell-house-as-is',
+        label: 'Sell a Kent house as-is',
+        description: 'Repairs and a clean-out can wait.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-kent-wa',
+        label: 'Code violations in Kent',
+        description: 'When the yard or the structure has already drawn a city letter.',
+      },
+      {
+        href: '/blog/selling-an-inherited-or-probate-house-kent-wa',
+        label: 'Inherited houses in Kent',
+        description: 'Who can sign when the packed house came from an estate.',
+      },
+      {
+        href: '/success',
+        label: 'A Kent as-is closing',
+        description: 'Major repairs, bought as-is, closed in 12 days.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for a Kent offer on the house as it sits',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to clean it out first. You can say no.',
+  }),
+  post('sell-house-with-mold-or-water-damage-federal-way-wa', {
+    breadcrumbName: 'Mold or water damage in Federal Way',
+    title: 'Selling a House with Mold or Water Damage in Federal Way, WA',
+    description:
+      'How Federal Way owners sell a house with mold, a leak, or wet drywall without testing or remediating first. KindKey buys as a principal. Not a mold inspection.',
+    h1: 'Selling a House with Mold or Water Damage in Federal Way, WA',
+    publishedAt: '2026-12-29',
+    intro: [
+      'You can sell a Federal Way house with visible mold, a musty smell, a roof leak, or wet drywall without testing the air, tearing out the ceiling, or finishing a cleanup first. KindKey Home Buyers LLC buys the house as a principal, as it sits.',
+      'KindKey buys in King County, Pierce County, Kitsap County, and Snohomish County from 640 1st St SW, Auburn, WA 98001. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). KindKey is not a real estate agent or broker, and KindKey is not a mold inspector, a remediation contractor, or Public Health – Seattle & King County. This article is not a mold test, not cleanup instructions, and not legal, tax, or medical advice. Last updated December 29, 2026. Talk with a Washington attorney if a notice, a lien, or who can sign is unclear, and ask a doctor if someone in the house is sick.',
+    ],
+    callout:
+      'You do not have to test the air, patch the leak, or hire a remediation crew before you ask. KindKey buys the Federal Way house as it sits. You can say no.',
+    sections: [
+      {
+        heading:
+          'Can I sell a Federal Way house with mold or water damage without testing or remediating first?',
+        paragraphs: [
+          'Yes. KindKey buys Federal Way houses with a leak, wet drywall, a musty closet, or a crawlspace that has taken water. You do not have to sample the air, open a wall, or pay for a lab before you ask for a number.',
+          'Twin Lakes, Steel Lake, Dash Point, Marine Hills, Lakota, and Star Lake are Federal Way neighborhoods. A Federal Way mailing address is not always inside the city. The [King County Parcel Viewer](https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/maps-apps/parcel-viewer) shows the parcel. The [Federal Way city page](/areas/federal-way) is the local guide. Tell KindKey what you have seen, in plain words. Photos of the ceiling, the closet, the crawlspace access, and any report you already have are enough to start. If the house is not safe to enter, say so. An exterior look can begin the conversation. If someone still lives there, say so. A sale does not, by itself, end a tenancy under [chapter 59.18 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18).',
+        ],
+      },
+      {
+        heading: 'Who handles a mold complaint or a water leak in Federal Way?',
+        paragraphs: [
+          'Public Health – Seattle & King County publishes mold information. It does not inspect your house. Inside Federal Way city limits, a building or property-maintenance complaint goes to City of Federal Way Code Compliance. Read the letterhead.',
+          'The [mold resources page](https://kingcounty.gov/en/dept/dph/health-safety/environmental-health/healthy-water-air-soil/indoor-air-quality-mold/mold) says mold is a form of fungi found in moist environments, and that daily exposures can trigger asthma and respiratory problems. The same page says Public Health does not conduct mold assessments. The [complaints page](https://kingcounty.gov/en/dept/dph/about-king-county/about-public-health/administration/complaints) says it does not investigate mold complaints. Those are the department’s sentences, not a finding about your house. KindKey does not name a species.',
+          '[City of Federal Way Code Compliance](https://www.federalwaywa.gov/page/code-compliance) handles enforcement cases on private property on a complaint basis, including the Federal Way Revised Code and the International Property Maintenance Code. Complaints can be filed online or left at (253) 835-2617. City Hall is at 33325 8th Avenue South, Federal Way, WA 98003. Unincorporated land with a Federal Way address is a King County case. [King County Code Enforcement](https://kingcounty.gov/en/dept/local-services/buildings-property/codes-complaints/code-enforcement) covers that land, phone (206) 296-6680. If a tenant has written about a leak, [RCW 59.18.060](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18.060) is the landlord-duty statute, including weathertightness and Department of Health mold information. Ask a Washington attorney if a tenant dispute is already open.',
+        ],
+      },
+      {
+        heading:
+          'What do Federal Way property-maintenance and unfit-building rules do after a leak?',
+        paragraphs: [
+          'A leak does not automatically put a house in the unfit-building process. The city decides. You do not have to clear that file before KindKey looks. The city still controls its case.',
+          '[Chapter 13.43](https://www.codepublishing.com/WA/FederalWay/html/FederalWay13/FederalWay1343.html) is the city’s property maintenance code. [FWRC 13.43.020](https://www.codepublishing.com/WA/FederalWay/html/FederalWay13/FederalWay1343.html) adopts the 2021 International Property Maintenance Code. [Chapter 1.15](https://www.codepublishing.com/WA/FederalWay/html/FederalWay01/FederalWay0115.html) is the civil-enforcement chapter. [FWRC 1.15.040](https://www.codepublishing.com/WA/FederalWay/html/FederalWay01/FederalWay0115.html) is the notice of violation and order to correct, with a daily monetary penalty after the correction date. [FWRC 1.15.060](https://www.codepublishing.com/WA/FederalWay/html/FederalWay01/FederalWay0115.html) lets a person appeal to the hearing examiner by filing with the city clerk within 14 calendar days of service.',
+          '[FWRC 1.15.150](https://www.codepublishing.com/WA/FederalWay/html/FederalWay01/FederalWay0115.html) adopts [chapter 35.80 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=35.80). [FWRC 1.15.170](https://www.codepublishing.com/WA/FederalWay/html/FederalWay01/FederalWay0115.html)(5) includes buildings so dilapidated, decayed, unsafe, or unsanitary that they are unfit for human habitation or likely to cause sickness or disease. [FWRC 1.15.180](https://www.codepublishing.com/WA/FederalWay/html/FederalWay01/FederalWay0115.html)(2) says that if a dangerous or unfit building is 50 percent or more damaged or decayed or deteriorated in value, it shall be demolished. [FWRC 1.15.200](https://www.codepublishing.com/WA/FederalWay/html/FederalWay01/FederalWay0115.html) says a complaint is served, posted, and filed with the King County auditor. [FWRC 1.15.260](https://www.codepublishing.com/WA/FederalWay/html/FederalWay01/FederalWay0115.html) says the cost of that action is assessed against the property and entered on the tax rolls under [RCW 35.80.030](https://app.leg.wa.gov/RCW/default.aspx?cite=35.80.030). A later roof or plumbing repair can need a city permit. The [Permit Center](https://www.federalwaywa.gov/page/permit-center) is open 9:00 a.m. to 4:00 p.m., Monday, Tuesday, Thursday, and Friday, and closed Wednesdays. The published line is (253) 835-2607. You do not need that permit before KindKey looks. A Federal Way deed records with the [King County Recorder](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office) at 201 S. Jackson St., Suite 204, Seattle, WA 98104.',
+        ],
+      },
+      {
+        heading:
+          'What do Washington’s disclosure form and a Federal Way rental notice ask about water damage?',
+        paragraphs: [
+          'The seller disclosure form asks about leaks and water. It does not use the word mold. A rental has a separate mold-information duty. Answer with what you actually know.',
+          'Washington’s seller disclosure law is [chapter 64.06 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06). [RCW 64.06.020](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.020) asks whether the roof leaked within the last five years, whether the basement flooded or leaked, whether ceilings or interior walls have defects, whether the plumbing system has defects, and whether there have been flooding, standing water, or drainage problems. The environmental question lists examples that do not include mold. [RCW 64.06.010](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.010) lists transfers the chapter does not cover. Answer with what you actually know.',
+          'If the owner has died, who can sign is a probate question, separate from the ceiling. The [Federal Way probate guide](/blog/selling-an-inherited-or-probate-house-federal-way) is that file. If a foreclosure notice is also in the file, talk with a Washington attorney about [RCW 61.34](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34) before you sign. If the water started as a fire, or as the hoses that put a fire out, say so. The [Federal Way fire-damage guide](/blog/sell-fire-damaged-house-federal-way-wa) covers that overlap. The insurance claim stays with your insurer.',
+        ],
+      },
+      {
+        heading: 'Should I repair and list the Federal Way house, or sell it as it sits?',
+        paragraphs: [
+          'A repair and a listing can fit if you want to keep the house or you can fund the work and host showings. A direct sale is a walkthrough when the house is safe to enter, a written offer, and a closing date you help choose. KindKey buys the Federal Way house as it sits.',
+          'Hire a licensed broker if you want the listing. KindKey buys directly. The [Federal Way as-is page](/areas/federal-way/sell-house-as-is) and the [statewide as-is page](/sell-house-as-is) are the local and general guides. The [Federal Way code-violations guide](/blog/sell-house-with-code-violations-federal-way) is the city letter if one has already arrived. KindKey does not promise a specific number of days.',
+          'KindKey does not charge an agent commission or a separate assignment fee. Closing-cost responsibility is stated in the purchase agreement and can vary. A mortgage, a King County tax bill, or a city assessment can reduce what is left. Those amounts appear on the settlement statement before you close. The offer reflects the house as it sits, including the ceiling, the crawlspace, and the leak, so it can be less than a retail price for a house where that work has already been done. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I have to remove mold in a Federal Way house before KindKey will look?',
+        answer:
+          'No. KindKey buys Federal Way houses with visible mold, a musty smell, a leak, or an existing report as they sit. You do not have to test the air, tear out drywall, or finish a cleanup first. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). You can say no.',
+      },
+      {
+        question: 'Does Public Health inspect mold in a Federal Way house?',
+        answer:
+          'No. The [complaints page](https://kingcounty.gov/en/dept/dph/about-king-county/about-public-health/administration/complaints) says Public Health does not investigate mold complaints or conduct mold assessments. Inside the city, a building or property-maintenance complaint goes to [Code Compliance](https://www.federalwaywa.gov/page/code-compliance). Bring any report you already have. You can still request an offer.',
+      },
+      {
+        question: 'Does a Federal Way mailing address mean the house is inside the city?',
+        answer:
+          'No. A Federal Way mailing address is not the city limit. The [Parcel Viewer](https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/maps-apps/parcel-viewer) and the closing agent confirm the parcel. City permits go to the [Permit Center](https://www.federalwaywa.gov/page/permit-center). Unincorporated land is a King County file.',
+      },
+      {
+        question: 'Do I still fill out a seller disclosure if KindKey buys the wet house as-is?',
+        answer:
+          'Unless an exception in [RCW 64.06.010](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.010) applies, [chapter 64.06 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06) still applies. [RCW 64.06.020](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.020) asks about a roof leak, a basement leak, and defects in ceilings, interior walls, and plumbing. Answer with what you actually know.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/federal-way',
+        label: 'Sell a house in Federal Way',
+        description: 'Twin Lakes, Dash Point, Steel Lake, and the west side.',
+      },
+      {
+        href: '/areas/federal-way/sell-house-as-is',
+        label: 'Sell a Federal Way house as-is',
+        description: 'The leak and the ceiling can stay as they are.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'The statewide page. Testing is not a precondition of an offer.',
+      },
+      {
+        href: '/areas/federal-way/sell-house-with-code-violations',
+        label: 'Code violations in Federal Way',
+        description: 'An unfit-building letter is not a mold test.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-federal-way',
+        label: 'Federal Way code-violation guide',
+        description: 'When a leak or a wet structure has already drawn a city letter.',
+      },
+      {
+        href: '/blog/sell-fire-damaged-house-federal-way-wa',
+        label: 'Fire damage in Federal Way',
+        description: 'When the water started as firefighting.',
+      },
+      {
+        href: '/blog/selling-an-inherited-or-probate-house-federal-way',
+        label: 'Inherited houses in Federal Way',
+        description: 'Who can sign is separate from the ceiling.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for a Federal Way offer on the house as it sits',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to test or remediate first. You can say no.',
+  }),
   post('sell-fire-damaged-house-edgewood-wa', {
     breadcrumbName: 'Fire damage in Edgewood',
     title: 'Selling a Fire-Damaged House in Edgewood, WA',
