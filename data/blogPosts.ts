@@ -4581,6 +4581,268 @@ export const blogPosts: BlogPost[] = [
     ctaSubtitle:
       'Call (206) 519-5463 or use the cash-offer form. Your attorney confirms authority. You can say no.',
   }),
+  post('selling-a-vacant-house-kent-wa', {
+    breadcrumbName: 'Vacant houses in Kent',
+    title: 'Selling a Vacant House in Kent, WA',
+    description:
+      'How Kent owners sell a vacant house as-is. City of Kent unoccupied-property rules, utility accounts, and King County records. KindKey buys as a principal. Not legal advice.',
+    h1: 'Selling a Vacant House in Kent, WA',
+    publishedAt: '2026-12-27',
+    intro: [
+      'You can sell a vacant house in Kent without moving back in, boarding the openings, mowing the yard, or turning the utilities back on first. KindKey Home Buyers LLC buys the house as a principal, as it sits.',
+      'KindKey buys in King County, Pierce County, Kitsap County, and Snohomish County from 640 1st St SW, Auburn, WA 98001. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). KindKey is not a real estate agent or broker, and KindKey is not code enforcement or a vacant-house insurer. This article is not legal or tax advice. Last updated December 27, 2026. Talk with a Washington attorney if a notice, a lien, or who can sign is unclear, and ask your insurer how a vacancy clause reads on your policy.',
+    ],
+    callout:
+      'You do not have to reoccupy the Kent house, board it, or restore the utilities before you ask. KindKey buys the vacant house as it sits. You can say no.',
+    sections: [
+      {
+        heading: 'Can I sell a vacant house in Kent without moving back in?',
+        paragraphs: [
+          'Yes. An empty Kent house can be sold as it sits. You do not have to reoccupy it, stage it, or finish a city repair list before you ask for an offer.',
+          'East Hill, West Hill, downtown, Panther Lake, and Lake Meridian are Kent neighborhoods. A Kent mailing address is not always inside the city. The [King County Parcel Viewer](https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/maps-apps/parcel-viewer) shows the parcel. The [Kent city page](/areas/kent) is the local guide. If someone still lives there, say so. A sale does not, by itself, end a tenancy under [chapter 59.18 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18). If the owner died, a Washington attorney answers who can sign. The [Kent probate guide](/blog/selling-an-inherited-or-probate-house-kent-wa) is that file.',
+        ],
+      },
+      {
+        heading: 'Which Kent rules apply to an unoccupied or unsecured house?',
+        paragraphs: [
+          'Inside the city, an unoccupied house that is open, unsecured, or poorly maintained can draw a City of Kent notice. Unincorporated land with a Kent address is a King County case. Read the letterhead.',
+          '[City of Kent Code Enforcement](https://www.kentwa.gov/departments/police-department/code-enforcement) enforces the Kent City Code and building and property-maintenance rules. The page lists a building that has been abandoned, neglected, or is falling down. Questions go to (253) 856-5909. City Hall is at 220 Fourth Ave. S., Kent, WA 98032. The [city clerk](https://www.kentwa.gov/government/city-clerk) keeps the Kent City Code.',
+          '[Chapter 14.02](https://www.codepublishing.com/WA/Kent/html/Kent14/Kent1402.html) covers unfit dwellings and unoccupied property, and [KCC 14.02.010](https://www.codepublishing.com/WA/Kent/html/Kent14/Kent1402.html) implements [chapter 35.80 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=35.80). [KCC 14.02.020](https://www.codepublishing.com/WA/Kent/html/Kent14/Kent1402.html) treats a property as abandoned when it is unattended and open or unsecured, or when disconnected utilities, debris, or disrepair make it appear unpossessed. [KCC 14.02.100](https://www.codepublishing.com/WA/Kent/html/Kent14/Kent1402.html) lets the city find an unoccupied property unfit if it is not secure against entry, pests, or weather, or if it shows broken windows, overgrown vegetation, or graffiti. An order can require securing openings under Appendix A of the International Property Maintenance Code. [KCC 14.01.010](https://www.codepublishing.com/WA/Kent/html/Kent14/Kent1401.html) adopts the 2021 code, including that boarding appendix.',
+          '[KCC 14.02.130](https://www.codepublishing.com/WA/Kent/html/Kent14/Kent1402.html) says a notice and order is filed with the county recorder and has the same force as a lis pendens. [KCC 14.02.190](https://www.codepublishing.com/WA/Kent/html/Kent14/Kent1402.html) assesses unpaid abatement costs and administrative fees from $200 to $1,500. [KCC 14.02.200](https://www.codepublishing.com/WA/Kent/html/Kent14/Kent1402.html) makes the unpaid assessment a lien of equal rank with taxes, collected under [RCW 35.80.030](https://app.leg.wa.gov/RCW/default.aspx?cite=35.80.030). Yard letters more often cite [Chapter 8.01](https://www.codepublishing.com/WA/Kent/html/Kent08/Kent0801.html). Outside the city, [King County Code Enforcement](https://kingcounty.gov/en/dept/local-services/buildings-property/codes-complaints/code-enforcement) investigates, phone (206) 296-6680, and says a Notice and Order is recorded on title. Asking for an offer does not extend a date on the notice.',
+        ],
+      },
+      {
+        heading: 'Who bills Kent utilities, and can an unpaid bill become a lien?',
+        paragraphs: [
+          'The name on the bill decides. The City of Kent bills some houses. Other Kent houses are billed by a water or sewer district. An unpaid city or district balance can become a lien. Title reads the account.',
+          'The [City of Kent utility billing](https://www.kentwa.gov/pay-and-apply/utility-services-and-billing) page says the city operates water, sewer, and storm drainage, and that not all properties are served by the city. Customer service is (253) 856-5201, at 400 W. Gowe St., Suite 122, Kent, WA 98032. The same page lists [Highline Water District](https://www.highlinewater.org/), [Soos Creek Water and Sewer District](https://www.sooscreek.com/), and Water District 111. Water District 111 now publishes as [Lake Meridian Water District](https://www.lakemeridianwater.com/), 27224 144th Ave. SE, Kent, WA 98042, phone (253) 631-3770.',
+          '[Chapter 7.01](https://www.codepublishing.com/WA/Kent/html/Kent07/Kent0701.html) is city utility billing. [KCC 7.01.030](https://www.codepublishing.com/WA/Kent/html/Kent07/Kent0701.html) keeps the account in the owner’s name. [KCC 7.01.050](https://www.codepublishing.com/WA/Kent/html/Kent07/Kent0701.html) says bills are due within 15 days and delinquent after 21 days, and that a delinquent sewerage charge is a lien under [RCW 35.67.210](https://app.leg.wa.gov/RCW/default.aspx?cite=35.67.210). The published city text says that lien covers up to 12 months without recording. The current statute text states six months. A Washington attorney reads which rule applies. [RCW 35.21.290](https://app.leg.wa.gov/RCW/default.aspx?cite=35.21.290) is the city water-lien statute named in the chapter notes. A district account follows [RCW 57.08.081](https://app.leg.wa.gov/RCW/default.aspx?cite=57.08.081). Amounts that must be paid can reduce proceeds. The settlement statement shows them.',
+        ],
+      },
+      {
+        heading: 'What do King County records show for a vacant Kent house?',
+        paragraphs: [
+          'Kent is in King County. The assessor values the parcel. Treasury Operations collects the property tax. The Recorder keeps deeds, liens, and a city notice that was filed against the house.',
+          'The [King County Assessor](https://kingcounty.gov/en/dept/assessor) is at 201 S. Jackson St., 2nd floor, Seattle, WA 98104, phone (206) 296-7300. [King County Treasury Operations](https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations) collects the tax. Mail goes to King County Treasury, 201 S. Jackson St., Suite 710, Seattle, WA 98104, phone (206) 263-2890. The [property-tax page](https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations/property-tax) lists in-person payment on the second floor. A city utility bill is a different account.',
+          'A Kent deed records with the [King County Recorder](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office) at 201 S. Jackson St., Suite 204, Seattle, WA 98104, phone (206) 477-6620. Recording ends at 3:30 p.m. on weekdays. The closing agent searches the parcel for a city notice, a sewer lien, or a tax balance. [Chapter 64.06 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06) still applies unless an exception fits. [RCW 64.06.020](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.020) is the form. Answer with what you know.',
+        ],
+      },
+      {
+        heading: 'What happens to insurance, trespass, and upkeep while the house sits empty?',
+        paragraphs: [
+          'A vacant house still needs a current insurance conversation, a locked door, and a yard the neighbors can see. The policy, not the sale, decides whether a vacancy clause limits coverage. Read the declarations with your insurer.',
+          'Many homeowner policies change coverage after a house has been vacant for a stated number of days. Ask the insurer, in writing, what the vacancy clause requires while the house is empty and while a sale is pending.',
+          '[RCW 9A.52.070](https://app.leg.wa.gov/RCW/default.aspx?cite=9A.52.070) covers knowingly entering or remaining unlawfully in a building. [RCW 9A.52.080](https://app.leg.wa.gov/RCW/default.aspx?cite=9A.52.080) covers premises. An open door or a broken window is also the condition Kent’s unoccupied-property section describes. Photos of the front, the yard, and any posting are enough to start. If the floor is not safe, say so.',
+        ],
+      },
+      {
+        heading: 'Should I secure the Kent house and list it, or sell it as it sits?',
+        paragraphs: [
+          'Securing the house and listing it can fit if the house is safe to show and someone local can watch it. A direct sale fits when the house is empty, the yard is behind, or you already live somewhere else. KindKey buys the Kent house as it sits.',
+          'Hire a licensed broker if you want the listing. KindKey buys directly. The [Kent vacant-house page](/areas/kent/sell-vacant-house) and the [statewide vacant-house page](/sell-vacant-house) are the guides. The [Kent as-is page](/areas/kent/sell-house-as-is) covers condition. KindKey does not promise a specific number of days. Cash means the purchase is not waiting on a retail buyer’s mortgage. It does not erase a mortgage, a King County tax bill, a utility balance, or a city assessment.',
+          'KindKey does not charge an agent commission or a separate assignment fee. Closing-cost responsibility is stated in the purchase agreement and can vary. The offer reflects the house as it sits, so it can be less than a retail price for a secured, repaired house. You can say no. If a foreclosure notice is also in the file, talk with a Washington attorney about [RCW 61.34](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34) before you sign. The [Kent payments guide](/blog/behind-on-payments-kent-wa) is that local page.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I have to board a vacant Kent house or turn the utilities back on?',
+        answer:
+          'No. KindKey buys vacant Kent houses as they sit. You do not have to reoccupy the house, board it, or restore the utilities first. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). You can say no.',
+      },
+      {
+        question: 'Does Kent have a rule for an unoccupied house that is not secure?',
+        answer:
+          'Yes. [KCC 14.02.100](https://www.codepublishing.com/WA/Kent/html/Kent14/Kent1402.html) lets the city treat an unoccupied property as unfit if it is not secure against entry, pests, or weather, or if it shows broken windows, overgrown vegetation, or graffiti. Read the notice.',
+      },
+      {
+        question: 'Is every Kent water bill a City of Kent bill?',
+        answer:
+          'No. The [City of Kent utility page](https://www.kentwa.gov/pay-and-apply/utility-services-and-billing) says not all properties are served by the city. It lists Highline Water District, Soos Creek Water and Sewer District, and Water District 111. Read the bill. A district lien follows [RCW 57.08.081](https://app.leg.wa.gov/RCW/default.aspx?cite=57.08.081).',
+      },
+      {
+        question: 'Where do I look up a Kent parcel, tax bill, or recorded notice?',
+        answer:
+          'Use the [King County Parcel Viewer](https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/maps-apps/parcel-viewer), the [King County Assessor](https://kingcounty.gov/en/dept/assessor), [Treasury Operations](https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations), and the [King County Recorder](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office). Title searches the same parcel before closing.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/kent',
+        label: 'Sell a house in Kent',
+        description: 'East Hill, West Hill, downtown, Panther Lake, and Lake Meridian.',
+      },
+      {
+        href: '/areas/kent/sell-vacant-house',
+        label: 'Vacant houses in Kent',
+        description: 'The city page for a house nobody is living in.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'The statewide page. The house can stay empty.',
+      },
+      {
+        href: '/areas/kent/sell-house-as-is',
+        label: 'Sell a Kent house as-is',
+        description: 'Repairs and a clean-out can wait.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-kent-wa',
+        label: 'Code violations in Kent',
+        description: 'An open city or county notice on the same house.',
+      },
+      {
+        href: '/blog/selling-an-inherited-or-probate-house-kent-wa',
+        label: 'Inherited houses in Kent',
+        description: 'Who can sign when the vacant house came from an estate.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'A written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for a Kent offer on the vacant house as it sits',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to move back in or board the house first. You can say no.',
+  }),
+  post('selling-a-vacant-house-federal-way-wa', {
+    breadcrumbName: 'Vacant houses in Federal Way',
+    title: 'Selling a Vacant House in Federal Way, WA',
+    description:
+      'How Federal Way owners sell a vacant house as-is. City nuisance and property-maintenance rules, Lakehaven accounts, and King County records. KindKey buys as a principal. Not legal advice.',
+    h1: 'Selling a Vacant House in Federal Way, WA',
+    publishedAt: '2026-12-27',
+    intro: [
+      'You can sell a vacant house in Federal Way without moving back in, boarding the openings, mowing the yard, or turning the utilities back on first. KindKey Home Buyers LLC buys the house as a principal, as it sits.',
+      'KindKey buys in King County, Pierce County, Kitsap County, and Snohomish County from 640 1st St SW, Auburn, WA 98001. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). KindKey is not a real estate agent or broker, and KindKey is not code compliance or a vacant-house insurer. This article is not legal or tax advice. Last updated December 27, 2026. Talk with a Washington attorney if a notice, a lien, or who can sign is unclear, and ask your insurer how a vacancy clause reads on your policy.',
+    ],
+    callout:
+      'You do not have to reoccupy the Federal Way house, board it, or restore the utilities before you ask. KindKey buys the vacant house as it sits. You can say no.',
+    sections: [
+      {
+        heading: 'Can I sell a vacant house in Federal Way without moving back in?',
+        paragraphs: [
+          'Yes. An empty Federal Way house can be sold as it sits. You do not have to reoccupy it, stage it, or finish a city repair list before you ask for an offer.',
+          'Twin Lakes, Steel Lake, Dash Point, Marine Hills, Lakota, and Star Lake are Federal Way neighborhoods. Lakeland, east of I-5, is unincorporated King County. A Federal Way mailing address is not always inside the city. The [King County Parcel Viewer](https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/maps-apps/parcel-viewer) shows the parcel. The [Federal Way city page](/areas/federal-way) is the local guide. If a relative or a tenant still lives there, say so. A sale does not, by itself, end a tenancy under [chapter 59.18 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18). If the owner died, who can sign is a probate question for a Washington attorney. The [Federal Way probate guide](/blog/selling-an-inherited-or-probate-house-federal-way) is that file.',
+        ],
+      },
+      {
+        heading: 'Which Federal Way rules apply to a vacant or unsecured house?',
+        paragraphs: [
+          'Inside the city, a vacant house that is open, overgrown, or full of junk can draw a City of Federal Way notice. Unincorporated land with a Federal Way address is a King County case. Read the letterhead. The published city code does not contain a separate vacant-house registration chapter. The rules that usually apply are nuisance, property maintenance, and unfit buildings.',
+          '[Code Compliance](https://www.federalwaywa.gov/page/code-compliance) handles private-property cases on a complaint basis and enforces the Federal Way Revised Code, the International Property Maintenance Code, and the building codes. Complaints go to (253) 835-2617. City Hall is at 33325 8th Avenue South, Federal Way, WA 98003, phone (253) 835-7000.',
+          '[Chapter 7.03](https://www.codepublishing.com/WA/FederalWay/html/FederalWay07/FederalWay0703.html) is general public nuisances. [FWRC 7.03.020](https://www.codepublishing.com/WA/FederalWay/html/FederalWay07/FederalWay0703.html) defines abandoned property as unattended and open or unsecured, or showing disconnected utilities, debris, or disrepair. [FWRC 7.03.040](https://www.codepublishing.com/WA/FederalWay/html/FederalWay07/FederalWay0703.html) lists filthy or overgrown premises, discarded refrigerators in an unoccupied building, and an abandoned or deteriorated structure. [FWRC 7.03.050](https://www.codepublishing.com/WA/FederalWay/html/FederalWay07/FederalWay0703.html) says each day the nuisance remains after notice is a separate violation.',
+          '[Chapter 13.43](https://www.codepublishing.com/WA/FederalWay/html/FederalWay13/FederalWay1343.html) adopts the 2021 International Property Maintenance Code and limits weeds to 12 inches on vacant land. [Chapter 1.15](https://www.codepublishing.com/WA/FederalWay/html/FederalWay01/FederalWay0115.html) is civil enforcement. [FWRC 1.15.150](https://www.codepublishing.com/WA/FederalWay/html/FederalWay01/FederalWay0115.html) adopts [chapter 35.80 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=35.80). [FWRC 1.15.175](https://www.codepublishing.com/WA/FederalWay/html/FederalWay01/FederalWay0115.html) treats unsecured premises and developed lots with more than 50 percent blackberries as unfit. [FWRC 1.15.200](https://www.codepublishing.com/WA/FederalWay/html/FederalWay01/FederalWay0115.html) files the complaint with the King County auditor. [FWRC 1.15.260](https://www.codepublishing.com/WA/FederalWay/html/FederalWay01/FederalWay0115.html) assesses abatement cost under [RCW 35.80.030](https://app.leg.wa.gov/RCW/default.aspx?cite=35.80.030). [Chapter 6.70](https://www.codepublishing.com/WA/FederalWay/html/FederalWay06/FederalWay0670.html) covers chronic nuisance. Outside the city, [King County Code Enforcement](https://kingcounty.gov/en/dept/local-services/buildings-property/codes-complaints/code-enforcement) is the desk, phone (206) 296-6680. Asking for an offer does not extend a date on the notice.',
+        ],
+      },
+      {
+        heading: 'Who bills Federal Way water and sewer, and can an unpaid bill become a lien?',
+        paragraphs: [
+          'Lakehaven Water and Sewer District bills most Federal Way houses. Some parcels get water from Highline Water District and sewer from Lakehaven. The name on the bill decides. An unpaid district balance can become a lien.',
+          'Lakehaven’s customer-service office is 31627A 1st Ave. S., Federal Way, WA 98003, phone (253) 941-1516. The [My Account](https://www.lakehavenwsd.gov/35/My-Account) page lists that phone. [Highline Water District](https://www.highlinewater.org/163/Your-District) says it serves portions of Federal Way, and that overlapping areas get Highline water and Lakehaven sewer. Read the bill.',
+          '[RCW 57.08.081](https://app.leg.wa.gov/RCW/default.aspx?cite=57.08.081) lets a district add a penalty of not more than ten percent, certify delinquent charges to the county auditor, and treat those charges as a lien subject only to general taxes. The district may cut off service after 30 days and may sue to foreclose after 60 days. Ask the district named on the bill for the current balance. Amounts that must be paid can reduce proceeds. The settlement statement shows them.',
+        ],
+      },
+      {
+        heading: 'What do King County records show for a vacant Federal Way house?',
+        paragraphs: [
+          'Federal Way is in King County. The assessor values the parcel. Treasury Operations collects the property tax. The Recorder keeps deeds, liens, and a city complaint that was filed against the house.',
+          'The [King County Assessor](https://kingcounty.gov/en/dept/assessor) is at 201 S. Jackson St., 2nd floor, Seattle, WA 98104, phone (206) 296-7300. [King County Treasury Operations](https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations) collects the tax. Mail goes to King County Treasury, 201 S. Jackson St., Suite 710, Seattle, WA 98104, phone (206) 263-2890. The [property-tax page](https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations/property-tax) lists in-person payment on the second floor.',
+          'A Federal Way deed records with the [King County Recorder](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office) at 201 S. Jackson St., Suite 204, Seattle, WA 98104, phone (206) 477-6620. Recording ends at 3:30 p.m. on weekdays. The closing agent searches for a city complaint, a district lien, or a tax balance. [Chapter 64.06 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06) still applies unless an exception fits. [RCW 64.06.020](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.020) is the form. Answer with what you know.',
+        ],
+      },
+      {
+        heading: 'What happens to insurance, trespass, and upkeep while the house sits empty?',
+        paragraphs: [
+          'A vacant house still needs a current insurance conversation, a locked door, and a yard the neighbors can see. The policy, not the sale, decides whether a vacancy clause limits coverage. Read the declarations with your insurer.',
+          'Many homeowner policies change coverage after a house has been vacant for a stated number of days. Ask the insurer, in writing, what the vacancy clause requires while the house is empty and while a sale is pending.',
+          '[RCW 9A.52.070](https://app.leg.wa.gov/RCW/default.aspx?cite=9A.52.070) covers knowingly entering or remaining unlawfully in a building. [RCW 9A.52.080](https://app.leg.wa.gov/RCW/default.aspx?cite=9A.52.080) covers premises. An open door or a yard over the city’s weed height is also a condition the city chapters describe. Photos of the front, the yard, and any posting are enough to start. If the floor is not safe, say so.',
+        ],
+      },
+      {
+        heading: 'Should I secure the Federal Way house and list it, or sell it as it sits?',
+        paragraphs: [
+          'Securing the house and listing it can fit if the house is safe to show and someone local can watch it. A direct sale fits when the house is empty, the yard is behind, or you already live somewhere else. KindKey buys the Federal Way house as it sits.',
+          'Hire a licensed broker if you want the listing. KindKey buys directly. The [Federal Way vacant-house page](/areas/federal-way/sell-vacant-house) and the [statewide vacant-house page](/sell-vacant-house) are the guides. The [Federal Way as-is page](/areas/federal-way/sell-house-as-is) covers condition. KindKey does not promise a specific number of days. Cash means the purchase is not waiting on a retail buyer’s mortgage. It does not erase a mortgage, a King County tax bill, a Lakehaven balance, or a city assessment.',
+          'KindKey does not charge an agent commission or a separate assignment fee. Closing-cost responsibility is stated in the purchase agreement and can vary. The offer reflects the house as it sits, so it can be less than a retail price for a secured, repaired house. You can say no. If a foreclosure notice is also in the file, talk with a Washington attorney about [RCW 61.34](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34) before you sign. The [Federal Way foreclosure guide](/blog/avoiding-foreclosure-in-federal-way-wa) is that local page.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I have to board a vacant Federal Way house or turn the utilities back on?',
+        answer:
+          'No. KindKey buys vacant Federal Way houses as they sit. You do not have to reoccupy the house, board it, or restore water, power, or heat first. If the house is not safe to enter, say so. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). You can say no.',
+      },
+      {
+        question: 'Does Federal Way require every vacant house to be registered?',
+        answer:
+          'The published Federal Way Revised Code does not contain a separate vacant-house registration chapter. Vacant-house conditions are handled under [Chapter 7.03](https://www.codepublishing.com/WA/FederalWay/html/FederalWay07/FederalWay0703.html), [Chapter 13.43](https://www.codepublishing.com/WA/FederalWay/html/FederalWay13/FederalWay1343.html), and [Chapter 1.15](https://www.codepublishing.com/WA/FederalWay/html/FederalWay01/FederalWay0115.html). Read the notice you received.',
+      },
+      {
+        question: 'Is every Federal Way water bill a Lakehaven bill?',
+        answer:
+          'No. Lakehaven serves most of the city. [Highline Water District](https://www.highlinewater.org/163/Your-District) says it serves portions of Federal Way for water, with Lakehaven providing sewer in overlapping areas. Read the bill. A district lien follows [RCW 57.08.081](https://app.leg.wa.gov/RCW/default.aspx?cite=57.08.081).',
+      },
+      {
+        question: 'Where do I look up a Federal Way parcel, tax bill, or recorded notice?',
+        answer:
+          'Use the [King County Parcel Viewer](https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/maps-apps/parcel-viewer), the [King County Assessor](https://kingcounty.gov/en/dept/assessor), [Treasury Operations](https://kingcounty.gov/en/dept/executive-services/buildings-property/treasury-operations), and the [King County Recorder](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office). Title searches the same parcel before closing.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/federal-way',
+        label: 'Sell a house in Federal Way',
+        description: 'Twin Lakes, Dash Point, Steel Lake, and the west side.',
+      },
+      {
+        href: '/areas/federal-way/sell-vacant-house',
+        label: 'Vacant houses in Federal Way',
+        description: 'The city page for a house nobody is living in.',
+      },
+      {
+        href: '/sell-vacant-house',
+        label: 'Sell a vacant house',
+        description: 'The statewide page. The house can stay empty.',
+      },
+      {
+        href: '/areas/federal-way/sell-house-as-is',
+        label: 'Sell a Federal Way house as-is',
+        description: 'Repairs and a clean-out can wait.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-federal-way',
+        label: 'Code violations in Federal Way',
+        description: 'An open city notice on the same house.',
+      },
+      {
+        href: '/blog/selling-an-inherited-or-probate-house-federal-way',
+        label: 'Inherited houses in Federal Way',
+        description: 'Who can sign when the vacant house came from an estate.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'A written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for a Federal Way offer on the vacant house as it sits',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. You do not have to move back in or board the house first. You can say no.',
+  }),
   ...expansionBlogPosts,
 ];
 
