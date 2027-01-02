@@ -20869,4 +20869,283 @@ export const expansionBlogPosts: BlogPost[] = [
     ctaSubtitle:
       'Call (206) 519-5463 or use the cash-offer form. Share what was built. You do not have to finish the permit first. You can say no.',
   }),
+  post('sell-house-with-unpermitted-work-kent-wa', {
+    breadcrumbName: 'Unpermitted work in Kent',
+    title: 'Selling a House with Unpermitted Work in Kent, WA',
+    description:
+      'How Kent owners sell a house with an unpermitted garage conversion, addition, or remodel without permitting it first. KindKey buys as a principal. Not legal advice.',
+    h1: 'Selling a House with Unpermitted Work in Kent, WA',
+    publishedAt: '2027-01-02',
+    intro: [
+      'You can sell a house with unpermitted work in Kent without pulling the missing permit, passing a final inspection, or tearing the addition out first. KindKey Home Buyers LLC buys the house as a principal, as it sits.',
+      'KindKey buys in King County, Pierce County, Kitsap County, and Snohomish County from 640 1st St SW, Auburn, WA 98001. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). KindKey is not a real estate agent or broker. This article is not legal or code advice. Last updated January 2, 2027. Talk with a Washington attorney if a notice, a hearing, or a payoff is unclear.',
+    ],
+    callout:
+      'You can ask for a cash offer while the Kent work is still unpermitted. You can say no after you see the offer.',
+    sections: [
+      {
+        heading: 'Can I sell a Kent house with unpermitted work without getting a permit first?',
+        paragraphs: [
+          'Yes. KindKey buys Kent houses with unpermitted additions, garage conversions, finished basements, and remodels as they sit. You do not have to legalize the work, open the walls, or empty the rooms before you ask.',
+          'Tell us what was built, roughly when, and whether the city or the county ever sent a letter. Photos are enough to start. If a floor or roof is not safe, say so. East Hill, West Hill, the valley, Panther Lake, and Lake Meridian are Kent neighborhoods. The [Kent city page](/areas/kent) is the local guide.',
+        ],
+      },
+      {
+        heading: 'Is the house inside Kent city limits, or is the permit a King County file?',
+        paragraphs: [
+          'The parcel decides. Inside the city, Kent issues the building permit. Outside the city, a Kent mailing address can still sit in unincorporated King County, and the permit is then a county file.',
+          'The [Kent Permit Center](https://www.kentwa.gov/pay-and-apply/apply-for-a-permit/) is at 400 W Gowe St., Kent, WA 98032, phone (253) 856-5300, Monday through Friday, 9:00 a.m. to 4:00 p.m. [King County Permits](https://kingcounty.gov/en/dept/local-services/certificates-permits-licenses/permits/permits-inspections-codes-buildings-land-use/do-you-need-a-permit) handles unincorporated building permits, phone (206) 296-6600. The [King County Parcel Viewer](https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/maps-apps/parcel-viewer) and the closing agent confirm the parcel. A Kent deed records with the [King County Recorder](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office) at 201 S. Jackson St., Suite 204, Seattle. Renton, Covington, Auburn, and Maple Valley are neighboring cities, not Kent neighborhoods.',
+        ],
+      },
+      {
+        heading: 'What work in Kent usually needs a building permit?',
+        paragraphs: [
+          'Kent’s permit pages say a residential building permit is required for most construction, alteration, or repair, including changing occupancy, structure, or living space, and altering an electrical, gas, mechanical, or plumbing system. Painting, cabinets, and similar finish work are on the city’s exemption list. The city decides whether your project needed a permit.',
+          '[KCC 14.01.010](https://www.codepublishing.com/WA/Kent/html/Kent14/Kent1401.html) adopts the 2021 International Building Code and the 2021 International Residential Code. The city’s [Do I Need a Permit?](https://www.kentwa.gov/pay-and-apply/apply-for-a-permit/do-i-need-a-permit) page lists a one-story detached accessory structure as exempt if the floor area does not exceed 200 square feet for residential use, plus painting, papering, tiling, cabinets, counter tops, and similar finish work. A garage conversion or a new bedroom is not that shed. The [residential building permits](https://www.kentwa.gov/pay-and-apply/apply-for-a-permit/residential-building-permits) page says alterations and remodeling use the Residential Alteration requirements, and that applications go through the permitting portal. [Chapter 19.27 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=19.27) is the state building code, and [RCW 19.27.050](https://app.leg.wa.gov/RCW/default.aspx?cite=19.27.050) places enforcement with the city or county.',
+        ],
+      },
+      {
+        heading: 'Who issues the electrical permit for a Kent house?',
+        paragraphs: [
+          'Inside Kent city limits, the Washington State Department of Labor & Industries issues electrical permits. A city building permit is a different paper from that electrical permit.',
+          'The city’s [FAQ](https://www.kentwa.gov/government/frequently-asked-questions) says Labor & Industries handles all electrical permits and inspections for the City of Kent, and it lists (206) 835-1000. The [L&I city electrical list](https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/city-electrical-permits-inspections/) names cities that issue their own electrical permits. Kent is not on that list. Federal Way is. An unincorporated Kent mailing address is still an L&I electrical file unless a listed city issues the permit. You do not have to pull that permit before KindKey looks at the house.',
+        ],
+      },
+      {
+        heading: 'What happens if Kent already sent a notice about the unpermitted work?',
+        paragraphs: [
+          'KindKey can still make an offer. The city or the county still controls its case. Read the notice, keep any date on it, and talk with a Washington attorney if the paper has a hearing, a fine, or a deadline you do not understand.',
+          '[Kent Code Enforcement](https://www.kentwa.gov/departments/police-department/code-enforcement) handles building and property-maintenance complaints, phone (253) 856-5909. [Chapter 1.04](https://www.codepublishing.com/WA/Kent/html/Kent01/Kent0104.html) is the city’s code-enforcement chapter. [KCC 1.04.090](https://www.codepublishing.com/WA/Kent/html/Kent01/Kent0104.html) is the stop-work order. The [2026 building permit fee table](https://www.kentwa.gov/home/showpublisheddocument/25660/639276636863000000) lists an investigation fee of 100 percent when work is commenced prior to obtaining a required building, mechanical, or plumbing permit. Confirm the current fee with the Permit Center. Amounts that must be paid can reduce proceeds. Until the deed records, a deadline on the notice is still yours. The [Kent code-violations page](/areas/kent/sell-house-with-code-violations) covers an open city letter. If the parcel is unincorporated, [King County Code Enforcement](https://kingcounty.gov/en/dept/local-services/buildings-property/codes-complaints/code-enforcement) is the county office.',
+        ],
+      },
+      {
+        heading: 'Does Washington seller disclosure still apply if I sell the Kent house as-is?',
+        paragraphs: [
+          'Washington’s seller-disclosure chapter still applies unless an exception in the statute fits the transfer. Selling as-is does not erase a known missing permit. Answer with what you actually know.',
+          '[Chapter 64.06 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06) is the seller-disclosure chapter. [RCW 64.06.020](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.020) asks whether building permits were obtained for construction and for alterations. [RCW 64.06.010](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.010) lists transfers the chapter does not cover, including a sale by a personal representative. A Washington real estate attorney reads whether an exception applies. If you do not know whether a past owner pulled a permit, say that. If the house came through an estate, the [Kent probate guide](/blog/selling-an-inherited-or-probate-house-kent-wa) is the signature question.',
+        ],
+      },
+      {
+        heading: 'Should I permit the work, list the house, or sell it as it sits?',
+        paragraphs: [
+          'Permitting after the fact can mean drawings, opening walls, and bringing work up to the current code. A listing can fit a house a retail buyer can finance. Selling as-is is the path when you do not have the time or the cash for either. KindKey buys the Kent house as it sits.',
+          'Hire a licensed broker if you want the listing. KindKey buys directly. A buyer using a retail mortgage may still stall while a permit is open. The [Kent as-is page](/areas/kent/sell-house-as-is), the [statewide as-is page](/sell-house-as-is), and the [statewide code-violations page](/sell-house-with-code-violations) are the related guides. The [success page](/success) includes a Kent inherited house that needed major repairs. KindKey bought it as-is and closed in 12 days. That is one closed file. KindKey does not promise a specific number of days.',
+          'KindKey does not charge an agent commission or a separate assignment fee. Closing-cost responsibility is stated in the purchase agreement and can vary. The offer reflects the house as it sits, so it can be less than a retail price for a house where the final inspection is already signed. A mortgage, a King County tax bill, or a recorded penalty can reduce what is left, and those amounts appear on the settlement statement before you close. If someone still lives in the converted space, say so. A sale does not, by itself, end a tenancy under [chapter 59.18 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18). If a foreclosure notice is also in the file, talk with a Washington attorney about [RCW 61.34](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34) before you sign. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I have to close the Kent permit before KindKey will look?',
+        answer:
+          'No. KindKey buys the house as it sits. You do not need a final inspection, a tear-out, or a new permit in hand before you ask. The city or the county still controls its file. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). You can say no.',
+      },
+      {
+        question: 'Is every Kent mailing address a City of Kent permit?',
+        answer:
+          'No. A Kent mailing address can sit in unincorporated King County. City permits go to the [Kent Permit Center](https://www.kentwa.gov/pay-and-apply/apply-for-a-permit/). Unincorporated permits go to [King County Permits](https://kingcounty.gov/en/dept/local-services/certificates-permits-licenses/permits/permits-inspections-codes-buildings-land-use/do-you-need-a-permit). The [Parcel Viewer](https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/maps-apps/parcel-viewer) confirms the parcel.',
+      },
+      {
+        question: 'Does paying the Kent investigation fee close the case?',
+        answer:
+          'The [2026 building permit fee table](https://www.kentwa.gov/home/showpublisheddocument/25660/639276636863000000) lists an investigation fee of 100 percent when work started before the required permit. Paying that fee does not, by itself, finish the inspection or close a code case. Talk with a Washington attorney if the notice has a fine or a deadline you do not understand.',
+      },
+      {
+        question: 'Who issues an electrical permit in Kent?',
+        answer:
+          'The city’s [FAQ](https://www.kentwa.gov/government/frequently-asked-questions) says Labor & Industries issues electrical permits for the City of Kent, at (206) 835-1000. A building permit from the city is a separate paper.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/kent',
+        label: 'Sell a house in Kent',
+        description: 'East Hill, West Hill, the valley, and the lake neighborhoods.',
+      },
+      {
+        href: '/areas/kent/sell-house-with-code-violations',
+        label: 'Code violations in Kent',
+        description: 'The city page for an open notice.',
+      },
+      {
+        href: '/areas/kent/sell-house-as-is',
+        label: 'Sell a Kent house as-is',
+        description: 'Repairs and missing permits are not a precondition of an offer.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'The statewide guide.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'The statewide as-is page.',
+      },
+      {
+        href: '/success',
+        label: 'A Kent as-is closing',
+        description: 'Major repairs, bought as-is, closed in 12 days.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-kent-wa',
+        label: 'Kent code-violations guide',
+        description: 'When the city has already opened a case.',
+      },
+      {
+        href: '/blog/sell-house-with-unpermitted-work-auburn-wa',
+        label: 'Unpermitted work in Auburn',
+        description: 'KindKey’s home city. A different permit counter.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for a Kent offer while the work is still unpermitted',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. Share what was built. You do not have to finish the permit first. You can say no.',
+  }),
+  post('sell-house-with-unpermitted-work-federal-way-wa', {
+    breadcrumbName: 'Unpermitted work in Federal Way',
+    title: 'Selling a House with Unpermitted Work in Federal Way, WA',
+    description:
+      'How Federal Way owners sell a house with an unpermitted remodel, addition, or garage conversion without permitting it first. KindKey buys as a principal. Not legal advice.',
+    h1: 'Selling a House with Unpermitted Work in Federal Way, WA',
+    publishedAt: '2027-01-02',
+    intro: [
+      'You can sell a house with unpermitted work in Federal Way without pulling the missing permit, passing a final inspection, or tearing the remodel out first. KindKey Home Buyers LLC buys the house as a principal, as it sits.',
+      'KindKey buys in King County, Pierce County, Kitsap County, and Snohomish County from 640 1st St SW, Auburn, WA 98001. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). KindKey is not a real estate agent or broker. This article is not legal or code advice. Last updated January 2, 2027. Talk with a Washington attorney if a notice, a hearing, or a payoff is unclear.',
+    ],
+    callout:
+      'You can ask for a cash offer while the Federal Way work is still unpermitted. You can say no after you see the offer.',
+    sections: [
+      {
+        heading:
+          'Can I sell a Federal Way house with unpermitted work without getting a permit first?',
+        paragraphs: [
+          'Yes. KindKey buys Federal Way houses with unpermitted remodels, additions, finished basements, and garage conversions as they sit. You do not have to legalize the work, open the walls, or empty the rooms before you ask.',
+          'Tell us what was built, roughly when, and whether the city ever sent a letter. Photos are enough to start. If a floor or roof is not safe, say so. Twin Lakes, Steel Lake, Dash Point, Marine Hills, Lakota, and Star Lake are Federal Way neighborhoods. The [Federal Way city page](/areas/federal-way) is the local guide. Auburn, Milton, Des Moines, and Tacoma are neighboring cities.',
+        ],
+      },
+      {
+        heading:
+          'Is the house inside Federal Way city limits, or is the permit a King County file?',
+        paragraphs: [
+          'The parcel decides. Inside the city, the Federal Way Permit Center issues the building permit. Outside the city, a Federal Way mailing address can still sit in unincorporated King County, and the permit is then a county file.',
+          'The [Permit Center](https://www.federalwaywa.gov/page/permit-center) is at City Hall, 33325 8th Avenue South, Federal Way, WA 98003, phone (253) 835-2607. Staff hours are 9:00 a.m. to 4:00 p.m., Monday, Tuesday, Thursday, and Friday. The counter is closed on Wednesdays. Applications that need review are submitted electronically. [King County Permits](https://kingcounty.gov/en/dept/local-services/certificates-permits-licenses/permits/permits-inspections-codes-buildings-land-use/do-you-need-a-permit) handles unincorporated building permits. The [King County Parcel Viewer](https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/maps-apps/parcel-viewer) and the closing agent confirm the parcel. A Federal Way deed records with the [King County Recorder](https://kingcounty.gov/en/dept/executive-services/certificates-permits-licenses/records-licensing/recorders-office). Milton can sit in King County or Pierce County. Federal Way is King County.',
+        ],
+      },
+      {
+        heading: 'What work in Federal Way usually needs a building permit?',
+        paragraphs: [
+          'Federal Way adopts the state residential and building codes, then lists the work those codes exempt from a permit. A garage conversion, a new room, or a structural remodel is usually outside that exemption list. The city decides whether your project needed a permit.',
+          '[FWRC 13.16.020](https://www.codepublishing.com/WA/FederalWay/html/FederalWay13/FederalWay1316.html) adopts the 2021 International Building Code. [FWRC 13.22.020](https://www.codepublishing.com/WA/FederalWay/html/FederalWay13/FederalWay1322.html) adopts the 2021 International Residential Code. The city’s [residential permit exemptions](https://www.federalwaywa.gov/page/residential-permit-exemptions) page lists IRC Section R105.2, including a one-story detached accessory structure if the floor area does not exceed 200 square feet, plus painting, cabinets, and similar finish work. Work in a critical area is not exempt. [FWRC 13.16.030](https://www.codepublishing.com/WA/FederalWay/html/FederalWay13/FederalWay1316.html) amends IBC Section 105.2 so a detached shed exemption also requires an exterior wall height that does not exceed 10 feet. The [remodel checklist](https://www.federalwaywa.gov/page/building-permit-applications-and-informational-handouts) is the city’s residential remodel packet. [Chapter 19.27 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=19.27) is the state building code.',
+        ],
+      },
+      {
+        heading: 'Who issues the electrical permit for a Federal Way house?',
+        paragraphs: [
+          'Inside Federal Way city limits, the city issues electrical permits. Labor & Industries does not issue those permits for a house inside the city.',
+          'The [L&I city electrical list](https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/city-electrical-permits-inspections/) names Federal Way and lists the Permit Center at 33325 8th Ave South, phone (253) 835-2607. The [Permit Center](https://www.federalwaywa.gov/page/permit-center) says residential electrical permits can also be applied for through MyBuildingPermit. The [handouts page](https://www.federalwaywa.gov/page/building-permit-applications-and-informational-handouts) includes a Property Owner Electrical Work Permit Affidavit. A city building permit is a separate paper from that electrical permit. You do not have to pull either permit before KindKey looks at the house.',
+        ],
+      },
+      {
+        heading: 'What happens if Federal Way already sent a notice about the unpermitted work?',
+        paragraphs: [
+          'KindKey can still make an offer. The city still controls its case. Read the notice, keep any date on it, and talk with a Washington attorney if the paper has a hearing, a fine, or a deadline you do not understand.',
+          '[Code Compliance](https://www.federalwaywa.gov/page/code-compliance) handles building and construction code violations on private property, phone (253) 835-2617. [Chapter 1.15](https://www.codepublishing.com/WA/FederalWay/html/FederalWay01/FederalWay0115.html) is the city’s civil-enforcement chapter. The [2026 fee schedule](https://www.federalwaywa.gov/sites/default/files/2026-02/2026%20Fee%20Schedule.pdf) says a person who starts work that needs a permit without first obtaining one may be required to pay double the permit fee, in addition to any violation penalty. The city’s handouts page now lists [2027 permit fees](https://www.federalwaywa.gov/sites/default/files/2026-11/2027%20Fee%20Schedule%20Resolution%2026-893.pdf). Confirm the current amount with the Permit Center. Amounts that must be paid can reduce proceeds. The [Federal Way code-violations page](/areas/federal-way/sell-house-with-code-violations) covers an open city letter.',
+        ],
+      },
+      {
+        heading:
+          'Does Washington seller disclosure still apply if I sell the Federal Way house as-is?',
+        paragraphs: [
+          'Washington’s seller-disclosure chapter still applies unless an exception in the statute fits the transfer. Selling as-is does not erase a known missing permit. Answer with what you actually know.',
+          '[Chapter 64.06 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06) is the seller-disclosure chapter. [RCW 64.06.020](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.020) asks whether building permits were obtained for construction and for alterations. [RCW 64.06.010](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.010) lists transfers the chapter does not cover, including a sale by a personal representative. A Washington real estate attorney reads whether an exception applies. If you do not know whether a past owner pulled a permit, say that. If the house came through an estate, the [Federal Way probate guide](/blog/selling-an-inherited-or-probate-house-federal-way) is the signature question.',
+        ],
+      },
+      {
+        heading: 'Should I permit the work, list the house, or sell it as it sits?',
+        paragraphs: [
+          'Permitting after the fact can mean drawings, opening walls, and bringing work up to the current code. A listing can fit a house a retail buyer can finance. Selling as-is is the path when you do not have the time or the cash for either. KindKey buys the Federal Way house as it sits.',
+          'Hire a licensed broker if you want the listing. KindKey buys directly. A buyer using a retail mortgage may still stall while a permit is open. The [Federal Way as-is page](/areas/federal-way/sell-house-as-is), the [statewide as-is page](/sell-house-as-is), and the [statewide code-violations page](/sell-house-with-code-violations) are the related guides. KindKey does not promise a specific number of days.',
+          'KindKey does not charge an agent commission or a separate assignment fee. Closing-cost responsibility is stated in the purchase agreement and can vary. The offer reflects the house as it sits, so it can be less than a retail price for a house where the final inspection is already signed. A mortgage, a King County tax bill, or a recorded penalty can reduce what is left, and those amounts appear on the settlement statement before you close. If someone still lives in the converted space, say so. A sale does not, by itself, end a tenancy under [chapter 59.18 RCW](https://app.leg.wa.gov/RCW/default.aspx?cite=59.18). If a foreclosure notice is also in the file, talk with a Washington attorney about [RCW 61.34](https://app.leg.wa.gov/RCW/default.aspx?cite=61.34) before you sign. You can say no.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Do I have to close the Federal Way permit before KindKey will look?',
+        answer:
+          'No. KindKey buys the house as it sits. You do not need a final inspection, a tear-out, or a new permit in hand before you ask. The city or the county still controls its file. Call (206) 519-5463 or use the [cash-offer form](/cash-offer). You can say no.',
+      },
+      {
+        question: 'Is every Federal Way mailing address a City of Federal Way permit?',
+        answer:
+          'No. A Federal Way mailing address can sit in unincorporated King County. City permits go to the [Permit Center](https://www.federalwaywa.gov/page/permit-center). Unincorporated permits go to [King County Permits](https://kingcounty.gov/en/dept/local-services/certificates-permits-licenses/permits/permits-inspections-codes-buildings-land-use/do-you-need-a-permit). The [Parcel Viewer](https://kingcounty.gov/en/dept/kcit/data-information-services/gis-center/maps-apps/parcel-viewer) confirms the parcel.',
+      },
+      {
+        question: 'Does paying a double Federal Way permit fee close the case?',
+        answer:
+          'The [2026 fee schedule](https://www.federalwaywa.gov/sites/default/files/2026-02/2026%20Fee%20Schedule.pdf) says work started without a required permit may require double the permit fee, plus any violation penalty. Confirm the current [2027 fee schedule](https://www.federalwaywa.gov/sites/default/files/2026-11/2027%20Fee%20Schedule%20Resolution%2026-893.pdf) with the Permit Center. Paying a fee does not, by itself, finish the inspection.',
+      },
+      {
+        question: 'Who issues an electrical permit in Federal Way?',
+        answer:
+          'The [L&I city electrical list](https://lni.wa.gov/licensing-permits/electrical/electrical-permits-fees-and-inspections/city-electrical-permits-inspections/) says Federal Way issues electrical permits inside the city, at (253) 835-2607. A city building permit is a separate paper.',
+      },
+    ],
+    related: [
+      {
+        href: '/areas/federal-way',
+        label: 'Sell a house in Federal Way',
+        description: 'Twin Lakes, Steel Lake, Dash Point, and the west-side neighborhoods.',
+      },
+      {
+        href: '/areas/federal-way/sell-house-with-code-violations',
+        label: 'Code violations in Federal Way',
+        description: 'The city page for an open notice.',
+      },
+      {
+        href: '/areas/federal-way/sell-house-as-is',
+        label: 'Sell a Federal Way house as-is',
+        description: 'Repairs and missing permits are not a precondition of an offer.',
+      },
+      {
+        href: '/sell-house-with-code-violations',
+        label: 'Sell a house with code violations',
+        description: 'The statewide guide.',
+      },
+      {
+        href: '/sell-house-as-is',
+        label: 'Sell a house as-is',
+        description: 'The statewide as-is page.',
+      },
+      {
+        href: '/blog/sell-house-with-code-violations-federal-way',
+        label: 'Federal Way code-violations guide',
+        description: 'When the city has already opened a case.',
+      },
+      {
+        href: '/blog/sell-house-with-unpermitted-work-kent-wa',
+        label: 'Unpermitted work in Kent',
+        description: 'A different King County permit counter.',
+      },
+      {
+        href: '/how-it-works',
+        label: 'How a KindKey sale works',
+        description: 'A written offer, and a closing date you help choose.',
+      },
+      {
+        href: '/cash-offer',
+        label: 'Request a cash offer',
+        description: 'Asking does not obligate you to sell.',
+      },
+    ],
+    ctaTitle: 'Ask for a Federal Way offer while the work is still unpermitted',
+    ctaSubtitle:
+      'Call (206) 519-5463 or use the cash-offer form. Share what was built. You do not have to finish the permit first. You can say no.',
+  }),
 ];
